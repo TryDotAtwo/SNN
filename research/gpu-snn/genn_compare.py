@@ -36,11 +36,42 @@ def read(path):
         assert not f.read(1) and len(ref_s)==N
     return (N,R,M,P,T,W,L,S,leak,gain,regions,ports,offsets,sources,bias,syn,ref_v,ref_s)
 
+def native_rounding(model):
+    """Lower only casts and multiply-adds on the binary16 grid in GeNN output.
+
+    PyGeNN 5.4.0 does not expose a half scalar in the snippet dialect.
+    Compile a separate model to keep the unmodified GeNN baseline reusable.
+    No change to the spike handler, launch layout, graph or update order.
+    """
+    import re, subprocess
+    from pathlib import Path
+    directory=Path(model.name+'_CODE')
+    source=directory/'neuronUpdate.cc'
+    text=source.read_text()
+    pattern=(r'double _z = \(double\)\(([^;\n]+)\);\s+'
+             r'int32_t _power = 10 - ilogb\(fmax\(fabs\(_z\), 0\.00006103515625\)\);\s+'
+             r'(\w+) = \(float\)ldexp\(rint\(ldexp\(_z, _power\)\), -_power\);')
+    def lower(m):
+        exp,dest=m.groups()
+        if dest=='_lV':
+            mm=re.fullmatch(r'\(double\)_lV \* ([0-9.e+-]+) \+ \(double\)_drive',exp)
+            if not mm:raise RuntimeError('unexpected generated voltage expression')
+            args=','.join('__float2half_rn('+s+')' for s in ('_lV',mm[1]+'f','_drive'))
+            return '_lV = __half2float(__hfma('+args+'));'
+        if dest!='_drive':raise RuntimeError(dest)
+        return dest+' = __half2float(__float2half_rn('+exp+'));'
+    out,substitutions=re.subn(pattern,lower,text)
+    if substitutions!=5 or '_power' in out:raise RuntimeError('unexpected GeNN rounding')
+    source.write_text('#include <cuda_fp16.h>\n'+out)
+    subprocess.run(['make','-C',str(directory)],check=True)
+    print('GENN_CASTS',substitutions,flush=True)
+
 def main():
     t0=time.perf_counter()
     N,R,M,P,T,W,L,S,leak,gain,regions,ports,offsets,sources,bias,syn,ref_v,ref_s=read(sys.argv[1])
     print('GENN_MODEL',N,R,M,P,T,W,L,S,sum(len(e[0]) for e in syn),flush=True)
-    model=GeNNModel('float','ResidentComparator',backend='cuda')
+    native=bool(int(os.environ.get('GENN_NATIVE','0')))
+    model=GeNNModel('float','NativeComparator' if native else 'ResidentComparator',backend='cuda')
     model.dt=1.0
     hint=os.environ.get("GENN_HINT","pre")
     assert hint in ("pre","post")
@@ -104,7 +135,8 @@ def main():
             a.num_threads_per_spike=(degree if requested=="row" else min(degree,int(requested)))
         print("GENN_LAYOUT",name,hint,degree,a.num_threads_per_spike,flush=True)
     t1=time.perf_counter()
-    model.build()
+    model.build(always_rebuild=native)
+    if native:native_rounding(model)
     t2=time.perf_counter()
     model.load()
     print('GENN_SETUP',t1-t0,t2-t1,time.perf_counter()-t2,flush=True)
