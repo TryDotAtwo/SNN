@@ -133,12 +133,17 @@ string signature(const Bench& b,const vector<Trial>& trials,U ticks,unsigned mw)
                           <<':'<<t.cfg.blocks_per_sm<<':'<<t.shared<<'.';
     return key.str();
 }
-vector<Panel> history(const string& path,const Bench& b,const vector<Trial>& trials,U ticks){
+vector<Panel> history(const string& path,const Bench& b,const vector<Trial>& trials,U ticks,
+                      size_t cold,A requests,A spend){
     std::ifstream in(path);
     if(!in)return {};
-    unsigned mw=power_limit();string key;
-    if(!mw||!std::getline(in,key)||key!=signature(b,trials,ticks,mw)){
-        logrow("EVIDENCE_MISS",mw);
+    auto begin=StudyClock::now();
+    unsigned mw=0;double lookup=0;string key,line0,extra;
+    std::getline(in,line0);
+    std::istringstream meta(line0);
+    if(!(meta>>mw>>lookup)||(meta>>extra)||!mw||!std::isfinite(lookup)||lookup<=0||
+       !std::getline(in,key)||key!=signature(b,trials,ticks,mw)){
+        logrow("EVIDENCE_MISS","context");
         return {};
     }
     vector<Panel> rows;
@@ -154,6 +159,31 @@ vector<Panel> history(const string& path,const Bench& b,const vector<Trial>& tri
         rows.push_back(std::move(row));
     }
     if(!in.eof()){logrow("UNREADABLE_EVIDENCE");return {};}
+    if(rows.empty())return rows;
+    // A previous full power-limit query has measurable wall cost. Reject
+    // a stale input before touching NVML. Under the recorded operating
+    // scenarios compare using the file against the structural action, not
+    // against the winner of a new search. Charge the measured parsing and
+    // policy evaluation cost again as a forecast of another decision.
+    Policy provisional(rows,trials.size(),cold);
+    auto opt=provisional.step(requests,spend>0);
+    double base=0;
+    for(auto& row:rows)base+=row.future[cold];
+    base/=rows.size();
+    double fee=lookup+elapsed(begin);
+    double gross=std::max(0.,(base-provisional.best)*requests)+opt.gain;
+    logrow("LOOKUP",rows.size(),gross,fee,gross>0?fee/gross:INFINITY);
+    if(gross<=fee){
+        logrow("EVIDENCE_SKIP","not_amortized");
+        return {};
+    }
+    auto check=StudyClock::now();
+    unsigned current=power_limit();
+    logrow("LIMIT_US",elapsed(check));
+    if(current!=mw){
+        logrow("EVIDENCE_MISS","power",mw,current);
+        return {};
+    }
     logrow("EVIDENCE",rows.size(),mw);
     return rows;
 }

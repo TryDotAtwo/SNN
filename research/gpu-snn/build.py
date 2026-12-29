@@ -276,8 +276,9 @@ def build(out,arch,definitions):
     out.mkdir(parents=True,exist_ok=True)
     derive(out)
     flags=['nvcc','-O3','-std=c++17','-lineinfo','-arch=sm_'+arch,'-I'+str(root),
-           '-Xptxas=-v','--maxrregcount='+definitions[2],
+           '-Xptxas=-v',
            '-DHYBRID_REGION_RESIDENT_CTAS='+definitions[0],'-DHYBRID_REGION_COMPUTE_WARPS='+definitions[1]]
+    if definitions[2]!='native':flags+=['--maxrregcount='+definitions[2]]
     units=[here/'measure.cu',root/'region_relay.cu',out/'stamp.cu',out/'sync.cu',out/'lift.cu',out/'push.cu',out/'paged.cu',out/'gather.cu',out/'lanes.cu',out/'regs.cu']
     # Bind reusable timing evidence to the actual sources and compiler.
     digest=hashlib.sha256()

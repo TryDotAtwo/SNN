@@ -56,10 +56,24 @@ struct Decision {
 Decision adapt(Bench& b,const vector<Trial>& all,U ticks,A work,A spend,const string& path){
     auto start=StudyClock::now();
     auto cold=structural_choice(all,b.m,ticks);
-    auto rows=history(path,b,all,ticks);
+    auto rows=history(path,b,all,ticks,cold,work,spend);
     Policy policy(rows,all.size(),cold);
     Decision result{cold,{},0};
     double overhead=0,filter=0;
+    // Observation columns were taken after at least one invocation. The
+    // first useful call can include initialization. Execute it without
+    // spending a probe or conditioning a warm model on a cold timing.
+    if(!rows.empty()&&work>1&&spend){
+        auto begin=StudyClock::now();
+        policy.step(work,false);
+        auto& first=all[policy.choice];
+        overhead=elapsed(begin);
+        auto st=StudyClock::now();
+        double t=b.run(first,ticks);
+        result.wall=elapsed(st);
+        result.device.push_back(t);--work;--spend;
+        logrow("FIRST",first.name,first.width,t,result.wall);
+    }
     std::ostringstream trail;
     trail<<std::setprecision(12);
     for(;;){
@@ -86,6 +100,18 @@ Decision adapt(Bench& b,const vector<Trial>& all,U ticks,A work,A spend,const st
         at=StudyClock::now();
         result.device.push_back(us);result.wall+=wall;
         --work;--spend;
+        // First-use latency, descheduling or a new operating regime can
+        // put the observation outside the empirical timing range. It must
+        // not collapse the posterior onto the slowest/fastest old panel.
+        double low=INFINITY,high=0;
+        for(size_t i:policy.support){
+            double y=rows[i].observe[opt.action];
+            low=std::min(low,y);high=std::max(high,y);
+        }
+        if(wall<low||wall>high){
+            trail<<"UNSUPPORTED,"<<probe.name<<','<<probe.width<<','<<wall<<','<<low<<','<<high<<'\n';
+            break;
+        }
         policy.see(opt,wall);
         trail<<"OBSERVE,"<<probe.name<<','<<probe.width<<','<<opt.threshold<<','<<wall<<','
              <<us<<','<<policy.support.size()<<'\n';
@@ -102,18 +128,21 @@ Decision adapt(Bench& b,const vector<Trial>& all,U ticks,A work,A spend,const st
 // independent random permutations per panel. Observe at most one call
 // per plan in the first permutation. Never score it as its future time.
 int compare_layouts(Bench& b,vector<Trial>& all,U ticks,U count,const string& path) {
+    auto query=StudyClock::now();
     const unsigned mw=power_limit();
+    const double lookup=elapsed(query);
     string key=signature(b,all,ticks,mw);
     std::ifstream old(path);
     if(old){
-        string header;
+        string header,meta;std::getline(old,meta);
         require(bool(std::getline(old,header))&&header==key,"use another evidence file for a different experiment");
     }
     const bool append=bool(old);
     old.close();
     std::ofstream out(path,std::ios::app);
     require(bool(out),"cannot create evidence");
-    if(!append)out<<key<<'\n';
+    if(!append)out<<mw<<' '<<std::setprecision(17)<<lookup<<'\n'<<key<<'\n';
+    logrow("LIMIT_US",lookup);
     out<<std::setprecision(17);
     logrow("PANEL_BEGIN",ticks,b.seed,all.size(),mw,STRING_STUDY(STUDY_BUILD_ID));
     std::mt19937 random(b.seed);
