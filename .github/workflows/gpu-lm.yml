@@ -1,0 +1,21 @@
+name: GPU LM portable reference
+on:
+  push:
+    branches: [gpu-lm]
+    paths:
+      - '.github/workflows/gpu-lm.yml'
+      - 'include/clip_word.h'
+      - 'tests/word.cc'
+permissions:
+  contents: read
+jobs:
+  prefix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compare prefix evaluation with synchronous integer steps
+        run: |
+          g++ -std=c++17 -O2 -Wall -Wextra -Iinclude tests/word.cc -o "$RUNNER_TEMP/word"
+          "$RUNNER_TEMP/word"
