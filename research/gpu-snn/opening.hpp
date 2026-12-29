@@ -121,7 +121,7 @@ struct Opening {
                 r.observe.resize(local.size()+j);r.future.resize(local.size()+j);
             }
             Policy policy(part,local.size()+j,0);
-            auto opt=policy.step(requests-1,requests>2);
+            auto opt=policy.after_start(requests,requests-1);
             double value=std::max(0.,opt.gain-elapsed(then));
             double loss=expense[j]+requests*policy.best-value;
             logrow("MENU",j,expense[j],policy.best,policy.choice,value,loss);

@@ -25,6 +25,10 @@ extern "C" const void* mesh_fn();
 extern "C" const void* meshpull_fn();
 
 extern "C" const void *stamp_fn();
+#ifdef STUDY_PHASE
+#include "phase.cuh"
+extern "C" const void *phase_fn();
+#endif
 extern "C" const void *sync_fn();
 extern "C" const void *lift_fn();
 extern "C" const void *marker_fn();
@@ -386,7 +390,7 @@ struct Bench {
         if(outgoing&&!symmetric)upload(outgoing,m.outgoing);
         logrow("CSR",((incoming?n:0)+(outgoing&&!symmetric?z:0))*sizeof(U),int(symmetric),int(bool(extra_csr)));
     }
-    double run(const Trial& t,U ticks,Last* out=nullptr) {
+    double run(const Trial& t,U ticks,Last* out=nullptr,U* timing=nullptr) {
         auto& r=runner();
         if(t.linked)return t.linked->run(ticks,out);
         require(t.fits(),"nonresident launch");
@@ -397,9 +401,10 @@ struct Bench {
             return x.elapsed_us;
         }
         require(t.degree==1||t.degree==max_k,"inconsistent plan");
-        if(t.name=="stamp")upload(plan.data,m.plan);
+        require((t.name=="phase")==bool(timing),"timing buffer for phase only");
+        if(t.name=="stamp"||timing)upload(plan.data,m.plan);
 
-        bool clocked=t.name!="marker"&&t.name!="stamp"&&t.name!="cover";
+        bool clocked=!timing&&t.name!="marker"&&t.name!="stamp"&&t.name!="cover";
         U* active_plan=clocked?clockptr:(paired_storage?paired_storage->data:plan.data);
         require(active_plan&&(!clocked||t.degree==m.sheets),"plan not initialized");
         int period=clocked?t.degree:t.poll;
@@ -408,6 +413,7 @@ struct Bench {
         U* no_sweeps=nullptr;
         U* trace_ptr=(t.name=="stamp" || t.name=="marker")?trace.data:(t.name=="push"?outgoing:
             ((t.name=="gather"||t.name=="paged")?incoming:nullptr));
+        if(timing)trace_ptr=timing;
         void* arg[]={&weights.data,&active_plan,&boxes.data,&voltage.data,&spikes.data,&ticks,&period,&trace_ptr,&no_sweeps};
         CUDA(cudaEventRecord(r.start));
         if(t.name=="paged"){
@@ -625,7 +631,17 @@ int execute(int argc,char** argv){
     logrow("AUTO_END",work,std::accumulate(z.s.begin(),z.s.end(),A(0)));
     return 0;
 }
+#ifdef STUDY_PHASE
+#include "phase.hpp"
+#endif
 int run(int argc,char**argv) {
+#ifdef STUDY_PHASE
+    if(argc>1&&string(argv[1])=="--phase"){
+        require(argc==5,"--phase TICKS SEED FILE");
+        std::cout<<std::setprecision(12);describe_device();
+        return audit_phase(natural(argv[2]),natural(argv[3]),argv[4]);
+    }
+#endif
     if(argc>1&&(string(argv[1])=="--transport"||string(argv[1])=="--paired"||string(argv[1])=="--auto"||string(argv[1])=="--trajectory"||string(argv[1])=="--panel"))
         return execute(argc,argv);
     bool audit=argc==3&&string(argv[1])=="--marker";

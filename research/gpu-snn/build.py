@@ -311,7 +311,23 @@ extern "C" const void* sync_fn(){return (const void*)lockstep::execute;}
     paged=paged[:a]+paged[paged.index('template<int Regions, bool Trace',a):]
     (output/'paged.cu').write_text(prefix+sparse_reads(paged))
 
-def build(out,arch,definitions):
+def phase_source(out):
+    # The counter-only tracer remains available. Arrange for a second
+    # implementation that changes diagnostics only, including its ABI.
+    s=(out/'stamp.cu').read_text()
+    s=sub(s,'namespace stamped {','namespace phase_measured {')
+    start=s.index('struct Stats {')
+    stop=s.index('Stats a={}, b={};',start)
+    s='#include "phase.cuh"\n'+s[:start]+'using Stats = relay_timing::Moment;\n    '+s[stop:]
+    s=sub(s,'a.add(raw_a);','a.add(raw_a,tick);')
+    s=sub(s,'b.add(raw_b);','b.add(raw_b,tick);')
+    s=sub(s,'sizeof(Stats)==7*sizeof(unsigned)','sizeof(Stats)==sizeof(relay_timing::Moment)')
+    s=sub(s,'7*warps*64+first_roi+r','(sizeof(Stats)/sizeof(unsigned))*warps*64+first_roi+r')
+    s=sub(s,'stamp_fn()', 'phase_fn()')
+    s=sub(s,'stamped::kernel<false,true>', 'phase_measured::kernel<false,true>')
+    (out/'phase.cu').write_text(s)
+
+def build(out,arch,definitions,phase=False):
     out.mkdir(parents=True,exist_ok=True)
     derive(out)
     flags=['nvcc','-O3','-std=c++17','-lineinfo','-arch=sm_'+arch,'-I'+str(root),'-I'+str(here),
@@ -319,6 +335,10 @@ def build(out,arch,definitions):
            '-DHYBRID_REGION_RESIDENT_CTAS='+definitions[0],'-DHYBRID_REGION_COMPUTE_WARPS='+definitions[1]]
     if definitions[2]!='native':flags+=['--maxrregcount='+definitions[2]]
     units=[here/'measure.cu',root/'region_relay.cu',out/'stamp.cu',out/'sync.cu',out/'lift.cu',out/'push.cu',out/'paged.cu',out/'gather.cu',out/'lanes.cu',out/'regs.cu',out/'mesh.cu']
+    if phase:
+        phase_source(out)
+        flags+=['-DSTUDY_PHASE=1']
+        units.append(out/'phase.cu')
     # Bind reusable timing evidence to the actual sources and compiler.
     digest=hashlib.sha256()
     digest.update(subprocess.check_output(['nvcc','--version']))
@@ -347,8 +367,9 @@ if __name__=='__main__':
     parser.add_argument('out',type=Path)
     parser.add_argument('--arch',help='nvcc target, normally detected on the execution device')
     parser.add_argument('--source-shape',nargs=3,metavar=('BLOCKS','WARPS','REG_CAP'),required=True,help='historical build input, independent of the target name')
+    parser.add_argument('--with-phase',action='store_true',help='also build the separate mailbox time diagnostic')
     args=parser.parse_args()
     arch=args.arch or subprocess.check_output(['nvidia-smi','--query-gpu=compute_cap','--format=csv,noheader'],text=True).splitlines()[0].replace('.','').strip()
     start=time.monotonic()
-    build(args.out.resolve(),arch,args.source_shape)
+    build(args.out.resolve(),arch,args.source_shape,args.with_phase)
     print('BUILD_SECONDS',time.monotonic()-start,flush=True)

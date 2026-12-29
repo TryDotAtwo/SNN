@@ -71,7 +71,8 @@ Decision adapt(Bench& b,const vector<Trial>& all,U ticks,A work,A spend,const st
     // Observation columns were taken after at least one invocation. The
     // first useful call can include initialization. Execute it without
     // spending a probe or conditioning a warm model on a cold timing.
-    if(!rows.empty()&&work>1&&spend){
+    const WarmScope window(work,spend);
+    if(!rows.empty()&&window.first){
         auto begin=StudyClock::now();
         policy.step(work,false);
         auto& first=all[policy.choice];
@@ -79,7 +80,7 @@ Decision adapt(Bench& b,const vector<Trial>& all,U ticks,A work,A spend,const st
         auto st=StudyClock::now();
         double t=b.run(first,ticks);
         result.wall=elapsed(st);
-        result.device.push_back(t);--work;--spend;
+        result.device.push_back(t);work=window.remaining;spend=window.budget;
         logrow("FIRST",first.name,first.width,t,result.wall);
     }
     std::ostringstream trail;
