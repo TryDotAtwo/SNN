@@ -1,6 +1,6 @@
 """Extract matched controls from the preserved source. No file in the checkout is edited."""
 from pathlib import Path
-import argparse, os, subprocess, concurrent.futures, time, sys
+import argparse, hashlib, os, subprocess, concurrent.futures, time, sys
 
 here = Path(__file__).resolve().parent
 root = here.parents[1]
@@ -130,7 +130,7 @@ __global__ void execute(const float* weights, const unsigned* plans, unsigned* b
     const bool two=plan[3]==2;
     const unsigned nr=plan[0]&255;
     #define CALL(R,S) update<R,false,S,false>(weights,plan,boxes,voltage,spikes,ticks,poll,counts,space)
-    if (nr==1) {CALL(1,false);}
+    if (nr==1) { if(two){CALL(1,true);} else {CALL(1,false);} }
     else if (nr==2) { if(two){CALL(2,true);} else {CALL(2,false);} }
     else { if(two){CALL(3,true);} else {CALL(3,false);} }
     #undef CALL
@@ -140,13 +140,154 @@ extern "C" const void* sync_fn(){return (const void*)lockstep::execute;}
 '''
     (output/'sync.cu').write_text(prefix+sync)
 
+    # Pull uses a source-indexed packet. Push uses destination counters.
+    # Internal row IDs may change with a layout; logical ROI IDs do not.
+    push = sync.replace('namespace lockstep {','namespace sending {')
+    push = push.replace('lockstep::execute','sending::execute').replace('sync_fn()','push_fn()')
+    push = sub(push,'    // Keep one mailbox sample', '''    // One 32-bit counter per destination and generation parity.
+    // Even with wraparound, modular subtraction is exact because a
+    // single step contributes at most current_limit.
+    unsigned older[Regions]={},last[Regions]={};
+    // Keep one mailbox sample''')
+    a=push.index('            if (lane==0) frame[first_roi+region]')
+    b=push.index('        const auto recurrence',a)
+    push=push[:a]+'''            unsigned n=__popc(my_mask[region]);
+            if(n){
+                unsigned roi=first_roi+region;
+                for(size_t e=size_t(final_current[roi])+lane;e<final_current[roi+1];e+=warpSize){
+                    unsigned word=final_current[e];
+                    atomicAdd(frame+(word&route_slot_limit),n*(1u+(word>>(31-route_slot_shift))));
+                }
+            }
+        }
+        join_clock();
+''' + push[b:]
+    a=push.index('        const unsigned packed_current')
+    b=push.index('        __half2 current[Regions]',a)
+    push=push[:a]+push[b:]
+    push=sub(push,'const unsigned count = (packed_current >> (region * current_bits)) & current_limit;',
+        '''const unsigned after=frame[first_roi+region];
+            const unsigned count=after-older[region];
+            older[region]=last[region];
+            last[region]=after;''')
+    (output/'push.cu').write_text(prefix+push)
+
+
+    # One word encodes an ID and the multiplicity minus one. Never use
+    # uniqueness of the set of source IDs as a substitute for multiplicity.
+    def sparse_reads(src):
+        start=src.index('        auto fetch =')
+        src=src[:start]+src[src.index('        const auto recurrence',start):]
+        start=src.index('        const unsigned packed_current')
+        src=src[:start]+src[src.index('        __half2 current[Regions]',start):]
+        return sub(src,'const unsigned count = (packed_current >> (region * current_bits)) & current_limit;', '''
+            unsigned roi=first_roi+region, sum=0;
+            for(size_t pos=size_t(final_current[roi])+lane;pos<final_current[roi+1];pos+=warpSize){
+                unsigned word=final_current[pos];
+                sum+=(1u+(word>>(31-route_slot_shift)))*__popc(frame[word&route_slot_limit]);
+            }
+            const unsigned count=__reduce_add_sync(0xffffffffu,sum);''')
+    def rename(src,ns,func):
+        return src.replace('namespace lockstep {','namespace '+ns+' {').replace(
+            'lockstep::execute',ns+'::execute').replace('sync_fn()',func+'_fn()')
+    gather = sparse_reads(rename(sync,'gathering','gather'))
+    (output/'gather.cu').write_text(prefix+gather)
+
+    # Matched arithmetic control. Exchange A and B elements with shuffles
+    # and accumulate the same two columns with CUDA half2 operations.
+    # Equivalence relies on the dyadic generator and its partial-sum bound.
+    scalar = rename(sync,'scalar_ops','lanes')
+    scalar=sub(scalar,'            add_half_synapses(drive, w, source);','''            __half2 d[2]={unpack_half2(drive.b[0]),unpack_half2(drive.b[1])};
+            #pragma unroll
+            for (int j=0;j<8;j++){
+                unsigned c=(lane%4)*2;
+                unsigned z=j%4;
+                auto x=unpack_half2(__shfl_sync(~0u,source.b[j/4],4*c+z));
+                auto y=unpack_half2(__shfl_sync(~0u,source.b[j/4],4*(c+1)+z));
+                auto lo=__lows2half2(x,y),hi=__highs2half2(x,y);
+                #pragma unroll
+                for(int p=0;p<2;p++){
+                    auto a=unpack_half2(__shfl_sync(~0u,w.a[2*(j/4)+p],4*(lane/4)+z));
+                    d[p]=__hfma2(__low2half2(a),lo,d[p]);
+                    d[p]=__hfma2(__high2half2(a),hi,d[p]);
+                }
+            }
+            drive.b[0]=pack_half2(d[0]);
+            drive.b[1]=pack_half2(d[1]);''')
+    (output/'lanes.cu').write_text(prefix+scalar)
+
+    # Compare loading biases from shared memory to requesting all weights
+    # and biases as per-thread values. The compiler may spill either version.
+    registers = rename(sync,'independent_bias','regs')
+    (output/'regs.cu').write_text(prefix.replace('SHARED_TENSOR_BIAS 1','SHARED_TENSOR_BIAS 0')+registers)
+
+    # Out-of-core relative to SM storage only. The whole state still fits
+    # on the device. In-place private state is safe because only packets
+    # (in two disjoint global frames) cross the boundary of a warp.
+    paged=sync.replace('namespace lockstep {','namespace paged {')
+    paged=paged.replace('lockstep::execute','paged::execute').replace('sync_fn()','paged_fn()')
+    a=paged.index('    // Keep one mailbox sample')
+    b=paged.index('        unsigned my_mask[Regions]',a)
+    paged=paged[:a]+'''    const unsigned step=ticks;
+    if(step){
+        #pragma unroll
+        for(int m=0;m<tiles;++m) {
+            #pragma unroll
+            for(int p=0;p<2;++p) {
+                auto i=size_t(warp)*cells+m*128+p*64+lane;
+                voltage[m][p]=__floats2half2_rn(out_v[i],out_v[i+32]);
+                spikes[m].b[p]=pack_half2(__floats2half2_rn(out_spikes[i],out_spikes[i+32]));
+            }
+        }
+        #pragma unroll
+        for(int g=0;g<pairs;++g) {
+            auto i=size_t(warp)*cells+tensor_cells+g*64+lane;
+            extra_v[g]=__floats2half2_rn(out_v[i],out_v[i+32]);
+            extra_spikes[g]=__floats2half2_rn(out_spikes[i],out_spikes[i+32]);
+        }
+    }
+    {
+        const unsigned tick=step;
+        unsigned my_mask[Regions]={};
+        if constexpr(clique) {
+            #pragma unroll
+            for(int r=0;r<Regions;++r)
+                my_mask[r]=__ballot_sync(0xffffffffu, lane<portal_lanes &&
+                    (pack_half2(extra_spikes[(pairs/Regions)*r])&0xffffu)!=0);
+        }
+        auto frame=global_boxes+size_t(step&1)*region_graph::roi_count;
+''' + paged[paged.index('        auto fetch =',b):]
+    # The generated current trace is disabled for this path.
+    pos=paged.index('    #pragma unroll\n    for (int m = 0; m < tiles; ++m) {',paged.index('spikes[tile].b[p] = pack_half2(fired)'))
+    paged=paged[:pos]+'''    #pragma unroll
+    for (int region=0;region<Regions;region++) {
+        const int pair=(pairs/Regions)*region;
+        unsigned word=__ballot_sync(0xffffffffu,
+            lane<portal_lanes && (pack_half2(extra_spikes[pair])&0xffffu)!=0);
+        if(!lane) global_boxes[size_t((step+1u)&1u)*region_graph::roi_count+first_roi+region]=word;
+    }
+''' + paged[pos:]
+    paged=sub(paged,'        for (unsigned t=0;t<ticks;++t) join_clock();','')
+    a=paged.index('__device__ __noinline__ void join_clock')
+    paged=paged[:a]+paged[paged.index('template<int Regions, bool Trace',a):]
+    (output/'paged.cu').write_text(prefix+sparse_reads(paged))
+
 def build(out,arch,definitions):
     out.mkdir(parents=True,exist_ok=True)
     derive(out)
     flags=['nvcc','-O3','-std=c++17','-lineinfo','-arch=sm_'+arch,'-I'+str(root),
            '-Xptxas=-v','--maxrregcount='+definitions[2],
            '-DHYBRID_REGION_RESIDENT_CTAS='+definitions[0],'-DHYBRID_REGION_COMPUTE_WARPS='+definitions[1]]
-    units=[here/'measure.cu',root/'region_relay.cu',out/'stamp.cu',out/'sync.cu',out/'lift.cu']
+    units=[here/'measure.cu',root/'region_relay.cu',out/'stamp.cu',out/'sync.cu',out/'lift.cu',out/'push.cu',out/'paged.cu',out/'gather.cu',out/'lanes.cu',out/'regs.cu']
+    # Bind reusable timing evidence to the actual sources and compiler.
+    digest=hashlib.sha256()
+    digest.update(subprocess.check_output(['nvcc','--version']))
+    digest.update(repr([arch,definitions]).encode())
+    for path in sorted(units+list(root.glob('*.cuh'))+list(root.glob('*.hpp'))+
+                       list(here.glob('*.hpp'))+[root/'region_snn.cu',here/'build.py']):
+        body=path.read_bytes()
+        digest.update(path.name.encode()+b'\0'+len(body).to_bytes(8,'little')+body)
+    flags+=['-DSTUDY_BUILD_ID=build_'+digest.hexdigest()]
     def compile(src):
         target=out/(src.stem+'.o')
         cmd=flags+['-c',str(src),'-o',str(target)]
@@ -159,7 +300,7 @@ def build(out,arch,definitions):
     # One compiler per available CPU, limited also by the number of units.
     with concurrent.futures.ThreadPoolExecutor(min(len(units),len(os.sched_getaffinity(0)))) as pool:
         objs=list(pool.map(compile,units))
-    subprocess.run(flags+objs+['-o',str(out/'measure')],check=True)
+    subprocess.run(flags+objs+['-ldl','-o',str(out/'measure')],check=True)
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()

@@ -10,12 +10,22 @@
 #include <string>
 #include <memory>
 #include <chrono>
+#include <climits>
+#include <dlfcn.h>
+#include <functional>
+#include <tuple>
+#include <cmath>
 #include <sstream>
 
 extern "C" const void *stamp_fn();
 extern "C" const void *sync_fn();
 extern "C" const void *lift_fn();
 extern "C" const void *marker_fn();
+extern "C" const void *push_fn();
+extern "C" const void *paged_fn();
+extern "C" const void *gather_fn();
+extern "C" const void *lanes_fn();
+extern "C" const void *regs_fn();
 namespace study {
 using namespace region_snn;
 using namespace warp_bench;
@@ -43,22 +53,21 @@ struct DSU {
 // A graph cover is a capacity test, never a faster execution of the base graph.
 // Keep an unshifted spanning tree. All the other cross-block pairs get opposite
 // unit offsets in the two directions. The connectedness check is on ROI IDs.
-struct Model {
-    region_graph::Graph g=region_graph::build_matched();
-    vector<U> plan=vector<U>(plan_words);
+#include "routes.hpp"
+struct Model : Routes {
     std::set<std::pair<int,int>> twists;
     A directed=0, arcs=0, remote=0, twisted=0;
-    Model(){
-        require(region_build_plan(plan.data(),plan.size())==0,"input routing plan");
+    explicit Model(bool exact=false){
+        input(exact);
         DSU d(nr);
         std::map<std::pair<int,int>,vector<std::pair<int,int>>> pairs_by_owner;
         for(int i=0;i<int(nr);++i){
             directed+=A(g.tensor_tiles[i])*128*tensor_fanin+A(g.cuda_groups[i])*32*(inputs+1);
             for(int j:g.neighbors[i]){
-                require(std::binary_search(g.neighbors[j].begin(),g.neighbors[j].end(),i),"bidirectional cover required");
+                if(!exact)require(std::binary_search(g.neighbors[j].begin(),g.neighbors[j].end(),i),"bidirectional cover required");
                 directed+=A(portal_lanes)*g.size[i];
                 ++arcs;remote+=g.block[i]!=g.block[j];
-                if(i<j){
+                if(!exact&&i<j){
                     if(g.block[i]==g.block[j]) d.join(i,j);
                     else pairs_by_owner[std::minmax(g.block[i],g.block[j])].emplace_back(i,j);
                 }
@@ -70,7 +79,7 @@ struct Model {
             if(connects)for(auto e:item.second)d.join(e.first,e.second);
             else {twists.insert(item.first); twisted+=2*item.second.size();}
         }
-        require(d.count()==1,"disconnected input");
+        if(!exact)require(d.count()==1,"disconnected input");
         logrow("GRAPH",warps,tiles,groups,cells,total_cells,nr,arcs,remote,directed,twisted);
     }
     int sender(int copy,int a,int b,int degree) const {
@@ -123,16 +132,16 @@ struct Last {
 // CPU oracle uses the explicit graph, no packed route words and no mailbox.
 // All generated local coefficients and biases are multiples of 1/64; even
 // the sum of absolute values in a tile fits in 11 significant binary bits.
-Last reference(const Model& m,const vector<float>& weights,int ticks) {
+Last reference(const Model& m,const vector<float>& weights,U ticks,const std::function<void(U,const Last&)>& observe={}) {
     using fast_reference::half_round; using fast_reference::half_fma; using fast_reference::device_cell;
     const auto& g=m.g;
     Last a; a.v.assign(total_cells,0);a.s.assign(total_cells,0);
     auto prev=a.s;
     const float leak=half_round(FAST_LIF_LEAK);
-    for(int step=0;step<ticks;++step) {
+    for(U step=0;step<ticks;++step) {
         a.s.swap(prev);
         for(int i=0;i<int(nr);++i){
-            int count=0;
+            U count=0;
             for(int j:g.neighbors[i]){
                 int base=g.warp[j]*region_snn::cells+tensor_cells+32*g.cuda_first[j];
                 for(int l=0;l<portal_lanes;l++)count+=prev[base+l];
@@ -168,6 +177,7 @@ Last reference(const Model& m,const vector<float>& weights,int ticks) {
                 advance(tensor_cells+idx,sum);
             }
         }
+        if(observe)observe(step+1,a);
     }
     return a;
 }
@@ -228,7 +238,7 @@ struct Trial {
     Trial(string n, const void* f, int w,int grid, int k,size_t sh, int period=1,bool old=false)
         :name(n),fn(f),width(w),ctas(grid),degree(k),poll(period),shared(sh),historical(old),
          cfg(config(f,w,sh)) {}
-    bool fits()const{return runner().device.cooperativeLaunch&&ctas<=cfg.sms*cfg.blocks_per_sm;}
+    bool fits()const{return name=="paged" ? cfg.blocks_per_sm>0 : runner().device.cooperativeLaunch&&ctas<=cfg.sms*cfg.blocks_per_sm;}
     void describe()const {
         logrow("KERNEL",name,width,ctas,degree,cfg.regs,cfg.local_bytes,cfg.shared_bytes,cfg.blocks_per_sm,int(fits()));
     }
@@ -239,6 +249,8 @@ struct Bench {
     const Model& m;
     U seed;
     int max_k;
+    U *outgoing=nullptr,*incoming=nullptr;
+    std::unique_ptr<DeviceBuffer<U>> extra_csr;
     vector<float> hostw;
     DeviceBuffer<float> weights,voltage;
     DeviceBuffer<U> plan,boxes,spikes,trace;
@@ -247,7 +259,29 @@ struct Bench {
         weights(hostw.size()),voltage(k*total_cells),
         plan(compute_plan_words+size_t(k)*blocks*relay_plan_stride),
         boxes(size_t(std::max(k,2))*nr),spikes(k*total_cells),trace(7*warps*64+size_t(k)*nr) {
-        upload(weights.data,hostw);upload(plan.data,m.cover(k));
+        upload(weights.data,hostw);
+        if(k==1)upload(plan.data,m.plan);
+        else upload(plan.data,m.cover(k));
+    }
+    void adjacency(){
+        const bool symmetric=m.incoming==m.outgoing;
+        const auto n=m.incoming.size(), both=n+(symmetric?0:m.outgoing.size());
+        const auto capacity=7*warps*64+size_t(max_k)*nr;
+        size_t free_b=0,total=0;CUDA(cudaMemGetInfo(&free_b,&total));
+        U* ptr=trace.data;
+        if(both>capacity){
+            if(both*sizeof(U)>free_b){
+                if(n<=capacity){incoming=ptr;upload(incoming,m.incoming);}
+                return;
+            }
+            extra_csr.reset(new DeviceBuffer<U>(both));
+            ptr=extra_csr->data;
+        }
+        incoming=ptr;
+        upload(incoming,m.incoming);
+        if(symmetric)outgoing=incoming;
+        else {outgoing=ptr+n;upload(outgoing,m.outgoing);}
+        logrow("CSR",both*sizeof(U),int(symmetric),int(bool(extra_csr)));
     }
     double run(const Trial& t,U ticks,Last* out=nullptr) {
         auto& r=runner();
@@ -261,13 +295,18 @@ struct Bench {
         require(t.degree==1||t.degree==max_k,"inconsistent plan");
         if(t.name=="stamp")upload(plan.data,m.plan);
 
-        CUDA(cudaMemsetAsync(boxes.data,0,sizeof(U)*std::max(2,max_k)*nr));
+        CUDA(cudaMemsetAsync(boxes.data,0,sizeof(U)*std::max(2,t.degree)*nr));
         int period=t.poll;
         U* no_sweeps=nullptr;
-        U* trace_ptr=(t.name=="stamp" || t.name=="marker")?trace.data:nullptr;
+        U* trace_ptr=(t.name=="stamp" || t.name=="marker")?trace.data:(t.name=="push"?outgoing:
+            ((t.name=="gather"||t.name=="paged")?incoming:nullptr));
         void* arg[]={&weights.data,&plan.data,&boxes.data,&voltage.data,&spikes.data,&ticks,&period,&trace_ptr,&no_sweeps};
         CUDA(cudaEventRecord(r.start));
-        CUDA(cudaLaunchCooperativeKernel(t.fn,t.ctas,t.width*32,arg,t.shared,nullptr));
+        if(t.name=="paged"){
+            U step;arg[5]=&step;
+            for(step=0;step<ticks;++step)
+                CUDA(cudaLaunchKernel(t.fn,t.ctas,t.width*32,arg,t.shared,nullptr));
+        }else CUDA(cudaLaunchCooperativeKernel(t.fn,t.ctas,t.width*32,arg,t.shared,nullptr));
         CUDA(cudaEventRecord(r.end)); CUDA(cudaEventSynchronize(r.end));
         float ms=0; CUDA(cudaEventElapsedTime(&ms,r.start,r.end));
         if(out)out->capture(voltage.data,spikes.data,t.degree*total_cells);
@@ -364,7 +403,73 @@ int markers(Bench& b,Trial t,U ticks) {
     return (missing||extra||wrong)?2:0;
 }
 
+
+#include "execution.hpp"
+
+U natural(const char* arg){
+    string s(arg);
+    require(!s.empty()&&s.find_first_not_of("0123456789")==string::npos,"expected unsigned integer");
+    auto x=std::stoull(s);
+    require(x<=UINT32_MAX,"unsigned integer overflow");
+    return U(x);
+}
+string cache(const char* exe){
+    if(auto p=setting("SNN_EVIDENCE"))return p;
+    return string(exe)+".panels";
+}
+int execute(int argc,char** argv){
+    auto start=StudyClock::now();
+    const string task(argv[1]);
+    const bool audit=task=="--trajectory",panel=task=="--panel";
+    require(audit?argc==4:(argc==5||(!panel&&argc==6)),
+            "--auto TICKS REQUESTS SEED [EXPORT] | --trajectory TICKS SEED | --panel TICKS PAIRS SEED");
+    U ticks=natural(argv[2]),work=audit?1:natural(argv[3]),seed=natural(argv[audit?3:4]);
+    require(ticks&&work,"positive ticks and requests required");
+    std::cout<<std::setprecision(12);
+    describe_device();
+    Model m(true);
+    size_t free_b,total;CUDA(cudaMemGetInfo(&free_b,&total));
+    const size_t need=sizeof(U)*(size_t(region_snn::weight_stride)*warps+2*total_cells+plan_words+2*nr+7*warps*64+nr);
+    logrow("DEVICE_BUDGET",need,free_b,total);
+    auto cpu=[&](){
+        require(!audit&&!panel,"no GPU candidate for requested comparison");
+        auto w=generate_weights(warps,seed);
+        Last z;
+        for(U i=0;i<work;i++)z=reference(m,w,ticks);
+        if(argc==6)write_input(argv[5],m,w,z,ticks,seed);
+        logrow("CPU_END",ticks,work,m.connected,elapsed(start),std::accumulate(z.s.begin(),z.s.end(),A(0)));
+        return 0;
+    };
+    if(free_b<need)return cpu();
+    Bench b(m,seed,1);
+    b.adjacency();
+    auto all=plans(b);
+    if(all.empty())return cpu();
+    auto path=cache(argv[0]);
+    logrow("READY",ticks,work,seed,all.size(),elapsed(start));
+    if(panel)return compare_layouts(b,all,ticks,work,path);
+    if(audit)return check_prefixes(b,all,ticks);
+
+    auto fit=StudyClock::now();
+    auto decision=adapt(b,all,ticks,work,work-1,path);
+    auto& t=all[decision.action];
+    size_t probes=decision.device.size();
+    for(size_t i=probes;i<work;++i)decision.device.push_back(b.run(t,ticks));
+    double wall=elapsed(fit);
+    double service=elapsed(start);
+    Last z;z.capture(b.voltage.data,b.spikes.data,total_cells);
+    if(argc==6)write_input(argv[5],m,b.hostw,z,ticks,seed);
+    auto span=elapsed(start);
+    double med=median(decision.device);
+    logrow("AUTO",t.name,t.width,ticks,work,seed,total_cells,m.directed,m.connected,probes,
+           med,ticks*1e-6*total_cells/med,wall/work,service/work,span/work);
+    std::cout<<"AUTO_SAMPLE";for(double x:decision.device)std::cout<<','<<x;std::cout<<std::endl;
+    logrow("AUTO_END",work,std::accumulate(z.s.begin(),z.s.end(),A(0)));
+    return 0;
+}
 int run(int argc,char**argv) {
+    if(argc>1&&(string(argv[1])=="--auto"||string(argv[1])=="--trajectory"||string(argv[1])=="--panel"))
+        return execute(argc,argv);
     bool audit=argc==3&&string(argv[1])=="--marker";
     if(audit)std::swap(argv[1],argv[2]);
     if(!audit&&argc!=5&&argc!=6) throw std::invalid_argument("measure TICKS SAMPLES SEED WARMUPS [EXPORT] | --marker TICKS");
@@ -396,52 +501,41 @@ int run(int argc,char**argv) {
         t.describe();
         return markers(b,t,ticks);
     }
-    vector<Trial> choices;
-    // All CTA widths allowed by the device and compiled resource limits.
-    // The exact kernel uses 2 packed bias words per tile per thread.
-    for(int w=1;w<=device.maxThreadsPerBlock/device.warpSize;w++){
-        Trial c("sync",sync_fn(),w,(warps+w-1)/w,1,size_t(2)*tiles*32*w*sizeof(U));
-        c.describe();if(c.fits())choices.push_back(c);
-    }
-    require(!tests.empty()||!choices.empty(),"no resident path for this input");
+    b.adjacency();
+    auto choices=plans(b);
+    size_t paid=0;
+    require(!tests.empty()||!choices.empty(),"no feasible paths for this input");
+    // Historical comparison has a fixed contract. Use only its requested
+    // warmups to learn; freeze a single clocked action for the timed samples.
     if(!choices.empty()){
-        // Two transitions are the first point where transmitted spikes can affect a target.
-        auto gold=reference(m,b.hostw,2);
-        for(auto& t:choices){
-            Last result;b.run(t,2,&result);
-            result.compare(gold,"cpu_w"+std::to_string(t.width),true);
-        }
-        // Calibration work is the same historical warmup budget per feasible layout.
-        // Even when warmup is disabled, one measured call is needed to select.
-        std::mt19937 gen(seed);
-        for(int j=0;j<std::max(1,warmups);j++){
-            std::shuffle(choices.begin(),choices.end(),gen);
-            for(auto& t:choices)t.times.push_back(b.run(t,ticks));
-        }
-        for(auto& t:choices)logrow("CALIB",t.name,t.width,t.times.size(),median(t.times),std::accumulate(t.times.begin(),t.times.end(),0.));
-        auto best=std::min_element(choices.begin(),choices.end(),[](auto& x,auto& y){
-            return std::make_pair(median(x.times),x.width)<std::make_pair(median(y.times),y.width);
-        });
-        tests.push_back(*best);tests.back().times.clear();
+        auto choice=adapt(b,choices,ticks,A(samples)+warmups,warmups,cache(argv[0]));
+        auto& t=choices[choice.action];
+        paid=choice.device.size();
+        Last result;b.run(t,2,&result);
+        result.compare(reference(m,b.hostw,2),"cpu_"+t.name+"_w"+std::to_string(t.width),true);
+        tests.push_back(t);
     }
+    auto clocked=[](const Trial& t){return !t.historical&&t.degree==1;};
     std::mt19937 rng(seed);
     for(int r=-warmups;r<samples;r++){
         std::shuffle(tests.begin(),tests.end(),rng);
         for(auto& t:tests){
+            if(clocked(t)&&r<0&&size_t(r+warmups)<paid)continue;
             double us=b.run(t,ticks);
             if(r>=0)t.times.push_back(us);
         }
     }
     std::map<string,Last> final;
     for(auto& t:tests) {
+        string label=clocked(t)?"sync":t.name;
         double us=median(t.times);
-        logrow("RATE",t.name,seed,ticks,samples,t.width,t.ctas,t.degree*total_cells,t.degree*m.directed,us,ticks*1e-6*(t.degree*total_cells)/us);
-        std::cout<<"RAW,"<<t.name;
+        logrow("RATE",label,seed,ticks,samples,t.width,t.ctas,t.degree*total_cells,t.degree*m.directed,us,ticks*1e-6*(t.degree*total_cells)/us);
+        std::cout<<"RAW,"<<label;
         for(double x:t.times)std::cout<<','<<x;
         std::cout<<std::endl;
-        auto& a=final[t.name];b.run(t,ticks,&a);
-        if(t.name=="relay"||t.name=="sync"){
-            Last again;b.run(t,ticks,&again);again.compare(a,t.name+"_repeat",t.name=="sync");
+        auto& a=final[label];b.run(t,ticks,&a);
+        if(label=="relay"||label=="sync"){
+            Last again;b.run(t,ticks,&again);again.compare(a,label+"_repeat",label=="sync");
         }
     }
     if(final.count("relay")){
