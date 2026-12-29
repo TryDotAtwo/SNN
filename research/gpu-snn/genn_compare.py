@@ -7,7 +7,7 @@ shared regional current. The input is a simulator fixture, not a checkpoint.
 import ctypes as C
 import sys, time, os
 import numpy as np
-from pygenn import (GeNNModel, VarAccess, create_neuron_model, create_custom_update_model,
+from pygenn import (GeNNModel, VarAccess, ParallelismHint, create_neuron_model, create_custom_update_model,
                     create_egp_ref, create_var_ref, init_postsynaptic, init_weight_update)
 
 def rounded(instruction, value):
@@ -42,6 +42,10 @@ def main():
     print('GENN_MODEL',N,R,M,P,T,W,L,S,sum(len(e[0]) for e in syn),flush=True)
     model=GeNNModel('float','ResidentComparator',backend='cuda')
     model.dt=1.0
+    hint=os.environ.get("GENN_HINT","pre")
+    assert hint in ("pre","post")
+    profile=bool(int(os.environ.get("GENN_PROFILE","0")))
+    model.timing_enabled=profile
     # Each Tensor drive is an exact sum on the 1/64 grid. CUDA groups use
     # two ordered partials, which can round differently near threshold.
     f_body=f"""
@@ -92,6 +96,13 @@ def main():
             init_weight_update('StaticPulse',{},dict(g=weight)),init_postsynaptic('DeltaCurr'))
         if name=='Second':a.post_target_var='aux'
         a.set_sparse_connections(src,dst)
+        degree=int(np.bincount(src).max())
+        if hint=="pre":
+            a.parallelism_hint=ParallelismHint.PRESYNAPTIC
+            # More than the largest row would leave entire threads idle.
+            requested=os.environ.get("GENN_THREADS","1")
+            a.num_threads_per_spike=(degree if requested=="row" else min(degree,int(requested)))
+        print("GENN_LAYOUT",name,hint,degree,a.num_threads_per_spike,flush=True)
     t1=time.perf_counter()
     model.build()
     t2=time.perf_counter()
@@ -124,6 +135,8 @@ def main():
             model.unload()
             model.load()
         device,wall=iteration()
+        if profile:
+            print("GENN_PHASES",j,model.neuron_update_time,model.presynaptic_update_time,model.get_custom_update_time('Lookup'),flush=True)
         for field in ('V','fired'):pop.vars[field].pull_from_device()
         v=pop.vars['V'].view.reshape(-1)
         s=pop.vars['fired'].view.reshape(-1)
