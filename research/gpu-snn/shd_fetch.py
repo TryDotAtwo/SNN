@@ -86,5 +86,6 @@ def speech(part):
     with gzip.open(tmp) as r,dest.open('wb') as f:shutil.copyfileobj(r,f)
     print('INPUT',name,expected_md5,sep=',',flush=True)
 with concurrent.futures.ThreadPoolExecutor() as pool:
-    jobs=[pool.submit(models),pool.submit(speech,'test'),pool.submit(speech,'train')]
+    jobs=[pool.submit(speech,'test'),pool.submit(speech,'train')]
+    if '--data-only' not in sys.argv[2:]:jobs.append(pool.submit(models))
     for job in jobs:job.result()
