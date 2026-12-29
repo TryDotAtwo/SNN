@@ -60,7 +60,40 @@ def change(s, old, new):
     if s.count(old)!=1:raise ValueError('unexpected source for '+old[:60])
     return s.replace(old,new)
 
-def build(target):
+
+def clocked_header(file):
+    """Transport-only intervention in the generated inference header."""
+    src='#include <cooperative_groups.h>\n'+file.read_text()
+    ns=src.index('template<int Regions, bool Trace')
+    src=src[:ns]+'''__device__ __noinline__ void join_global_step() {
+    cooperative_groups::this_grid().sync();
+}
+'''+src[ns:]
+    first=src.index('                if ((Relay || period != 0) && lane == 0)')
+    last=src.index('        const auto recurrence',first)
+    src=src[:first]+'''                if (!lane) global_boxes[(tick & 1u)*region_graph::roi_count + first_roi + region]=my_mask[region];
+            }
+        }
+        join_global_step();
+        auto get_packet=[&](unsigned route){
+            const unsigned slot=(route>>route_slot_shift)&route_slot_limit;
+            const unsigned origin=(route & remote_flag)?0u:plan[2];
+            return route ? global_boxes[(tick & 1u)*region_graph::roi_count + origin + slot] : 0u;
+        };
+        const unsigned raw_a=get_packet(route_a),raw_b=SecondRow?get_packet(route_b):0u;
+'''+src[last:]
+    # Cooperating service warp participates in every full-grid barrier.
+    pre=src.index('        if (local_warp == block_warps) {')
+    tail=src.index('    // A warp chooses',pre)
+    src=src[:pre]+'''        if (local_warp == block_warps) {
+            for(unsigned tick=0;tick<ticks;tick++)join_global_step();
+            return;
+        }
+    }
+'''+src[tail:]
+    file.write_text(src)
+
+def build(target,clock):
     # Preserve the .cu inference kernel, readout, Rust evaluator and scheduling
     # of inputs; add a record of the single-example correct/incorrect decisions.
     with tempfile.TemporaryDirectory() as td:
@@ -74,6 +107,15 @@ def build(target):
         cpp=t/'shd_full_cuda.cu'
         old='CUDA_CHECK(full_shd::encode_transport(transport_regions_.get(), transport_edges_.get(), weights_.get() + edge_offset(), plan_.get()));'
         cpp.write_text(change(cpp.read_text(),old,old+'\n'+patch))
+        if clock:
+            cpp.write_text(change(cpp.read_text(),'boxes_{full_shd::native_mailbox_words()}', 
+                                  'boxes_{2*full_shd::native_mailbox_words()}'))
+            # Preserve the build flags and all other components.
+            clocked_header(target/'region_inference_device.cuh')
+            script=t/'build_full.sh'
+            old='if [[ ${2:-} == inference ]]; then\n    prepare_inference\n'
+            script.write_text(change(script.read_text(),old,'if [[ ${2:-} == inference ]]; then\n'))
+            subprocess.run(['bash',str(script),str(target),'inference'],check=True)
         rs=t/'shd_train.rs'
         s=change(rs.read_text(),'let mut wall_ms = Vec::new();',
                  'let mut wall_ms = Vec::new();\n    let mut correct=vec![false; test.samples];')
@@ -98,6 +140,7 @@ def run(args):
     # A complete five-factor game. All subsets are chosen before outcomes.
     # An extra unmodified pass resolves the noise floor of that reference.
     masks=list(range(all_on+1))
+    if args.masks is not None:masks=args.masks
     random.Random(args.seed).shuffle(masks)
     with tempfile.TemporaryDirectory() as td:
         for order,m in enumerate([all_on]+masks):
@@ -122,13 +165,15 @@ def main():
     p=argparse.ArgumentParser()
     p.add_argument('target',type=Path)
     p.add_argument('--build',action='store_true')
+    p.add_argument('--clock',action='store_true',help='Build a second prepared copy with exact previous-step delivery')
+    p.add_argument('--masks',nargs='+',type=int,choices=range(all_on+1))
     p.add_argument('--checkpoint',type=Path)
     p.add_argument('--test',type=Path)
     p.add_argument('--seed',type=int)
     p.add_argument('--hidden',type=int)
     p.add_argument('--warmup',type=int)
     a=p.parse_args()
-    if a.build:build(a.target.resolve())
+    if a.build:build(a.target.resolve(),a.clock)
     if a.test:
         if any(x is None for x in (a.checkpoint,a.seed,a.hidden,a.warmup)):p.error('pass all replay arguments')
         run(a)
