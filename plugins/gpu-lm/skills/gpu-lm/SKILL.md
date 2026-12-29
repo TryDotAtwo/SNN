@@ -7,13 +7,17 @@ description: "Use for GPU-native reasoning language models, hardware-aware arith
 
 Start from the active project's GOAL.md and latest published experiment. Keep the model definition, device plan and measured evidence separate. Use the current user mandate for resource limits. Loading this skill does not authorize paid jobs.
 
-## Select a research question
-
-Identify the quality or resource constraint most likely to change the design choice. Compare alternative interventions over the remaining work, including training, compilation, tuning, data movement and rental teardown. Use observed ranges when credible probabilities are unavailable. State the result that would change the decision. Reuse existing measurements when they settle it.
-
 ## Define a portable operator
 
 Write the state transition, shapes, weight alphabet, activation domain, accumulator width, rounding, overflow and reset rules. Specify a reference evaluation and the training rule for discrete choices. For each proposed encoding derive bounds on intermediate values, account for decoding, and preserve a general reference path. Keep recurrence and parameter sharing explicit. Hold the same logical model and checkpoint fixed during device comparisons.
+
+## Bayesian decisions in research and execution
+
+For research, compare the next experiment with the best action available now, including proceeding without another measurement. Reuse compatible evidence and update the choice of method, experiment or stopping point after each result. Skip gains too small to affect the research objective.
+
+For automatic selection, the normal execution path must make that decision itself. Start with feasible plans for the actual input, available devices, live memory and topology. Preserve the evaluation contract and a general fallback. Use only observations available at decision time. Update estimates and uncertainty after each result, then choose the next probe or execute the best supported plan. Benchmarking every candidate and choosing a winner afterwards, or having a person choose from a table, does not establish adaptive selection.
+
+At both levels, estimate the expected benefit of a better decision over the remaining workload relative to acting now. Probe only when that benefit exceeds the full incremental cost, including preparation, compilation, transfers, rentals, repeats and lost execution time. Avoid double counting overlapping costs. Ground priors and stopping rules in relevant evidence or constraints. When probabilities are unsupported, use defensible ranges and identify what would change the choice. Mandatory correctness checks remain independent of optional tuning.
 
 ## Map work to hardware
 
