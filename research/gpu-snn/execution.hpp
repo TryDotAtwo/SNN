@@ -34,6 +34,13 @@ auto structural(const Trial& t,const Model& m,U ticks){
     A route=m.regions+m.slots;
     if(t.name=="gather"||t.name=="paged")route=3*A(m.regions)+2*m.unique;
     if(t.name=="push")route=3*A(m.regions)+3*m.push_words;
+    if(t.linked){
+        // Words for input addresses (one pointer per load), outbound offsets
+        // and copies. Logical accounting excludes spinning and cache effects.
+        A reads=m.packed?m.slots:m.unique;
+        if(!m.packed)route=3*A(m.regions)+2*m.unique;
+        route+=t.linked->extra+2*A(m.regions)+reads*sizeof(U*)/sizeof(U);
+    }
     A extra=t.name=="paged"?(A(ticks)-1)*(A(weight_stride+plan_stride)*warps*m.sheets+4*A(m.neurons)):0;
     auto busy=((t.ctas+t.cfg.sms-1)/t.cfg.sms)*t.width;
     return std::make_tuple(A(ticks)*route+extra,t.cfg.local_bytes,busy,t.ctas,t.shared);

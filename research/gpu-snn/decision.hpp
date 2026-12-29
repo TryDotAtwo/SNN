@@ -131,10 +131,15 @@ string signature(const Bench& b,const vector<Trial>& trials,U ticks,unsigned mw)
        <<'/'<<ticks<<'/'<<b.seed<<'/'<<b.m.identity<<'/';
     for(auto& t:trials)key<<t.name<<':'<<t.width<<':'<<t.cfg.regs<<':'<<t.cfg.local_bytes
                           <<':'<<t.cfg.blocks_per_sm<<':'<<t.shared<<'.';
+    for(auto& t:trials)if(t.linked)key<<"/link/"<<t.linked->identity;
     return key.str();
 }
 vector<Panel> history(const string& path,const Bench& b,const vector<Trial>& trials,U ticks,
                       size_t cold,A requests,A spend){
+    for(auto& t:trials)if(t.linked&&!t.linked->identity_valid){
+        logrow("EVIDENCE_MISS","unknown_cohort_power");
+        return {};
+    }
     std::ifstream in(path);
     if(!in)return {};
     auto begin=StudyClock::now();

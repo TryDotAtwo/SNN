@@ -16,6 +16,13 @@
 #include <tuple>
 #include <cmath>
 #include <sstream>
+#include <thread>
+#include <mutex>
+#include <condition_variable>
+#include <exception>
+#include "wire.cuh"
+extern "C" const void* mesh_fn();
+extern "C" const void* meshpull_fn();
 
 extern "C" const void *stamp_fn();
 extern "C" const void *sync_fn();
@@ -286,7 +293,18 @@ void write_input(const char* path,const Model& m,const vector<float>& w,const La
     require(f.good(),"failed to export simulator input");
 }
 
+struct Distributed {
+    string identity;
+    vector<int> devices;
+    A extra=0;
+    bool identity_valid=true;
+    double setup=0;
+    virtual double run(U ticks,Last* z)=0;
+    virtual void capture(Last& z)=0;
+    virtual ~Distributed()=default;
+};
 struct Trial {
+    std::shared_ptr<Distributed> linked;
     string name;
     const void *fn;
     int width,ctas,degree,poll;
@@ -297,7 +315,7 @@ struct Trial {
     Trial(string n, const void* f, int w,int grid, int k,size_t sh, int period=1,bool old=false)
         :name(n),fn(f),width(w),ctas(grid),degree(k),poll(period),shared(sh),historical(old),
          cfg(config(f,w,sh)) {}
-    bool fits()const{return name=="paged" ? cfg.blocks_per_sm>0 : runner().device.cooperativeLaunch&&ctas<=cfg.sms*cfg.blocks_per_sm;}
+    bool fits()const{if(linked)return true;return name=="paged" ? cfg.blocks_per_sm>0 : runner().device.cooperativeLaunch&&ctas<=cfg.sms*cfg.blocks_per_sm;}
     void describe()const {
         logrow("KERNEL",name,width,ctas,degree,cfg.regs,cfg.local_bytes,cfg.shared_bytes,cfg.blocks_per_sm,int(fits()));
     }
@@ -370,6 +388,7 @@ struct Bench {
     }
     double run(const Trial& t,U ticks,Last* out=nullptr) {
         auto& r=runner();
+        if(t.linked)return t.linked->run(ticks,out);
         require(t.fits(),"nonresident launch");
         if(t.historical) {
             const auto x=run_variant(m.plan.data(),ticks,seed,t.poll,0,t.name!="direct");
@@ -498,7 +517,9 @@ int markers(Bench& b,Trial t,U ticks) {
 }
 
 
+#include "node.hpp"
 #include "execution.hpp"
+#include "transport.hpp"
 #include "paired.hpp"
 
 U natural(const char* arg){
@@ -515,9 +536,9 @@ string cache(const char* exe){
 int execute(int argc,char** argv){
     auto start=StudyClock::now();
     const string task(argv[1]);
-    const bool audit=task=="--trajectory",panel=task=="--panel",pair=task=="--paired";
-    require(audit?argc==4:(pair?argc==6:(argc==5||(!panel&&argc==6))),
-            "--auto TICKS REQUESTS SEED [EXPORT] | --trajectory TICKS SEED | --panel TICKS PAIRS SEED | --paired TICKS PAIRS SEED WARMUPS");
+    const bool audit=task=="--trajectory",panel=task=="--panel",pair=task=="--paired",cross=task=="--transport";
+    require(audit?argc==4:((pair||cross)?argc==6:(argc==5||(!panel&&argc==6))),
+            "--auto TICKS REQUESTS SEED [EXPORT] | --trajectory TICKS SEED | --panel TICKS PAIRS SEED | --paired TICKS PAIRS SEED WARMUPS | --transport TICKS PAIRS SEED WARMUPS");
     U ticks=natural(argv[2]),work=audit?1:natural(argv[3]),seed=natural(argv[audit?3:4]);
     require(ticks&&work,"positive ticks and requests required");
     std::cout<<std::setprecision(12);
@@ -527,7 +548,7 @@ int execute(int argc,char** argv){
     const size_t need=sizeof(U)*(size_t(region_snn::weight_stride)*warps*m.sheets+2*size_t(m.neurons)+m.clock_plan.size()+3*size_t(m.regions)+7*warps*64);
     logrow("DEVICE_BUDGET",need,free_b,total);
     auto cpu=[&](){
-        require(!audit&&!panel&&!pair,"no GPU candidate for requested comparison");
+        require(!audit&&!panel&&!pair&&!cross,"no GPU candidate for requested comparison");
         auto w=generate_weights(warps*m.sheets,seed);
         Last z;
         for(U i=0;i<work;i++)z=reference(m,w,ticks);
@@ -539,9 +560,11 @@ int execute(int argc,char** argv){
     Bench b(m,seed,m.sheets);
     b.adjacency();
     auto all=plans(b);
-    if(all.empty())return cpu();
     auto path=cache(argv[0]);
+    if(!pair)node::extend(b,all,audit||panel||cross||std::ifstream(path).good());
+    if(all.empty())return cpu();
     logrow("READY",ticks,work,seed,all.size(),elapsed(start));
+    if(cross)return transport(b,all,ticks,work,natural(argv[5]),elapsed(start));
     if(pair)return comparison(b,all,m.verified_cover(),ticks,work,natural(argv[5]),path);
     if(panel)return compare_layouts(b,all,ticks,work,path);
     if(audit)return check_prefixes(b,all,ticks);
@@ -553,7 +576,9 @@ int execute(int argc,char** argv){
     for(size_t i=probes;i<work;++i)decision.device.push_back(b.run(t,ticks));
     double wall=elapsed(fit);
     double service=elapsed(start);
-    Last z;z.capture(b.voltage.data,b.spikes.data,m.neurons);
+    Last z;
+    if(t.linked)t.linked->capture(z);
+    else z.capture(b.voltage.data,b.spikes.data,m.neurons);
     if(argc==6)write_input(argv[5],m,b.hostw,z,ticks,seed);
     auto span=elapsed(start);
     double med=median(decision.device);
@@ -564,7 +589,7 @@ int execute(int argc,char** argv){
     return 0;
 }
 int run(int argc,char**argv) {
-    if(argc>1&&(string(argv[1])=="--paired"||string(argv[1])=="--auto"||string(argv[1])=="--trajectory"||string(argv[1])=="--panel"))
+    if(argc>1&&(string(argv[1])=="--transport"||string(argv[1])=="--paired"||string(argv[1])=="--auto"||string(argv[1])=="--trajectory"||string(argv[1])=="--panel"))
         return execute(argc,argv);
     bool audit=argc==3&&string(argv[1])=="--marker";
     if(audit)std::swap(argv[1],argv[2]);

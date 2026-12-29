@@ -198,6 +198,40 @@ extern "C" const void* sync_fn(){return (const void*)lockstep::execute;}
     gather = sparse_reads(rename(sync,'gathering','gather'))
     (output/'gather.cu').write_text(prefix+gather)
 
+    # A rank owns a contiguous run of complete logical warps. Local slab
+    # and output addresses stay relative to this run. Packet IDs are global.
+    def distributed(base,oldns,fn):
+        src=base.replace('namespace '+oldns+' {','namespace '+fn+' {')
+        src=src.replace(oldns+'::execute',fn+'::execute').replace(
+            ('sync' if oldns=='lockstep' else 'gather')+'_fn()',fn+'_fn()')
+        a=src.index('__device__ __noinline__ void join_clock')
+        src=src[:a]+src[src.index('template<int Regions, bool Trace',a):]
+        src=sub(src,'        auto frame=global_boxes+size_t(tick&1)*region_graph::roi_count*period;',
+            '''        const Wire* wire=reinterpret_cast<const Wire*>(final_current);
+        const unsigned phase=(tick&1)*wire->count;''')
+        src=sub(src,'if (lane==0) frame[first_roi+region]=my_mask[region];',
+            'if (!lane) snn_peer::post(wire,global_boxes,phase,first_roi+region,my_mask[region]);')
+        src=sub(src,'        join_clock();',
+            '        if(!snn_peer::exchange(wire,unsigned(period)+tick+1u))return;')
+        if oldns=='lockstep':
+            src=sub(src,'!Relay && period == 0 ? 0 : __reduce_add_sync','__reduce_add_sync')
+            src=sub(src,'return route ? frame[route>>3] : 0u;',
+                        'return route ? wire->input[route>>3][phase] : 0u;')
+        else:
+            src=src.replace('final_current[roi','wire->csr[roi')
+            src=sub(src,'unsigned word=final_current[pos];','unsigned word=wire->csr[pos];')
+            src=sub(src,'__popc(frame[word&((1u<<plan[2])-1)])',
+                        '__popc(wire->input[word&((1u<<plan[2])-1)][phase])')
+        src=sub(src,'if (warp>=warps*unsigned(poll)) {',
+            '''auto control=reinterpret_cast<const Wire*>(counts);
+    if (warp>=control->localWarps) {''')
+        src=sub(src,'for (unsigned t=0;t<ticks;++t) join_clock();',
+            'for (unsigned t=0;t<ticks;++t)if(!snn_peer::exchange(control,unsigned(poll)+t+1u))return;')
+        return src
+    code=distributed(sync,'lockstep','mesh')+distributed(gather,'gathering','meshpull')
+    # The two extractions include definitions private to their own namespaces.
+    (output/'mesh.cu').write_text(prefix+'#define SNN_PEER_KERNEL 1\n#include "wire.cuh"\n'+code)
+
     # Matched arithmetic control. Exchange A and B elements with shuffles
     # and accumulate the same two columns with CUDA half2 operations.
     # Equivalence relies on the dyadic generator and its partial-sum bound.
@@ -280,17 +314,17 @@ extern "C" const void* sync_fn(){return (const void*)lockstep::execute;}
 def build(out,arch,definitions):
     out.mkdir(parents=True,exist_ok=True)
     derive(out)
-    flags=['nvcc','-O3','-std=c++17','-lineinfo','-arch=sm_'+arch,'-I'+str(root),
+    flags=['nvcc','-O3','-std=c++17','-lineinfo','-arch=sm_'+arch,'-I'+str(root),'-I'+str(here),
            '-Xptxas=-v',
            '-DHYBRID_REGION_RESIDENT_CTAS='+definitions[0],'-DHYBRID_REGION_COMPUTE_WARPS='+definitions[1]]
     if definitions[2]!='native':flags+=['--maxrregcount='+definitions[2]]
-    units=[here/'measure.cu',root/'region_relay.cu',out/'stamp.cu',out/'sync.cu',out/'lift.cu',out/'push.cu',out/'paged.cu',out/'gather.cu',out/'lanes.cu',out/'regs.cu']
+    units=[here/'measure.cu',root/'region_relay.cu',out/'stamp.cu',out/'sync.cu',out/'lift.cu',out/'push.cu',out/'paged.cu',out/'gather.cu',out/'lanes.cu',out/'regs.cu',out/'mesh.cu']
     # Bind reusable timing evidence to the actual sources and compiler.
     digest=hashlib.sha256()
     digest.update(subprocess.check_output(['nvcc','--version']))
     digest.update(repr([arch,definitions]).encode())
     for path in sorted(units+list(root.glob('*.cuh'))+list(root.glob('*.hpp'))+
-                       list(here.glob('*.hpp'))+[root/'region_snn.cu',here/'build.py']):
+                       list(here.glob('*.hpp'))+list(here.glob('*.cuh'))+[root/'region_snn.cu',here/'build.py']):
         body=path.read_bytes()
         digest.update(path.name.encode()+b'\0'+len(body).to_bytes(8,'little')+body)
     flags+=['-DSTUDY_BUILD_ID=build_'+digest.hexdigest()]
@@ -306,7 +340,7 @@ def build(out,arch,definitions):
     # One compiler per available CPU, limited also by the number of units.
     with concurrent.futures.ThreadPoolExecutor(min(len(units),len(os.sched_getaffinity(0)))) as pool:
         objs=list(pool.map(compile,units))
-    subprocess.run(flags+objs+['-ldl','-o',str(out/'measure')],check=True)
+    subprocess.run(flags+objs+['-ldl','-lpthread','-o',str(out/'measure')],check=True)
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
