@@ -78,8 +78,11 @@ def derive(output):
     src = sub(src,'blockIdx.x + 1 == blocks','owner + 1 == blocks')
     src = sub(src,'plans[(blockIdx.x + 1) * block_warps * plan_stride + 2]', 'plans[(owner + 1) * block_warps * plan_stride + 2]')
     src = sub(src,'mailboxes, first, count);','mailboxes, first + copy*region_graph::roi_count, count);')
+    src = sub(src,'final_current[first_roi + region]',
+        'final_current[(blockIdx.x/blocks)*region_graph::roi_count + first_roi + region]')
     (output/'lift.cu').write_text(original+'\n'+lift+'\n'+src+
-        '\nextern "C" const void* lift_fn(){return (const void*)lifted::kernel<false,true>;}\n')
+        '\nextern "C" const void* lift_fn(){return (const void*)lifted::kernel<false,true>;}\n'
+        'extern "C" const void* marker_fn(){return (const void*)lifted::kernel<true,true>;}\n')
 
     # Two alternating global frames. Publication t reads only spikes t-1.
     # The grid barrier of t+1 makes reusing the t frame at t+2 safe.
