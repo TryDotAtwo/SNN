@@ -60,10 +60,11 @@ struct Decision {
     double wall=0;
 };
 
-Decision adapt(Bench& b,const vector<Trial>& all,U ticks,A work,A spend,const string& path,size_t preset=SIZE_MAX){
+Decision adapt(Bench& b,const vector<Trial>& all,U ticks,A work,A spend,const string& path,size_t preset=SIZE_MAX,
+               const vector<Panel>* projected=nullptr){
     auto start=StudyClock::now();
     auto cold=preset<all.size()?preset:structural_choice(all,b.m,ticks);
-    auto rows=history(path,b,all,ticks,cold,work,spend);
+    auto rows=projected?*projected:history(path,b,all,ticks,cold,work,spend);
     Policy policy(rows,all.size(),cold);
     Decision result{cold,{},0};
     double overhead=0,filter=0;

@@ -254,7 +254,11 @@ struct Group : Distributed {
 } // namespace node
 
 namespace node {
-void extend(Bench& b,vector<Trial>& all,bool compare,bool frontier=false){
+void extend(Bench& b,vector<Trial>& all,bool compare,bool frontier=false,size_t limit=SIZE_MAX,
+            vector<double>* prices=nullptr){
+    auto opened=std::chrono::steady_clock::now();
+    size_t used=0;
+    if(limit==0)return;
     int count=0;checked(cudaGetDeviceCount(&count));
     if(count<2)return;
     // For the traffic-only cold objective, the same local representation
@@ -300,7 +304,9 @@ void extend(Bench& b,vector<Trial>& all,bool compare,bool frontier=false){
         // Minimize distinct transfers under a successively stricter bound
         // on peak work. A missed point with at least this much work and at
         // least as many transfers is dominated in the two stated objectives.
-        if(!frontier||split.busy<=1)return;
+        if(prices)prices->push_back(std::chrono::duration<double,std::micro>(
+                std::chrono::steady_clock::now()-opened).count());
+        if(++used==limit||!frontier||split.busy<=1)return;
         nd.restrict_busy(split.busy-1);
         then=std::chrono::steady_clock::now();
     }

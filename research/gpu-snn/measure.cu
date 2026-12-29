@@ -520,6 +520,7 @@ int markers(Bench& b,Trial t,U ticks) {
 #include "node.hpp"
 #include "execution.hpp"
 #include "admission.hpp"
+#include "opening.hpp"
 #include "transport.hpp"
 #include "paired.hpp"
 
@@ -563,6 +564,8 @@ int execute(int argc,char** argv){
     auto all=plans(b);
     auto path=cache(argv[0]);
     Admission admission;
+    Opening opening;
+    auto opening_start=StudyClock::now();
     bool profiled=false;
     if(!pair&&!cross&&!panel&&!audit){
         std::ifstream previous(path);
@@ -577,16 +580,24 @@ int execute(int argc,char** argv){
             }
         }
     }
-    if(cross||(!pair&&!audit&&!panel&&!profiled))admission.begin(path,b,all,ticks,work,cross);
+    if(profiled)opening.choose(path,b,all,ticks,work,opening_start);
+    if(cross||panel||(!pair&&!audit&&!opening.paid))
+        admission.begin(path,b,all,ticks,work,cross||panel);
     auto connecting=StudyClock::now();
-    if(!pair&&admission.choice!=0)node::extend(b,all,audit||panel||cross||profiled||admission.choice==1,panel||(!pair&&!cross&&!audit&&profiled));
+    if(opening.paid)node::extend(b,all,true,true,opening.limit);
+    else if(!pair&&admission.choice!=0)
+        node::extend(b,all,audit||panel||cross||admission.choice==1,panel,SIZE_MAX,panel?&opening.ready:nullptr);
     admission.activation=elapsed(connecting);
     if(!pair)logrow("ACTIVATION_US",admission.activation);
     if(all.empty())return cpu();
     logrow("READY",ticks,work,seed,all.size(),elapsed(start));
     if(cross)return transport(b,all,ticks,work,natural(argv[5]),elapsed(start),admission);
     if(pair)return comparison(b,all,m.verified_cover(),ticks,work,natural(argv[5]),path);
-    if(panel)return compare_layouts(b,all,ticks,work,path);
+    if(panel){
+        int code=compare_layouts(b,all,ticks,work,path);
+        opening.record(path,admission,b,all,ticks);
+        return code;
+    }
     if(audit)return check_prefixes(b,all,ticks);
 
     auto fit=StudyClock::now();
@@ -595,7 +606,8 @@ int execute(int argc,char** argv){
     size_t preset=all.size();
     if(admission.choice==1)for(size_t i=0;i<all.size();++i)
         if(all[i].linked&&all[i].linked->identity==admission.layout)preset=i;
-    auto decision=adapt(b,all,ticks,work,work-1,path,preset);
+    auto projected=opening.match(b,all,ticks);
+    auto decision=adapt(b,all,ticks,work,work-1,profiled?string():path,preset,projected);
     auto& t=all[decision.action];
     size_t probes=decision.device.size();
     for(size_t i=probes;i<work;++i)decision.device.push_back(b.run(t,ticks));
