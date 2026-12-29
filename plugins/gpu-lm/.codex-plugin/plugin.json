@@ -1,0 +1,13 @@
+{
+  "name": "gpu-lm",
+  "version": "0.1.0",
+  "description": "Design and evaluate GPU-native reasoning language models under memory, quality and throughput constraints.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "GPU LM",
+    "shortDescription": "GPU-native reasoning models and inference",
+    "defaultPrompt": [
+      "Evaluate a GPU-native language model design against the research goal."
+    ]
+  }
+}
