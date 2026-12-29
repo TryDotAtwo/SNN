@@ -1,0 +1,10 @@
+services:
+  snn:
+    image: ${SNN_GPU_IMAGE:-mgt-single-gpu-dev:2026-08-28}
+    container_name: snn-gpu-dev
+    restart: unless-stopped
+    gpus: all
+    volumes:
+      - .:/work
+    working_dir: /work
+    command: ["sleep", "infinity"]

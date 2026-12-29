@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Calibrated checkpoints, 46 SM desktop RTX 3070. Each item has its own reset.
+set -euo pipefail
+export SHD_EPISODES=1 SHD_ALIGNED_START=1 SHD_ROI_BITS=1 SHD_EPISODE_INPUT=1
+export SHD_STATE_BITS=1 SHD_PREPACK_IO=1 SHD_IO_REGISTERS=128
+unset SHD_CARRY_STREAM CALIBRATE_IO SHD_INFERENCE_LDMATRIX SHD_INFERENCE_CUDA_WEIGHT_VECTOR
+unset SHD_INFERENCE_JOINT_PARAMETERS SHD_INFERENCE_REG_USAGE
+exec bash training/shd/memory_fast.sh "$@"

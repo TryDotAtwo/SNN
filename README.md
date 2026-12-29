@@ -1,2 +1,378 @@
-# SNN
-GPU-resident spiking networks with interacting CUDA and Tensor Core modules. Code, experiments and reproducibility.
+# GPU-resident spiking networks
+
+This repository preserves the original Rust, CUDA and C++ experiments, including negative results and earlier variants. The [public evidence archive](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results) holds measurements, logs, profiles and model artifacts. New studies live in [research/gpu-snn](research/gpu-snn/). The historical text below uses paths relative to a workspace with those results restored. An old link alone does not establish a result.
+
+* The desktop configuration in the last section advances 46 × 11 × (12 × 128 + 14 × 32) = 1,003,904 neuron states per local iteration. The relay samples the latest mask. It can omit a publication or expose it more than once. Rates count local updates, not globally synchronized steps, distinct spike deliveries or predictions.
+* The trained network in [training/shd](training/shd/) has a different layout and workload. See [the paired protocol](training/shd/PAIRED_EVENTS.md), [task measurements](results/events/README.md) and [the expanded comparison](results/events/expanded/README.md). It is important to compare the number of correct predictions and latency on the same inputs.
+* `.vast-next` contains historical source variants required by build scripts and relative includes. Its old orchestration scripts assume historical paths and pre-existing artifacts. They are archival sources, not launch instructions. Review any resource-management code before running it. No cloud account or personal credentials are distributed.
+
+## License
+
+Original software is licensed under the [Apache License 2.0](LICENSE). Original prose, figures and research data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Attribute the SNN contributors and cite the revision used. External works, datasets, vendor tools and their output formats retain their respective terms. [SHD sources and preprocessing](training/shd/DATA.md) and [event dataset procedures](training/shd/EXPANDED_EVENTS.md) describe how to obtain inputs.
+
+---
+
+# SNN в Docker
+
+### Архитектура SNN
+
+В одной сети предусмотрены два типа нейронных модулей. У первого типа синаптические токи вычисляются обычными CUDA-инструкциями, у второго — матричными инструкциями Tensor Cores. Модули обоих типов могут передавать друг другу спайки. Точные размеры модулей и доля каждого типа пока открыты.
+
+Войти в запущенный GPU-контейнер можно с хоста из любого каталога.
+
+```console
+docker exec -it snn-gpu-dev bash
+```
+
+На новом хосте с Docker Compose и доступом Docker к NVIDIA GPU выполните `docker compose up -d` из каталога проекта. Для другого образа задайте переменную окружения `SNN_GPU_IMAGE`. Образу нужны Rust с поддержкой edition 2024, CUDA Toolkit с NVRTC, библиотека драйвера для линковки и Nsight Compute для профилирования. Сейчас используется локальный образ `mgt-single-gpu-dev:2026-08-28`.
+
+### Сборка и измерение
+
+В контейнере каталог проекта доступен по пути `/work`. После изменения исходников или конфигурации повторите сборку.
+
+```bash
+cd /work
+rustc --edition 2024 -O -L native=/usr/local/cuda/lib64/stubs -L native=/usr/local/cuda/lib64 warp_snn_task.rs -o /tmp/snn
+/tmp/snn --bench-shared --check-only
+/tmp/snn --bench-shared > shared_run.csv
+```
+
+Параметры запуска по умолчанию задаёт `shared_config.rs`. Следующая команда измеряет одну нагрузку на 4096 варпах. Допустимы размеры блока, кратные 128 потокам, и количества варпов, кратные четырём. `--profile-stimulus` задаёт вероятность внешнего импульса на нейрон за такт в долях от 1024.
+
+```bash
+/tmp/snn --bench-shared --profile-threads 256 --profile-groups 4096 --profile-ticks 30000 --profile-stimulus 12
+```
+
+### Аппаратные счётчики
+
+Флаг `--profile` запускает каждый вариант ядра один раз. На текущей связке образа и драйвера работает Nsight Compute 2025.1.1. Отчёт в `/work` доступен и на хосте.
+
+```bash
+/opt/nvidia/nsight-compute/2025.1.1/ncu \
+  --section LaunchStats --section Occupancy --section SchedulerStats \
+  --section WarpStateStats --section MemoryWorkloadAnalysis \
+  -o shared_run /tmp/snn --bench-shared --profile --profile-threads 256 \
+  --profile-ticks 30000 --profile-groups 4096 --profile-stimulus 12
+```
+
+
+### Связанные блоки из 4–32 варпов
+
+После сборки выполните команды в контейнере. Один CUDA-блок содержит одну связанную группу. При 128 нейронах на варп в группе получается 512, 1024, 2048 или 4096 нейронов. Параметр `--profile-groups` задаёт суммарное число варпов во всём запуске. Оно должно делиться на каждый выбранный размер группы.
+
+```bash
+/tmp/snn --bench-block-scale --check-only
+/tmp/snn --bench-block-scale --scale-warps 4,8,16,32 \
+  --scale-variant independent,resident,compact:32,lane:32 \
+  --profile-groups 4096 --profile-ticks 30000 --profile-stimulus 12 --scale-samples 11
+```
+
+`--check-only` проверяет степень и связность графа и сравнивает с CPU конечные потенциалы и счётчики спайков на знакопеременных FP32-весах. Обычный запуск дополнительно измеряет время ядер в чередующемся порядке и печатает CSV. Суффикс `:32` выбирает указанный вариант только для блоков из 32 варпов.
+
+Доступные варианты обмена — `peer`, `packed`, `eager`, `weights_shared`, `compact`, `lane`, `lane_padded`, `lane_pair`, `resident` и `resident_dual`. Контроли — `independent`, `self`, `compact_independent` и `compact_self`. Варианты `compact*` и варианты `weights_shared`, `resident_dual` принимают `--scale-shared-edges` для выбора числа весов на нейрон, хранимых в shared memory. Для `lane`, `lane_padded`, `lane_pair` и `resident` этот параметр действует при 32 варпах. У текущего графа допустимы значения от 1 до 7, по умолчанию 6. Доступную конфигурацию ограничивают ресурсы GPU.
+
+Для проверки машинного кода сохраните образ NVRTC и разберите его через `cuobjdump`. Для аппаратных счётчиков запустите то же ядро с одним вызовом под профилировщиком.
+
+```bash
+SNN_SCALE_CUBIN=/tmp/snn-scale.cubin /tmp/snn --bench-block-scale --check-only \
+  --scale-warps 32 --scale-variant compact --scale-shared-edges 6
+cuobjdump --dump-sass --function scale_compact_32 /tmp/snn-scale.cubin
+/opt/nvidia/nsight-compute/2025.1.1/ncu \
+  --section LaunchStats --section Occupancy --section SchedulerStats \
+  --section WarpStateStats --section MemoryWorkloadAnalysis -o block32_profile \
+  /tmp/snn --bench-block-scale --profile --scale-warps 32 --scale-variant compact \
+  --scale-shared-edges 6 --profile-groups 4096 --profile-ticks 30000 --profile-stimulus 12
+```
+
+Для сравнения заполнения GPU выберите один вариант и размер блока. Флаг `--scale-group-counts` чередует указанные суммарные числа варпов внутри каждого раунда на общих начальных данных. Например, `/tmp/snn --bench-block-scale --scale-variant compact:32 --scale-group-counts 4096,5088,5120,5152,6400 --profile-ticks 30000 --profile-stimulus 12`.
+
+
+
+#### Результат на RTX 3070 Laptop (SM 8.6)
+
+Для разреженного входа 12/1024 на сети из 819 200 нейронов быстрее всего работал `resident` при 4, 8 и 16 варпах, а при 32 варпах — `lane` с шестью FP32-весами на нейрон в shared memory. В финальном сравнении 30 000 тактов медианная скорость составила 145,7 / 121,0 / 114,9 / 101,0 млрд обновлений нейронов в секунду соответственно. [Сравнение финалистов](results/block_scale/block_best.csv).
+
+```bash
+/tmp/snn --bench-block-scale --scale-variant resident:4,resident:8,resident:16,lane:32 \
+  --profile-groups 6400 --profile-ticks 30000 --profile-stimulus 12 --scale-samples 10
+```
+
+У `lane:32` один блок использует 97 КиБ shared memory. На GPU с 40 SM одновременно резидентны до 40 таких блоков. В чередующемся прогоне 160 блоков заняли 195,6 мс, 161 блок — 242,8 мс и 200 блоков — 244,5 мс. [Замер последней волны](results/block_scale/block_tail.csv). [Профиль Nsight Compute](results/block_scale/block_scale_profile.ncu-rep).
+
+### Число нейронов на независимый варп
+
+`--bench-warp-capacity` поддерживает от 1 до 16 нейронов на поток с шагом 1. При фиксированном общем числе нейронов по умолчанию сравниваются 64, 128, 256 и 512 нейронов на варп. Режимы одной волны и одного варпа охватывают все 16 размеров. Для каждого размера проверяются связность графа, 14 различных взаимных связей на нейрон и побитовое совпадение с CPU на знакопеременных FP32-весах. Веса и внешний стимул привязаны к глобальному номеру нейрона.
+
+При 2, 4, 8 и 16 группах по 32 нейрона сохранена прежняя XOR-маршрутизация. На остальных размерах от 3 групп индексы групп связаны по кольцу. На каждом размере от 2 групп у нейрона 7 соседей внутри его группы и 7 в других группах того же варпа. При 1 группе все 14 соседей находятся внутри неё.
+
+Для измерения одного физического варпа добавьте `--single-warp`. Каждый измеряемый запуск использует один блок из 32 потоков. Размеры чередуются между замерами. Среднее время шага в наносекундах равно `median_us × 1000 / ticks`. [Замеры на RTX 3070 Laptop](results/warp_capacity/one_warp_interleaved.csv).
+
+Для одной полной волны используйте `--resident-wave`. Для каждого ядра драйвер вычисляет число резидентных блоков на SM с учётом размера блока, регистров и shared memory. Число блоков в запуске равно этому пределу, умноженному на число SM устройства. Варпы независимы. В вариантах с кэшем каждый варп читает свои веса из shared memory.
+
+На RTX 3070 Laptop (40 SM) перебраны все 16 размеров, блоки от 32 до 1024 потоков и от 0 до 13 весов в shared memory. Короткий замер использовал 1500 шагов и 5 повторов. Для финалистов без local memory медиана взята по 11 запускам на 30 000 шагов со стимулом 12/1024. При 8 нейронах на поток и 4 весах в shared одна волна вместила 163 840 нейронов при 179,2 млрд обновлений/с. При 12 нейронах на поток и 5 весах в shared поместились 184 320 нейронов при 141,5 млрд обновлений/с. Контрольное ядро между сериями давало 174–192 млрд обновлений/с. [Все 16 размеров](results/thread_capacity/summary.csv) · [Соотношение скорости и ёмкости](results/thread_capacity/pareto.csv) · [Nsight для 8](results/thread_capacity/wave_e4.txt) · [Nsight для 12](results/thread_capacity/wave_e5.txt).
+
+```bash
+/tmp/snn --bench-warp-capacity --resident-wave --capacity-select 'modcache:288:128' \
+  --capacity-edges 4 --profile-ticks 30000 --profile-stimulus 12 --capacity-samples 10
+```
+
+```bash
+/tmp/snn --bench-warp-capacity --single-warp --profile-ticks 30000 --profile-stimulus 12 --capacity-samples 32
+```
+
+```bash
+/tmp/snn --bench-warp-capacity --check-only
+/tmp/snn --bench-warp-capacity --profile-ticks 1024 --profile-stimulus 12 > capacity_sweep.csv
+/tmp/snn --bench-warp-capacity --capacity-select 'skip:64:64,modular:128:128,eager:256:128,modcache:512:64' \
+  --profile-ticks 30000 --profile-stimulus 12 --capacity-samples 10
+```
+
+Формат `--capacity-select` — `вариант:нейронов_на_варп:потоков_на_блок`; в любом поле допускается `*`. Варианты: `skip`, `eager`, `serial`, `cached`, `skipcache`, `modular`, `modcache` и прежний `legacy` для 128 нейронов. Параметр `--capacity-edges` задаёт число входных весов на нейрон в shared memory в вариантах `cached`, `skipcache` и `modcache`. `--capacity-neurons` задаёт число нейронов во всей сетке. Параметры по умолчанию приведены в `shared_config.rs`. Флаг `--profile` запускает выбранные ядра по одному разу для Nsight. Переменная `SNN_CAPACITY_CUBIN` задаёт путь для сохранения машинного кода.
+
+### Смешанный варп с CUDA-группами и Tensor-модулями
+
+В одном варпе живут `32*C + 128*T` LIF-нейронов. Параметр `--c` выбирает от 0 до 8 групп по 32 нейрона, `--t` — от 0 до 4 модулей по 128. Каждая CUDA-группа получает взвешенные спайки от пяти XOR-соседей. Для матрицы спайков Tensor-модуля `S[16,8]` две warp-инструкции MMA вычисляют `A*S + S*B` по строкам и столбцам. Нулевые диагонали дают по 22 локальных соседа, веса внутри каждого направления повторяются. Модули одного варпа соединены направленным кольцом. У каждого нейрона есть один дополнительный взвешенный вход из предыдущего модуля, если модулей больше одного.
+
+Каждый шаг читает предыдущие спайки, прибавляет внешний стимул, обновляет напряжение в FP32 с утечкой 0,75 и сбрасывает его при достижении порога 1. Стимул равен 1,125 для одной линии из 32 на группу за шаг. У каждого варпа свой набор весов. Tensor-операнды имеют точность FP16 с накоплением в FP32. В тесте веса кратны 1/64. `--check` сравнивает напряжение и флаг спайка каждого нейрона с независимой скалярной реализацией на 15 контрольных шагах.
+
+Выполнить в каталоге `/work` контейнера с CUDA 12.8 или совместимой версией:
+
+```sh
+nvcc -std=c++17 -O3 -lineinfo -arch=${CUDA_ARCH:-sm_86} -Xcompiler=-fPIC -shared mixed_warp_host.cu -o /tmp/libmixed_warp.so
+rustc --edition 2024 -O mixed_warp.rs -L native=/tmp -l dylib=mixed_warp -C link-arg=-Wl,-rpath,/tmp -o /tmp/mixed_warp
+/tmp/mixed_warp --check
+/tmp/mixed_warp --ticks 30000 --samples 10 --select 1:3:28,2:4:20,3:4:20
+```
+
+Тройка в `--select` задаёт число CUDA-групп, число Tensor-модулей и размер блока в варпах. Каждая конфигурация запускает одну полную резидентную волну. CUDA events охватывают ядро вместе с однократной загрузкой весов и записью конечного состояния. Варпы независимы. Параметр компиляции `-DMIXED_STAGE_MMA=1` меняет порядок независимых вычислений в исходнике. Параметр `-DMIXED_SPLIT_SUM=1` вычисляет оба матричных произведения независимо, затем складывает их результаты в FP32.
+
+### Резидентная SNN с FP16 и FP32 на RTX 3070 Laptop
+
+В `fast_warp` каждый варп ведёт `128*T` нейронов. Каждый нейрон получает `16*K` взвешенных спайков предыдущего шага. Веса одной матрицы 16×16 повторяются на восьми столбцах. Варп использует раскладку регистров Tensor Core как схему связей между источниками и получателями. На одну входную плитку и одну целевую плитку приходится одна матричная инструкция. После суммирования обычные CUDA-инструкции обновляют напряжения, сравнивают их с порогом, сбрасывают сработавшие нейроны и формируют новые спайки.
+
+В режимах `--state 0,1,2` синаптические суммы накапливаются в FP32 и состояние имеет точность FP32. В режимах `3,4,5` накопление и состояние имеют точность FP16, два нейрона обновляются одной операцией `half2`. Пары 0/3, 1/4 и 2/5 задают соответственно обычный LIF, LIF с фильтром синаптического тока и LIF с фильтром и адаптивным порогом. У всех моделей есть постоянный внешний ток, свой у каждого нейрона. В тестах веса знаковые. Разные варпы имеют собственные веса и независимое состояние. Модель запускается с нулевого состояния на указанное число шагов.
+
+Сборка и запуск в каталоге `/work` контейнера:
+
+```sh
+nvcc -std=c++17 -O3 -lineinfo -arch=${CUDA_ARCH:-sm_86} -Xcompiler=-fPIC -shared fast_warp_host.cu -o /tmp/libfast_warp.so
+rustc --edition 2024 -O fast_warp.rs -L native=/tmp -l dylib=fast_warp -C link-arg=-Wl,-rpath,/tmp -o /tmp/fast_warp
+/tmp/fast_warp --check --block-warps 1
+/tmp/fast_warp --on-chip --ticks 30000 --samples 25 --select 4:1:3:10,12:1:3:8,8:2:3:8,4:1:4:12
+```
+
+Четыре поля `--select` задают T, K, модель состояния и число варпов на блок. Одна волна запускает столько блоков, сколько допускают ресурсы всех SM. Поле `resident_neurons` равно числу SM × варпы на SM × нейроны на варп. `--on-chip` исключает варианты с выделенной local memory. Загрузка весов в регистры при старте и запись ответа в конце входят в тайминг ядра. Выделение памяти и обмен с хостом проходят за пределами тайминга. Одна операция обновления в таблице означает один полный шаг одного нейрона, включая сравнение с порогом и сброс.
+
+В [сводной таблице](results/fast_warp/summary.csv) скорость получена из CUDA events вне Nsight. Столбцы загрузки показывают аппаратные счётчики `sm__pipe_tensor_cycles_active` и `sm__pipe_fma_cycles_active` в процентах от пика за активные циклы. На GA104 конвейер FMA выполняет в том числе упакованные FP16-операции. Частоты ноутбука менялись между сериями. [Определения конвейеров у NVIDIA](https://docs.nvidia.com/nsight-compute/ProfilingGuide/).
+
+В [финальной серии](results/fast_warp/finalists.csv) 17 конфигураций чередовались в течение 25 повторов по 30 000 шагов. Для обычного FP16 LIF с 16 входами на нейрон вариант на 512 нейронов/варп вместил 819 200 нейронов при 1,927 трлн обновлений/с. Вариант на 1536 нейронов/варп вместил 983 040 при 1,826 трлн/с. При 32 входах Tensor Core достигли 95,03% при 0,965 трлн/с. У фильтрованного LIF при 16 входах оба конвейера показали 85,34% при 1,767 трлн/с. [Отчёт Nsight Compute](results/fast_warp/profile_final.ncu-rep) · [Машинный код внутреннего цикла в числах](results/fast_warp/sass_final.csv).
+
+В основной сборке фильтрованный FP16 LIF использует арифметический сброс, простой и адаптивный LIF используют битовую маску. Для повторения экспериментов флаг компиляции `FAST_FMA_RESET` принимает 0 для маски, 1 для арифметического сброса и 2 для этого автоматического выбора. `FAST_TICK_UNROLL` задаёт развёртку шагов. Варианты `FAST_ALTERNATE_FANIN=1` и `FAST_ADAPT_CURRENT=1` меняют модель. В первом нечётные целевые плитки получают на одну входную плитку меньше при K ≥ 2, во втором адаптивная FP16-модель дополнительно вычитает из входного тока четверть переменной адаптации.
+
+### Смешанный FP16 LIF в `hybrid_add`
+
+Один независимый варп ведёт `128*k + 32*i` нейронов. `k` (`--t`) задаёт 1–16 Tensor-плиток по 128 нейронов, `i` (`--c`) — от 0 до `min(16, 4*k)` дополнительных CUDA-групп по 32 нейрона. Каждая Tensor-плитка получает спайки соседней плитки по кольцу и вычисляет ток инструкцией MMA. У каждого CUDA-нейрона `E` взвешенных входов от Tensor-нейронов (`--e 2,4,16`) и одна обратная связь к Tensor-нейрону. При `i=0` запускается исходное Tensor-ядро.
+
+Шаг использует спайки предыдущего шага и индивидуальное постоянное смещение. Ядро обновляет FP16-потенциал с коэффициентом утечки `FAST_LIF_LEAK=0.9131f`, округлённым до FP16. При достижении порога 1 нейрон выдаёт спайк и сбрасывает потенциал в ноль. Ядро загружает веса и смещения до цикла, а конечные потенциалы и спайки записывает после него. У вариантов без spill в цикле нет обращений к глобальной памяти.
+
+`HYBRID_SHARED_CUDA_EDGES` переносит в shared memory до `E` входных весов CUDA-нейрона. `HYBRID_SHARED_TENSOR_WORDS` переносит 0–4 слова из регистрового фрагмента весов каждой Tensor-плитки на поток. По умолчанию оба значения нулевые. В раскладке `HYBRID_BLOCK_STRIDED=0` каждому варпу отведён непрерывный участок shared memory. Каждый поток читает собственные слова, поэтому барьер блока не требуется. Режим `1` размещает одноимённые слова всех потоков блока подряд. Тот же объём shared memory учитывается при расчёте резидентности и запуске.
+
+Пример для одного графа с `k=12, i=1, E=4`. Команды выполняются в Bash из `/work` рабочего контейнера. `HYBRID_BUILD_TILE=12` сокращает время сборки до вариантов с 12 плитками. Сборка без этого флага включает весь диапазон.
+
+```bash
+out=/tmp/hybrid-placement-example
+mkdir -p "$out/reg" "$out/shared"
+flags=(-std=c++17 -O3 -lineinfo -arch="${CUDA_ARCH:-sm_86}" -Xcompiler=-fPIC -shared -DHYBRID_BUILD_TILE=12)
+nvcc "${flags[@]}" hybrid_add_host.cu -o "$out/reg/libhybrid_add.so"
+nvcc "${flags[@]}" -DHYBRID_SHARED_TENSOR_WORDS=2 -DHYBRID_BLOCK_STRIDED=0 \
+  hybrid_add_host.cu -o "$out/shared/libhybrid_add.so"
+rustc --edition 2024 -O hybrid_add.rs -L native="$out/reg" -l dylib=hybrid_add -o "$out/hybrid"
+for layout in reg shared; do
+  LD_LIBRARY_PATH="$out/$layout${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}" "$out/hybrid" --check --select 12:1:4:2
+done
+
+data=results/hybrid_add
+rustc --edition 2024 -O "$data/select.rs" -o "$out/select"
+"$out/select" "$data/quick_full.csv" "$data/shared_sweep.csv" > "$out/shortlist.csv"
+rustc --edition 2024 -O "$data/compare.rs" -o "$out/compare"
+cat > "$out/manifest.csv" <<EOF
+variant,absolute_so,k,i,E,W
+reg,$out/reg/libhybrid_add.so,12,1,4,12
+shared,$out/shared/libhybrid_add.so,12,1,4,16
+EOF
+"$out/compare" "$out/manifest.csv" --ticks 30000 --samples 25 > "$out/placement.csv"
+```
+
+`select` отбирает варианты shared, у которых больше резидентных нейронов, чем у любой измеренной регистровой конфигурации того же графа. `compare` чередует финалистов с указанным числом варпов на блок `W` и измеряет скорость одной резидентной волны. Для сравнения одного и того же числа нейронов в примере добавьте `--fixed-warps 480`. [Перебор архитектур](results/hybrid_add/grid.csv) · [Сравнение размещений](results/hybrid_add/placements_final.csv).
+
+На RTX 3070 Laptop для `i=7, k=12, E=2` перенос двух 32-битных слов весов каждой Tensor-плитки на поток в shared memory уменьшил расход регистров со 158 до 128 на поток. При полной резидентной волне число варпов на SM выросло с 12 до 16, число нейронов с 844 800 до 1 126 400, скорость с 1,433 до 1,601 трлн обновлений/с. Это медианы 25 чередующихся запусков по 30 000 шагов. При одинаковой сетке из 480 варпов по четыре варпа на блок скорость выросла с 1,343 до 1,441 трлн обновлений/с. Контрольные суммы конечного состояния совпали. В горячем цикле каждый варп считает самостоятельно, число резидентных нейронов суммируется по всем варпам карты. [Сравнение при фиксированной сетке](results/hybrid_add/placements_fixed_cta.csv) · [Профиль Nsight Compute для этой конфигурации](results/hybrid_add/placement_million.ncu-rep).
+
+### Асинхронное кольцо для FP16 LIF, 1 984 нейрона на варп
+
+`hybrid_ring` использует тот же FP16 LIF, веса, начальное состояние и геометрию `i=14, k=12, E=2`, что и независимый `hybrid_add`. После каждого обновления 16 нейронов первой CUDA-группы дают 16-битную маску. В начале следующего локального такта варп публикует её обоим соседям по кольцу. От предыдущего варпа биты поступают в 16 нейронов CUDA-группы 0, от следующего — в 16 нейронов CUDA-группы 1. Каждая дополнительная связь имеет вес +0,5. Все исходные связи сохраняются.
+
+Вариант с парными портами отводит по одному выровненному 32-битному слову каждому направлению. Отправитель и получатель используют `st.relaxed.cta.shared` и `ld.relaxed.cta.shared`. Варпы синхронизируются один раз при инициализации ящиков, затем каждый варп выполняет собственные такты. Начальная загрузка весов и конечная запись состояния используют глобальную память.
+
+В режимах `ring` и `self` пакет содержит маску и номер публикации. Каждая публикация учитывается однократно. В `latest` и `overlap` рабочее ядро публикует только маску, включая ноль при тишине. Получатель добавляет вес за каждый установленный бит на каждом своём такте, пока видит эту маску. Промежуточные записи могут быть перезаписаны во всех режимах. Предел в 65 535 тактов относится к режимам с номером публикации и к трассировке.
+
+На RTX 3070 Laptop 40 блоков по 12 варпов ведут 952 320 резидентных нейронов. Один блок образует одну сильно связную компоненту из 23 808 нейронов. Медианы 51 чередующегося запуска по 30 000 шагов при фиксированных 480 варпах составили 1,792 трлн обновлений/с для независимых варпов, 1,461 для тех же портов, замкнутых на свой варп, и 1,518 для кольца. Режим `self` добавляет те же синапсы на собственные нейроны. [Парные замеры](results/hybrid_ring/final.csv) · [Связность](results/hybrid_ring/graph.csv) · [Nsight Compute](results/hybrid_ring/paired_w12.ncu-rep).
+
+`overlap` выдаёт чтение в том же такте, а две CUDA-группы, получающие межварповый вход, обновляет после остальных CUDA-групп. Из этих двух групп маска влияет на 32 нейрона. Первый пользователь результата `LDS` в однопортовом ядре для `sm_86` отделён от каждого из двух чтений 37 другими инструкциями SASS, у обычного `latest` — 27. Это расстояние между инструкциями. Состояние незавершённого `ld.shared` недоступно программе для опроса, поэтому зависимая инструкция всё ещё может ждать. [NVIDIA PTX ISA, ld](https://docs.nvidia.com/cuda/archive/12.8.0/parallel-thread-execution/index.html#data-movement-and-conversion-instructions-ld).
+
+Для однопортового ящика, 952 320 нейронов и 30 000 шагов медианы 60 запусков составили 1,443 трлн обновлений/с у `latest`, 1,482 у `overlap` и 1,707 у независимых варпов. На парных портах порядок иной: 1,464 у `latest` и 1,370 у `overlap`. [Замеры по размещениям](results/hybrid_ring/latest_layouts_summary.csv) · [Исходные времена](results/hybrid_ring/latest_layouts.csv) · [Однопортовый Nsight Compute](results/hybrid_ring/latest_single_w12.ncu-rep) · [Сверка с CPU](results/hybrid_ring/latest_single_check.log).
+
+`fast` публикует одну маску на варп и на каждом такте читает маски двух соседей. Веса остаются в регистрах, цикл развёрнут на два такта. Сброс конечного FP16-потенциала после спайка использует упакованную арифметику. На `sm_86` блок из 12 варпов занимает 48 байт shared memory. В цикле остаются две загрузки из shared и одна запись на такт. В серии из 81 чередующегося запуска по 30 000 тактов на 952 320 нейронах получено 1,694 трлн обновлений/с у `fast`, 1,593 у однопортового `overlap` и 1,792 у независимого ядра. [Замеры](results/hybrid_ring/fast_final.csv) · [Профиль Nsight Compute](results/hybrid_ring/fast_w12.ncu-rep).
+
+Сборка и запуск в рабочем контейнере из `/work`. Параметры формы и размещения заданы в `hybrid_ring_config.cuh`. В примере флаг `HYBRID_RING_PAIRED_PORTS=0` выбирает однопортовый ящик и у прежних режимов, как в сравнении выше.
+
+```bash
+out=/tmp/snn-hybrid-ring
+mkdir -p "$out"
+flags=(-O3 -std=c++17 -lineinfo -arch="${CUDA_ARCH:-sm_86}" -Xcompiler=-fPIC -DHYBRID_RING_PAIRED_PORTS=0)
+nvcc "${flags[@]}" -c hybrid_ring_host.cu -o "$out/host.o"
+nvcc "${flags[@]}" --maxrregcount=160 -c hybrid_ring_diagnostics.cu -o "$out/diag.o"
+nvcc "${flags[@]}" --maxrregcount=168 -c hybrid_ring_fast.cu -o "$out/fast.o"
+nvcc "${flags[@]}" --maxrregcount=168 -c hybrid_ring_relay.cu -o "$out/relay.o"
+nvcc -shared "$out/host.o" "$out/diag.o" "$out/fast.o" "$out/relay.o" -o "$out/libhybrid_ring.so"
+rustc --edition 2024 -O hybrid_ring.rs -L native="$out" -l dylib=hybrid_ring \
+  -C link-arg=-Wl,-rpath,"$out" -o "$out/run"
+"$out/run" --check --block-warps 12 --ticks 128
+"$out/run" --modes baseline,overlap,fast --fixed-warps 480 --block-warps 12 --ticks 30000 --samples 51
+```
+
+При `--check` диагностические ядра записывают фактически принятые пакеты для побитового воспроизведения всех нейронов на CPU. Режимы `publish` и `transport` проверяют отдельно публикацию и транспорт маски. Их конечные состояния должны побитово совпадать с независимым ядром. Диагностика меняет расписание варпов, поэтому измеренная в ней доля доставок относится к прогону с трассировкой. В рабочем ядре записи трассы удалены при компиляции. Отдельная проверка рабочего ядра посылает одиночные спайки и проверяет, какие нейроны у соседей изменились. [Проверка всех режимов](results/hybrid_ring/fast_check.log).
+
+### Межблочная связь в смешанной FP16 SNN
+
+В режиме `global-ring` варп 0 каждого блока публикует младшие 16 спайковых битов своей CUDA-группы 0. Блок со следующим индексом читает это слово, последний блок передаёт в нулевой. Бит `j` добавляет вес +0,5 к нейрону `16+j` группы 0 принимающего варпа. Внутриблочное кольцо продолжает работать на тех же связях. В режиме `global-self` получатель читает ячейку своего блока. Оба режима публикуют и читают маску на каждом локальном такте. Если отправитель идёт быстрее, промежуточную публикацию можно пропустить. Если получатель идёт быстрее, он может повторно применить установленный бит.
+
+На `sm_86` блоки разных SM обмениваются через глобальное адресное пространство. Хост обнуляет ячейки перед каждым запуском. Один отправитель пишет выровненное слово, читатель берёт его одной загрузкой с областью видимости GPU. Пошагового барьера между блоками нет. При наличии cooperative launch драйвер запускает сетку целиком в одной резидентной волне. Вид запуска и объём ячеек содержит CSV. [Модель памяти и границы shared memory у NVIDIA](https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/writing-cuda-kernels.html).
+
+```bash
+"$out/run" --check --modes global-self,global-ring --block-warps 12 --ticks 128
+"$out/run" --modes fast,global-self,global-ring --block-warps 12 --fixed-warps 480 --ticks 30000 --samples 51
+```
+
+Для 40 блоков по 12 варпов проверены 12 457 600 направленных связей, включая 640 межблочных. Весь граф образует одну сильно связную компоненту из 952 320 нейронов. Диагностика воспроизводит фактически прочитанные маски и конечные состояния на CPU. Отдельный запуск рабочего ядра передаёт 40 различимых устойчивых рисунков и проверяет все направления кольца, включая переход 39 → 0. [Связность](results/hybrid_ring/graph_global.csv) · [Проверка доставки](results/hybrid_ring/global_ship_check.log).
+
+На RTX 3070 Laptop медиана 71 запуска по 30 000 тактов для `global-ring` составила 1,430 трлн обновлений нейронов/с. Для тех же блоков без межблочного канала (`fast`) получилось 1,607 трлн/с, для глобального порта с собственным отправителем (`global-self`) 1,298 трлн/с. У кольца один 32-битный пакет на 32-байтный сектор, 160 байт полезных масок в буфере 1 280 байт. По сравнению с `fast` Nsight Compute зарегистрировал дополнительно 1 199 948 попаданий чтения в L2 и 40 промахов на уровне всего ядра. В обеих версиях зарегистрировано ноль секторов чтения и записи local memory. [Время вне профилировщика](results/hybrid_ring/global_final.csv) · [Второй seed](results/hybrid_ring/global_seed2.csv) · [Nsight Compute](results/hybrid_ring/global_w12.ncu-rep).
+
+Параметры межблочного обмена собраны в `hybrid_cta_layout.hpp`. В выбранной сборке 12 пар FP16-весов на поток лежат в shared memory. На блок приходится 18 480 байт shared memory, на поток — 168 регистров. У рабочего ядра нулевые стек и spill. В серии подбора конфигураций этот вариант уступил самому быстрому примерно 1% при том же числе резидентных нейронов. [Перебор размещений весов](results/hybrid_ring/global_weight_sweep.csv) · [Сравнение шага между ячейками](results/hybrid_ring/global_stride_pilot.csv).
+
+Для бинарного неориентированного графа `C = 0,01214` и `Q = 0,97495` при заданном разбиении по 40 блокам. Оценка `L = 63,68` получена с 96 случайных исходных нейронов по всем 952 319 другим вершинам для каждого. Стандартная ошибка выборки по источникам равна 0,26. В человеческом ориентире вершины соответствуют 998 участкам коры, а модули — 66 анатомическим областям. [Геометрия синтетической сети](results/hybrid_ring/global_geometry.csv) · [Kim и Kaiser](https://www.dynamic-connectome.org/pubs/Kim2014.pdf).
+
+В режиме `relay-ring` последний физический варп блока выполняет межблочное чтение и запись. Он читает маску отправителя из существующей ячейки варпа 0 и публикует маску соседнего блока в отдельную ячейку shared memory. Вычислительные варпы каждый такт используют уже доступные маски из shared. Вход может оставаться прежним на нескольких тактах. Нулевая маска также передаётся. Потактовой синхронизации нет. Варп 0 сообщает об окончании после последнего такта, чтобы варп связи успел опубликовать свою последнюю исходящую маску.
+
+```bash
+"$out/run" --check --modes relay-ring --block-warps 12 --ticks 128
+"$out/run" --modes global-ring,relay-ring --block-warps 12 --fixed-warps 480 --ticks 30000 --samples 51
+```
+
+При `W=12` в каждом блоке 11 вычислительных варпов и один варп связи. Сорок блоков образуют сеть из 872 960 нейронов. Трасса трёх блоков воспроизводится на CPU побитово. Два запуска с дополнительными друг к другу масками проверяют все 640 межблочных связей рабочего ядра. [Трасса и проверка](results/hybrid_ring/relay_final_check.log) · [Связность](results/hybrid_ring/relay_graph.csv).
+
+В 61 перемешанном раунде по 30 000 тактов прямой обмен при 872 960 нейронах дал 1,450 трлн обновлений/с, варп связи при том же числе нейронов — 1,518 трлн/с. Прямой обмен при полной посадке дал 1,598 трлн/с на 952 320 нейронах. Для 12+1 и 15+1 варпов требуется сборка только файла `hybrid_ring_relay.cu` с `--maxrregcount=128 -DHYBRID_RELAY_SHARED_TENSOR_WORDS=4 -DHYBRID_RELAY_SHARED_EDGE_WORDS=0`. Эти варианты дали соответственно 1,066 трлн/с на 952 320 нейронах и 1,100 трлн/с на 1 190 400 нейронах. [Замеры](results/hybrid_ring/relay_final.csv) · [Второй seed](results/hybrid_ring/relay_seed2.csv) · [Nsight Compute](results/hybrid_ring/relay_w12.ncu-rep).
+
+### Обмен спайками между варпами одного блока
+
+Режим `--block-ring` поддерживает от 2 до 32 варпов в блоке. Каждый блок образует одну связную компоненту. У половины нейронов один из 14 прежних входов перенаправлен к соседнему варпу кольца. Остальные входы находятся в своём варпе. Спайк передаётся на следующем шаге модели. Две страницы в shared memory позволяют читать предыдущее состояние с одним барьером блока за шаг.
+
+`modring` передаёт 32-битные маски спайков групп по 32 нейрона. В `modlane` каждый участвующий поток упаковывает спайки своих нейронов в одно слово. Контроли `modself` и `modlaneself` читают собственные маски с тем же барьером. Их конечные напряжения и счётчики спайков проверяются на побитовое совпадение с независимым `modcache`. Обе кольцевые реализации сверяются с CPU на знакопеременных FP32-весах. Загрузка весов и запись результатов выполняются один раз на запуск ядра.
+
+```bash
+/tmp/snn --bench-warp-capacity --block-ring --resident-wave --capacity-select '*:256:512' \
+  --capacity-edges 4 --profile-ticks 30000 --profile-stimulus 12 --capacity-samples 15
+```
+
+Для сравнения динамики на одном числе блоков замените `--resident-wave` на `--capacity-neurons 163840 --ring-dynamics`. Программа выводит в stderr число нейронов, у которых сменились конечное напряжение и накопленное число спайков по сравнению с независимыми варпами. В CSV остаются результаты тайминга.
+
+На RTX 3070 Laptop блок из 16 варпов по 256 нейронов образовал компоненту из 4096 нейронов. На 40 SM поместились 163 840 нейронов. За 30 000 шагов при стимуле 12/1024 медианная скорость по 15 запускам составила 179,0 млрд обновлений/с у независимых варпов, 146,2 у контроля с чтением своих масок и 133,2 у кольца. Блок из 12 варпов по 384 нейрона вместил 4608 связанных нейронов при 112,2 млрд обновлений/с. В обеих конфигурациях резидентен один блок на SM. [Сравнение времени одного шага и скорости обновлений](results/connected_wave/comparison.csv) · [Профиль для кольца из 16 варпов](results/connected_wave/profile_256.txt) · [Изменение динамики из-за связей](results/connected_wave/dynamics_256_4.log).
+
+### Связная FP16 SNN с 998 участками
+
+Одна волна из 40 блоков по 12 варпов ведёт 952 320 нейронов. У каждого варпа 14 CUDA-групп по 32 нейрона и 12 Tensor-модулей по 128 нейронов. Два или три участка в варпе ведут отдельные локальные рекуррентные контуры. Участки образуют 66 синтетических сообществ. Число участков в каждом сообществе фиксировано, принадлежность участков подобрана по модульности.
+
+| Бинарный неориентированный граф | Вершины | Q | C | L |
+| --- | ---: | ---: | ---: | ---: |
+| Синтетические участки | 998 | 0,25557 | 0,46732 | 3,06833 |
+| Полная SNN | 952 320 | 0,26424 | 0,46771 | 3,07192 |
+| Ориентир Kim и Kaiser | 998 | 0,26 | 0,47 | 3,07 |
+
+Для обоих синтетических графов `C` усредняется по вершинам, а `L` рассчитано по всем парам. Полный ориентированный граф образует одну сильно связную компоненту. [Точный расчёт](results/region_graph/matched_metrics.csv) · [Ориентир для человеческой коры](https://www.dynamic-connectome.org/pubs/Kim2014.pdf).
+
+У каждого участка 30 передающих нейронов. Все нейроны соседнего участка получают ток, пропорциональный числу установленных битов в одной маске отправителя. Это общий вес для дальних синапсов. У порта один писатель, который перезаписывает 32-битное слово, включая ноль при тишине. Shared memory обслуживает обмен внутри блока, для остальных маршрутов используется глобальный буфер размером 31 936 байт с 32-байтным шагом. Приёмник может пропустить перезаписанную маску или применить её несколько раз. Барьер блока выполняется один раз при старте. `--poll` задаёт период межблочного чтения в локальных тактах. На тактах без чтения межблочный ток равен нулю. `--poll 0` отключает весь обмен между участками.
+
+Для сборки в `/work` сначала соберите `libhybrid_ring.so` как в разделе про асинхронное кольцо. Затем в той же оболочке выполните команды ниже.
+
+```bash
+g++ -O3 -std=c++17 results/region_graph/full_lift.cpp -o "$out/region_metrics"
+"$out/region_metrics"
+nvcc -O3 -std=c++17 -lineinfo -arch="${CUDA_ARCH:-sm_86}" -Xcompiler=-fPIC \
+  -Xptxas=-v --maxrregcount=168 -c region_snn.cu -o "$out/region_snn.o"
+nvcc -O3 -std=c++17 -lineinfo -arch="${CUDA_ARCH:-sm_86}" -Xcompiler=-fPIC \
+  -Xptxas=-v --maxrregcount=128 -c region_relay.cu -o "$out/region_relay.o"
+nvcc -arch="${CUDA_ARCH:-sm_86}" -shared "$out/region_snn.o" "$out/region_relay.o" -o "$out/libregion_snn.so"
+rustc --edition 2024 -O region_snn.rs -L native="$out" -l dylib=region_snn -l dylib=hybrid_ring \
+  -C link-arg=-Wl,-rpath,"$out" -o "$out/region_snn"
+"$out/region_snn" --check --ticks 128
+"$out/region_snn" --register-baseline --exchange-controls --poll 0,1,2,4,8 --ticks 30000 --samples 31
+```
+
+Маркерная проверка на GPU прошла для всех 998 отправителей, 12 102 направлений внутри блоков и 5 700 между блоками. Перед потреблением результата чтения масок ядро выполняет два независимых MMA. Порядок расчётов сократил время шага на 17–21% в парном сравнении подключённых вариантов. [Сравнение расписаний](results/region_graph/region_schedule_ab.csv).
+
+В исходной версии замер с `--exchange-controls` дал 0,520 мкс на такт у кольца, 0,660 у регионального ядра без обмена, 0,882 с обменом только внутри блока, 0,889 с добавлением глобальной записи и 1,120 с глобальным чтением на каждом такте. В исходном SASS две загрузки из разных пространств писали в один регистр, и потребитель мог ждать глобальную загрузку до первых MMA. Nsight Compute зарегистрировал 16,4% активных варп-тактов в `long scoreboard` при чтении каждый такт. [Контроли](results/region_graph/region_exchange_controls.csv) · [Исходный профиль](results/region_graph/region_profile.ncu-rep).
+
+Оптимизированное ядро выбирает между одной и двумя строками маршрутов один раз перед циклом. На строку оно выдаёт одну загрузку по адресу shared или global. Один `REDUX` складывает счётчики всех участков варпа, используя по 10 бит на участок. План проверяет, что максимальная сумма не переполняет поле. В рабочем ядре 165 регистров на поток, 36 964 байта shared memory на блок и ноль проливов в local memory. Маркерная проверка также проверяет, что дальние маски применяются только на тактах опроса.
+
+В 21 чередующемся замере по 30 000 тактов на RTX 3070 Laptop скорость при чтении каждый такт выросла с 0,813 до 1,030 трлн обновлений/с. При чтении раз в восемь тактов она выросла с 1,020 до 1,116 трлн/с. [Парный замер](results/region_graph/region_routes_ab.csv) · [Проверка маршрутов и периодов](results/region_graph/region_routes_check.log) · [Новый профиль Nsight Compute](results/region_graph/region_routes_profile.ncu-rep).
+
+#### Межблочное чтение отдельным варпом
+
+`--relay` добавляет тринадцатый варп в каждый CTA. Двенадцать вычислительных варпов по-прежнему ведут 952 320 нейронов за одну волну. Служебный варп обходит 80–118 дальних источников блока и записывает полученные слова в shared memory. Вычислительные варпы на каждом такте используют последнее доступное слово там. До первой доставки оно равно нулю. Они продолжают публиковать исходящие маски каждый такт. Барьер блока нужен для начальной инициализации. После локальных вычислений один поток каждого варпа выставляет флаг завершения, который проверяет только служебный варп.
+
+```bash
+"$out/region_snn" --relay --check --ticks 128
+"$out/region_snn" --relay --poll 1 --exchange-controls --register-baseline --ticks 30000 --samples 31
+```
+
+`relay-frozen` держит дальние копии в нуле при активной локальной сети и исходящих записях. Диагностика проверяет все 17 802 маршрута, а в режиме заморозки проверяет результат последнего такта во всех 998 участках. `relay_sweeps_*` считает полные обходы источников по CTA в первом измеряемом запуске. Служебный варп и вычислительные варпы работают независимо, поэтому количество обходов показывает среднюю частоту обновления масок, а время получения конкретного спайка зависит от расписания. [Проверка](results/region_graph/async_relay/relay_check.log).
+
+На `sm_86` для размещения дополнительного варпа выбран лимит 128 регистров на поток. Часть весов перенесена в shared memory, Tensor-фрагменты загружаются как `LDS.128`. Рабочее ядро использует 99 372 байта shared memory на CTA. Сборки с паузой после обхода сравнивались отдельно с постоянно работающим варпом связи. [Парные замеры](results/region_graph/async_relay/speed.csv) · [Пауза 128 нс](results/region_graph/async_relay/idle_128.csv) · [Пауза 256 нс](results/region_graph/async_relay/idle_256.csv) · [Nsight Compute](results/region_graph/async_relay/relay_vs_direct.ncu-rep).
+
+В 31 чередующемся запуске по 30 000 тактов прямое чтение каждый такт дало 0,959 трлн обновлений/с, служебный варп без паузы — 0,932 трлн/с, а `relay-frozen` — 0,949 трлн/с. В серии со вторым seed прямой обмен и служебный варп дали 0,940 и 0,945 трлн/с соответственно. В первом измеряемом запуске служебные варпы выполнили от 49 098 до 60 280 полных обходов, медиана составила 57 273. Nsight зафиксировал долю `long scoreboard` 13,5% и 4,9% для прямого обмена и служебного варпа и долю `short scoreboard` 4,0% и 13,1%. [Второй seed](results/region_graph/async_relay/seed2.csv) · [Счётчики Nsight](results/region_graph/async_relay/nsight_raw.csv).
+
+Перестановка маршрутов между строками снизила число зафиксированных конфликтов банков при чтении shared memory с 28,9 до 26,6 млн. В отдельном парном замере скорость выросла на 0,16%, поэтому в рабочем варианте сохранена исходная раскладка маршрутов. [Парный замер](results/region_graph/async_relay/banks_ab.csv) · [Счётчики Nsight для перестановки](results/region_graph/async_relay/bank_spread_raw.csv).
+
+#### 11 вычислительных варпов и все FP16-веса в регистрах
+
+В конфигурации `HYBRID_REGION_COMPUTE_WARPS=11` в одном CTA работают 11 вычислительных варпов и один варп связи. Сеть ведёт 872 960 нейронов за одну волну на 40 SM. Сохранены 998 участков, их принадлежность к 66 сообществам и все 17 802 направленных маршрута. Изменилась численность нейронов в участках. Для полной сети получены `Q=0,26301284`, `C=0,46716152` и `L=3,07270531`. [Расчёт по всей сети](results/region_graph/register_relay/w11_metrics.csv).
+
+Все синаптические веса FP16 лежат в регистрах после инициализации. В 37 928 байтах shared memory на блок размещаются смещения Tensor-нейронов и данные обмена. Оба ядра relay используют 168 регистров на поток без проливов в local memory. Вычислительный варп каждый такт читает последнюю доступную входящую маску из shared memory и записывает там свою исходящую маску. Варп связи отдельно читает глобальные ящики и переносит в них последние исходящие маски. Он публикует их раз за собственный обход. Для каждого участка выделено одно выровненное 32-битное слово. Публикация тишины записывает ноль. Барьер между варпами выполняется при инициализации.
+
+```bash
+region_flags=(-O3 -std=c++17 -lineinfo -arch="${CUDA_ARCH:-sm_86}" -Xcompiler=-fPIC \
+  -Xptxas=-v --maxrregcount=168 -DHYBRID_REGION_COMPUTE_WARPS=11)
+nvcc "${region_flags[@]}" -c region_snn.cu -o "$out/region_snn.o"
+nvcc "${region_flags[@]}" -c region_relay.cu -o "$out/region_relay.o"
+nvcc -arch="${CUDA_ARCH:-sm_86}" -shared "$out/region_snn.o" "$out/region_relay.o" -o "$out/libregion_snn.so"
+rustc --edition 2024 -O region_snn.rs -L native="$out" -l dylib=region_snn -l dylib=hybrid_ring \
+  -C link-arg=-Wl,-rpath,"$out" -o "$out/region_snn"
+"$out/region_snn" --relay --check --ticks 128
+"$out/region_snn" --relay --poll 1 --exchange-controls --register-baseline --ticks 30000 --samples 31
+```
+
+В 31 чередующемся замере по 30 000 тактов на RTX 3070 Laptop исходная и новая сборки дали 0,862 и 1,108 трлн обновлений/с. В отдельных сериях новая сборка дала 1,204 и 1,215 трлн/с с двумя seed. Маркерная проверка прошла по всем маршрутам. Compute Sanitizer не обнаружил ошибок в `memcheck` и `synccheck`. [Парный замер](results/region_graph/register_relay/ab.csv) · [Первый seed](results/region_graph/register_relay/w11_speed.csv) · [Второй seed](results/region_graph/register_relay/w11_seed2.csv) · [Проверка маршрутов](results/region_graph/register_relay/w11_check.log) · [Nsight Compute](results/region_graph/register_relay/w11_relay.ncu-rep).
+
+#### Настольная RTX 3070 на Vast
+
+В 31 чередующемся запуске по 30 000 тактов исходная конфигурация на 952 320 нейронах показала 1,200 трлн обновлений/с. Вариант на 872 960 нейронах с весами в регистрах показал 1,554 трлн/с с двумя ранними Tensor MMA и 1,577 трлн/с с четырьмя. Для последнего варианта добавьте `-DHYBRID_REGION_MMA_BEFORE_RECEIVE=4` при компиляции `region_relay.cu`. Со вторым seed получено 1,607 трлн/с. [Парный замер](results/region_graph/register_relay/vast_3070/final_ab.csv) · [Второй seed](results/region_graph/register_relay/vast_3070/winner_seed2.csv).
+
+Раскладка той же сети в 44 блока по 10 вычислительных варпов дала 1,563 трлн/с с Tensor-смещениями в shared memory и 1,205 трлн/с при переносе смещений в регистры с проливами в local memory. В той же серии 40 блоков по 11 вычислительных варпов с четырьмя ранними MMA дали 1,588 трлн/с. Маркерная проверка выигравшей сборки подтвердила доставку по всем маршрутам и завершение вычислений при замороженных межблочных масках. Compute Sanitizer не обнаружил ошибок в `memcheck` и `synccheck`. На этом хосте аппаратные счётчики Nsight Compute вернули `ERR_NVGPUCTRPERM`. [40 и 44 блока](results/region_graph/register_relay/vast_3070/cta44/ab.csv) · [Проверка маршрутов](results/region_graph/register_relay/vast_3070/winner_check.log) · [Лог Nsight](results/region_graph/register_relay/vast_3070/w11_nsight.log).
+
+#### Настольная RTX 3070 с 46 SM
+
+Для обеих CUDA-единиц добавьте `-DHYBRID_REGION_RESIDENT_CTAS=46` к предыдущему рецепту. Используйте `sm_86`, `-DHYBRID_REGION_COMPUTE_WARPS=11` и `--maxrregcount=168`. Два ранних MMA и развёртка по четыре такта включаются для этой конфигурации по умолчанию. CTA содержит 11 вычислительных варпов и один варп связи. Исходные 998 областей и 17 802 направленные связи между ними сохранены. Новое распределение даёт 1 003 904 нейрона. На графе всех нейронов `Q=0,26465130`, `C=0,46900812`, `L=3,07428912`. [Точный расчёт](results/region_graph/register_relay/vast_3070/retest_63878452/desktop46/w11.metrics.csv).
+
+Финальные замеры чередовали сборки в 31 раунде по 30 000 тактов для каждого из трёх seed. У 46 блоков по 11 вычислительных варпов медианы составили 1,810–1,817 трлн обновлений/с. Конфигурация на 40 блоках дала 1,623–1,625 трлн/с. Переразмещение тех же 872 960 нейронов на 46 блоков дало 1,613–1,615 трлн/с. На 46 блоках по 10 вычислительных варпов поместились 912 640 нейронов при 1,661–1,662 трлн/с. [Таблица замеров](results/region_graph/register_relay/vast_3070/retest_63878452/final_summary.csv).
+
+CUDA сообщает 65 536 регистров на SM. В выбранном ядре на каждый из 384 потоков блока выделено 168 регистров. Блок потребляет 64 512 регистров и занимает один SM. Проливов в local memory нет. Маркерный прогон охватил все 998 областей, отдельный тест на ненулевых весах проверил внутренние CUDA ↔ Tensor связи и замыкание Tensor-кольца в 64 варпах с одной областью. `memcheck` и `synccheck` завершились с нулём ошибок. Nsight Compute на арендованном хосте вернул `ERR_NVGPUCTRPERM`. [Лимиты CUDA](results/region_graph/register_relay/vast_3070/retest_63878452/native_limits/device.csv) · [Проверка маршрутов](results/region_graph/register_relay/vast_3070/retest_63878452/desktop_release/route_check.log) · [Проверка внутренних связей](results/region_graph/register_relay/vast_3070/retest_63878452/desktop_release/pulse.log) · [Лог Nsight](results/region_graph/register_relay/vast_3070/retest_63878452/desktop_release/ncu.log).
+

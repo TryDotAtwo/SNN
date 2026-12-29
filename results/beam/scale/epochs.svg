@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="828" viewBox="0 0 1200 828">
+ <rect width="1200" height="828" fill="#f5f7fb"/><style>text{font:16px 'Segoe UI',Arial,sans-serif;fill:#20304a}.title{font-size:28px;font-weight:700}.bold{font-size:19px;font-weight:600}.small{font-size:14px;fill:#556477}</style>
+ <text x="36" y="46" class="title">Доля кратчайших решений по эпохам</text>
+ <text x="36" y="79">По 320 контрольных стартов • глубины 4–7 • ширина 8 • до 128 уровней</text>
+ <path d="M855 43h30" stroke="#036d75" stroke-width="4"/><text x="895" y="49">SNN</text>
+ <path d="M965 43h30" stroke="#bf4c1f" stroke-width="4"/><text x="1004" y="49">Трансформер</text><g transform="translate(32 110)"><rect width="558" height="308" fill="white" rx="14"/><text x="20" y="33" class="bold">3×3×3   ·   16 384 позиции за эпоху</text>
+<path d="M68 254h448" stroke="#e4e9f0"/><text x="57" y="259" text-anchor="end" class="small">0%</text>
+<path d="M68 205h448" stroke="#e4e9f0"/><text x="57" y="210" text-anchor="end" class="small">25%</text>
+<path d="M68 156h448" stroke="#e4e9f0"/><text x="57" y="161" text-anchor="end" class="small">50%</text>
+<path d="M68 107h448" stroke="#e4e9f0"/><text x="57" y="112" text-anchor="end" class="small">75%</text>
+<path d="M68 58h448" stroke="#e4e9f0"/><text x="57" y="63" text-anchor="end" class="small">100%</text>
+<text x="68" y="281" text-anchor="middle" class="small">0</text>
+<text x="142.66666666666669" y="281" text-anchor="middle" class="small">4</text>
+<text x="217.33333333333334" y="281" text-anchor="middle" class="small">8</text>
+<text x="292" y="281" text-anchor="middle" class="small">12</text>
+<text x="366.6666666666667" y="281" text-anchor="middle" class="small">16</text>
+<text x="441.3333333333333" y="281" text-anchor="middle" class="small">20</text>
+<text x="516" y="281" text-anchor="middle" class="small">24</text>
+<circle cx="86.66666666666667" cy="146.2" r="4.1" fill="#bf4c1f"><title>trans · эпоха 1 · 176/320</title></circle>
+<circle cx="105.33333333333334" cy="141.9125" r="4.1" fill="#bf4c1f"><title>trans · эпоха 2 · 183/320</title></circle>
+<circle cx="142.66666666666669" cy="131.5" r="4.1" fill="#bf4c1f"><title>trans · эпоха 4 · 200/320</title></circle>
+<circle cx="180" cy="129.05" r="4.1" fill="#bf4c1f"><title>trans · эпоха 6 · 204/320</title></circle>
+<circle cx="217.33333333333334" cy="114.9625" r="4.1" fill="#bf4c1f"><title>trans · эпоха 8 · 227/320</title></circle>
+<circle cx="254.66666666666666" cy="119.25" r="4.1" fill="#bf4c1f"><title>trans · эпоха 10 · 220/320</title></circle>
+<circle cx="292" cy="117.4125" r="4.1" fill="#bf4c1f"><title>trans · эпоха 12 · 223/320</title></circle>
+<circle cx="366.6666666666667" cy="114.9625" r="4.1" fill="#bf4c1f"><title>trans · эпоха 16 · 227/320</title></circle>
+<circle cx="441.3333333333333" cy="101.48750000000001" r="4.1" fill="#bf4c1f"><title>trans · эпоха 20 · 249/320</title></circle>
+<circle cx="516" cy="111.2875" r="4.1" fill="#bf4c1f"><title>trans · эпоха 24 · 233/320</title></circle>
+<polyline points="86.67,146.20 105.33,141.91 142.67,131.50 180.00,129.05 217.33,114.96 254.67,119.25 292.00,117.41 366.67,114.96 441.33,101.49 516.00,111.29 " fill="none" stroke="#bf4c1f" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="86.66666666666667" cy="167.6375" r="4.1" fill="#036d75"><title>joint · эпоха 1 · 141/320</title></circle>
+<circle cx="105.33333333333334" cy="170.7" r="4.1" fill="#036d75"><title>joint · эпоха 2 · 136/320</title></circle>
+<circle cx="142.66666666666669" cy="159.0625" r="4.1" fill="#036d75"><title>joint · эпоха 4 · 155/320</title></circle>
+<circle cx="180" cy="135.175" r="4.1" fill="#036d75"><title>joint · эпоха 6 · 194/320</title></circle>
+<circle cx="217.33333333333334" cy="130.8875" r="4.1" fill="#036d75"><title>joint · эпоха 8 · 201/320</title></circle>
+<circle cx="254.66666666666666" cy="107.61250000000001" r="4.1" fill="#036d75"><title>joint · эпоха 10 · 239/320</title></circle>
+<circle cx="292" cy="99.65" r="4.1" fill="#036d75"><title>joint · эпоха 12 · 252/320</title></circle>
+<circle cx="366.6666666666667" cy="89.23750000000001" r="4.1" fill="#036d75"><title>joint · эпоха 16 · 269/320</title></circle>
+<circle cx="441.3333333333333" cy="86.17500000000001" r="4.1" fill="#036d75"><title>joint · эпоха 20 · 274/320</title></circle>
+<circle cx="516" cy="87.4" r="4.1" fill="#036d75"><title>joint · эпоха 24 · 272/320</title></circle>
+<polyline points="86.67,167.64 105.33,170.70 142.67,159.06 180.00,135.18 217.33,130.89 254.67,107.61 292.00,99.65 366.67,89.24 441.33,86.18 516.00,87.40 " fill="none" stroke="#036d75" stroke-width="2.8" stroke-linejoin="round"/>
+</g><g transform="translate(610 110)"><rect width="558" height="308" fill="white" rx="14"/><text x="20" y="33" class="bold">4×4×4   ·   16 384 позиции за эпоху</text>
+<path d="M68 254h448" stroke="#e4e9f0"/><text x="57" y="259" text-anchor="end" class="small">0%</text>
+<path d="M68 205h448" stroke="#e4e9f0"/><text x="57" y="210" text-anchor="end" class="small">25%</text>
+<path d="M68 156h448" stroke="#e4e9f0"/><text x="57" y="161" text-anchor="end" class="small">50%</text>
+<path d="M68 107h448" stroke="#e4e9f0"/><text x="57" y="112" text-anchor="end" class="small">75%</text>
+<path d="M68 58h448" stroke="#e4e9f0"/><text x="57" y="63" text-anchor="end" class="small">100%</text>
+<text x="68" y="281" text-anchor="middle" class="small">0</text>
+<text x="142.66666666666669" y="281" text-anchor="middle" class="small">4</text>
+<text x="217.33333333333334" y="281" text-anchor="middle" class="small">8</text>
+<text x="292" y="281" text-anchor="middle" class="small">12</text>
+<text x="366.6666666666667" y="281" text-anchor="middle" class="small">16</text>
+<text x="441.3333333333333" y="281" text-anchor="middle" class="small">20</text>
+<text x="516" y="281" text-anchor="middle" class="small">24</text>
+<circle cx="86.66666666666667" cy="163.35" r="4.1" fill="#bf4c1f"><title>trans · эпоха 1 · 148/320</title></circle>
+<circle cx="105.33333333333334" cy="166.4125" r="4.1" fill="#bf4c1f"><title>trans · эпоха 2 · 143/320</title></circle>
+<circle cx="142.66666666666669" cy="152.325" r="4.1" fill="#bf4c1f"><title>trans · эпоха 4 · 166/320</title></circle>
+<circle cx="180" cy="136.4" r="4.1" fill="#bf4c1f"><title>trans · эпоха 6 · 192/320</title></circle>
+<circle cx="217.33333333333334" cy="131.5" r="4.1" fill="#bf4c1f"><title>trans · эпоха 8 · 200/320</title></circle>
+<circle cx="254.66666666666666" cy="122.92500000000001" r="4.1" fill="#bf4c1f"><title>trans · эпоха 10 · 214/320</title></circle>
+<circle cx="292" cy="121.0875" r="4.1" fill="#bf4c1f"><title>trans · эпоха 12 · 217/320</title></circle>
+<circle cx="366.6666666666667" cy="127.2125" r="4.1" fill="#bf4c1f"><title>trans · эпоха 16 · 207/320</title></circle>
+<circle cx="441.3333333333333" cy="125.98750000000001" r="4.1" fill="#bf4c1f"><title>trans · эпоха 20 · 209/320</title></circle>
+<circle cx="516" cy="126.6" r="4.1" fill="#bf4c1f"><title>trans · эпоха 24 · 208/320</title></circle>
+<polyline points="86.67,163.35 105.33,166.41 142.67,152.32 180.00,136.40 217.33,131.50 254.67,122.93 292.00,121.09 366.67,127.21 441.33,125.99 516.00,126.60 " fill="none" stroke="#bf4c1f" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="86.66666666666667" cy="180.5" r="4.1" fill="#036d75"><title>joint · эпоха 1 · 120/320</title></circle>
+<circle cx="105.33333333333334" cy="174.9875" r="4.1" fill="#036d75"><title>joint · эпоха 2 · 129/320</title></circle>
+<circle cx="142.66666666666669" cy="143.75" r="4.1" fill="#036d75"><title>joint · эпоха 4 · 180/320</title></circle>
+<circle cx="180" cy="126.6" r="4.1" fill="#036d75"><title>joint · эпоха 6 · 208/320</title></circle>
+<circle cx="217.33333333333334" cy="130.8875" r="4.1" fill="#036d75"><title>joint · эпоха 8 · 201/320</title></circle>
+<circle cx="254.66666666666666" cy="116.1875" r="4.1" fill="#036d75"><title>joint · эпоха 10 · 225/320</title></circle>
+<circle cx="292" cy="111.9" r="4.1" fill="#036d75"><title>joint · эпоха 12 · 232/320</title></circle>
+<circle cx="366.6666666666667" cy="102.7125" r="4.1" fill="#036d75"><title>joint · эпоха 16 · 247/320</title></circle>
+<circle cx="441.3333333333333" cy="96.5875" r="4.1" fill="#036d75"><title>joint · эпоха 20 · 257/320</title></circle>
+<circle cx="516" cy="92.9125" r="4.1" fill="#036d75"><title>joint · эпоха 24 · 263/320</title></circle>
+<polyline points="86.67,180.50 105.33,174.99 142.67,143.75 180.00,126.60 217.33,130.89 254.67,116.19 292.00,111.90 366.67,102.71 441.33,96.59 516.00,92.91 " fill="none" stroke="#036d75" stroke-width="2.8" stroke-linejoin="round"/>
+</g><g transform="translate(32 440)"><rect width="558" height="308" fill="white" rx="14"/><text x="20" y="33" class="bold">3×3×3   ·   4 096 позиций за эпоху</text>
+<path d="M68 254h448" stroke="#e4e9f0"/><text x="57" y="259" text-anchor="end" class="small">0%</text>
+<path d="M68 205h448" stroke="#e4e9f0"/><text x="57" y="210" text-anchor="end" class="small">25%</text>
+<path d="M68 156h448" stroke="#e4e9f0"/><text x="57" y="161" text-anchor="end" class="small">50%</text>
+<path d="M68 107h448" stroke="#e4e9f0"/><text x="57" y="112" text-anchor="end" class="small">75%</text>
+<path d="M68 58h448" stroke="#e4e9f0"/><text x="57" y="63" text-anchor="end" class="small">100%</text>
+<text x="68" y="281" text-anchor="middle" class="small">0</text>
+<text x="142.66666666666669" y="281" text-anchor="middle" class="small">8</text>
+<text x="217.33333333333334" y="281" text-anchor="middle" class="small">16</text>
+<text x="292" y="281" text-anchor="middle" class="small">24</text>
+<text x="366.6666666666667" y="281" text-anchor="middle" class="small">32</text>
+<text x="441.3333333333333" y="281" text-anchor="middle" class="small">40</text>
+<text x="516" y="281" text-anchor="middle" class="small">48</text>
+<circle cx="77.33333333333333" cy="200.7125" r="4.1" fill="#bf4c1f"><title>trans · эпоха 1 · 87/320</title></circle>
+<circle cx="105.33333333333334" cy="153.55" r="4.1" fill="#bf4c1f"><title>trans · эпоха 4 · 164/320</title></circle>
+<circle cx="142.66666666666669" cy="151.7125" r="4.1" fill="#bf4c1f"><title>trans · эпоха 8 · 167/320</title></circle>
+<circle cx="180" cy="130.8875" r="4.1" fill="#bf4c1f"><title>trans · эпоха 12 · 201/320</title></circle>
+<circle cx="217.33333333333334" cy="130.8875" r="4.1" fill="#bf4c1f"><title>trans · эпоха 16 · 201/320</title></circle>
+<circle cx="292" cy="110.0625" r="4.1" fill="#bf4c1f"><title>trans · эпоха 24 · 235/320</title></circle>
+<circle cx="366.6666666666667" cy="124.15" r="4.1" fill="#bf4c1f"><title>trans · эпоха 32 · 212/320</title></circle>
+<circle cx="441.3333333333333" cy="110.0625" r="4.1" fill="#bf4c1f"><title>trans · эпоха 40 · 235/320</title></circle>
+<circle cx="516" cy="108.8375" r="4.1" fill="#bf4c1f"><title>trans · эпоха 48 · 237/320</title></circle>
+<polyline points="77.33,200.71 105.33,153.55 142.67,151.71 180.00,130.89 217.33,130.89 292.00,110.06 366.67,124.15 441.33,110.06 516.00,108.84 " fill="none" stroke="#bf4c1f" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="77.33333333333333" cy="191.525" r="4.1" fill="#036d75"><title>joint · эпоха 1 · 102/320</title></circle>
+<circle cx="105.33333333333334" cy="175.6" r="4.1" fill="#036d75"><title>joint · эпоха 4 · 128/320</title></circle>
+<circle cx="142.66666666666669" cy="167.025" r="4.1" fill="#036d75"><title>joint · эпоха 8 · 142/320</title></circle>
+<circle cx="180" cy="166.4125" r="4.1" fill="#036d75"><title>joint · эпоха 12 · 143/320</title></circle>
+<circle cx="217.33333333333334" cy="150.4875" r="4.1" fill="#036d75"><title>joint · эпоха 16 · 169/320</title></circle>
+<circle cx="292" cy="132.1125" r="4.1" fill="#036d75"><title>joint · эпоха 24 · 199/320</title></circle>
+<circle cx="366.6666666666667" cy="120.475" r="4.1" fill="#036d75"><title>joint · эпоха 32 · 218/320</title></circle>
+<circle cx="441.3333333333333" cy="105.1625" r="4.1" fill="#036d75"><title>joint · эпоха 40 · 243/320</title></circle>
+<circle cx="516" cy="96.5875" r="4.1" fill="#036d75"><title>joint · эпоха 48 · 257/320</title></circle>
+<polyline points="77.33,191.53 105.33,175.60 142.67,167.03 180.00,166.41 217.33,150.49 292.00,132.11 366.67,120.47 441.33,105.16 516.00,96.59 " fill="none" stroke="#036d75" stroke-width="2.8" stroke-linejoin="round"/>
+</g><g transform="translate(610 440)"><rect width="558" height="308" fill="white" rx="14"/><text x="20" y="33" class="bold">4×4×4   ·   4 096 позиций за эпоху</text>
+<path d="M68 254h448" stroke="#e4e9f0"/><text x="57" y="259" text-anchor="end" class="small">0%</text>
+<path d="M68 205h448" stroke="#e4e9f0"/><text x="57" y="210" text-anchor="end" class="small">25%</text>
+<path d="M68 156h448" stroke="#e4e9f0"/><text x="57" y="161" text-anchor="end" class="small">50%</text>
+<path d="M68 107h448" stroke="#e4e9f0"/><text x="57" y="112" text-anchor="end" class="small">75%</text>
+<path d="M68 58h448" stroke="#e4e9f0"/><text x="57" y="63" text-anchor="end" class="small">100%</text>
+<text x="68" y="281" text-anchor="middle" class="small">0</text>
+<text x="142.66666666666669" y="281" text-anchor="middle" class="small">8</text>
+<text x="217.33333333333334" y="281" text-anchor="middle" class="small">16</text>
+<text x="292" y="281" text-anchor="middle" class="small">24</text>
+<text x="366.6666666666667" y="281" text-anchor="middle" class="small">32</text>
+<text x="441.3333333333333" y="281" text-anchor="middle" class="small">40</text>
+<text x="516" y="281" text-anchor="middle" class="small">48</text>
+<circle cx="77.33333333333333" cy="215.4125" r="4.1" fill="#bf4c1f"><title>trans · эпоха 1 · 63/320</title></circle>
+<circle cx="105.33333333333334" cy="195.8125" r="4.1" fill="#bf4c1f"><title>trans · эпоха 4 · 95/320</title></circle>
+<circle cx="142.66666666666669" cy="174.9875" r="4.1" fill="#bf4c1f"><title>trans · эпоха 8 · 129/320</title></circle>
+<circle cx="180" cy="179.275" r="4.1" fill="#bf4c1f"><title>trans · эпоха 12 · 122/320</title></circle>
+<circle cx="217.33333333333334" cy="165.1875" r="4.1" fill="#bf4c1f"><title>trans · эпоха 16 · 145/320</title></circle>
+<circle cx="292" cy="156" r="4.1" fill="#bf4c1f"><title>trans · эпоха 24 · 160/320</title></circle>
+<circle cx="366.6666666666667" cy="164.575" r="4.1" fill="#bf4c1f"><title>trans · эпоха 32 · 146/320</title></circle>
+<circle cx="441.3333333333333" cy="148.0375" r="4.1" fill="#bf4c1f"><title>trans · эпоха 40 · 173/320</title></circle>
+<circle cx="516" cy="149.2625" r="4.1" fill="#bf4c1f"><title>trans · эпоха 48 · 171/320</title></circle>
+<polyline points="77.33,215.41 105.33,195.81 142.67,174.99 180.00,179.28 217.33,165.19 292.00,156.00 366.67,164.57 441.33,148.04 516.00,149.26 " fill="none" stroke="#bf4c1f" stroke-width="2.8" stroke-linejoin="round"/>
+<circle cx="77.33333333333333" cy="204.3875" r="4.1" fill="#036d75"><title>joint · эпоха 1 · 81/320</title></circle>
+<circle cx="105.33333333333334" cy="184.7875" r="4.1" fill="#036d75"><title>joint · эпоха 4 · 113/320</title></circle>
+<circle cx="142.66666666666669" cy="177.4375" r="4.1" fill="#036d75"><title>joint · эпоха 8 · 125/320</title></circle>
+<circle cx="180" cy="157.8375" r="4.1" fill="#036d75"><title>joint · эпоха 12 · 157/320</title></circle>
+<circle cx="217.33333333333334" cy="148.0375" r="4.1" fill="#036d75"><title>joint · эпоха 16 · 173/320</title></circle>
+<circle cx="292" cy="134.5625" r="4.1" fill="#036d75"><title>joint · эпоха 24 · 195/320</title></circle>
+<circle cx="366.6666666666667" cy="129.6625" r="4.1" fill="#036d75"><title>joint · эпоха 32 · 203/320</title></circle>
+<circle cx="441.3333333333333" cy="120.475" r="4.1" fill="#036d75"><title>joint · эпоха 40 · 218/320</title></circle>
+<circle cx="516" cy="120.475" r="4.1" fill="#036d75"><title>joint · эпоха 48 · 218/320</title></circle>
+<polyline points="77.33,204.39 105.33,184.79 142.67,177.44 180.00,157.84 217.33,148.04 292.00,134.56 366.67,129.66 441.33,120.47 516.00,120.47 " fill="none" stroke="#036d75" stroke-width="2.8" stroke-linejoin="round"/>
+</g><text x="35" y="803" class="small">Верхний ряд — новые участки траекторий. Нижний — отдельное обучение, длины блужданий 4–11 в равных долях. Один seed.</text></svg>

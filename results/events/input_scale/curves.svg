@@ -1,0 +1,340 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="1018" viewBox="0 0 1260 1018">
+<title>Влияние амплитуды входного тока на пять задач</title>
+<desc>По строкам показаны пять наборов данных. В столбцах показаны точность, доля срабатываний и пропускная способность. Метки указывают масштаб, выбранный на валидации.</desc>
+<rect width="1260" height="1018" fill="#f4f7f8"/><style>
+text{font-family:Segoe UI,Arial,sans-serif;fill:#193143;font-variant-numeric:tabular-nums}
+.label{font-size:13px;fill:#526876}
+.axis{font-size:12px;fill:#526876;text-anchor:middle}
+.left{font-size:12px;fill:#506675;text-anchor:end}
+.dataset{font-size:17px;font-weight:650}
+.note{font-size:14px;fill:#3c5668}
+</style>
+<text x="30" y="42" font-size="27" font-weight="700">Как входной ток меняет работу полной SNN</text>
+<text x="30" y="71" class="note">RTX 3070 · 1 059 840 нейронов · 100 тактов · фиксированные веса</text>
+<path stroke="#6d7e8d" stroke-dasharray="4 3" d="M 750 55 v20"/><text x="762" y="70" class="note">Исходный ×1</text>
+<circle cx="926" cy="65" r="5" fill="#fff" stroke="#163750" stroke-width="2.5"/><text x="940" y="70" class="note">Выбор по валидации</text>
+<text x="340" y="108" text-anchor="middle" font-size="16" font-weight="650" style="fill:#14628b">Точность на тесте, %</text>
+<text x="696" y="108" text-anchor="middle" font-size="16" font-weight="650" style="fill:#067b68">Срабатываний за такт, %</text>
+<text x="1052" y="108" text-anchor="middle" font-size="16" font-weight="650" style="fill:#ad531c">Примеров в секунду</text>
+<rect x="16" y="122" width="1228" height="154" rx="11" fill="#fff"/>
+        <text x="28" y="176" class="dataset">SHD</text>
+        <text x="28" y="202" class="label">Выбран ×1</text>
+        <text x="28" y="223" class="label">Тест 82,11%</text>
+<path d="M198 240.00h288" stroke="#dde6ea"/><text x="189" y="244.00" class="left">0</text>
+<path d="M198 190.50h288" stroke="#dde6ea"/><text x="189" y="194.50" class="left">50</text>
+<path d="M198 141.00h288" stroke="#dde6ea"/><text x="189" y="145.00" class="left">100</text>
+<text x="198" y="261" class="axis">×0,25</text>
+<text x="270" y="261" class="axis">×0,5</text>
+<text x="342" y="261" class="axis">×1</text>
+<text x="414" y="261" class="axis">×2</text>
+<text x="486" y="261" class="axis">×4</text>
+<path d="M342 141v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="198.00,229.90 270.00,188.53 312.12,161.73 331.06,157.53 342.00,158.71 351.90,160.94 365.18,166.58 384.12,180.18 414.00,197.19 486.00,209.61 " fill="none" stroke="#14628b" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="198.00" cy="229.90" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,25 · 10,20</title></circle>
+<circle cx="270.00" cy="188.53" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,5 · 51,99</title></circle>
+<circle cx="312.12" cy="161.73" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,75 · 79,06</title></circle>
+<circle cx="331.06" cy="157.53" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,9 · 83,30</title></circle>
+<circle cx="342.00" cy="158.71" r="5" fill="white" stroke="#14628b" stroke-width="2.5"><title>×1 · 82,11</title></circle>
+<circle cx="351.90" cy="160.94" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,1 · 79,86</title></circle>
+<circle cx="365.18" cy="166.58" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,25 · 74,16</title></circle>
+<circle cx="384.12" cy="180.18" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,5 · 60,42</title></circle>
+<circle cx="414.00" cy="197.19" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×2 · 43,24</title></circle>
+<circle cx="486.00" cy="209.61" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×4 · 30,70</title></circle>
+<path d="M554 240.00h288" stroke="#dde6ea"/><text x="545" y="244.00" class="left">0</text>
+<path d="M554 190.50h288" stroke="#dde6ea"/><text x="545" y="194.50" class="left">6</text>
+<path d="M554 141.00h288" stroke="#dde6ea"/><text x="545" y="145.00" class="left">12</text>
+<text x="554" y="261" class="axis">×0,25</text>
+<text x="626" y="261" class="axis">×0,5</text>
+<text x="698" y="261" class="axis">×1</text>
+<text x="770" y="261" class="axis">×2</text>
+<text x="842" y="261" class="axis">×4</text>
+<path d="M698 141v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="554.00,228.83 626.00,225.33 668.12,221.94 687.06,219.95 698.00,218.78 707.90,217.77 721.18,216.49 740.12,214.95 770.00,213.03 842.00,209.95 " fill="none" stroke="#067b68" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="554.00" cy="228.83" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,25 · 1,35</title></circle>
+<circle cx="626.00" cy="225.33" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,5 · 1,78</title></circle>
+<circle cx="668.12" cy="221.94" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,75 · 2,19</title></circle>
+<circle cx="687.06" cy="219.95" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,9 · 2,43</title></circle>
+<circle cx="698.00" cy="218.78" r="5" fill="white" stroke="#067b68" stroke-width="2.5"><title>×1 · 2,57</title></circle>
+<circle cx="707.90" cy="217.77" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,1 · 2,69</title></circle>
+<circle cx="721.18" cy="216.49" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,25 · 2,85</title></circle>
+<circle cx="740.12" cy="214.95" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,5 · 3,04</title></circle>
+<circle cx="770.00" cy="213.03" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×2 · 3,27</title></circle>
+<circle cx="842.00" cy="209.95" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×4 · 3,64</title></circle>
+<path d="M910 240.00h288" stroke="#dde6ea"/><text x="901" y="244.00" class="left">4300</text>
+<path d="M910 190.50h288" stroke="#dde6ea"/><text x="901" y="194.50" class="left">4650</text>
+<path d="M910 141.00h288" stroke="#dde6ea"/><text x="901" y="145.00" class="left">5000</text>
+<text x="910" y="261" class="axis">×0,25</text>
+<text x="982" y="261" class="axis">×0,5</text>
+<text x="1054" y="261" class="axis">×1</text>
+<text x="1126" y="261" class="axis">×2</text>
+<text x="1198" y="261" class="axis">×4</text>
+<path d="M1054 141v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="910.00,219.23 982.00,219.56 1024.12,219.23 1043.06,219.17 1054.00,219.68 1063.90,219.73 1077.18,219.74 1096.12,219.35 1126.00,219.65 1198.00,219.76 " fill="none" stroke="#ad531c" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="910.00" cy="219.23" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,25 · 4447</title></circle>
+<circle cx="982.00" cy="219.56" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,5 · 4445</title></circle>
+<circle cx="1024.12" cy="219.23" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,75 · 4447</title></circle>
+<circle cx="1043.06" cy="219.17" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,9 · 4447</title></circle>
+<circle cx="1054.00" cy="219.68" r="5" fill="white" stroke="#ad531c" stroke-width="2.5"><title>×1 · 4444</title></circle>
+<circle cx="1063.90" cy="219.73" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,1 · 4443</title></circle>
+<circle cx="1077.18" cy="219.74" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,25 · 4443</title></circle>
+<circle cx="1096.12" cy="219.35" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,5 · 4446</title></circle>
+<circle cx="1126.00" cy="219.65" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×2 · 4444</title></circle>
+<circle cx="1198.00" cy="219.76" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×4 · 4443</title></circle>
+<rect x="16" y="284" width="1228" height="154" rx="11" fill="#fff"/>
+        <text x="28" y="338" class="dataset">N-TIDIGITS18</text>
+        <text x="28" y="364" class="label">Выбран ×1</text>
+        <text x="28" y="385" class="label">Тест 65,53%</text>
+<path d="M198 402.00h288" stroke="#dde6ea"/><text x="189" y="406.00" class="left">0</text>
+<path d="M198 352.50h288" stroke="#dde6ea"/><text x="189" y="356.50" class="left">50</text>
+<path d="M198 303.00h288" stroke="#dde6ea"/><text x="189" y="307.00" class="left">100</text>
+<text x="198" y="423" class="axis">×0,25</text>
+<text x="270" y="423" class="axis">×0,5</text>
+<text x="342" y="423" class="axis">×1</text>
+<text x="414" y="423" class="axis">×2</text>
+<text x="486" y="423" class="axis">×4</text>
+<path d="M342 303v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="198.00,390.21 270.00,361.50 312.12,339.88 331.06,337.49 342.00,337.13 351.90,337.77 365.18,338.36 384.12,341.11 414.00,347.08 486.00,354.33 " fill="none" stroke="#14628b" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="198.00" cy="390.21" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,25 · 11,91</title></circle>
+<circle cx="270.00" cy="361.50" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,5 · 40,91</title></circle>
+<circle cx="312.12" cy="339.88" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,75 · 62,75</title></circle>
+<circle cx="331.06" cy="337.49" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,9 · 65,16</title></circle>
+<circle cx="342.00" cy="337.13" r="5" fill="white" stroke="#14628b" stroke-width="2.5"><title>×1 · 65,53</title></circle>
+<circle cx="351.90" cy="337.77" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,1 · 64,88</title></circle>
+<circle cx="365.18" cy="338.36" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,25 · 64,28</title></circle>
+<circle cx="384.12" cy="341.11" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,5 · 61,50</title></circle>
+<circle cx="414.00" cy="347.08" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×2 · 55,47</title></circle>
+<circle cx="486.00" cy="354.33" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×4 · 48,15</title></circle>
+<path d="M554 402.00h288" stroke="#dde6ea"/><text x="545" y="406.00" class="left">0</text>
+<path d="M554 352.50h288" stroke="#dde6ea"/><text x="545" y="356.50" class="left">6</text>
+<path d="M554 303.00h288" stroke="#dde6ea"/><text x="545" y="307.00" class="left">12</text>
+<text x="554" y="423" class="axis">×0,25</text>
+<text x="626" y="423" class="axis">×0,5</text>
+<text x="698" y="423" class="axis">×1</text>
+<text x="770" y="423" class="axis">×2</text>
+<text x="842" y="423" class="axis">×4</text>
+<path d="M698 303v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="554.00,366.40 626.00,364.84 668.12,363.46 687.06,362.70 698.00,362.22 707.90,361.77 721.18,361.13 740.12,360.13 770.00,358.35 842.00,354.78 " fill="none" stroke="#067b68" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="554.00" cy="366.40" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,25 · 4,32</title></circle>
+<circle cx="626.00" cy="364.84" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,5 · 4,50</title></circle>
+<circle cx="668.12" cy="363.46" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,75 · 4,67</title></circle>
+<circle cx="687.06" cy="362.70" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,9 · 4,76</title></circle>
+<circle cx="698.00" cy="362.22" r="5" fill="white" stroke="#067b68" stroke-width="2.5"><title>×1 · 4,82</title></circle>
+<circle cx="707.90" cy="361.77" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,1 · 4,88</title></circle>
+<circle cx="721.18" cy="361.13" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,25 · 4,95</title></circle>
+<circle cx="740.12" cy="360.13" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,5 · 5,08</title></circle>
+<circle cx="770.00" cy="358.35" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×2 · 5,29</title></circle>
+<circle cx="842.00" cy="354.78" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×4 · 5,72</title></circle>
+<path d="M910 402.00h288" stroke="#dde6ea"/><text x="901" y="406.00" class="left">4300</text>
+<path d="M910 352.50h288" stroke="#dde6ea"/><text x="901" y="356.50" class="left">4650</text>
+<path d="M910 303.00h288" stroke="#dde6ea"/><text x="901" y="307.00" class="left">5000</text>
+<text x="910" y="423" class="axis">×0,25</text>
+<text x="982" y="423" class="axis">×0,5</text>
+<text x="1054" y="423" class="axis">×1</text>
+<text x="1126" y="423" class="axis">×2</text>
+<text x="1198" y="423" class="axis">×4</text>
+<path d="M1054 303v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="910.00,339.21 982.00,339.69 1024.12,342.78 1043.06,339.30 1054.00,339.09 1063.90,340.08 1077.18,339.15 1096.12,339.50 1126.00,342.77 1198.00,339.90 " fill="none" stroke="#ad531c" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="910.00" cy="339.21" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,25 · 4744</title></circle>
+<circle cx="982.00" cy="339.69" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,5 · 4741</title></circle>
+<circle cx="1024.12" cy="342.78" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,75 · 4719</title></circle>
+<circle cx="1043.06" cy="339.30" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,9 · 4743</title></circle>
+<circle cx="1054.00" cy="339.09" r="5" fill="white" stroke="#ad531c" stroke-width="2.5"><title>×1 · 4745</title></circle>
+<circle cx="1063.90" cy="340.08" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,1 · 4738</title></circle>
+<circle cx="1077.18" cy="339.15" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,25 · 4744</title></circle>
+<circle cx="1096.12" cy="339.50" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,5 · 4742</title></circle>
+<circle cx="1126.00" cy="342.77" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×2 · 4719</title></circle>
+<circle cx="1198.00" cy="339.90" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×4 · 4739</title></circle>
+<rect x="16" y="446" width="1228" height="154" rx="11" fill="#fff"/>
+        <text x="28" y="500" class="dataset">DVS Gesture</text>
+        <text x="28" y="526" class="label">Выбран ×1,1</text>
+        <text x="28" y="547" class="label">Тест 61,36%</text>
+<path d="M198 564.00h288" stroke="#dde6ea"/><text x="189" y="568.00" class="left">0</text>
+<path d="M198 514.50h288" stroke="#dde6ea"/><text x="189" y="518.50" class="left">50</text>
+<path d="M198 465.00h288" stroke="#dde6ea"/><text x="189" y="469.00" class="left">100</text>
+<text x="198" y="585" class="axis">×0,25</text>
+<text x="270" y="585" class="axis">×0,5</text>
+<text x="342" y="585" class="axis">×1</text>
+<text x="414" y="585" class="axis">×2</text>
+<text x="486" y="585" class="axis">×4</text>
+<path d="M342 465v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="198.00,548.25 270.00,532.12 312.12,516.00 331.06,505.88 342.00,503.63 351.90,503.25 365.18,501.75 384.12,511.50 414.00,523.50 486.00,541.87 " fill="none" stroke="#14628b" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="198.00" cy="548.25" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,25 · 15,91</title></circle>
+<circle cx="270.00" cy="532.12" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,5 · 32,20</title></circle>
+<circle cx="312.12" cy="516.00" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,75 · 48,48</title></circle>
+<circle cx="331.06" cy="505.88" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,9 · 58,71</title></circle>
+<circle cx="342.00" cy="503.63" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1 · 60,98</title></circle>
+<circle cx="351.90" cy="503.25" r="5" fill="white" stroke="#14628b" stroke-width="2.5"><title>×1,1 · 61,36</title></circle>
+<circle cx="365.18" cy="501.75" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,25 · 62,88</title></circle>
+<circle cx="384.12" cy="511.50" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,5 · 53,03</title></circle>
+<circle cx="414.00" cy="523.50" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×2 · 40,91</title></circle>
+<circle cx="486.00" cy="541.87" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×4 · 22,35</title></circle>
+<path d="M554 564.00h288" stroke="#dde6ea"/><text x="545" y="568.00" class="left">0</text>
+<path d="M554 514.50h288" stroke="#dde6ea"/><text x="545" y="518.50" class="left">6</text>
+<path d="M554 465.00h288" stroke="#dde6ea"/><text x="545" y="469.00" class="left">12</text>
+<text x="554" y="585" class="axis">×0,25</text>
+<text x="626" y="585" class="axis">×0,5</text>
+<text x="698" y="585" class="axis">×1</text>
+<text x="770" y="585" class="axis">×2</text>
+<text x="842" y="585" class="axis">×4</text>
+<path d="M698 465v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="554.00,514.18 626.00,510.17 668.12,506.16 687.06,503.81 698.00,502.26 707.90,500.74 721.18,498.51 740.12,494.92 770.00,488.17 842.00,466.75 " fill="none" stroke="#067b68" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="554.00" cy="514.18" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,25 · 6,04</title></circle>
+<circle cx="626.00" cy="510.17" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,5 · 6,52</title></circle>
+<circle cx="668.12" cy="506.16" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,75 · 7,01</title></circle>
+<circle cx="687.06" cy="503.81" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,9 · 7,30</title></circle>
+<circle cx="698.00" cy="502.26" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1 · 7,48</title></circle>
+<circle cx="707.90" cy="500.74" r="5" fill="white" stroke="#067b68" stroke-width="2.5"><title>×1,1 · 7,67</title></circle>
+<circle cx="721.18" cy="498.51" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,25 · 7,94</title></circle>
+<circle cx="740.12" cy="494.92" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,5 · 8,37</title></circle>
+<circle cx="770.00" cy="488.17" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×2 · 9,19</title></circle>
+<circle cx="842.00" cy="466.75" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×4 · 11,79</title></circle>
+<path d="M910 564.00h288" stroke="#dde6ea"/><text x="901" y="568.00" class="left">4300</text>
+<path d="M910 514.50h288" stroke="#dde6ea"/><text x="901" y="518.50" class="left">4650</text>
+<path d="M910 465.00h288" stroke="#dde6ea"/><text x="901" y="469.00" class="left">5000</text>
+<text x="910" y="585" class="axis">×0,25</text>
+<text x="982" y="585" class="axis">×0,5</text>
+<text x="1054" y="585" class="axis">×1</text>
+<text x="1126" y="585" class="axis">×2</text>
+<text x="1198" y="585" class="axis">×4</text>
+<path d="M1054 465v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="910.00,540.17 982.00,540.25 1024.12,541.34 1043.06,540.26 1054.00,540.14 1063.90,540.24 1077.18,540.17 1096.12,540.42 1126.00,540.37 1198.00,540.17 " fill="none" stroke="#ad531c" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="910.00" cy="540.17" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,25 · 4469</title></circle>
+<circle cx="982.00" cy="540.25" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,5 · 4468</title></circle>
+<circle cx="1024.12" cy="541.34" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,75 · 4460</title></circle>
+<circle cx="1043.06" cy="540.26" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,9 · 4468</title></circle>
+<circle cx="1054.00" cy="540.14" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1 · 4469</title></circle>
+<circle cx="1063.90" cy="540.24" r="5" fill="white" stroke="#ad531c" stroke-width="2.5"><title>×1,1 · 4468</title></circle>
+<circle cx="1077.18" cy="540.17" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,25 · 4468</title></circle>
+<circle cx="1096.12" cy="540.42" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,5 · 4467</title></circle>
+<circle cx="1126.00" cy="540.37" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×2 · 4467</title></circle>
+<circle cx="1198.00" cy="540.17" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×4 · 4469</title></circle>
+<rect x="16" y="608" width="1228" height="154" rx="11" fill="#fff"/>
+        <text x="28" y="662" class="dataset">N-MNIST</text>
+        <text x="28" y="688" class="label">Выбран ×1</text>
+        <text x="28" y="709" class="label">Тест 92,95%</text>
+<path d="M198 726.00h288" stroke="#dde6ea"/><text x="189" y="730.00" class="left">0</text>
+<path d="M198 676.50h288" stroke="#dde6ea"/><text x="189" y="680.50" class="left">50</text>
+<path d="M198 627.00h288" stroke="#dde6ea"/><text x="189" y="631.00" class="left">100</text>
+<text x="198" y="747" class="axis">×0,25</text>
+<text x="270" y="747" class="axis">×0,5</text>
+<text x="342" y="747" class="axis">×1</text>
+<text x="414" y="747" class="axis">×2</text>
+<text x="486" y="747" class="axis">×4</text>
+<path d="M342 627v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="198.00,710.21 270.00,649.76 312.12,634.64 331.06,633.81 342.00,633.98 351.90,634.49 365.18,635.69 384.12,637.85 414.00,641.91 486.00,649.10 " fill="none" stroke="#14628b" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="198.00" cy="710.21" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,25 · 15,95</title></circle>
+<circle cx="270.00" cy="649.76" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,5 · 77,01</title></circle>
+<circle cx="312.12" cy="634.64" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,75 · 92,28</title></circle>
+<circle cx="331.06" cy="633.81" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,9 · 93,12</title></circle>
+<circle cx="342.00" cy="633.98" r="5" fill="white" stroke="#14628b" stroke-width="2.5"><title>×1 · 92,95</title></circle>
+<circle cx="351.90" cy="634.49" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,1 · 92,43</title></circle>
+<circle cx="365.18" cy="635.69" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,25 · 91,22</title></circle>
+<circle cx="384.12" cy="637.85" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,5 · 89,04</title></circle>
+<circle cx="414.00" cy="641.91" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×2 · 84,94</title></circle>
+<circle cx="486.00" cy="649.10" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×4 · 77,68</title></circle>
+<path d="M554 726.00h288" stroke="#dde6ea"/><text x="545" y="730.00" class="left">0</text>
+<path d="M554 676.50h288" stroke="#dde6ea"/><text x="545" y="680.50" class="left">6</text>
+<path d="M554 627.00h288" stroke="#dde6ea"/><text x="545" y="631.00" class="left">12</text>
+<text x="554" y="747" class="axis">×0,25</text>
+<text x="626" y="747" class="axis">×0,5</text>
+<text x="698" y="747" class="axis">×1</text>
+<text x="770" y="747" class="axis">×2</text>
+<text x="842" y="747" class="axis">×4</text>
+<path d="M698 627v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="554.00,666.22 626.00,664.24 668.12,662.49 687.06,661.57 698.00,661.02 707.90,660.50 721.18,659.80 740.12,658.80 770.00,657.37 842.00,655.40 " fill="none" stroke="#067b68" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="554.00" cy="666.22" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,25 · 7,25</title></circle>
+<circle cx="626.00" cy="664.24" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,5 · 7,49</title></circle>
+<circle cx="668.12" cy="662.49" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,75 · 7,70</title></circle>
+<circle cx="687.06" cy="661.57" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,9 · 7,81</title></circle>
+<circle cx="698.00" cy="661.02" r="5" fill="white" stroke="#067b68" stroke-width="2.5"><title>×1 · 7,88</title></circle>
+<circle cx="707.90" cy="660.50" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,1 · 7,94</title></circle>
+<circle cx="721.18" cy="659.80" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,25 · 8,02</title></circle>
+<circle cx="740.12" cy="658.80" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,5 · 8,15</title></circle>
+<circle cx="770.00" cy="657.37" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×2 · 8,32</title></circle>
+<circle cx="842.00" cy="655.40" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×4 · 8,56</title></circle>
+<path d="M910 726.00h288" stroke="#dde6ea"/><text x="901" y="730.00" class="left">4300</text>
+<path d="M910 676.50h288" stroke="#dde6ea"/><text x="901" y="680.50" class="left">4650</text>
+<path d="M910 627.00h288" stroke="#dde6ea"/><text x="901" y="631.00" class="left">5000</text>
+<text x="910" y="747" class="axis">×0,25</text>
+<text x="982" y="747" class="axis">×0,5</text>
+<text x="1054" y="747" class="axis">×1</text>
+<text x="1126" y="747" class="axis">×2</text>
+<text x="1198" y="747" class="axis">×4</text>
+<path d="M1054 627v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="910.00,653.71 982.00,653.58 1024.12,651.40 1043.06,653.63 1054.00,653.74 1063.90,653.71 1077.18,653.72 1096.12,653.85 1126.00,652.48 1198.00,653.85 " fill="none" stroke="#ad531c" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="910.00" cy="653.71" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,25 · 4811</title></circle>
+<circle cx="982.00" cy="653.58" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,5 · 4812</title></circle>
+<circle cx="1024.12" cy="651.40" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,75 · 4828</title></circle>
+<circle cx="1043.06" cy="653.63" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,9 · 4812</title></circle>
+<circle cx="1054.00" cy="653.74" r="5" fill="white" stroke="#ad531c" stroke-width="2.5"><title>×1 · 4811</title></circle>
+<circle cx="1063.90" cy="653.71" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,1 · 4811</title></circle>
+<circle cx="1077.18" cy="653.72" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,25 · 4811</title></circle>
+<circle cx="1096.12" cy="653.85" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,5 · 4810</title></circle>
+<circle cx="1126.00" cy="652.48" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×2 · 4820</title></circle>
+<circle cx="1198.00" cy="653.85" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×4 · 4810</title></circle>
+<rect x="16" y="770" width="1228" height="154" rx="11" fill="#fff"/>
+        <text x="28" y="824" class="dataset">UCI HAR</text>
+        <text x="28" y="850" class="label">Выбран ×1,25</text>
+        <text x="28" y="871" class="label">Тест 75,67%</text>
+<path d="M198 888.00h288" stroke="#dde6ea"/><text x="189" y="892.00" class="left">0</text>
+<path d="M198 838.50h288" stroke="#dde6ea"/><text x="189" y="842.50" class="left">50</text>
+<path d="M198 789.00h288" stroke="#dde6ea"/><text x="189" y="793.00" class="left">100</text>
+<text x="198" y="909" class="axis">×0,25</text>
+<text x="270" y="909" class="axis">×0,5</text>
+<text x="342" y="909" class="axis">×1</text>
+<text x="414" y="909" class="axis">×2</text>
+<text x="486" y="909" class="axis">×4</text>
+<path d="M342 789v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="198.00,849.94 270.00,816.82 312.12,812.31 331.06,811.71 342.00,813.79 351.90,813.12 365.18,813.09 384.12,813.15 414.00,813.99 486.00,817.42 " fill="none" stroke="#14628b" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="198.00" cy="849.94" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,25 · 38,45</title></circle>
+<circle cx="270.00" cy="816.82" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,5 · 71,90</title></circle>
+<circle cx="312.12" cy="812.31" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,75 · 76,45</title></circle>
+<circle cx="331.06" cy="811.71" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×0,9 · 77,06</title></circle>
+<circle cx="342.00" cy="813.79" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1 · 74,96</title></circle>
+<circle cx="351.90" cy="813.12" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,1 · 75,64</title></circle>
+<circle cx="365.18" cy="813.09" r="5" fill="white" stroke="#14628b" stroke-width="2.5"><title>×1,25 · 75,67</title></circle>
+<circle cx="384.12" cy="813.15" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×1,5 · 75,60</title></circle>
+<circle cx="414.00" cy="813.99" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×2 · 74,75</title></circle>
+<circle cx="486.00" cy="817.42" r="2.7" fill="#14628b" stroke="#14628b" stroke-width="0"><title>×4 · 71,29</title></circle>
+<path d="M554 888.00h288" stroke="#dde6ea"/><text x="545" y="892.00" class="left">0</text>
+<path d="M554 838.50h288" stroke="#dde6ea"/><text x="545" y="842.50" class="left">6</text>
+<path d="M554 789.00h288" stroke="#dde6ea"/><text x="545" y="793.00" class="left">12</text>
+<text x="554" y="909" class="axis">×0,25</text>
+<text x="626" y="909" class="axis">×0,5</text>
+<text x="698" y="909" class="axis">×1</text>
+<text x="770" y="909" class="axis">×2</text>
+<text x="842" y="909" class="axis">×4</text>
+<path d="M698 789v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="554.00,841.41 626.00,840.76 668.12,840.17 687.06,839.82 698.00,839.62 707.90,839.43 721.18,839.15 740.12,838.65 770.00,837.75 842.00,835.80 " fill="none" stroke="#067b68" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="554.00" cy="841.41" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,25 · 5,65</title></circle>
+<circle cx="626.00" cy="840.76" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,5 · 5,73</title></circle>
+<circle cx="668.12" cy="840.17" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,75 · 5,80</title></circle>
+<circle cx="687.06" cy="839.82" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×0,9 · 5,84</title></circle>
+<circle cx="698.00" cy="839.62" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1 · 5,86</title></circle>
+<circle cx="707.90" cy="839.43" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,1 · 5,89</title></circle>
+<circle cx="721.18" cy="839.15" r="5" fill="white" stroke="#067b68" stroke-width="2.5"><title>×1,25 · 5,92</title></circle>
+<circle cx="740.12" cy="838.65" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×1,5 · 5,98</title></circle>
+<circle cx="770.00" cy="837.75" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×2 · 6,09</title></circle>
+<circle cx="842.00" cy="835.80" r="2.7" fill="#067b68" stroke="#067b68" stroke-width="0"><title>×4 · 6,33</title></circle>
+<path d="M910 888.00h288" stroke="#dde6ea"/><text x="901" y="892.00" class="left">4300</text>
+<path d="M910 838.50h288" stroke="#dde6ea"/><text x="901" y="842.50" class="left">4650</text>
+<path d="M910 789.00h288" stroke="#dde6ea"/><text x="901" y="793.00" class="left">5000</text>
+<text x="910" y="909" class="axis">×0,25</text>
+<text x="982" y="909" class="axis">×0,5</text>
+<text x="1054" y="909" class="axis">×1</text>
+<text x="1126" y="909" class="axis">×2</text>
+<text x="1198" y="909" class="axis">×4</text>
+<path d="M1054 789v99" stroke="#87949f" stroke-dasharray="4 3"/>
+<polyline points="910.00,823.37 982.00,823.64 1024.12,825.48 1043.06,822.82 1054.00,822.95 1063.90,824.45 1077.18,822.38 1096.12,823.76 1126.00,825.52 1198.00,824.12 " fill="none" stroke="#ad531c" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="910.00" cy="823.37" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,25 · 4757</title></circle>
+<circle cx="982.00" cy="823.64" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,5 · 4755</title></circle>
+<circle cx="1024.12" cy="825.48" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,75 · 4742</title></circle>
+<circle cx="1043.06" cy="822.82" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×0,9 · 4761</title></circle>
+<circle cx="1054.00" cy="822.95" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1 · 4760</title></circle>
+<circle cx="1063.90" cy="824.45" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,1 · 4749</title></circle>
+<circle cx="1077.18" cy="822.38" r="5" fill="white" stroke="#ad531c" stroke-width="2.5"><title>×1,25 · 4764</title></circle>
+<circle cx="1096.12" cy="823.76" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×1,5 · 4754</title></circle>
+<circle cx="1126.00" cy="825.52" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×2 · 4742</title></circle>
+<circle cx="1198.00" cy="824.12" r="2.7" fill="#ad531c" stroke="#ad531c" stroke-width="0"><title>×4 · 4752</title></circle>
+<text x="29" y="964" class="note">Горизонтальная ось показывает масштаб тока после log(1 + число событий). Каждый соседний штрих соответствует удвоению.</text>
+    <text x="29" y="988" class="note">Активность измерена отдельным проходом. Для скорости шкала начинается выше нуля. Сравнивайте скорости внутри строки.</text></svg>

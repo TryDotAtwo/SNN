@@ -1,0 +1,76 @@
+diff --git a/training/shd/full_inference.cu b/training/shd/full_inference.cu
+index 067e38e..02d1e0e 100644
+--- a/training/shd/full_inference.cu
++++ b/training/shd/full_inference.cu
+@@ -46,11 +46,21 @@ __device__ __forceinline__ PackedRegionDynamics inference_region_dynamics(unsign
+ // Volatile PTX preserves a demand read at each module update. All lanes of a
+ // compute warp share the logical warp ID and unrolled module index.
+ __device__ __forceinline__ __half2 bank_tensor(unsigned base, unsigned module) {
++#if defined(SHD_LIF_PAIR)
++    // Adjacent modules share one aligned read. The bank is immutable during a launch.
++    unsigned pair;
++    unsigned address=base+2*(module&~1u);
++    asm("ld.const.u32 %0,[%1];":"=r"(pair):"r"(address));
++    half2 both;
++    memcpy(&both,&pair,sizeof(pair));
++    return (module&1)?__high2half2(both):__low2half2(both);
++#else
+     unsigned short bits;
+     asm volatile("{ .reg .u32 address; mad.lo.u32 address, %2, 2, %1;"
+                  " ld.const.u16 %0, [address]; }" : "=h"(bits)
+                  : "r"(base), "r"(module) : "memory");
+     return __half2half2(__ushort_as_half(bits));
++#endif
+ }
+ 
+ __device__ __forceinline__ __half2 bank_pair(unsigned base, unsigned module) {
+@@ -161,8 +171,14 @@ struct JointModuleParameters {
+         } else {
+             unsigned bits;
+             if constexpr (SHD_INFERENCE_JOINT_PARAMETERS == 1) {
++#if defined(SHD_LIF_DUAL)
++                unsigned a,b;
++                asm("ld.const.v2.u32 {%0,%1},[%2];":"=r"(a),"=r"(b):"r"(word0+4*(t&~1)));
++                bits=(t&1)?b:a;
++#else
+                 asm volatile("{ .reg .u32 address; mad.lo.u32 address, %2, 4, %1;"
+                              " ld.const.u32 %0, [address]; }" : "=r"(bits) : "r"(word0), "r"(t) : "memory");
++#endif
+             } else if constexpr (SHD_INFERENCE_JOINT_PARAMETERS == 2) {
+                 bits = __shfl_sync(0xffffffffu, word0, t);
+             } else {
+diff --git a/training/shd/full_dynamics.cuh b/training/shd/full_dynamics.cuh
+index d6cdd57..740d405 100644
+--- a/training/shd/full_dynamics.cuh
++++ b/training/shd/full_dynamics.cuh
+@@ -84,7 +84,12 @@ __device__ __forceinline__ half2 reset_voltage(half2 voltage, half2 cutoff, half
+     unsigned before_bits, after_bits;
+     memcpy(&before_bits, &voltage, sizeof(before_bits));
+     memcpy(&after_bits, &after, sizeof(after_bits));
++#if defined(SHD_LIF_LOP)
++    unsigned selected;
++    asm("lop3.b32 %0,%1,%2,%3,0xca;":"=r"(selected):"r"(fired),"r"(after_bits),"r"(before_bits));
++#else
+     const unsigned selected = (before_bits & ~fired) | (after_bits & fired);
++#endif
+     half2 output;
+     memcpy(&output, &selected, sizeof(output));
+     return output;
+diff --git a/training/shd/instrument_inference.rs b/training/shd/instrument_inference.rs
+index 6cc6afb..d9a8562 100644
+--- a/training/shd/instrument_inference.rs
++++ b/training/shd/instrument_inference.rs
+@@ -480,5 +480,13 @@ fn main() -> io::Result<()> {
+             episode_codegen::inject(&mut source)?;
+         }
+     }
++    if std::env::var_os("SHD_LIF_DELTA").is_some() {
++        // For finite positive FP16 cutoffs a nonzero difference is at least
++        // one half subnormal. Ordered >= on the rounded difference is exact.
++        for threshold in ["tile_threshold", "cuda_cutoff"] {
++            replace(&mut source, &format!("__hge2_mask(v, {threshold})"),
++                    &format!("__hge2_mask(__hsub2(v, {threshold}), __float2half2_rn(0.f))"),1)?;
++        }
++    }
+     fs::write(output, source)
+ }
