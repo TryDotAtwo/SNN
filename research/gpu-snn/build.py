@@ -97,11 +97,17 @@ def derive(output):
     b = sync.index('    const float* slab',a)
     sync=sync[:a]+'''    const unsigned warp = (blockIdx.x * blockDim.x + threadIdx.x) / warpSize;
     const unsigned block_threads = blockDim.x;
+    static_assert(current_bits==10, "membership dilation requires the archived packed fields");
 ''' + sync[b:]
+    # Use the three membership bits directly, with any unused destinations
+    # cleared. Dilation places them at 0,10,20 with no overlapping terms.
+    for suffix in ('a','b'):
+        sync=sub(sync,'route_'+suffix+' & route_multiplier_mask;',
+                 '((route_'+suffix+' & 7u) * (1u+(1u<<9)+(1u<<18))) & 0x100401u;')
     a = sync.index('        unsigned my_mask[Regions]')
     b = sync.index('        const auto recurrence',a)
     sync = sync[:a]+'''        unsigned my_mask[Regions]={};
-        auto frame=global_boxes+size_t(tick&1)*region_graph::roi_count;
+        auto frame=global_boxes+size_t(tick&1)*region_graph::roi_count*period;
         #pragma unroll
         for (int region=0;region<Regions;region++) {
             const int pair=(pairs/Regions)*region;
@@ -111,8 +117,7 @@ def derive(output):
         }
         join_clock();
         auto fetch = [&](unsigned route) {
-            unsigned slot=(route>>route_slot_shift)&route_slot_limit;
-            return route ? frame[slot+((route&remote_flag)?0:plan[2])] : 0u;
+            return route ? frame[route>>3] : 0u;
         };
         unsigned raw_a=fetch(route_a),raw_b=SecondRow?fetch(route_b):0u;
 ''' + sync[b:]
@@ -122,7 +127,7 @@ __global__ void execute(const float* weights, const unsigned* plans, unsigned* b
                         unsigned* counts, unsigned* unused) {
     extern __shared__ __align__(16) unsigned space[];
     const unsigned warp=(blockIdx.x*blockDim.x+threadIdx.x)/warpSize;
-    if (warp>=warps) {
+    if (warp>=warps*unsigned(poll)) {
         for (unsigned t=0;t<ticks;++t) join_clock();
         return;
     }
@@ -146,7 +151,7 @@ extern "C" const void* sync_fn(){return (const void*)lockstep::execute;}
     push = push.replace('lockstep::execute','sending::execute').replace('sync_fn()','push_fn()')
     push = sub(push,'    // Keep one mailbox sample', '''    // One 32-bit counter per destination and generation parity.
     // Even with wraparound, modular subtraction is exact because a
-    // single step contributes at most current_limit.
+    // one generation contributes at most UINT32_MAX.
     unsigned older[Regions]={},last[Regions]={};
     // Keep one mailbox sample''')
     a=push.index('            if (lane==0) frame[first_roi+region]')
@@ -156,7 +161,7 @@ extern "C" const void* sync_fn(){return (const void*)lockstep::execute;}
                 unsigned roi=first_roi+region;
                 for(size_t e=size_t(final_current[roi])+lane;e<final_current[roi+1];e+=warpSize){
                     unsigned word=final_current[e];
-                    atomicAdd(frame+(word&route_slot_limit),n*(1u+(word>>(31-route_slot_shift))));
+                    atomicAdd(frame+(word&((1u<<plan[2])-1)),n*(1u+(word>>plan[2])));
                 }
             }
         }
@@ -184,7 +189,7 @@ extern "C" const void* sync_fn(){return (const void*)lockstep::execute;}
             unsigned roi=first_roi+region, sum=0;
             for(size_t pos=size_t(final_current[roi])+lane;pos<final_current[roi+1];pos+=warpSize){
                 unsigned word=final_current[pos];
-                sum+=(1u+(word>>(31-route_slot_shift)))*__popc(frame[word&route_slot_limit]);
+                sum+=(1u+(word>>plan[2]))*__popc(frame[word&((1u<<plan[2])-1)]);
             }
             const unsigned count=__reduce_add_sync(0xffffffffu,sum);''')
     def rename(src,ns,func):
@@ -255,7 +260,7 @@ extern "C" const void* sync_fn(){return (const void*)lockstep::execute;}
                 my_mask[r]=__ballot_sync(0xffffffffu, lane<portal_lanes &&
                     (pack_half2(extra_spikes[(pairs/Regions)*r])&0xffffu)!=0);
         }
-        auto frame=global_boxes+size_t(step&1)*region_graph::roi_count;
+        auto frame=global_boxes+size_t(step&1)*region_graph::roi_count*period;
 ''' + paged[paged.index('        auto fetch =',b):]
     # The generated current trace is disabled for this path.
     pos=paged.index('    #pragma unroll\n    for (int m = 0; m < tiles; ++m) {',paged.index('spikes[tile].b[p] = pack_half2(fired)'))
@@ -264,7 +269,7 @@ extern "C" const void* sync_fn(){return (const void*)lockstep::execute;}
         const int pair=(pairs/Regions)*region;
         unsigned word=__ballot_sync(0xffffffffu,
             lane<portal_lanes && (pack_half2(extra_spikes[pair])&0xffffu)!=0);
-        if(!lane) global_boxes[size_t((step+1u)&1u)*region_graph::roi_count+first_roi+region]=word;
+        if(!lane) global_boxes[size_t((step+1u)&1u)*region_graph::roi_count*period+first_roi+region]=word;
     }
 ''' + paged[pos:]
     paged=sub(paged,'        for (unsigned t=0;t<ticks;++t) join_clock();','')

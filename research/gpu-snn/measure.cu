@@ -59,28 +59,41 @@ struct Model : Routes {
     A directed=0, arcs=0, remote=0, twisted=0;
     explicit Model(bool exact=false){
         input(exact);
-        DSU d(nr);
-        std::map<std::pair<int,int>,vector<std::pair<int,int>>> pairs_by_owner;
-        for(int i=0;i<int(nr);++i){
-            directed+=A(g.tensor_tiles[i])*128*tensor_fanin+A(g.cuda_groups[i])*32*(inputs+1);
-            for(int j:g.neighbors[i]){
-                if(!exact)require(std::binary_search(g.neighbors[j].begin(),g.neighbors[j].end(),i),"bidirectional cover required");
-                directed+=A(portal_lanes)*g.size[i];
-                ++arcs;remote+=g.block[i]!=g.block[j];
-                if(!exact&&i<j){
-                    if(g.block[i]==g.block[j]) d.join(i,j);
+        if(!explicit_graph){
+            DSU d(nr);
+            std::map<std::pair<int,int>,vector<std::pair<int,int>>> pairs_by_owner;
+            for(int i=0;i<int(nr);++i)for(int j:g.neighbors[i]){
+                if(i<j){
+                    if(g.block[i]==g.block[j])d.join(i,j);
                     else pairs_by_owner[std::minmax(g.block[i],g.block[j])].emplace_back(i,j);
                 }
             }
+            for(auto &item:pairs_by_owner){
+                bool connects=false;
+                for(auto edge:item.second)connects|=d.root(edge.first)!=d.root(edge.second);
+                if(connects)for(auto e:item.second)d.join(e.first,e.second);
+                else {twists.insert(item.first); twisted+=2*item.second.size();}
+            }
+            require(d.count()==1,"disconnected base input");
+            for(int c=0;c<sheets;c++)for(U i=0;i<nr;i++)
+                for(int j:g.neighbors[i]){
+                    int sc=sender(c,g.block[i],g.block[j],sheets);
+                    rows[c*nr+i].push_back(int(sc*nr)+j);
+                }
         }
-        for(auto &item:pairs_by_owner){
-            bool connects=false;
-            for(auto edge:item.second) connects|=d.root(edge.first)!=d.root(edge.second);
-            if(connects)for(auto e:item.second)d.join(e.first,e.second);
-            else {twists.insert(item.first); twisted+=2*item.second.size();}
+        encode();
+        for(U i=0;i<regions;i++){
+            U a=i%nr;
+            directed+=A(g.tensor_tiles[a])*128*tensor_fanin+A(g.cuda_groups[a])*32*(inputs+1);
+            for(int s:rows[i]){
+                if(!explicit_graph)require(std::binary_search(rows[s].begin(),rows[s].end(),int(i)),"lift inverse");
+                directed+=A(portal_lanes)*g.size[a];
+                ++arcs;remote+=i/nr!=U(s)/nr||g.block[a]!=g.block[s%nr];
+            }
         }
-        if(!exact)require(d.count()==1,"disconnected input");
-        logrow("GRAPH",warps,tiles,groups,cells,total_cells,nr,arcs,remote,directed,twisted);
+        if(!explicit_graph)require(connected==neurons,"the prescribed lift is disconnected");
+        logrow("GRAPH",warps*sheets,tiles,groups,cells,neurons,regions,arcs,remote,directed,twisted*sheets);
+
     }
     int sender(int copy,int a,int b,int degree) const {
         if(!twists.count(std::minmax(a,b)))return copy;
@@ -106,6 +119,48 @@ struct Model : Routes {
         }
         require(d.count()==1,"cover is not connected");
         return table;
+    }
+    // Decode the physical 10-bit mirror addresses, the owner block offsets
+    // and the absolute read list. Recover actual source IDs *after* routing.
+    // This catches a wrap or reversed shift even when two cells fire alike.
+    vector<U> verified_cover() {
+        require(!explicit_graph&&!setting("SNN_GROUPS"),"comparison needs the archived network");
+        require(region_build_plan(plan.data(),plan.size())==0,"historical plan unavailable");
+        auto old=cover(sheets);
+        A checked=0,shifted=0;
+        vector<int> from(nr);
+        for(int owner=0;owner<blocks*sheets;++owner){
+            std::fill(from.begin(),from.end(),-1);
+            int c=owner/blocks, b=owner%blocks;
+            auto relay=old.data()+compute_plan_words+owner*relay_plan_stride;
+            for(U r=1;r<=relay[0];r++){
+                U id=relay[r];if(id==relay_detail::empty_source)continue;
+                require(id<regions && from[id%nr]<0,"conflicting mirrors");
+                from[id%nr]=int(id);
+            }
+            for(int w=b*block_warps;w<(b+1)*block_warps;++w){
+                auto p=old.data()+w*plan_stride;
+                for(U a=0;a<(p[0]&255);++a){
+                    vector<int> decoded;
+                    for(U j=0;j<32*p[3];j++){
+                        U word=p[4+j];
+                        if(!(word&(1u<<(a*current_bits))))continue;
+                        U slot=(word>>route_slot_shift)&route_slot_limit;
+                        int s=word&remote_flag?from.at(slot):int(c*nr+p[2]+slot);
+                        require(s>=0&&U(s)<regions,"missing source");
+                        shifted+=s/int(nr)!=c;
+                        decoded.push_back(s);
+                    }
+                    auto dst=c*nr+p[1]+a;
+                    std::sort(decoded.begin(),decoded.end());
+                    require(decoded==rows.at(dst),"routing changed a labelled edge");
+                    checked+=decoded.size();
+                }
+            }
+        }
+        require(checked==arcs,"incomplete route check");
+        logrow("SAME_GRAPH",regions,checked,shifted);
+        return old;
     }
 };
 
@@ -135,19 +190,21 @@ struct Last {
 Last reference(const Model& m,const vector<float>& weights,U ticks,const std::function<void(U,const Last&)>& observe={}) {
     using fast_reference::half_round; using fast_reference::half_fma; using fast_reference::device_cell;
     const auto& g=m.g;
-    Last a; a.v.assign(total_cells,0);a.s.assign(total_cells,0);
+    Last a; a.v.assign(m.neurons,0);a.s.assign(m.neurons,0);
     auto prev=a.s;
     const float leak=half_round(FAST_LIF_LEAK);
     for(U step=0;step<ticks;++step) {
         a.s.swap(prev);
-        for(int i=0;i<int(nr);++i){
+        for(U u=0;u<m.regions;++u){
+            int i=int(u%nr);
             U count=0;
-            for(int j:g.neighbors[i]){
-                int base=g.warp[j]*region_snn::cells+tensor_cells+32*g.cuda_first[j];
+            for(int s:m.rows[u]){
+                int j=int(s%nr);
+                int base=(int(s/nr)*warps+g.warp[j])*region_snn::cells+tensor_cells+32*g.cuda_first[j];
                 for(int l=0;l<portal_lanes;l++)count+=prev[base+l];
             }
             const auto current=half_round(float(count)*region_snn::scale);
-            int w=g.warp[i], start=w*region_snn::cells, nt=g.tensor_tiles[i], nc=g.cuda_groups[i]*32;
+            int w=int(u/nr)*warps+g.warp[i], start=w*region_snn::cells, nt=g.tensor_tiles[i], nc=g.cuda_groups[i]*32;
             const float* slab=weights.data()+size_t(w)*region_snn::weight_stride;
             const float* tb=slab+tiles*256;
             const float* cw=tb+tensor_cells;
@@ -188,23 +245,25 @@ void write_input(const char* path,const Model& m,const vector<float>& w,const La
     std::ofstream f(path,std::ios::binary);
     auto write=[&](const auto& x){f.write((const char*)x.data(),x.size()*sizeof(x[0]));};
     const auto& g=m.g;
-    vector<U> h={1,U(total_cells),nr,U(m.arcs),U(portal_lanes),U(tensor_cells),U(region_snn::cells),ticks,seed};
+    require(m.arcs<=UINT32_MAX&&A(warps)*m.sheets*(tensor_cells*16+2*groups*32)<=UINT32_MAX,"export v1 edge range");
+    vector<U> h={1,m.neurons,m.regions,U(m.arcs),U(portal_lanes),U(tensor_cells),U(region_snn::cells),ticks,seed};
     write(h);write(vector<float>{fast_reference::half_round(FAST_LIF_LEAK),region_snn::scale});
-    vector<U> labels(total_cells),ports(total_cells,nr*portal_lanes),off{0},sources;
-    vector<float> bias(total_cells);
+    vector<U> labels(m.neurons),ports(m.neurons,m.regions*portal_lanes),off{0},sources;
+    vector<float> bias(m.neurons);
     struct Edges {vector<U> a,b; vector<float> value;
         void put(U src,U dst,float weight){a.push_back(src);b.push_back(dst);value.push_back(weight);}
     } first,other;
-    for(unsigned i=0;i<nr;i++){
-        for(int src:g.neighbors[i])sources.push_back(src);
+    for(U id=0;id<m.regions;id++){
+        int i=int(id%nr),warp=int(id/nr)*warps+g.warp[i];
+        for(int src:m.rows[id])sources.push_back(src);
         off.push_back(sources.size());
-        int start=g.warp[i]*region_snn::cells, nt=g.tensor_tiles[i], nc=g.cuda_groups[i]*32;
-        auto slab=w.data()+g.warp[i]*region_snn::weight_stride;
+        int start=warp*region_snn::cells, nt=g.tensor_tiles[i], nc=g.cuda_groups[i]*32;
+        auto slab=w.data()+size_t(warp)*region_snn::weight_stride;
         auto tb=slab+tiles*256, cw=tb+tensor_cells,cb=cw+groups*inputs*32,back=cb+groups*32;
         int ti=g.tensor_first[i]*128,ci=g.cuda_first[i]*32;
         for(int t=0;t<nt;t++)for(int r=0;r<16;r++)for(int c=0;c<8;c++){
             int offset=t*128+fast_reference::device_cell(r,c);
-            int dst=start+ti+offset; labels[dst]=i;bias[dst]=tb[ti+offset];
+            int dst=start+ti+offset; labels[dst]=id;bias[dst]=tb[ti+offset];
             for(int k=0;k<16;k++){
                 int src=start+ti+128*((t+1)%nt)+fast_reference::device_cell(8*(k/8)+c,k%8);
                 first.put(src,dst,slab[256*(t+g.tensor_first[i])+r*16+k]);
@@ -213,8 +272,8 @@ void write_input(const char* path,const Model& m,const vector<float>& w,const La
         }
         for(int u=0;u<nc;u++){
             int idx=ci+u,dst=start+tensor_cells+idx;
-            labels[dst]=i;bias[dst]=cb[idx];
-            if(u<portal_lanes)ports[dst]=i*portal_lanes+u;
+            labels[dst]=id;bias[dst]=cb[idx];
+            if(u<portal_lanes)ports[dst]=id*portal_lanes+u;
             for(int e=0;e<inputs;e++)
                 (e?other:first).put(start+ti+(u+128*e)%(nt*128),dst,cw[(idx/32*inputs+e)*32+idx%32]);
         }
@@ -250,38 +309,64 @@ struct Bench {
     U seed;
     int max_k;
     U *outgoing=nullptr,*incoming=nullptr;
-    std::unique_ptr<DeviceBuffer<U>> extra_csr;
+    std::unique_ptr<DeviceBuffer<U>> extra_csr,clock_storage,paired_storage;
+    U* clockptr=nullptr;
+    std::function<void()> sample;
     vector<float> hostw;
     DeviceBuffer<float> weights,voltage;
     DeviceBuffer<U> plan,boxes,spikes,trace;
     Bench(const Model& graph,U s,int k):m(graph),seed(s),max_k(k),
         hostw(generate_weights(k*warps,s)),
         weights(hostw.size()),voltage(k*total_cells),
-        plan(compute_plan_words+size_t(k)*blocks*relay_plan_stride),
-        boxes(size_t(std::max(k,2))*nr),spikes(k*total_cells),trace(7*warps*64+size_t(k)*nr) {
+        plan(m.exact_input ? m.clock_plan.size() : compute_plan_words+size_t(k)*blocks*relay_plan_stride),
+        boxes(m.exact_input ? 2*size_t(m.regions) : size_t(std::max(k,2))*nr),spikes(k*total_cells),trace(7*warps*64+size_t(k)*nr) {
         upload(weights.data,hostw);
-        if(k==1)upload(plan.data,m.plan);
+        if(m.exact_input){
+            require(k==m.sheets,"inconsistent clocked input");
+            upload(plan.data,m.clock_plan);clockptr=plan.data;
+        }else if(k==1)upload(plan.data,m.plan);
         else upload(plan.data,m.cover(k));
     }
     void adjacency(){
+        if(!m.exact_input){
+            clock_storage.reset(new DeviceBuffer<U>(m.clock_plan.size()));
+            clockptr=clock_storage->data;
+            upload(clockptr,m.clock_plan);
+        }
         const bool symmetric=m.incoming==m.outgoing;
-        const auto n=m.incoming.size(), both=n+(symmetric?0:m.outgoing.size());
+        const auto n=m.incoming.size(), z=m.outgoing.size();
         const auto capacity=7*warps*64+size_t(max_k)*nr;
         size_t free_b=0,total=0;CUDA(cudaMemGetInfo(&free_b,&total));
-        U* ptr=trace.data;
-        if(both>capacity){
-            if(both*sizeof(U)>free_b){
-                if(n<=capacity){incoming=ptr;upload(incoming,m.incoming);}
-                return;
-            }
-            extra_csr.reset(new DeviceBuffer<U>(both));
-            ptr=extra_csr->data;
+        // trace is idle during these modes. Preserve at least a pull plan
+        // (ordinary non-cooperative fallback) whenever it fits. The two
+        // orientations can also use separate contiguous allocations.
+        auto extra=[&](size_t words)->U* {
+            if(words>free_b/sizeof(U))return nullptr;
+            extra_csr.reset(new DeviceBuffer<U>(words));
+            return extra_csr->data;
+        };
+        if(symmetric){
+            incoming=n<=capacity?trace.data:extra(n);
+            outgoing=incoming;
+        }else if(n+z<=capacity){
+            incoming=trace.data;outgoing=incoming+n;
+        }else if(std::max(n,z)<=capacity){
+            if(n<z){outgoing=trace.data;incoming=extra(n);}
+            else {incoming=trace.data;outgoing=extra(z);}
+            if(!incoming){incoming=trace.data;outgoing=nullptr;}
+        }else if(n<=capacity){
+            incoming=trace.data;outgoing=extra(z);
+        }else if(z<=capacity){
+            incoming=extra(n);outgoing=trace.data;
+        }else if(n+z<=free_b/sizeof(U)){
+            incoming=extra(n+z);outgoing=incoming+n;
+        }else{
+            incoming=extra(n);
+            if(!incoming)outgoing=extra(z);
         }
-        incoming=ptr;
-        upload(incoming,m.incoming);
-        if(symmetric)outgoing=incoming;
-        else {outgoing=ptr+n;upload(outgoing,m.outgoing);}
-        logrow("CSR",both*sizeof(U),int(symmetric),int(bool(extra_csr)));
+        if(incoming)upload(incoming,m.incoming);
+        if(outgoing&&!symmetric)upload(outgoing,m.outgoing);
+        logrow("CSR",((incoming?n:0)+(outgoing&&!symmetric?z:0))*sizeof(U),int(symmetric),int(bool(extra_csr)));
     }
     double run(const Trial& t,U ticks,Last* out=nullptr) {
         auto& r=runner();
@@ -295,19 +380,28 @@ struct Bench {
         require(t.degree==1||t.degree==max_k,"inconsistent plan");
         if(t.name=="stamp")upload(plan.data,m.plan);
 
-        CUDA(cudaMemsetAsync(boxes.data,0,sizeof(U)*std::max(2,t.degree)*nr));
-        int period=t.poll;
+        bool clocked=t.name!="marker"&&t.name!="stamp"&&t.name!="cover";
+        U* active_plan=clocked?clockptr:(paired_storage?paired_storage->data:plan.data);
+        require(active_plan&&(!clocked||t.degree==m.sheets),"plan not initialized");
+        int period=clocked?t.degree:t.poll;
+        size_t count=clocked?2*size_t(m.regions):size_t(std::max(2,t.degree))*nr;
+        CUDA(cudaMemsetAsync(boxes.data,0,sizeof(U)*count));
         U* no_sweeps=nullptr;
         U* trace_ptr=(t.name=="stamp" || t.name=="marker")?trace.data:(t.name=="push"?outgoing:
             ((t.name=="gather"||t.name=="paged")?incoming:nullptr));
-        void* arg[]={&weights.data,&plan.data,&boxes.data,&voltage.data,&spikes.data,&ticks,&period,&trace_ptr,&no_sweeps};
+        void* arg[]={&weights.data,&active_plan,&boxes.data,&voltage.data,&spikes.data,&ticks,&period,&trace_ptr,&no_sweeps};
         CUDA(cudaEventRecord(r.start));
         if(t.name=="paged"){
             U step;arg[5]=&step;
             for(step=0;step<ticks;++step)
                 CUDA(cudaLaunchKernel(t.fn,t.ctas,t.width*32,arg,t.shared,nullptr));
         }else CUDA(cudaLaunchCooperativeKernel(t.fn,t.ctas,t.width*32,arg,t.shared,nullptr));
-        CUDA(cudaEventRecord(r.end)); CUDA(cudaEventSynchronize(r.end));
+        CUDA(cudaEventRecord(r.end));
+        if(sample){
+            CUDA(cudaEventSynchronize(r.start));
+            sample();
+        }
+        CUDA(cudaEventSynchronize(r.end));
         float ms=0; CUDA(cudaEventElapsedTime(&ms,r.start,r.end));
         if(out)out->capture(voltage.data,spikes.data,t.degree*total_cells);
         require(ms>0,"empty timing");
@@ -405,6 +499,7 @@ int markers(Bench& b,Trial t,U ticks) {
 
 
 #include "execution.hpp"
+#include "paired.hpp"
 
 U natural(const char* arg){
     string s(arg);
@@ -420,20 +515,20 @@ string cache(const char* exe){
 int execute(int argc,char** argv){
     auto start=StudyClock::now();
     const string task(argv[1]);
-    const bool audit=task=="--trajectory",panel=task=="--panel";
-    require(audit?argc==4:(argc==5||(!panel&&argc==6)),
-            "--auto TICKS REQUESTS SEED [EXPORT] | --trajectory TICKS SEED | --panel TICKS PAIRS SEED");
+    const bool audit=task=="--trajectory",panel=task=="--panel",pair=task=="--paired";
+    require(audit?argc==4:(pair?argc==6:(argc==5||(!panel&&argc==6))),
+            "--auto TICKS REQUESTS SEED [EXPORT] | --trajectory TICKS SEED | --panel TICKS PAIRS SEED | --paired TICKS PAIRS SEED WARMUPS");
     U ticks=natural(argv[2]),work=audit?1:natural(argv[3]),seed=natural(argv[audit?3:4]);
     require(ticks&&work,"positive ticks and requests required");
     std::cout<<std::setprecision(12);
     describe_device();
     Model m(true);
     size_t free_b,total;CUDA(cudaMemGetInfo(&free_b,&total));
-    const size_t need=sizeof(U)*(size_t(region_snn::weight_stride)*warps+2*total_cells+plan_words+2*nr+7*warps*64+nr);
+    const size_t need=sizeof(U)*(size_t(region_snn::weight_stride)*warps*m.sheets+2*size_t(m.neurons)+m.clock_plan.size()+3*size_t(m.regions)+7*warps*64);
     logrow("DEVICE_BUDGET",need,free_b,total);
     auto cpu=[&](){
-        require(!audit&&!panel,"no GPU candidate for requested comparison");
-        auto w=generate_weights(warps,seed);
+        require(!audit&&!panel&&!pair,"no GPU candidate for requested comparison");
+        auto w=generate_weights(warps*m.sheets,seed);
         Last z;
         for(U i=0;i<work;i++)z=reference(m,w,ticks);
         if(argc==6)write_input(argv[5],m,w,z,ticks,seed);
@@ -441,12 +536,13 @@ int execute(int argc,char** argv){
         return 0;
     };
     if(free_b<need)return cpu();
-    Bench b(m,seed,1);
+    Bench b(m,seed,m.sheets);
     b.adjacency();
     auto all=plans(b);
     if(all.empty())return cpu();
     auto path=cache(argv[0]);
     logrow("READY",ticks,work,seed,all.size(),elapsed(start));
+    if(pair)return comparison(b,all,m.verified_cover(),ticks,work,natural(argv[5]),path);
     if(panel)return compare_layouts(b,all,ticks,work,path);
     if(audit)return check_prefixes(b,all,ticks);
 
@@ -457,18 +553,18 @@ int execute(int argc,char** argv){
     for(size_t i=probes;i<work;++i)decision.device.push_back(b.run(t,ticks));
     double wall=elapsed(fit);
     double service=elapsed(start);
-    Last z;z.capture(b.voltage.data,b.spikes.data,total_cells);
+    Last z;z.capture(b.voltage.data,b.spikes.data,m.neurons);
     if(argc==6)write_input(argv[5],m,b.hostw,z,ticks,seed);
     auto span=elapsed(start);
     double med=median(decision.device);
-    logrow("AUTO",t.name,t.width,ticks,work,seed,total_cells,m.directed,m.connected,probes,
-           med,ticks*1e-6*total_cells/med,wall/work,service/work,span/work);
+    logrow("AUTO",t.name,t.width,ticks,work,seed,m.neurons,m.directed,m.connected,probes,
+           med,ticks*1e-6*m.neurons/med,wall/work,service/work,span/work);
     std::cout<<"AUTO_SAMPLE";for(double x:decision.device)std::cout<<','<<x;std::cout<<std::endl;
     logrow("AUTO_END",work,std::accumulate(z.s.begin(),z.s.end(),A(0)));
     return 0;
 }
 int run(int argc,char**argv) {
-    if(argc>1&&(string(argv[1])=="--auto"||string(argv[1])=="--trajectory"||string(argv[1])=="--panel"))
+    if(argc>1&&(string(argv[1])=="--paired"||string(argv[1])=="--auto"||string(argv[1])=="--trajectory"||string(argv[1])=="--panel"))
         return execute(argc,argv);
     bool audit=argc==3&&string(argv[1])=="--marker";
     if(audit)std::swap(argv[1],argv[2]);
@@ -490,7 +586,7 @@ int run(int argc,char**argv) {
     size_t free_b,total;CUDA(cudaMemGetInfo(&free_b,&total));
     const size_t resident=size_t(cover.cfg.sms)*cover.cfg.blocks_per_sm/blocks;
     const size_t per_copy=4*(size_t(weight_stride)*warps+2*total_cells+2*nr+blocks*relay_plan_stride);
-    const size_t base_reserve=per_copy+4*(compute_plan_words*2+nr*hybrid_cta::stride_words+nr+7*warps*64);
+    const size_t base_reserve=per_copy+4*(compute_plan_words*3+nr*hybrid_cta::stride_words+nr+7*warps*64);
     int k=int(std::min(resident,free_b>base_reserve?(free_b-base_reserve)/per_copy:0));
     if(!m.twists.size()) k=std::min(k,1);
     k=std::max(1,k);

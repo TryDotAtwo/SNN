@@ -6,7 +6,7 @@ vector<Trial> plans(const Bench& b) {
     auto add=[&](string path,const void* kernel,bool bias_shared=true){
         // No timing or scoring eliminates widths or selects a candidate.
         for(int w=1;w<=d.maxThreadsPerBlock/d.warpSize;w++){
-            Trial t(path,kernel,w,(warps+w-1)/w,1,bias_shared?size_t(2)*tiles*d.warpSize*w*sizeof(U):0);
+            Trial t(path,kernel,w,(warps*b.m.sheets+w-1)/w,b.m.sheets,bias_shared?size_t(2)*tiles*d.warpSize*w*sizeof(U):0);
             if(t.fits()){t.describe();all.push_back(t);}
         }
     };
@@ -31,10 +31,10 @@ vector<Trial> plans(const Bench& b) {
 // busiest SM under balanced placement, fewer CTAs and less shared memory.
 // No candidate is removed from the empirical model by this ordering.
 auto structural(const Trial& t,const Model& m,U ticks){
-    A route=nr+m.slots;
-    if(t.name=="gather"||t.name=="paged")route=nr+2*nr+2*m.unique;
-    if(t.name=="push")route=nr+2*nr+3*m.unique;
-    A extra=t.name=="paged"?(A(ticks)-1)*(A(weight_stride+plan_stride)*warps+4*total_cells):0;
+    A route=m.regions+m.slots;
+    if(t.name=="gather"||t.name=="paged")route=3*A(m.regions)+2*m.unique;
+    if(t.name=="push")route=3*A(m.regions)+3*m.push_words;
+    A extra=t.name=="paged"?(A(ticks)-1)*(A(weight_stride+plan_stride)*warps*m.sheets+4*A(m.neurons)):0;
     auto busy=((t.ctas+t.cfg.sms-1)/t.cfg.sms)*t.width;
     return std::make_tuple(A(ticks)*route+extra,t.cfg.local_bytes,busy,t.ctas,t.shared);
 }
@@ -194,6 +194,6 @@ int check_prefixes(Bench& b,const vector<Trial>& all,U ticks){
                 z.compare(ref,all[j].name+"_step"+std::to_string(step),true);
         }
     });
-    for(auto j:reps)logrow("TRAJECTORY",all[j].name,all[j].width,ticks,ticks*A(total_cells),firing,0,0);
+    for(auto j:reps)logrow("TRAJECTORY",all[j].name,all[j].width,ticks,ticks*A(b.m.neurons),firing,0,0);
     return 0;
 }

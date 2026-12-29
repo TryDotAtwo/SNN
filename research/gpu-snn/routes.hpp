@@ -1,82 +1,99 @@
-// Included in the study namespace. The local cell contract is fixed. Regional
-// input is a directed multigraph of unit contributions with one-step delay.
+// The arithmetic contract is the existing per-warp population. Repetition
+// changes the input size only when explicitly requested. SNN_ARCS always
+// names the complete labelled graph, including any inter-sheet arcs.
 #pragma once
 
 const char* setting(const char* name){
     const char* x=std::getenv(name);
     return x&&*x ? x : nullptr;
 }
+U natural(const char* arg);
 struct Routes {
     region_graph::Graph g{};
-    vector<U> plan=vector<U>(plan_words);
-    vector<U> incoming,outgoing;
-    bool packed=true, exact_input=false;
-    A unique=0, slots=0, max_in=0, max_out=0;
+    int sheets=1;
+    U regions=nr,neurons=total_cells,idbits=0;
+    vector<U> plan=vector<U>(plan_words),clock_plan,incoming,outgoing;
+    vector<vector<int>> rows;
+    bool packed=true, exact_input=false, explicit_graph=false;
+    A unique=0, push_words=0, slots=0, max_in=0, max_out=0;
     A connected=0;
     string identity;
 
-    // CSR stores (multiplicity-1, region) in a word. Split large multiplicities
-    // across words without dropping their high bits.
-    static vector<U> csr(const vector<vector<int>>& rows) {
-        constexpr unsigned bits=31-route_slot_shift;
-        constexpr size_t cap=size_t(1)<<(32-bits);
-        vector<U> z(nr+1);
-        for(U i=0;i<nr;i++){
+    // Bits for the source or destination identity depend on the input.
+    // Split a run longer than the remaining field can represent.
+    vector<U> csr(const vector<vector<int>>& lists) const {
+        const size_t cap=size_t(1)<<(32-idbits);
+        vector<U> z(regions+1);
+        for(U i=0;i<regions;i++){
             z[i]=U(z.size());
-            auto& row=rows[i];
+            auto& row=lists[i];
             for(size_t j=0;j<row.size();){
                 size_t to=j+1;
                 while(to<row.size()&&row[to]==row[j]&&to-j<cap)to++;
                 require(z.size()<UINT32_MAX,"CSR offset range");
-                z.push_back(U(row[j])|(U(to-j-1)<<bits));
+                z.push_back(U(row[j])|(U(to-j-1)<<idbits));
                 j=to;
             }
         }
-        z[nr]=U(z.size());
+        z[regions]=U(z.size());
         return z;
     }
-    void components(const vector<vector<int>>& forward, const vector<vector<int>>& back){
-        vector<U> order;
-        vector<char> seen(nr);
-        std::function<void(int)> visit=[&](int i){
-            if(seen[i])return;
-            seen[i]=1;
-            for(int j:forward[i])visit(j);
-            order.push_back(i);
-        };
-        for(U i=0;i<nr;i++)visit(i);
+
+    // Iterative Kosaraju. The local regions are internally strongly
+    // connected under the synthetic generator, including the two bridges.
+    void components(const vector<vector<int>>& forward){
+        vector<size_t> next(regions);vector<int> order,q;
+        vector<char> seen(regions);
+        for(U i=0;i<regions;i++)if(!seen[i]){
+            q.push_back(int(i));seen[i]=1;
+            while(!q.empty()){
+                int j=q.back();
+                if(size_t(next[j])==forward[j].size()){
+                    order.push_back(j);q.pop_back();continue;
+                }
+                int v=forward[j][next[j]++];
+                if(!seen[v]){seen[v]=1;q.push_back(v);}
+            }
+        }
         std::fill(seen.begin(),seen.end(),0);
-        A size=0;
-        std::function<void(int)> count=[&](int i){
-            if(seen[i])return;
-            seen[i]=1;
-            size+=g.size[i];
-            for(int j:back[i])count(j);
-        };
         U parts=0;
         for(auto it=order.rbegin();it!=order.rend();++it)if(!seen[*it]){
-            size=0;count(*it);connected=std::max(connected,size);parts++;
+            A size=0;++parts;
+            q.clear();q.push_back(*it);seen[*it]=1;
+            for(size_t i=0;i<q.size();++i){
+                int j=q[i];size+=g.size[j%nr];
+                for(int v:rows[j])if(!seen[v]){seen[v]=1;q.push_back(v);}
+            }
+            connected=std::max(connected,size);
         }
-        logrow("ROI_SCC",parts,connected,total_cells);
+        logrow("ROI_SCC",parts,connected,neurons);
     }
+
     void input(bool exact){
         exact_input=exact;
         auto file=setting("SNN_ARCS");
         auto owner=setting("SNN_GROUPS");
-        require(exact||(!file&&!owner),"custom graphs require a clocked execution mode");
+        auto count=setting("SNN_SHEETS");
+        require(exact||(!file&&!owner&&!count),"custom networks require a clocked execution mode");
+        U k=count?natural(count):1;
+        // The archived host side uses signed 32-bit cell offsets.
+        require(k&&k<=U(INT_MAX/total_cells),"network exceeds signed cell index range");
+        sheets=int(k);neurons=k*total_cells;regions=k*nr;
+        idbits=32-__builtin_clz(regions-1);
+        require(idbits<=29,"route label range");
+        rows.resize(regions);
+        explicit_graph=file!=nullptr;
         if(!file)g=region_graph::build_matched();
-        else {
+        else{
             std::ifstream f(file);
             require(f.good(),"cannot read SNN_ARCS");
-            // Two whitespace-delimited IDs per line, any order. Equal rows
-            // represent parallel edges. Never infer a reverse edge.
             string line;
             while(std::getline(f,line)){
                 std::istringstream in(line);in>>std::ws;
                 if(in.eof())continue;
                 A s,t;string rest;
-                require((in>>s>>t)&&s<nr&&t<nr&&!(in>>rest),"invalid SNN_ARCS record");
-                g.neighbors[t].push_back(int(s));
+                require((in>>s>>t)&&s<regions&&t<regions&&!(in>>rest),"invalid SNN_ARCS record");
+                rows[t].push_back(int(s));
             }
             require(f.eof(),"reading SNN_ARCS");
         }
@@ -98,59 +115,63 @@ struct Routes {
             require(i==int(nr)&&(!owner||!(stream>>rest)),"SNN_GROUPS length or sum");
             g.warp_roi_start[warps]=i;g.block_roi_start[blocks]=i;
         }
-        vector<vector<int>> from(nr),to(nr);
-        std::ostringstream key;
-        for(U i=0;i<nr;i++){
-            auto& row=g.neighbors[i];
+        if(!exact)require(region_build_plan(plan.data(),plan.size())==0,"historical routing plan");
+    }
+
+    void encode(){
+        vector<vector<int>> to(regions);
+        std::ostringstream key;key<<sheets<<':';
+        for(U i=0;i<regions;i++){
+            auto& row=rows[i];
             std::sort(row.begin(),row.end());
-            // Integer counts fit in the selected accumulator. Include a
-            // margin from the actual largest finite local drive before
-            // half conversion and reset. Reject invalid model inputs.
-            A upper=A(portal_lanes)*row.size();
-            require(upper<=UINT32_MAX,"regional count outside uint32");
-            require(double(upper)*region_snn::scale<=65504.-(tensor_fanin+inputs+3),
-                    "possible FP16 overflow in regional drive");
+            require(row.size()<=UINT32_MAX/portal_lanes,"regional count outside uint32");
+            U upper=U(row.size())*portal_lanes;
+            // Monotone integer -> FP32 -> scaled half. The maximum
+            // finite half current 65504 still has half an ulp of headroom
+            // (16) before overflow. With this generator all remaining
+            // positive terms combined, including subthreshold leak, are < 16.
+            require(std::isfinite(fast_reference::half_round(float(upper)*region_snn::scale)),
+                    "regional drive can overflow FP16");
             packed &= upper<=current_limit;
             max_in=std::max<A>(max_in,row.size());
-            from[i]=row;
-            for(int s:row)to[s].push_back(i);
-            key<<g.warp[i]<<'/'<<g.size[i]<<':';
+            for(int s:row)to[s].push_back(int(i));
+            key<<g.warp[i%nr]<<'/'<<g.size[i%nr]<<':';
             for(int s:row)key<<s<<',';
             key<<'.';
         }
         for(auto& row:to)max_out=std::max<A>(max_out,row.size());
         identity=key.str();
-        incoming=csr(from);outgoing=csr(to);
-        unique=incoming.size()-(nr+1);
-        components(to,from);
-        if(!file&&!owner){
-            require(region_build_plan(plan.data(),plan.size())==0,"input routing plan");
-            for(int w=0;w<warps;w++)for(int j=4;j<plan_stride;j++)slots+=plan[w*plan_stride+j]!=0;
-        } else for(int w=0;w<warps;w++){
-            int begin=g.warp_roi_start[w],end=g.warp_roi_start[w+1];
-            U* p=plan.data()+size_t(w)*plan_stride;
-            p[0]=end-begin;p[1]=begin;p[2]=0;
+        incoming=csr(rows);outgoing=csr(to);
+        unique=incoming.size()-(regions+1);push_words=outgoing.size()-(regions+1);
+        components(to);
+        clock_plan.resize(size_t(sheets)*compute_plan_words);
+        for(int w=0;w<warps*sheets;w++){
+            const int offset=(w/warps)*int(nr);
+            const int begin=offset+g.warp_roi_start[w%warps],end=offset+g.warp_roi_start[w%warps+1];
+            U* p=clock_plan.data()+size_t(w)*plan_stride;
+            p[0]=end-begin;p[1]=begin;p[2]=idbits;
             if(!packed)continue;
-            // Layer j contains the j-th occurrence of each source for
-            // every receiving ROI. Common terms are shared within a warp.
+            // One membership bit for each of at most three recipients,
+            // not a 21-bit expanded multiplier. The remaining bits identify
+            // the absolute source in the labelled, possibly lifted network.
             std::map<int,vector<U>> masks;
             for(int i=begin;i<end;i++){
                 int prev=-1;size_t j=0;
-                for(int s:g.neighbors[i]){
+                for(int s:rows[i]){
                     if(s!=prev){prev=s;j=0;}
                     auto& list=masks[s];
                     if(j==list.size())list.push_back(0);
-                    list[j++]|=U(1)<<(current_bits*(i-begin));
+                    list[j++]|=U(1)<<(i-begin);
                 }
             }
             unsigned used=0;
             for(auto& item:masks)for(U mask:item.second){
-                if(used<plan_stride-4)p[4+used]=(U(item.first)<<route_slot_shift)|mask;
+                if(used<plan_stride-4)p[4+used]=(U(item.first)<<3)|mask;
                 used++;
             }
             packed &= used<=plan_stride-4;
             slots+=used;p[3]=(used+31)/32;
         }
-        logrow("ROUTES",int(packed),packed?slots:0,unique,max_in,max_out,incoming.size(),outgoing.size());
+        logrow("ROUTES",int(packed),packed?slots:0,unique,max_in,max_out,incoming.size(),outgoing.size(),idbits);
     }
 };
