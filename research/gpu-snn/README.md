@@ -1,5 +1,7 @@
 # Resident network study
 
+[Review and evidence map in Russian](literature/README.md) · [Controlled GPU experiments](clocked.md) · [Adaptive execution and command line](selection.md) · [Paired SHD predictions](shd-paired.md) · [Public data](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/main/research/gpu-snn)
+
 The question is how many **useful steps of one connected network** fit on one GPU, under an explicit contract for communicating spikes. A rate of local updates counts every neuron's own integration step. An exact global step also requires every destination to receive each source publication once in generation order. The two rates answer different questions.
 
 ## Evidence and controls
