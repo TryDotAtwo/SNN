@@ -1,7 +1,7 @@
 // Direct comparison of execution paths. The single-device program uses
 // its own cold structural decision, not a user-selected slow control.
 #pragma once
-int transport(Bench& b,const vector<Trial>& all,U ticks,U rounds,U warm,double ready){
+int transport(Bench& b,const vector<Trial>& all,U ticks,U rounds,U warm,double ready,Admission& admission){
     vector<Trial> one,group;
     for(auto& t:all)(t.linked?group:one).push_back(t);
     require(!one.empty()&&!group.empty(),"comparison needs both execution paths");
@@ -37,6 +37,7 @@ int transport(Bench& b,const vector<Trial>& all,U ticks,U rounds,U warm,double r
         double gpu=median(t.times),total=median(wall);
         logrow("SERVICE",t.name,gpu,total,ticks*1.e-6*b.m.neurons/total);
     }
+    admission.record(d,bool(all[cold].linked),single,multi);
     logrow("TRANSPORT_END",rounds);
     return 0;
 }

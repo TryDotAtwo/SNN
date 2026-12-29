@@ -116,6 +116,15 @@ struct NodeMap {
     // Equal occupancy and capacity profiles are interchangeable at this
     // stage. The later physical assignment restores the actual peer graph.
     Split partition()const{
+        // A source contributes to [a,n) exactly on the interval
+        // owner(source) < a <= last_target(source). Accumulate through a
+        // difference array, avoiding an entire sweep at every last rank.
+        vector<int> suffix(n+1);
+        for(U s=0;s<m.regions;s++)if(!demands[s].empty()){
+            int end=demands[s].back();
+            if(end>owner[s]){++suffix[owner[s]+1];--suffix[end+1];}
+        }
+        std::partial_sum(suffix.begin(),suffix.end(),suffix.begin());
         std::map<std::pair<int,vector<int>>,Split> memo;
         std::function<Split(int,vector<int>)> solve;
         solve=[&](int lo,vector<int> rem)->Split{
@@ -126,6 +135,10 @@ struct NodeMap {
             for(int i:rem){cap+=gpu[i].capacity;largest=std::max(largest,gpu[i].capacity);}
             Split best;
             if(cap<n-lo)return best;
+            if(rem.size()==1){
+                auto& d=gpu[rem[0]];
+                return lo?Split{A(suffix[lo]),d.busy(n-lo,d.shape(n-lo)),{n}}:best;
+            }
             auto count=incoming(lo,std::min(n,lo+largest));
             std::set<std::tuple<string,int>> visited;
             for(size_t j=0;j<rem.size();j++){
@@ -151,6 +164,17 @@ struct NodeMap {
         };
         vector<int> all(gpu.size());std::iota(all.begin(),all.end(),0);
         return solve(0,all);
+    }
+
+    // Hardware-derived epsilon constraint for the next point of the
+    // discrete Pareto frontier. All legal widths remain available.
+    void restrict_busy(int ceiling){
+        for(auto& d:gpu){
+            int capacity=0;
+            for(auto a:d.shapes)
+                capacity=std::max(capacity,std::min(a.capacity,(ceiling/a.w)*a.w*d.sm));
+            d.capacity=capacity;
+        }
     }
 
     struct Layout {

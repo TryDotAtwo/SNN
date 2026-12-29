@@ -60,9 +60,9 @@ struct Decision {
     double wall=0;
 };
 
-Decision adapt(Bench& b,const vector<Trial>& all,U ticks,A work,A spend,const string& path){
+Decision adapt(Bench& b,const vector<Trial>& all,U ticks,A work,A spend,const string& path,size_t preset=SIZE_MAX){
     auto start=StudyClock::now();
-    auto cold=structural_choice(all,b.m,ticks);
+    auto cold=preset<all.size()?preset:structural_choice(all,b.m,ticks);
     auto rows=history(path,b,all,ticks,cold,work,spend);
     Policy policy(rows,all.size(),cold);
     Decision result{cold,{},0};

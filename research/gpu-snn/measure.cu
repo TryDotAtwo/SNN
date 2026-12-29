@@ -519,6 +519,7 @@ int markers(Bench& b,Trial t,U ticks) {
 
 #include "node.hpp"
 #include "execution.hpp"
+#include "admission.hpp"
 #include "transport.hpp"
 #include "paired.hpp"
 
@@ -561,16 +562,40 @@ int execute(int argc,char** argv){
     b.adjacency();
     auto all=plans(b);
     auto path=cache(argv[0]);
-    if(!pair)node::extend(b,all,audit||panel||cross||std::ifstream(path).good());
+    Admission admission;
+    bool profiled=false;
+    if(!pair&&!cross&&!panel&&!audit){
+        std::ifstream previous(path);
+        if(previous){
+            unsigned mw=0;double price=0;string first,key;
+            std::getline(previous,first);
+            std::istringstream header(first);
+            if((header>>mw>>price)&&mw&&price>0&&std::isfinite(price)&&std::getline(previous,key)){
+                auto prefix=signature(b,all,ticks,mw);
+                profiled=key.size()>prefix.size()&&key.compare(0,prefix.size(),prefix)==0
+                         &&key.find("/link/",prefix.size())!=string::npos;
+            }
+        }
+    }
+    if(cross||(!pair&&!audit&&!panel&&!profiled))admission.begin(path,b,all,ticks,work,cross);
+    auto connecting=StudyClock::now();
+    if(!pair&&admission.choice!=0)node::extend(b,all,audit||panel||cross||profiled||admission.choice==1,panel||(!pair&&!cross&&!audit&&profiled));
+    admission.activation=elapsed(connecting);
+    if(!pair)logrow("ACTIVATION_US",admission.activation);
     if(all.empty())return cpu();
     logrow("READY",ticks,work,seed,all.size(),elapsed(start));
-    if(cross)return transport(b,all,ticks,work,natural(argv[5]),elapsed(start));
+    if(cross)return transport(b,all,ticks,work,natural(argv[5]),elapsed(start),admission);
     if(pair)return comparison(b,all,m.verified_cover(),ticks,work,natural(argv[5]),path);
     if(panel)return compare_layouts(b,all,ticks,work,path);
     if(audit)return check_prefixes(b,all,ticks);
 
     auto fit=StudyClock::now();
-    auto decision=adapt(b,all,ticks,work,work-1,path);
+    // A recommendation to open remote contexts never bypasses the
+    // current occupancy, memory and connectivity checks.
+    size_t preset=all.size();
+    if(admission.choice==1)for(size_t i=0;i<all.size();++i)
+        if(all[i].linked&&all[i].linked->identity==admission.layout)preset=i;
+    auto decision=adapt(b,all,ticks,work,work-1,path,preset);
     auto& t=all[decision.action];
     size_t probes=decision.device.size();
     for(size_t i=probes;i<work;++i)decision.device.push_back(b.run(t,ticks));

@@ -254,7 +254,7 @@ struct Group : Distributed {
 } // namespace node
 
 namespace node {
-void extend(Bench& b,vector<Trial>& all,bool compare){
+void extend(Bench& b,vector<Trial>& all,bool compare,bool frontier=false){
     int count=0;checked(cudaGetDeviceCount(&count));
     if(count<2)return;
     // For the traffic-only cold objective, the same local representation
@@ -271,26 +271,38 @@ void extend(Bench& b,vector<Trial>& all,bool compare){
     auto then=std::chrono::steady_clock::now();
     NodeMap nd(b.m,count,fn);
     if(nd.gpu.size()<2){logrow("NO_COHORT",nd.gpu.size());return;}
-    auto split=nd.partition();
-    if(split.flow==UINT64_MAX){logrow("NO_RESIDENT_SPLIT",nd.n);return;}
-    auto layout=nd.map(split);
-    auto solver=std::make_shared<Group>(nd,layout);
-    double planner=std::chrono::duration<double,std::micro>(std::chrono::steady_clock::now()-then).count();
-    logrow("PLACEMENT_US",planner);
-    try{
-        solver->prepare(nd,layout,b.hostw);
-    }catch(const std::runtime_error& e){
-        // No grid has been submitted. Preserve a viable one-GPU fallback
-        // on a resource failure. Never retry after an in-flight error.
-        logrow("COHORT_UNAVAILABLE",e.what());
-        cudaGetLastError();
-        return;
+    for(;;){
+        auto split=nd.partition();
+        if(split.flow==UINT64_MAX){
+            if(all.empty()||!all.back().linked)logrow("NO_RESIDENT_SPLIT",nd.n);
+            return;
+        }
+        auto layout=nd.map(split);
+        auto solver=std::make_shared<Group>(nd,layout);
+        double planner=std::chrono::duration<double,std::micro>(std::chrono::steady_clock::now()-then).count();
+        logrow("PLACEMENT_US",planner);
+        logrow("OBJECTIVE",split.flow,split.busy);
+        try{
+            solver->prepare(nd,layout,b.hostw);
+        }catch(const std::runtime_error& e){
+            // No grid has been submitted. Preserve a viable one-GPU fallback
+            // on a resource failure. Never retry after an in-flight error.
+            logrow("COHORT_UNAVAILABLE",e.what());
+            cudaGetLastError();
+            return;
+        }
+        int peak=0,ctas=0;size_t sh=0;
+        for(auto& p:solver->ranks){
+            peak=std::max(peak,p->shape.w);ctas+=p->grid;sh=std::max(sh,p->shape.shared);
+        }
+        Trial next(b.m.packed?"mesh":"meshpull",fn,peak,ctas,b.m.sheets,sh);
+        next.linked=solver;next.describe();all.push_back(std::move(next));
+        // Minimize distinct transfers under a successively stricter bound
+        // on peak work. A missed point with at least this much work and at
+        // least as many transfers is dominated in the two stated objectives.
+        if(!frontier||split.busy<=1)return;
+        nd.restrict_busy(split.busy-1);
+        then=std::chrono::steady_clock::now();
     }
-    int peak=0,ctas=0;size_t sh=0;
-    for(auto& p:solver->ranks){
-        peak=std::max(peak,p->shape.w);ctas+=p->grid;sh=std::max(sh,p->shape.shared);
-    }
-    Trial next(b.m.packed?"mesh":"meshpull",fn,peak,ctas,b.m.sheets,sh);
-    next.linked=solver;next.describe();all.push_back(std::move(next));
 }
 }
