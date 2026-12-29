@@ -2,6 +2,7 @@
 // Compile the original relay separately using the supplied input's build flags.
 #include "region_snn.cu"
 #include <iostream>
+#include <fstream>
 #include <iomanip>
 #include <random>
 #include <numeric>
@@ -169,6 +170,51 @@ Last reference(const Model& m,const vector<float>& weights,int ticks) {
     }
     return a;
 }
+// Export the logical input to a simulator on the same machine. All fields
+// are little-endian, in device cell order, not generated from its output.
+void write_input(const char* path,const Model& m,const vector<float>& w,const Last& last,U ticks,U seed) {
+    static_assert(sizeof(U)==4 && sizeof(float)==4 && inputs==2);
+    std::ofstream f(path,std::ios::binary);
+    auto write=[&](const auto& x){f.write((const char*)x.data(),x.size()*sizeof(x[0]));};
+    const auto& g=m.g;
+    vector<U> h={1,U(total_cells),nr,U(m.arcs),U(portal_lanes),U(tensor_cells),U(region_snn::cells),ticks,seed};
+    write(h);write(vector<float>{fast_reference::half_round(FAST_LIF_LEAK),region_snn::scale});
+    vector<U> labels(total_cells),ports(total_cells,nr*portal_lanes),off{0},sources;
+    vector<float> bias(total_cells);
+    struct Edges {vector<U> a,b; vector<float> value;
+        void put(U src,U dst,float weight){a.push_back(src);b.push_back(dst);value.push_back(weight);}
+    } first,other;
+    for(unsigned i=0;i<nr;i++){
+        for(int src:g.neighbors[i])sources.push_back(src);
+        off.push_back(sources.size());
+        int start=g.warp[i]*region_snn::cells, nt=g.tensor_tiles[i], nc=g.cuda_groups[i]*32;
+        auto slab=w.data()+g.warp[i]*region_snn::weight_stride;
+        auto tb=slab+tiles*256, cw=tb+tensor_cells,cb=cw+groups*inputs*32,back=cb+groups*32;
+        int ti=g.tensor_first[i]*128,ci=g.cuda_first[i]*32;
+        for(int t=0;t<nt;t++)for(int r=0;r<16;r++)for(int c=0;c<8;c++){
+            int offset=t*128+fast_reference::device_cell(r,c);
+            int dst=start+ti+offset; labels[dst]=i;bias[dst]=tb[ti+offset];
+            for(int k=0;k<16;k++){
+                int src=start+ti+128*((t+1)%nt)+fast_reference::device_cell(8*(k/8)+c,k%8);
+                first.put(src,dst,slab[256*(t+g.tensor_first[i])+r*16+k]);
+            }
+            if(offset<nc)first.put(start+tensor_cells+ci+offset,dst,back[ci+offset]);
+        }
+        for(int u=0;u<nc;u++){
+            int idx=ci+u,dst=start+tensor_cells+idx;
+            labels[dst]=i;bias[dst]=cb[idx];
+            if(u<portal_lanes)ports[dst]=i*portal_lanes+u;
+            for(int e=0;e<inputs;e++)
+                (e?other:first).put(start+ti+(u+128*e)%(nt*128),dst,cw[(idx/32*inputs+e)*32+idx%32]);
+        }
+    }
+    write(labels);write(ports);write(off);write(sources);write(bias);
+    for(auto ep:{&first,&other}){
+        write(vector<U>{U(ep->a.size())});write(ep->a);write(ep->b);write(ep->value);
+    }
+    write(last.v);write(last.s);f.close();
+    require(f.good(),"failed to export simulator input");
+}
 
 struct Trial {
     string name;
@@ -271,7 +317,7 @@ static void describe_device() {
            d.sharedMemPerMultiprocessor,d.cooperativeLaunch,free_b,total);
 }
 int run(int argc,char**argv) {
-    if(argc!=5) throw std::invalid_argument("measure TICKS SAMPLES SEED WARMUPS");
+    if(argc!=5&&argc!=6) throw std::invalid_argument("measure TICKS SAMPLES SEED WARMUPS [EXPORT]");
     U ticks=std::stoul(argv[1]); int samples=std::stoi(argv[2]);U seed=std::stoul(argv[3]);int warmups=std::stoi(argv[4]);
     require(ticks>=2&&ticks<=std::min(0xffffffffu/unsigned(portal_lanes),0xffffffffu>>5)&&samples>0&&warmups>=0,"bad measurement arguments");
     std::cout<<std::setprecision(12); describe_device();
@@ -347,6 +393,7 @@ int run(int argc,char**argv) {
         for(string x:{"sync","direct","frozen"})
             if(final.count(x))final[x].compare(final["relay"],x+"_vs_relay");
     }
+    if(argc==6){ require(final.count("sync"),"export needs the clocked reference");write_input(argv[5],m,b.hostw,final.at("sync"),ticks,seed); }
     if(stamp.fits()){
         double us=b.run(stamp,ticks);
         logrow("INSTRUMENT",seed,ticks,us,ticks*1e-6*total_cells/us);
