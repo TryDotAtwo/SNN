@@ -62,16 +62,12 @@ def models():
             print('CHECKPOINT',archive,path,len(buf),sha,sep=',',flush=True)
             (base/(model+'.f32le')).write_bytes(buf)
             if not need:break
-    primary="legacy/38b1d0ce917ae6bd1c04.zip"
-    if need:
-        extract(primary,lambda name:'paired_4090/speech/out/' in name and name.endswith('weights.f32le'))
-    if need:
-        folders=json.load(U.urlopen(prefix+'api/datasets/'+ds+'/tree/'+rev+'/legacy',timeout=20))
-        for row in folders:
-            path=row['path']
-            if path==primary or not path.endswith('.zip'):continue
-            extract(path,lambda name:'speech' in name and name.endswith('weights.f32le'))
-            if not need:break
+    location={'fits':'legacy/38b1d0ce917ae6bd1c04.zip',
+              'native':'legacy/d92ac0878287d59c4e93.zip'}
+    for k,sha in expected.items():
+        if sha in need:
+            path='results/events/paired_4090/speech/out/'+k+'/weights.f32le'
+            extract(location[k],lambda name:name==path)
     for k,sha in expected.items():
         if hashlib.sha256((base/(k+'.f32le')).read_bytes()).hexdigest()!=sha:
             raise RuntimeError('checkpoint identity')

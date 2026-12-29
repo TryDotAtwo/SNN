@@ -13,7 +13,7 @@
 
 using Clock=std::chrono::steady_clock;
 struct Metric { double loss,accuracy,seconds; uint32_t samples,updates; };
-struct Report { int pred=-1,self=-1,other=-1,zero=-1,position=-1; double us=0; };
+struct Report { int changed=0,abs_delta=0,pred=-1,self=-1,other=-1,zero=-1,position=-1; double us=0; };
 
 template<class P> P symbol(void* d,const char* name) {
     auto f=reinterpret_cast<P>(dlsym(d,name));
@@ -51,10 +51,11 @@ static std::vector<int> donors(int n){
 int main(int argc,char** argv) try {
     check(argc==7||argc==8,"service MODE SO CHECKPOINT H5 TRAIN|TEST PREFIX [HEAD|COUNTS]");
     std::string mode=argv[1],prefix=argv[6];
-    bool fits=mode=="fits",replay=mode=="replay",cut=mode=="cut",census=mode=="census";
+    bool fits=mode=="fits",replay=mode=="replay",cut=mode=="cut",training_scan=mode=="train-scan",trim=mode=="trim";
+    bool census=mode=="census"||training_scan;
     bool extract=mode=="features"||mode=="direct",direct=mode=="direct";
     bool timed=mode=="service"||fits;
-    check(timed||extract||replay||cut||census,"unknown mode");
+    check(timed||extract||replay||cut||census||trim,"unknown mode");
     check(std::string(argv[5])=="TRAIN"||std::string(argv[5])=="TEST","split");
     const hsize_t samples=std::string(argv[5])=="TRAIN"?8156:2264;
     int n=int(samples);
@@ -125,7 +126,12 @@ int main(int argc,char** argv) try {
     auto weights=read_array<float>(argv[3]);
     std::vector<int> is_a(r);
     if(!fits)for(unsigned j=0;j<fine_features;j++)is_a[j*r/fine_features]=1;
-    if(argc==8&&!census){
+    if(trim){
+        check(argc==8&&samples==2264,"trim arguments");
+        auto mask=read_array<unsigned char>(argv[7]);
+        check(mask.size()==size_t(hidden),"trim size");
+        check(!symbol<int(*)(const unsigned char*)>(so,"study_mask")(mask.data()),"trim mask");
+    }else if(argc==8&&!census){
         auto head=read_array<float>(argv[7]);
         int off=symbol<int(*)()>(so,"study_offset")();
         check(head.size()==(d+1)*classes&&off+head.size()<=weights.size(),"head shape");
@@ -159,6 +165,10 @@ int main(int argc,char** argv) try {
         if(std::getenv("SAVE_COUNTS"))raw.open(prefix+".counts",std::ios::binary);
     }
     if(census){check(argc==8,"missing reference");reference.open(argv[7],std::ios::binary);}
+    if(trim){
+        check(std::getenv("STUDY_FULL_COUNTS"),"reference counts");
+        reference.open(std::getenv("STUDY_FULL_COUNTS"),std::ios::binary);
+    }
     int total=0,self=0,other=0,zero=0,diff=0;
     double elapsed=0;
     for(int pos=0;pos<n;pos++){
@@ -178,9 +188,19 @@ int main(int argc,char** argv) try {
                 raw.write((char*)after.data(),sizeof(uint32_t)*d);
             }
         }
-        if(census){
-            check(bool(reference.read((char*)before.data(),d*sizeof(uint32_t))),"missing counts");
-            check(!counts(after.data())&&after==before,"activity instrument changed output");
+        if(census||trim){
+            check(bool(reference.read((char*)before.data(),d*sizeof(uint32_t))),"missing reference");
+            if(training_scan){
+                check(samples==8156&&!features(feat.data())&&!std::memcmp(feat.data(),before.data(),d*sizeof(float)),
+                      "training scan changed features");
+            }else{
+                check(!counts(after.data()),"counts");
+                if(census)check(after==before,"activity instrument changed output");
+                if(trim)for(int k=0;k<d;k++){
+                    a.changed+=after[k]!=before[k];
+                    a.abs_delta+=std::abs(int(after[k])-int(before[k]));
+                }
+            }
         }
         if(replay){
             check(!counts(before.data()),"prior counts");
@@ -214,12 +234,14 @@ int main(int argc,char** argv) try {
     std::ofstream log(prefix+".csv");
     log<<"i,position,y,pred";
     if(timed)log<<",us";
+    if(trim)log<<",changed_bins,l1";
     if(replay)log<<",self,donor_i,donor_pred,zero_pred";
     log<<"\n"<<std::fixed<<std::setprecision(3);
     for(int i=0;i<n;i++){
         const Report& a=report[i];
         log<<i<<','<<a.position<<','<<labels_raw[i]<<','<<a.pred;
         if(timed)log<<','<<a.us;
+        if(trim)log<<','<<a.changed<<','<<a.abs_delta;
         if(replay)log<<','<<a.self<<','<<donor[i]<<','<<a.other<<','<<a.zero;
         log<<'\n';
     }
