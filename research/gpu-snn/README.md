@@ -13,6 +13,14 @@ On the fitted graph, the undirected projection has 546,298,732 edges. The direct
 * Measure reuse and omissions with generation stamps in a separate diagnostic. A latest-value mailbox may be read repeatedly and overwritten before reading. Relay sweeps count neither. Recording a trace can change scheduling, so never assign its delivery statistics to the untouched throughput run.
 * For fixed-work comparisons keep the actual graph, weights and step count. For capacity comparisons specify the graph construction and number of connected components. Do not count padding, disconnected replicas or relay lanes as neurons.
 
+## Bayesian decisions in research and execution
+
+For research, compare the next experiment with the best action available now, including proceeding without another measurement. Reuse compatible evidence and update the choice of method, experiment or stopping point after each result. Skip gains too small to affect the research objective.
+
+For automatic selection, the normal execution path must make that decision itself. Start with feasible plans for the actual input, available devices, live memory and topology. Preserve the evaluation contract and a general fallback. Use only observations available at decision time. Update estimates and uncertainty after each result, then choose the next probe or execute the best supported plan. Benchmarking every candidate and choosing a winner afterwards, or having a person choose from a table, does not establish adaptive selection.
+
+At both levels, estimate the expected benefit of a better decision over the remaining workload relative to acting now. Probe only when that benefit exceeds the full incremental cost, including preparation, compilation, transfers, rentals, repeats and lost execution time. Avoid double counting overlapping costs. Ground priors and stopping rules in relevant evidence or constraints. When probabilities are unsupported, use defensible ranges and identify what would change the choice. Mandatory correctness checks remain independent of optional tuning.
+
 ## Selection and limitations
 
 Keep the user's delivery contract fixed before any timing. The fastest executable implementation of one contract cannot replace a different one. Use kernel occupancy and live device resources to assess feasibility. Count setup and calibration separately. Stopping is tied to a measurable decision, such as whether the same graph fits and whether synchronization or useful output changes an inference claim. Historical geometry and schedules are retained as experimental inputs, including the graph fit to modularity and distance. They are not evidence of biological fidelity.
