@@ -15,6 +15,7 @@
 extern "C" const void *stamp_fn();
 extern "C" const void *sync_fn();
 extern "C" const void *lift_fn();
+extern "C" const void *marker_fn();
 namespace study {
 using namespace region_snn;
 using namespace warp_bench;
@@ -245,7 +246,7 @@ struct Bench {
         hostw(generate_weights(k*warps,s)),
         weights(hostw.size()),voltage(k*total_cells),
         plan(compute_plan_words+size_t(k)*blocks*relay_plan_stride),
-        boxes(size_t(std::max(k,2))*nr),spikes(k*total_cells),trace(7*warps*64+nr) {
+        boxes(size_t(std::max(k,2))*nr),spikes(k*total_cells),trace(7*warps*64+size_t(k)*nr) {
         upload(weights.data,hostw);upload(plan.data,m.cover(k));
     }
     double run(const Trial& t,U ticks,Last* out=nullptr) {
@@ -263,7 +264,7 @@ struct Bench {
         CUDA(cudaMemsetAsync(boxes.data,0,sizeof(U)*std::max(2,max_k)*nr));
         int period=t.poll;
         U* no_sweeps=nullptr;
-        U* trace_ptr=t.name=="stamp"?trace.data:nullptr;
+        U* trace_ptr=(t.name=="stamp" || t.name=="marker")?trace.data:nullptr;
         void* arg[]={&weights.data,&plan.data,&boxes.data,&voltage.data,&spikes.data,&ticks,&period,&trace_ptr,&no_sweeps};
         CUDA(cudaEventRecord(r.start));
         CUDA(cudaLaunchCooperativeKernel(t.fn,t.ctas,t.width*32,arg,t.shared,nullptr));
@@ -316,9 +317,58 @@ static void describe_device() {
     logrow("DEVICE",d.name,d.major,d.minor,d.multiProcessorCount,d.regsPerMultiprocessor,d.maxThreadsPerBlock,
            d.sharedMemPerMultiprocessor,d.cooperativeLaunch,free_b,total);
 }
+// Steady one-hot source audit. With all synapses zero and a 1.0 bias on
+// the 30 portal neurons of exactly one source, its packet has count P.
+// Every other portal is silent: a single P/2048 input cannot raise an
+// initially silent cell to threshold with the specified leak.
+int markers(Bench& b,Trial t,U ticks) {
+    const Model& m=b.m;
+    const auto& g=m.g;
+    const unsigned k=t.degree;
+    require(t.fits(),"tracing launch must be resident");
+    require(m.arcs>0&&portal_lanes*region_snn::scale<1-fast_reference::half_round(FAST_LIF_LEAK),
+            "passive destinations may fire");
+    CUDA(cudaMemset(b.weights.data,0,b.hostw.size()*sizeof(float)));
+    vector<float> ones(portal_lanes,1.f);
+    vector<U> received(k*nr),expected(k*nr);
+    A local=0,untwisted=0,shifted=0,missing=0,extra=0,wrong=0;
+    double elapsed=0;
+    for(unsigned src=0;src<k*nr;++src){
+        unsigned c=src/nr, j=src%nr;
+        auto portal=b.weights.data+size_t(c*warps+g.warp[j])*region_snn::weight_stride+
+            tiles*256+tensor_cells+groups*inputs*32+32*g.cuda_first[j];
+        upload(portal,ones);
+        CUDA(cudaMemset(b.trace.data,0xff,received.size()*sizeof(U)));
+        elapsed+=b.run(t,ticks);
+        CUDA(cudaMemcpy(received.data(),b.trace.data,sizeof(U)*received.size(),cudaMemcpyDeviceToHost));
+        CUDA(cudaMemset(portal,0,portal_lanes*sizeof(float)));
+        std::fill(expected.begin(),expected.end(),0);
+        // Traverse outgoing graph edges; the production plan uses incoming lists.
+        for(int i:g.neighbors[j]) {
+            const int a=g.block[j],z=g.block[i];
+            int dest=c;
+            if(a==z)++local;
+            else if(!m.twists.count(std::minmax(a,z)))++untwisted;
+            else {++shifted;dest=(int(c)+int(k)+(a<z?1:-1))%int(k);}
+            expected[dest*nr+i]+=portal_lanes;
+        }
+        for(size_t dst=0;dst<expected.size();++dst)if(received[dst]!=expected[dst]){
+            if(received[dst]==0)++missing;
+            else if(expected[dst]==0)++extra;
+            else ++wrong;
+            if(missing+extra+wrong==1)logrow("FIRST_MARKER_DIFF",src,dst,received[dst],expected[dst]);
+        }
+    }
+    require(shifted==k*m.twisted&&local+untwisted+shifted==k*m.arcs,"marker coverage");
+    logrow("MARKER",ticks,k,k*nr,A(k*nr)*k*nr,local,untwisted,shifted,missing,extra,wrong,elapsed);
+    return (missing||extra||wrong)?2:0;
+}
+
 int run(int argc,char**argv) {
-    if(argc!=5&&argc!=6) throw std::invalid_argument("measure TICKS SAMPLES SEED WARMUPS [EXPORT]");
-    U ticks=std::stoul(argv[1]); int samples=std::stoi(argv[2]);U seed=std::stoul(argv[3]);int warmups=std::stoi(argv[4]);
+    bool audit=argc==3&&string(argv[1])=="--marker";
+    if(audit)std::swap(argv[1],argv[2]);
+    if(!audit&&argc!=5&&argc!=6) throw std::invalid_argument("measure TICKS SAMPLES SEED WARMUPS [EXPORT] | --marker TICKS");
+    U ticks=std::stoul(argv[1]); int samples=audit?1:std::stoi(argv[2]);U seed=audit?0:std::stoul(argv[3]);int warmups=audit?0:std::stoi(argv[4]);
     require(ticks>=2&&ticks<=std::min(0xffffffffu/unsigned(portal_lanes),0xffffffffu>>5)&&samples>0&&warmups>=0,"bad measurement arguments");
     std::cout<<std::setprecision(12); describe_device();
     const auto& device=runner().device;
@@ -334,13 +384,18 @@ int run(int argc,char**argv) {
     Trial cover("cover",lift_fn(),relay.physical_warps,blocks,1,relay.shared);
     size_t free_b,total;CUDA(cudaMemGetInfo(&free_b,&total));
     const size_t resident=size_t(cover.cfg.sms)*cover.cfg.blocks_per_sm/blocks;
-    const size_t per_copy=4*(size_t(weight_stride)*warps+2*total_cells+nr+blocks*relay_plan_stride);
+    const size_t per_copy=4*(size_t(weight_stride)*warps+2*total_cells+2*nr+blocks*relay_plan_stride);
     const size_t base_reserve=per_copy+4*(compute_plan_words*2+nr*hybrid_cta::stride_words+nr+7*warps*64);
     int k=int(std::min(resident,free_b>base_reserve?(free_b-base_reserve)/per_copy:0));
     if(!m.twists.size()) k=std::min(k,1);
     k=std::max(1,k);
     if(k>1){cover.degree=k;cover.ctas=blocks*k;append(cover);}
     Bench b(m,seed,k);
+    if(audit) {
+        Trial t("marker",marker_fn(),relay.physical_warps,k*blocks,k,relay.shared);
+        t.describe();
+        return markers(b,t,ticks);
+    }
     vector<Trial> choices;
     // All CTA widths allowed by the device and compiled resource limits.
     // The exact kernel uses 2 packed bias words per tile per thread.
