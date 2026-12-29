@@ -11,7 +11,9 @@
 #include <chrono>
 #include <sstream>
 
-extern "C" const void *stamp_fn(), *sync_fn(), *lift_fn();
+extern "C" const void *stamp_fn();
+extern "C" const void *sync_fn();
+extern "C" const void *lift_fn();
 namespace study {
 using namespace region_snn;
 using namespace warp_bench;
