@@ -140,3 +140,114 @@ def describe(out,model,weights):
                changed_addresses=0 if ring is None else int((ring[:M]!=(cp.arange(M)+1)%M).sum()),
                changed_amplitudes=0 if gain is None else int((gain.astype(cp.float16)!=1.).sum()))
     return out
+
+class Expert:
+    """A portable single-warp checkpoint. No examples, optimizer, or training states."""
+    ATTR="mu sd y0 ys centre".split()
+    CONFIG="d k t h cls end increment".split()
+    def __init__(self,p,weights,name):
+        self.name=name
+        self.p=SimpleNamespace(gpu=p.gpu,**{k:getattr(p,k) for k in self.ATTR+self.CONFIG})
+        self.weights=tuple(weights)+(None,)*(5-len(weights))
+        self._check()
+    def _check(self):
+        p=self.p;w,a,h,ring,gain=self.weights
+        if w.shape!=(P,) or a.shape!=(p.d+1,32) or h.shape!=(N+1,p.k):raise ValueError("expert layout")
+        if ring is not None:validate_ring(ring)
+        if gain is not None and gain.shape!=(A,):raise ValueError("gain layout")
+        if any(v is not None and (v.dtype!=F or not v.flags.c_contiguous) for v in (w,a,h,gain)):
+            raise ValueError("contiguous FP32 parameters required")
+        if p.t<1 or p.h!=(1 if p.end else p.t):raise ValueError("decision layout")
+        if [getattr(p,k).shape for k in self.ATTR]!=[(p.d,),(p.d,),(p.k,),(p.k,),(N,)]:
+            raise ValueError("normalization layout")
+    def forward_args(self,weights):return extra_args(weights)
+    def predict(self,x,world=None):
+        return Model.predict(self,x,self.weights,world)
+    def save(self,path):
+        # Project experiments keep these checkpoints only on the originating host.
+        import json
+        cf={k:getattr(self.p,k) for k in self.CONFIG}
+        cf.update(name=self.name,portal=self.p.gpu.portal,format=1)
+        state={k:cp.asnumpy(getattr(self.p,k)) for k in self.ATTR}
+        state.update({"w%d"%i:cp.asnumpy(v) for i,v in enumerate(self.weights) if v is not None})
+        np.savez(path,config=json.dumps(cf),**state)
+    @classmethod
+    def load(cls,path,engine):
+        import json
+        with np.load(path,allow_pickle=False) as z:
+            cf=json.loads(str(z["config"]))
+            if cf.pop("format")!=1 or cf.pop("portal")!=engine.portal:raise ValueError("incompatible portal")
+            name=cf.pop("name")
+            p=SimpleNamespace(gpu=engine,**cf,**{k:cp.asarray(z[k]) for k in cls.ATTR})
+            ws=[cp.asarray(z["w%d"%i]) if "w%d"%i in z else None for i in range(5)]
+        return cls(p,ws,name)
+    def finetune(self,x,y,*,seed,**kwargs):
+        family=("end_class" if self.p.end else "step_class") if self.p.cls else "regression"
+        return fit_contacts(x,y,family=family,seed=seed,increment=self.p.increment,start=self,**kwargs)
+
+def prepare_start(p,start,x,y):
+    if start is None:return
+    prev=start.p
+    if (prev.end,prev.cls,prev.d,prev.k,prev.increment)!=(p.end,p.cls,p.d,p.k,p.increment):
+        raise ValueError("input/output convention changed")
+    if prev.gpu.portal!=p.gpu.portal:raise ValueError("change of recurrent portal")
+    # Reuse the original coordinate system even when the new population shifts.
+    for k in Expert.ATTR:setattr(p,k,getattr(prev,k))
+    data=cp.asarray(x[:p.fit],F)
+    p.x=(data-p.mu)/p.sd
+    labels=cp.asarray(y[:p.fit],F)
+    if p.increment:labels=labels-data
+    if p.end:labels=labels[:,-1:]
+    p.y=(labels-p.y0)/p.ys
+
+def fit_contacts(x,y,*,family,seed,mask=None,fit_count=None,metric=None,increment=False,
+                 start=None,structures=None,engine=None,passes=None,history=()):
+    """Fit or fine-tune one expert. Validation stays outside the parameter updates.
+    x, y are [records, ticks, channels]. New optimization starts with fresh Adam
+    moments. An existing expert is always among the candidates at zero updates.
+    An optional metric(y, scores, mask) returns a loss on the validation subset.
+    """
+    x=np.asarray(x,np.float32);y=np.asarray(y,np.float32)
+    if mask is None:
+        mask=np.ones(x.shape[:2],bool)
+        if family=="end_class":mask[:,:-1]=False
+    mask=np.asarray(mask,bool)
+    n=choice.split(len(x)) if fit_count is None else fit_count
+    if n>=len(x):raise ValueError("reserve a validation set")
+    engine=engine or (start.p.gpu if start is not None else Engine(seed))
+    p=Problem(engine,x,y,mask,n,seed,family,increment=increment)
+    if passes is not None:
+        if int(passes)!=passes or passes<1:raise ValueError("positive number of passes")
+        p.passes=int(passes);p.updates=p.passes*p.batches
+    if start is None:p.centre_readout()
+    else:prepare_start(p,start,x,y)
+    def score(model,w):
+        z=np.concatenate([model.predict(x[j:j+p.batch],w) for j in range(n,len(x),p.batch)])
+        a=y[n:];m=mask[n:]
+        if p.end:a=a[:,-1:];m=m[:,-1:]
+        if not m.any():raise ValueError("empty validation")
+        if metric is not None:loss=metric(a,z,m)
+        elif p.cls:loss=np.mean(a[m].argmax(-1)!=z[m].argmax(-1))
+        else:loss=np.mean((a[m].astype(float)-z[m])**2)
+        return {"loss":float(loss)}
+    best=None;log=[]
+    if start is not None:
+        a=ContactModel(p,"direct",start=start)
+        loss=score(a,start.weights)["loss"]
+        log.append(dict(method="unchanged",best_step=0,val_loss=loss,search_s=0.))
+        best=loss,Expert(p,start.weights,start.name)
+    # Random order is an experimental control; do not change an existing graph
+    # merely to randomize it. For one tick no recurrent source can fire in time.
+    if structures is None:
+        structures=("direct","gain","factor","learn_ring","combined") if p.t>1 else ("direct",)
+    plan=choose_memory(history,p.updates*len(structures))
+    execution=MODES.index(plan["action"])
+    for kind in structures:
+        model=ContactModel(p,kind,execution,start=start)
+        report,model,w,val=optimize(p,execution,score,model=model)
+        report["execution_plan"]=plan
+        log.append(describe(report,model,w))
+        if best is None or val["loss"]<best[0]:best=val["loss"],Expert(p,w,kind)
+    if best is None:raise ValueError("no candidates")
+    best[1].evidence=log
+    return best[1]
