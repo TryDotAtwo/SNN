@@ -4,7 +4,8 @@
 // Input/outputs in time-major order within records. Zero initial state.
 #include <cuda_fp16.h>
 __device__ unsigned pair16(float x, float y) {
-    return __half2_as_uint(__floats2half2_rn(x,y));
+    return unsigned(__half_as_ushort(__float2half_rn(x))) |
+           (unsigned(__half_as_ushort(__float2half_rn(y))) << 16);
 }
 extern "C" __global__ void liquid(
     const float* input, const unsigned* weights, const float* injection,
