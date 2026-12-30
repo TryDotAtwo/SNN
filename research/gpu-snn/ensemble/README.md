@@ -2,6 +2,16 @@
 
 Research log, starting from [the original project](https://github.com/TryDotAtwo/SNN/tree/c70b43800d9e204d0620afd323213df773584d17). Code Apache-2.0. Original text and measurements CC BY 4.0.
 
+## Основная серия на реальной SNN
+
+**[Результаты 10 задач и 841 сравнения](results.md)** · [Метод и повторение](native_method.md) · [Программа](charter.md) · [Адаптивный вызов](auto.py) · [14 архивов на HF](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/6a8d206fed20044ca28ba711e4405bc762eb9dba/research/gpu-snn/ensemble)
+
+Десять одновременно арендованных однокарточных узлов, одна задача на узел. 1 003 904 клетки на вход. Сопоставлены исходная связная сеть, 506 самостоятельных варповых сетей и 253 сети по два варпа. Испытаны пять способов разнообразия, простые и спайковые головы, редкие возвратные команды, пакетное и потоковое исполнение с обычными streams и Green Contexts.
+
+Многомасштабные эксперты помогли на нескольких задачах относительно связной сети. Одновременного убедительного выигрыша у сильного компактного решения не установлено. На разделении голосов контроль с маской, зависящей только от времени, объясняет большую часть эффекта. При позднем запросе своевременный возврат адреса снимает доказанное ограничение канала, а прямой доступ эксперта к адресу даёт тот же результат.
+
+[Обзор для десяти задач](task_evidence.md) и [решения о дополнительных проверках](findings_plan.md) дополняют первоначальное исследование. Весь основной код и отчёты находятся в этом каталоге. Остальной проект используется как неизменённая исходная реализация. Ниже оставлены первоначальная постановка и меньший пилот для сопоставления.
+
 ## Evidence and decisions before measurement
 
 * [Wijesinghe et al., Table 3](https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2019.00504/full) at 1,000 total cells report 86.9% for one liquid and 89.0% for four with a common readout. Separate classifiers with partitioned training data reach 82.5% and 83.1%. The latter change two variables. Their cost estimates do not establish GPU latency. Keep training examples common, rewire recurrent contacts at fixed fan-in, and compare the same readouts across graphs. Report variable-contact comparisons separately.
