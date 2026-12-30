@@ -39,7 +39,7 @@ __global__ void consumer(Job j,Time budget,int resume,bool wait_for_producer) {
                 }
             }
             if(__shfl_sync(full,status,0)){
-                if(lane==0) j.audit[1]=1;
+                if(lane==0){ j.audit[1]=1; j.audit[4]=r; }
                 return;
             }
             __syncwarp();
@@ -104,7 +104,7 @@ extern "C" int serve(Service* s,ensemble::Job* job,int concurrent,ensemble::Time
     // Finite storage for the declared burst. A timed-out consumer cannot
     // block the producer. Resume the exact suffix after publication.
     TRY(cudaMemsetAsync(j.ready,0,j.n*sizeof(unsigned),s->p));
-    TRY(cudaMemsetAsync(j.audit,0,4*sizeof(unsigned),s->p));
+    TRY(cudaMemsetAsync(j.audit,0,5*sizeof(unsigned),s->p));
     TRY(cudaMemsetAsync(j.timing,0,3*j.n*sizeof(Time),s->p));
     TRY(cudaMemset2DAsync(j.timing,3*sizeof(Time),255,sizeof(Time),j.n,s->p));
     TRY(cudaEventRecord(s->published,s->p));
