@@ -62,7 +62,7 @@ def contributions(a,b,y):
                                 simultaneous_gain=float(total))
 
 
-def population(study,base,recipe):
+def population(study,base,recipe,policies=("local","marginal","evolution")):
     """One shared initial child, then three equally long selection policies.
 
     Binary recombination can combine at most 2**d founder lineages in d
@@ -77,7 +77,9 @@ def population(study,base,recipe):
     y=study.Y
     target=y-y.mean(0)
     depth=(k-1).bit_length()+1
-    tags=("local","marginal","evolution")
+    tags=tuple(policies)
+    if not tags or set(tags)-{"local","marginal","evolution"}:
+        raise ValueError("unknown replacement policy")
     parents=cp.zeros(dims+(4,),F)
     observed=study.fitrows(base["message"]).reshape(len(y),g,width).sum(2)
     previous={tag:(parents,observed,None) for tag in tags}
