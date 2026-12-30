@@ -66,7 +66,7 @@ def build(out):
     flags = ["nvcc", "-std=c++17", "-O3", "-lineinfo", "-arch=sm_" + arch,
              "-Xcompiler=-fPIC", "-Xptxas=-v", "-I"+str(root), "-I"+str(here), "-I"+str(out),
              "-DHYBRID_REGION_RESIDENT_CTAS=46", "-DHYBRID_REGION_COMPUTE_WARPS=11"]
-    units = [root/"region_relay.cu", out/"sync.cu", here/"population.cu", here/"heads.cu"]
+    units = [root/"region_relay.cu", out/"sync.cu", here/"population.cu", here/"heads.cu", here/"trajectory.cu"]
     version = subprocess.check_output(["nvcc","--version"])
     def compile(src):
         obj = out / (src.stem + ".o")
