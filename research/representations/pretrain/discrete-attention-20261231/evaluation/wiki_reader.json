@@ -1,0 +1,68 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "arrow": "25.0.1",
+  "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "train_utf8_sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+  "validation_utf8_sha256": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f",
+  "window": 256,
+  "train_targets": 10914816,
+  "seed_or_tuning": "none",
+  "default_byte": 32,
+  "base_validation": {
+    "targets": 1144064,
+    "correct": 330997,
+    "top1": 0.289316856399642,
+    "bpb": 3.5448867070396375,
+    "fallback_unseen_branch_child": 0,
+    "single_or_unseen_parent": 0
+  },
+  "base_histogram_payload_bytes": 49752,
+  "memory_results": {
+    "collapsed": {
+      "validation": {
+        "targets": 1144064,
+        "correct": 330997,
+        "top1": 0.289316856399642,
+        "bpb": 3.5448867070396375,
+        "fallback_unseen_branch_child": 0,
+        "single_or_unseen_parent": 1144064
+      },
+      "empirically_distinct_parent_child_target_counts": 6219,
+      "nonredundant_parent_child_target_counts": 0,
+      "extra_histogram_payload_bytes": 0,
+      "seconds": 1.125310441988404
+    },
+    "joint": {
+      "validation": {
+        "targets": 1144064,
+        "correct": 374685,
+        "top1": 0.32750353127097787,
+        "bpb": 3.3046446340096622,
+        "fallback_unseen_branch_child": 0,
+        "single_or_unseen_parent": 18510
+      },
+      "empirically_distinct_parent_child_target_counts": 14402,
+      "nonredundant_parent_child_target_counts": 11686,
+      "extra_histogram_payload_bytes": 93488,
+      "seconds": 1.266285624995362
+    },
+    "full": {
+      "validation": {
+        "targets": 1144064,
+        "correct": 348800,
+        "top1": 0.3048780487804878,
+        "bpb": 3.4123212975384707,
+        "fallback_unseen_branch_child": 243,
+        "single_or_unseen_parent": 15756
+      },
+      "empirically_distinct_parent_child_target_counts": 37292,
+      "nonredundant_parent_child_target_counts": 36192,
+      "extra_histogram_payload_bytes": 289536,
+      "seconds": 1.145937123990734
+    }
+  },
+  "process_peak_rss_KiB": 446824,
+  "load_seconds": 18.651792916003615,
+  "end_to_end_seconds": 22.744819207000546
+}

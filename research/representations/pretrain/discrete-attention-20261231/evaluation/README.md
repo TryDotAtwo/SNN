@@ -1,0 +1,28 @@
+# Does the stored byte add prediction information beyond local context?
+This completes the exploratory WikiText-2 validation series. No official test evaluation, GPU claim, SOTA claim, or conclusion about attributing gains to the discrete optimization algorithm.
+
+## What was frozen
+Same pinned corpus, byte concatenation, complete windows of 256 and target alignment as the first memory-split experiment (train 10,914,816/validation 1,144,064). Train only supplies counts, most-common default and the one previously identified coupled split on the space byte. No parameter selection by validation. The follow-ups are exploratory because the same validation split had already been read earlier in this research program. They must not be advertised as a blind final generalization test.
+Read topology: collapsed memory stores last successor of all keys together (equals the current byte after the first step); joint memory stores the last successor of space separately from all other keys; full memory uses an independent slot for every byte. The controls are a conditional unigram on the query byte (ordinary bigram) and adding the immediately previous byte (ordinary trigram). Every model knows the same beginning-of-window flag. No model sees the next byte before predicting. The fixed two-slot topology was selected with a different train objective: the literal-copy accuracy in the previous experiment, not from these validation figures. Full topology was not optimized by the discrete trainer.
+The maximum-frequency readout gives top-1, backing off to the parent's prediction on an unseen child, breaking ties by smallest byte value. Separately, a normalized interpolated Witten–Bell distribution gives bits/byte; the reported top-1 is **not** the argmax of this smoothed distribution. At context h having n observations and d distinct outcomes use p(y|h) = [n(h,y) + d p(y|parent)]/(n+d), falling back to the parent if n=0. Global parent is uniform over the whole byte alphabet. When no variation is observed in the conditioning feature for a parent, omit that child entirely, rather than fitting and applying the very same counts twice. Reference for the established smoothing rule: Chen and Goodman, [An Empirical Study of Smoothing Techniques for Language Modeling](https://dash.harvard.edu/entities/publication/73120378-fb0f-6bd4-e053-0100007fdf3b).
+The separately run adjacent-feature control was frozen before reading the two-slot/256-slot results. The final additive trigram check was fixed after those feature-only comparisons but before its own execution and not tuned afterward.
+
+## Whole-split results
+| Read features | Top-1 correct / 1,144,064 | Bits/byte (smoothed) |
+|---|---:|---:|
+| Current byte + reset flag | 330,997 | 3.544887 |
+| Same + collapsed memory | 330,997 | 3.544887 |
+| Same + two-slot memory | 374,685 | 3.304645 |
+| Same + full 256-slot memory | 348,800 | 3.412321 |
+| Current byte + previous byte + reset (trigram) | 446,409 | 2.952321 |
+| Same trigram + collapsed memory | 446,409 | 2.952321 |
+| Same trigram + two-slot memory | 452,465 | 2.907855 |
+| Same trigram + full 256-slot memory | 464,149 | 2.876058 |
+
+The reported improvements involve learning a larger frequency table. They do not establish superiority over an equally large local-context model, a fixed-weight-depth neural baseline, or a fixed compute budget, and do not by themselves establish long-distance effects. Accuracy or bitrate of these heads also cannot be treated as a result of the existing 128-head bank architecture in the SNN branch. The small advantage past the trigram should be weighed against increased storage (and not conflated with 1.79→5.57% reported earlier for the weak copy-only head). Two slots outperform 256 on top of the bigram, whereas 256 outperform two on top of the trigram; hence neither represents a uniformly better inductive bias here.
+
+**Accounting:** common bigram sparse (32-bit context/target key + 32-bit count) payload 49,752 bytes; extra active conditional histogram payload 93,488 B, 289,536 B, and 257,384 B for the two-slot, 256-slot, and adjacent-byte features respectively. Above the common trigram, bits/byte savings 0.044466 and 0.076263 cost another 698,244 or 2,366,208 B, respectively, with the explicitly used 64-bit packed context key + 32-bit count scheme. These are transparent sufficient-statistics layouts, not minimal deployable footprints. Runtime, process RSS, unseen contexts, corpus hashes and versions are included with each run; these Python/NumPy timings are not GPU bandwidth results. Trigram recomputation separately reproduced its exact top-1 and bitrate, and adding collapsed memory leaves both identical at returned precision.
+
+Evidence: `wiki_reader.py` implements all first-stage topologies. `wiki_reader.json` contains the three first-stage memory models; `wiki_adjacent.json` is the separate adjacent-feature run. Standalone code and outputs for the final matched conditional comparison: `wiki_trigram_conditional.py` and `wiki_trigram_conditional.json`. No more local changes to these formats selected using this validation. Next: independently designed controlled long-delay task to isolate *causal* retrieval from short-range correlations, not more post hoc tuning on the same natural-text split.
+
+The frozen single-step copy-only control is reproduced by `wiki_split.py` and `wiki_split.json`: joint write/read 5.573% validation accuracy versus write-only 4.795%, read-only 4.495%, collapsed baseline 1.786%; a constant unigram gives 18.907% and maximum-likelihood bigram 28.932%. This falsifies the hypothesis that exact routing updates alone make a useful language decoder, not a limit on all discrete architectures.

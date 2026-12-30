@@ -1,0 +1,50 @@
+{
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "train_sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+  "validation_sha256": "8ef749789ca0693435d20b3f81d5638c19edcebc5a68586dcf09bdf47ef9542f",
+  "train_examples": 10914816,
+  "validation_examples": 1144064,
+  "results": {
+    "collapsed": {
+      "trigram_correct": 446409,
+      "memory_correct": 446409,
+      "trigram_bpb": 2.9523209077616244,
+      "memory_bpb": 2.9523209077616244,
+      "extra_correct": 0,
+      "mean_saved_bits_per_byte": 0.0,
+      "conditional_nonredundant_records": 0,
+      "extra_histogram_payload_uint64_uint32_bytes": 0,
+      "unseen_condition": 0,
+      "no_splitting_context": 1144064,
+      "elapsed_s": 1.019378613011213
+    },
+    "joint": {
+      "trigram_correct": 446409,
+      "memory_correct": 452465,
+      "trigram_bpb": 2.9523209077616244,
+      "memory_bpb": 2.9078545421155915,
+      "extra_correct": 6056,
+      "mean_saved_bits_per_byte": 0.04446636564603277,
+      "conditional_nonredundant_records": 58187,
+      "extra_histogram_payload_uint64_uint32_bytes": 698244,
+      "unseen_condition": 111,
+      "no_splitting_context": 928642,
+      "elapsed_s": 1.5151159210072365
+    },
+    "full": {
+      "trigram_correct": 446409,
+      "memory_correct": 464149,
+      "trigram_bpb": 2.9523209077616244,
+      "memory_bpb": 2.876058160636752,
+      "extra_correct": 17740,
+      "mean_saved_bits_per_byte": 0.0762627471248727,
+      "conditional_nonredundant_records": 197184,
+      "extra_histogram_payload_uint64_uint32_bytes": 2366208,
+      "unseen_condition": 897,
+      "no_splitting_context": 39066,
+      "elapsed_s": 2.6503317530005006
+    }
+  },
+  "peak_rss_KiB": 597496,
+  "end_to_end_s": 25.11898933100747
+}
