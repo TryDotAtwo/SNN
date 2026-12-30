@@ -69,7 +69,7 @@ class Grid:
 
     @classmethod
     @torch.no_grad()
-    def from_weight(cls, w, bits, device):
+    def from_weight(cls, w, bits, device, center=True):
         """Stream the checkpoint. Intermediate memory is at most one output tile."""
         if bits not in (4,8):
             raise ValueError(bits)
@@ -77,7 +77,9 @@ class Grid:
         dtype = torch.float16 if device.type == "cuda" else torch.float32
         # Streaming reduction over the source, on whichever device owns it.
         lo, hi = torch.aminmax(w,dim=0)
-        r = torch.maximum(-lo,hi).float()
+        origin = w.mean(0,dtype=torch.float32) if center else torch.zeros_like(lo,dtype=torch.float32)
+        r = torch.maximum(origin-lo,hi-origin)
+        origin = origin.to(device)
         if d%2:
             r = F.pad(r,(0,1))
         step = r.view(-1,2).amax(1).repeat_interleave(2)[:d].to(device)/(2**(bits-1)-1)
@@ -85,7 +87,7 @@ class Grid:
         code = torch.empty((m,(d*bits+7)//8),device=device,dtype=torch.int8 if bits==8 else torch.uint8)
         # Equalizing vocabulary and feature block widths bounds scratch by O(d^2).
         for sl in slices(m, d):
-            q = (w[sl].to(device,torch.float32)/denom).round_()
+            q = ((w[sl].to(device,torch.float32)-origin)/denom).round_()
             code[sl] = packed(q,bits)
         return cls(code,step,bits,dtype)
 
@@ -265,7 +267,7 @@ class Statistics:
     def plan(self, families, bias):
         e,n = self.exposure,self.count
         beta = self.intercept() if bias else torch.zeros_like(e)
-        base = n*beta-e*torch.expm1(beta)
+        base = (n*beta-e*torch.expm1(beta)).float()
         if not families:
             return Plan(torch.full_like(n,-1,dtype=torch.long),torch.zeros_like(n,dtype=torch.long),beta,base)
         pos = torch.tensor([self.groups.index(k) for k in families],device=e.device)
@@ -285,7 +287,7 @@ def accumulate(g,c,layout,lz,groups):
     m,d = g.shape
     device = g.device
     n = torch.bincount(c.y,minlength=m).float()
-    e = torch.zeros_like(n)
+    e = torch.zeros_like(n,dtype=torch.float64)
     def field(dtype=torch.float32):
         return torch.empty((len(groups),m),device=device,dtype=dtype)
     raw,shape,ratio = field(),field(),field()
@@ -296,10 +298,18 @@ def accumulate(g,c,layout,lz,groups):
         # hard-label sufficient statistic for the axis responses.
         a = torch.zeros((len(groups),len(w),d),device=device)
         gold = torch.zeros((len(w),d),device=device)
+        shift = torch.full((len(w),),-torch.inf,device=device)
+        scaled = torch.zeros_like(shift)
         for rows in slices(len(c),layout.tokens):
             x = c.x[rows]
-            p = F.linear(x,w).float().sub_(lz[rows,None]).exp_()
-            e[sl] += p.sum(0)
+            p = F.linear(x,w).float().sub_(lz[rows,None])
+            nxt = torch.maximum(shift,p.amax(0))
+            rescale = (shift-nxt).exp()
+            a.mul_(rescale[None,:,None])
+            scaled.mul_(rescale)
+            shift = nxt
+            p.sub_(shift[None,:]).exp_()
+            scaled += p.sum(0)
             axis = x.float()*g.step
             pair = pair_sum(axis)
             idx = c.y[rows]-sl.start
@@ -307,12 +317,13 @@ def accumulate(g,c,layout,lz,groups):
             for i,kind in enumerate(groups):
                 response = axis if kind<2 else pair
                 a[i].addmm_(p.T,(response*STEP[kind]).expm1_())
-        local = e[sl,None]
+        local = scaled[:,None]
+        e[sl] = scaled.double()*shift.double().exp()
         total = n[sl,None]
         for i,kind in enumerate(groups):
             valid = legal(words,kind,g.bits)
             truth = (gold if kind<2 else pair_sum(gold))*STEP[kind]
-            gain = (truth-a[i]).masked_fill_(~valid,-torch.inf)
+            gain = (truth-a[i]*shift.exp()[:,None]).masked_fill_(~valid,-torch.inf)
             raw[i,sl],ir[i,sl] = gain.max(1)
             # A finite zero action is implicit. Unsupported numerical events
             # are never interpreted as improvements.
@@ -323,7 +334,7 @@ def accumulate(g,c,layout,lz,groups):
             shape[i,sl],ic[i,sl] = best,ix
             ratio[i,sl] = logz.gather(1,ix[:,None]).flatten()
         del a,w,words,gold
-    if not torch.isfinite(e).all() or (e<=0).any() or torch.isnan(raw).any() or torch.isposinf(raw).any():
+    if not torch.isfinite(e).all() or ((e<=0)&(n>0)).any() or torch.isnan(raw).any() or torch.isposinf(raw).any():
         raise ArithmeticError("unresolved softmax exposure or overflow; use a higher-precision path")
     return Statistics(e,n,raw,shape,ir,ic,ratio,tuple(groups))
 
