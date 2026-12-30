@@ -68,20 +68,27 @@ static inline void write_frame(History& state, const Byte* frame) {
 }
 
 static inline int answer(const History& state, const Byte* frame) {
+    // Query-local scalars only. Nothing here persists between frames.
+    static_assert(channels <= std::numeric_limits<std::int32_t>::max());
+    std::int32_t sum = 0;
+    bool any = false;
     for (std::size_t i = 0; i < words; ++i) {
         const auto m = levels(frame + 32*i, std::min<std::size_t>(32, channels - 32*i));
-        if (!m.active) continue;
-        const unsigned bit = __builtin_ctz(m.active);
-        const std::size_t key = 32*i + bit;
-        const auto src = source_port[key];
-        if (!((state.seen[src / 32] >> (src % 32)) & 1u))
-            throw std::runtime_error("unwritten address");
-        const unsigned a = (state.high[src / 32] >> (src % 32)) & 1u;
-        const unsigned b = (m.high >> bit) & 1u;
-        const unsigned flip = (invert[key / 8] >> (key % 8)) & 1u;
-        return int(a ^ b ^ flip);
+        for (auto bits = m.active; bits; bits &= bits - 1) {
+            any = true;
+            const unsigned bit = __builtin_ctz(bits);
+            const std::size_t key = 32*i + bit;
+            const auto src = source_port[key];
+            if (!((state.seen[src / 32] >> (src % 32)) & 1u))
+                throw std::runtime_error("unwritten address");
+            const unsigned a = (state.high[src / 32] >> (src % 32)) & 1u;
+            const unsigned b = (m.high >> bit) & 1u;
+            const unsigned flip = (invert[key / 8] >> (key % 8)) & 1u;
+            sum += (a ^ b ^ flip) ? 1 : -1;
+        }
     }
-    throw std::runtime_error("missing query");
+    if (!any) throw std::runtime_error("missing query");
+    return int(sum > 0);
 }
 
 static inline int predict(const Byte* packet) {
@@ -92,7 +99,7 @@ static inline int predict(const Byte* packet) {
     for (std::size_t t = 0; t <= last_start; ++t)
         write_frame(state, packet + t * channels);
     // All remaining write frames repeat or complement an already seen level.
-    // The query's first frame identifies both the requested port and B.
+    // The query's first frame identifies all requested ports and their B values.
     asm volatile("" : : "m"(state) : "memory");
     return answer(state, packet + onset * channels);
 }
@@ -139,6 +146,11 @@ int main(int argc, char** argv) {
         out.close();
         // State and trained array payloads only. Frame-format constants,
         // timing harness, executable and transient scalar registers excluded.
+        // Preserve the four-field stdout interface used by direct.py.
+        // These are scalar payload sizes, not a physical register count.
+        std::cerr << "query_sum_bytes=" << sizeof(std::int32_t)
+                  << " query_present_bytes=" << sizeof(bool)
+                  << " query_count_bytes=0\n";
         std::cout << sizeof(History) << ' ' << sizeof(source_port) << ' '
                   << sizeof(invert) << ' ' << sizeof(high_level) << '\n';
     } catch (const std::exception& error) {
