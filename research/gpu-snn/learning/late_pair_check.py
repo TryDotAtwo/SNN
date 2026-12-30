@@ -47,7 +47,7 @@ def delivery(a, cfg, proof, p, fmt):
         reachable[i]=[dist.get(v,-1) for v in b_ids]
     return sites,reachable,gains[sites]
 
-def check(layout, root):
+def transfers(layout, root):
     a=Fabric(layout)
     m=a.m
     name=layout.name
@@ -100,6 +100,14 @@ def check(layout, root):
         expected=np.broadcast_to((t>=ask) & (choose==1) & (bit==1),(len(cases),na))
         need(np.array_equal(states[:,tx],expected),('wrong transmission',t))
         bins[:,t//duration,:]+=banks.sums(states)
+    return a,p,fmt,proof,banks,sites,dist,bins,bit,choose,heard
+
+
+def check(layout, root):
+    a,p,fmt,proof,banks,sites,dist,bins,bit,choose,heard=transfers(layout,root)
+    m,name=a.m,layout.name
+    duration=m['bin_ticks']
+    na,nb=len(fmt['a']),len(fmt['b'])
     heads=p[m['readout']:m['bias']].reshape(2,-1,m['regions'])
     active=heads[1][:,sites[na:]].copy()
     rem=heads.copy()
