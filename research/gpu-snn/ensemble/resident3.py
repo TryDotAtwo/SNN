@@ -64,12 +64,42 @@ def build(ring,gain,path="resident3"):
         f=getattr(lib,name);f.argtypes=args;f.restype=I
     return lib,dict(info,elapsed_s=time.perf_counter()-started,fresh=fresh)
 
+class Matmul:
+    """Private cuBLAS handle for stream capture. Use host scalars and never
+    mutate the stream or workspace of the framework's shared handle.
+    """
+    def __init__(self):
+        self.lib=ct.CDLL("libcublas.so."+str(cp.cuda.runtime.runtimeGetVersion()//1000))
+        self.handle=V()
+        self._ok(self.lib.cublasCreate_v2(ct.byref(self.handle)))
+        self.alpha=ct.c_float(1.);self.beta=ct.c_float(0.)
+        self.stream=None
+    def _ok(self,code):
+        if code:raise RuntimeError("cuBLAS status %d"%code)
+    def __del__(self):
+        if getattr(self,"handle",None):self.lib.cublasDestroy_v2(self.handle)
+    def __call__(self,a,b,c):
+        # All matrices use C order. C^T = B^T A^T.
+        stream=cp.cuda.get_current_stream().ptr
+        if self.stream!=stream:
+            self._ok(self.lib.cublasSetStream_v2(self.handle,V(stream)))
+            self.stream=stream
+        m,k=a.shape[-2:];n=b.shape[1]
+        args=(self.handle,0,0,n,m,k,ct.byref(self.alpha),V(ptr(b)),n)
+        third=(ct.byref(self.beta),V(ptr(c)),n)
+        if a.ndim==2:
+            self._ok(self.lib.cublasSgemm_v2(*args,V(ptr(a)),k,*third))
+        else:
+            self._ok(self.lib.cublasSgemmStridedBatched(*args,ct.c_longlong(0),
+                V(ptr(a)),k,ct.c_longlong(m*k),*third,ct.c_longlong(m*n),len(a)))
+
 class Kernel:
     def __init__(self,expert):
         self.expert=expert
         self.p=p=expert.p
         self.w,self.a,self.h,ring,self.gain=expert.weights
         self.lib,self.profile=build(ring,self.gain)
+        self.mm=Matmul()
         self.buf=cp.empty(self.lib.size_res(),cp.uint8)
         j=Job();j.w=ptr(self.w);j.gain=ptr(self.gain)
         check(self.lib.prep_res(ct.byref(j),ptr(self.buf),cp.cuda.get_current_stream().ptr))
@@ -139,8 +169,8 @@ class Bound:
             cp.subtract(self.raw,p.mu,out=self.obs)
             cp.divide(self.obs,p.sd,out=self.obs)
             x=self.obs
-        if self.world:cp.matmul(x[:,0],self.a[:-1],out=self.drive[:,0])
-        else:cp.matmul(x,self.a[:-1],out=self.drive)
+        if self.world:self.kernel.mm(x[:,0],self.a[:-1],self.drive[:,0])
+        else:self.kernel.mm(x,self.a[:-1],self.drive)
         cp.add(self.drive,self.a[-1],out=self.drive);cp.tanh(self.drive,out=self.drive)
     def run(self):
         self.kernel.launch(self.job,self.kind,self.width)
@@ -148,7 +178,7 @@ class Bound:
         p=self.p
         if self.kind==4:
             cp.subtract(self.counts,p.centre,out=self.counts)
-            cp.matmul(self.counts,self.h[:-1],out=self.out[:,0])
+            self.kernel.mm(self.counts,self.h[:-1],self.out[:,0])
             cp.add(self.out,self.h[-1],out=self.out)
             cp.multiply(self.out,p.ys,out=self.out)
             cp.add(self.out,p.y0,out=self.out)
@@ -198,6 +228,6 @@ def choose(expert,x,*,remaining,history=(),world=None):
             b=Kernel(expert).bind(len(x),world)
             b.load(x);b.capture()
             return lambda:b.predict(x),plan
-        except (OSError,RuntimeError,ValueError,subprocess.CalledProcessError) as exc:
+        except (OSError,RuntimeError,ValueError,AttributeError,subprocess.CalledProcessError) as exc:
             plan.update(action="generic",failed=type(exc).__name__)
     return fallback,plan
