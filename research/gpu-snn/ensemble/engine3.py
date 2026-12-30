@@ -18,7 +18,7 @@ INT="batch ticks seg terminal mode world channels classes".split()
 MODES=("frozen","input","bptt","checkpoint","truncated","eprop","local","evolution")
 
 class Job(ct.Structure):
-    _fields_=[(p,ct.c_void_p) for p in PTR]+[(p,ct.c_int) for p in INT]+[("portal",ct.c_float)]+[(k,ct.c_void_p) for k in ("ring","gain","dgain")]
+    _fields_=[(p,ct.c_void_p) for p in PTR]+[(p,ct.c_int) for p in INT]+[("portal",ct.c_float)]+[(k,ct.c_void_p) for k in ("ring","gain","dgain","adapt","trace","dcurrent","dadapt")]
 
 def sync():cp.cuda.get_current_stream().synchronize()
 
@@ -30,7 +30,7 @@ def ptr(a):
 def check(code):
     if code:raise RuntimeError("CUDA status %d"%code)
 
-def build(path):
+def build(path,adaptive=False):
     path=Path(path).resolve()
     path.mkdir(exist_ok=True)
     t=perf_counter()
@@ -39,6 +39,7 @@ def build(path):
     flags=["nvcc","-std=c++17","-O3","-lineinfo","-arch=sm_"+arch,"-Xcompiler=-fPIC",
            "-Xptxas=-v","-I"+str(ROOT),"-DHYBRID_REGION_RESIDENT_CTAS=46",
            "-DHYBRID_REGION_COMPUTE_WARPS=11"]
+    if adaptive:flags.append("-DADAPTIVE_CURRENT=1")
     version=subprocess.check_output(["nvcc","--version"],text=True).splitlines()[-1]
     deps=subprocess.check_output(flags+["-MM",str(src)],text=True)
     key=hashlib.sha256(repr((flags,version)).encode())
@@ -70,8 +71,9 @@ def window(t):
     return min((n,min(t,n+1)),key=lambda k:(max(k,(t+k-1)//k),k))
 
 class Engine:
-    def __init__(self,seed,folder="build3"):
-        so,meta=build(folder)
+    def __init__(self,seed,folder="build3",*,adaptive=False):
+        self.adaptive=adaptive
+        so,meta=build(folder,adaptive)
         f=self.lib=ct.CDLL(str(so))
         V,I=ct.c_void_p,ct.c_int
         for name,sig in dict(seed3=[ct.c_uint,V],info3=[I,I,V],forward3=[V,V,V,V],backward3=[V,V,V]).items():
@@ -100,7 +102,7 @@ class Engine:
         self.profile["layout"]=shape
         self.wave=self.sms*shape[0]["warps_per_sm"]
         return shape
-    def forward(self,w,x,terminal,mode,*,seg=None,world=None,ring=None,gain=None):
+    def forward(self,w,x,terminal,mode,*,seg=None,world=None,ring=None,gain=None,adapt=None):
         if x.dtype!=F or w.dtype!=F or w.shape!=(P,) or x.shape[-1]!=32:raise ValueError("shape")
         b,t,_=x.shape
         j=Job()
@@ -108,6 +110,12 @@ class Engine:
         j.seg=window(t) if seg is None else int(seg)
         if not 1<=j.seg<=t:raise ValueError("segment")
         arrays=dict(w=w,x=x,z=cp.empty((b,t,N//32),cp.uint32))
+        if self.adaptive:
+            if not mode in (0,2) or world:raise ValueError("adaptive full BPTT or open inference only")
+            if adapt is None or adapt.shape!=(3,N) or adapt.dtype!=F:raise ValueError("kinetics")
+            arrays["adapt"]=adapt
+            if mode:arrays["trace"]=cp.empty((b,t,N),cp.float16)
+        elif adapt is not None:raise ValueError("adaptive build needed")
         if ring is not None:
             if ring.dtype!=cp.int32 or ring.shape!=(24,):raise ValueError("routing layout")
             arrays["ring"]=ring
@@ -135,6 +143,8 @@ class Engine:
                  dx=cp.empty((b,t,32),F),g=cp.zeros((b,P),F))
         if j.mode==3:new["v"]=cp.empty((b,j.seg,N),cp.float16)
         if j.mode not in (5,6):new["delta"]=cp.empty((b,j.seg,N),F)
+        if "adapt" in a:
+            new.update(dcurrent=cp.empty((b,N),F),dadapt=cp.zeros((b,3,N),F))
         if "gain" in a:new["dgain"]=cp.zeros((b,1536),F)
         a.update(new)
         for k,v in new.items():setattr(j,k,ptr(v))

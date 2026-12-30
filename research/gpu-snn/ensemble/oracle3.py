@@ -13,7 +13,7 @@ def _half(a):
     return np.asarray(a, dtype=np.float16).astype(np.float32)
 
 
-def reference(w, portal, pre, error, *, cut=None, diagonal=False, ring=None, gain=None):
+def reference(w, portal, pre, error, *, cut=None, diagonal=False, ring=None, gain=None, adapt=None, trace=None):
     """Return (parameter gradient, projected-current gradient) for one warp.
 
     cut is the positive segment length from tick zero. The boundary stops
@@ -73,15 +73,29 @@ def reference(w, portal, pre, error, *, cut=None, diagonal=False, ring=None, gai
     sign = np.where(np.arange(rows) % 2, -1, 1).astype(np.float32)
     dv = np.zeros_like(th)
     ds = np.zeros_like(th)
+    if adapt is not None:
+        if diagonal or gain is not None or cut is not None:raise ValueError("full adaptive BPTT only")
+        rho,ca,cb=_half(adapt).reshape(3,rows,lanes)
+        history=_half(trace).reshape(steps,rows,lanes)
+        dw=np.zeros_like(th)
+        dg=np.zeros((3,rows,lanes),np.float32)
     for t in range(steps-1, -1, -1):
         if cut is not None and (t+1) % cut == 0:
             dv.fill(0)
             ds.fill(0)
         distance = th + np.abs(v[t]-th)
         phi = (np.float32(.5)*th) / (distance*distance)
-        firing = (err[t]+ds)*phi
+        upstream=err[t]+ds
+        if adapt is not None:upstream+=cb*dw
+        firing=upstream*phi
         # Detach the hard reset gate. Its only state derivative is 1-z.
         delta = firing + (1-z[t])*dv
+        if adapt is not None:
+            dg[0]+=dw*history[t]
+            dg[1]+=dw*v[t]
+            dg[2]+=dw*z[t]
+            delta+=ca*dw
+            dw=rho*dw-delta
         gt -= firing
         dx[t] = sign @ delta
         grad[B:W] += delta[:tensor].ravel()
@@ -117,4 +131,5 @@ def reference(w, portal, pre, error, *, cut=None, diagonal=False, ring=None, gai
         ds[tensor, :portal_lanes] += np.float32(portal)*delta.sum(dtype=np.float32)
     if gain is not None:
         return grad, dx, gain_grad
+    if adapt is not None:return grad,dx,dg.reshape(3,cells)
     return grad, dx

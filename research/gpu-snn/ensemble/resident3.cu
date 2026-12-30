@@ -14,6 +14,9 @@
 #ifndef AMPLITUDE
 #define AMPLITUDE 0
 #endif
+#ifndef ADAPTIVE_CURRENT
+#define ADAPTIVE_CURRENT 0
+#endif
 namespace resident {
 using namespace fast_warp;
 using P=__half2;
@@ -30,6 +33,7 @@ struct Job {
     float *answers;
     int batch,ticks,channels,classes,world;
     float portal;
+    const float *adapt;
 };
 __device__ __forceinline__ size_t at(Job j,int r,int t){return size_t(r)*j.ticks+t;}
 __device__ __forceinline__ int lane(){return threadIdx.x&31;}
@@ -82,10 +86,17 @@ struct Packed {
     P b[J][32],edge[G][2][32],back[G][32];
     uint2 lt[J][32];
     P gain[A][32];
+#if ADAPTIVE_CURRENT
+    P kinetics[3][J][32];
+#endif
 };
 __global__ void pack(Job j,Packed *dest){
     int l=lane(),s=threadIdx.x/32;
     if(s>=J)return;
+#if ADAPTIVE_CURRENT
+    #pragma unroll
+    for(int k=0;k<3;k++)dest->kinetics[k][s][l]=weight(j.adapt+k*C+s*64);
+#endif
     if(s<M)dest->mm[s][l]=load_rows(j.w+s*256,l);
     dest->b[s][l]=weight(j.w+(s<A?B+64*s:D+64*(s-A)));
     dest->lt[s][l]=make_uint2(pack_half2(weight(j.w+L+64*s)),pack_half2(weight(j.w+U+64*s)));
@@ -158,6 +169,25 @@ __global__ void step(Job j,const Packed *__restrict__ p){
     constexpr int order[]={CELL_ORDER};
     __shared__ uint2 dyn[literal?1:J*32];
     __shared__ unsigned amp[use_amplitude?A*32:1];
+    constexpr bool adaptive=ADAPTIVE_CURRENT && Kind==COUNT;
+#if ADAPTIVE_CURRENT
+    __shared__ unsigned law[4][J*32];
+    if constexpr(adaptive){
+        for(int i=threadIdx.x;i<32*J;i+=blockDim.x){
+            #pragma unroll
+            for(int k=0;k<3;k++)law[k][i]=pack_half2(p->kinetics[k][i/32][lane()]);
+            law[3][i]=pack_half2(p->b[i/32][lane()]);
+        }
+        __syncthreads();
+    }
+    auto delayed=[&](int k,int h){
+        unsigned a;
+        unsigned addr=static_cast<unsigned>(__cvta_generic_to_shared(&law[k][32*h+lane()]));
+        asm volatile("ld.shared.u32 %0,[%1];":"=r"(a):"r"(addr):"memory");
+        return unpack_half2(a);
+    };
+    P slow[J]={};
+#endif
     constexpr bool team=Kind==TEAM;
     __shared__ Votes votes;
     int l=lane(),r=team?blockIdx.x:(blockIdx.x*blockDim.x+threadIdx.x)/32;
@@ -174,7 +204,13 @@ __global__ void step(Job j,const Packed *__restrict__ p){
     #pragma unroll
     for(int m=0;m<M;++m)row[m]=p->mm[m][l];
     #pragma unroll
-    for(int s=0;s<J;++s)bias[s]=p->b[s][l];
+    for(int s=0;s<J;++s)if constexpr(!adaptive)bias[s]=p->b[s][l];
+    auto bias_at=[&](int s){
+#if ADAPTIVE_CURRENT
+        if constexpr(adaptive)return delayed(3,s);
+#endif
+        return bias[s];
+    };
     #pragma unroll
     for(int g=0;g<G;++g){
         edge[g][0]=p->edge[g][0][l];edge[g][1]=p->edge[g][1][l];back[g]=p->back[g][l];
@@ -204,10 +240,20 @@ __global__ void step(Job j,const Packed *__restrict__ p){
                 asm volatile("ld.shared.v2.u32 {%0,%1},[%2];":"=r"(a),"=r"(b):"r"(addr):"memory");
                 leak=unpack_half2(a);threshold=unpack_half2(b);
             }
+#if ADAPTIVE_CURRENT
+            if constexpr(adaptive)input=__hsub2(input,slow[h]);
+#endif
             P value=__hfma2(leak,v[h],input);
             unsigned f=__hge2_mask(value,threshold);
             sp[h]=unpack_half2(f&0x3c003c00u);
             v[h]=unpack_half2(pack_half2(value)&~f);
+#if ADAPTIVE_CURRENT
+            if constexpr(adaptive){
+                P q=__hmul2(delayed(0,h),slow[h]);
+                q=__hfma2(delayed(2,h),sp[h],q);
+                slow[h]=__hfma2(delayed(1,h),value,q);
+            }
+#endif
             if constexpr(Kind==COUNT)count[h]+=f&0x00010001u;
             if constexpr(Kind==BITS || Kind==CLOSED || team){
                 unsigned x=(f&0x00010001u)<<(h&15);
@@ -219,7 +265,7 @@ __global__ void step(Job j,const Packed *__restrict__ p){
         for(int g=0;g<G;++g){
             int u=region_snn::tensor_slot<1>(g);
             old[g]=sp[A+g];
-            P y=__hadd2(bias[A+g],drive);
+            P y=__hadd2(bias_at(A+g),drive);
             y=__hfma2(edge[g][0],sp[u],y);
             y=__hfma2(edge[g][1],sp[u+2],y);
             update(A+g,y);
@@ -235,7 +281,7 @@ __global__ void step(Job j,const Packed *__restrict__ p){
                 b=__hmul2(b,unpack_half2(amp[64*src+32+l]));
             }
             SpikeTile z={{pack_half2(a),pack_half2(b)}};
-            SpikeTile acc={{pack_half2(bias[2*m]),pack_half2(bias[2*m+1])}};
+            SpikeTile acc={{pack_half2(bias_at(2*m)),pack_half2(bias_at(2*m+1))}};
             add_half_synapses(acc,row[m],z);
             #pragma unroll
             for(int k=0;k<2;++k){
@@ -310,6 +356,9 @@ using namespace resident;
 #define CHECK(x) do {auto e=(x);if(e!=cudaSuccess)return int(e);}while(0)
 extern "C" int size_res(){return sizeof(Packed);}
 extern "C" int prep_res(Job* j,Packed* dst,cudaStream_t stream){
+#if ADAPTIVE_CURRENT
+    if(!j->adapt)return int(cudaErrorInvalidValue);
+#endif
     pack<<<1,J*32,0,stream>>>(*j,dst);
     return cudaGetLastError();
 }
@@ -341,6 +390,9 @@ extern "C" int layout_res(int k,int count,int sm,int *a){
     return 0;
 }
 extern "C" int launch_res(Job* j,Packed *p,int k,int block,cudaStream_t st){
+#if ADAPTIVE_CURRENT
+    if(k!=4)return int(cudaErrorNotSupported);
+#endif
     int count=j->batch*(k==7?j->ticks*j->classes:1);
     if(count<=0 || block<32 || block%32)return int(cudaErrorInvalidConfiguration);
     if(k==8){

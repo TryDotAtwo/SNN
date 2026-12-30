@@ -12,7 +12,7 @@ import choice
 I,V=ct.c_int,ct.c_void_p
 class Job(ct.Structure):
     _fields_=([(s,V) for s in "w gain x reader encoder initial law z answers".split()]+
-              [(s,I) for s in "batch ticks channels classes world".split()]+[("portal",ct.c_float)])
+              [(s,I) for s in "batch ticks channels classes world".split()]+[("portal",ct.c_float),("adapt",V)])
 
 def cycle(ring):
     if ring is None:return list(range(12))
@@ -22,7 +22,7 @@ def cycle(ring):
     while len(order)<12:order.append(route[order[-1]])
     return order
 
-def build(ring,gain,path="resident3",*,fixed=False,cooperative=False):
+def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=False):
     started=time.perf_counter()
     order=cycle(ring)
     folder=Path(path).resolve()
@@ -32,6 +32,7 @@ def build(ring,gain,path="resident3",*,fixed=False,cooperative=False):
     flags=["nvcc","-std=c++17","-O3","-arch=sm_"+arch,"-Xcompiler=-fPIC","-Xptxas=-v",
            "-I"+str(ROOT),"-DHYBRID_REGION_RESIDENT_CTAS=46","-DHYBRID_REGION_COMPUTE_WARPS=11",
            "-DAMPLITUDE="+str(int(gain is not None)),"-DCONSTANT_LIF="+str(int(fixed))]
+    if adaptive:flags.append("-DADAPTIVE_CURRENT=1")
     if cooperative:flags.append("-DENABLE_TEAM=1")
     # nvcc treats commas in a -D option as argument separators. Pass the
     # validated integer constants through the translation unit instead.
@@ -104,11 +105,16 @@ class Kernel:
         self.p=p=expert.p
         self.w,self.a,self.h,ring,self.gain=expert.weights
         self.fixed=bool(cp.array_equal(self.w[6400:].astype(cp.float16),p.gpu.base[6400:].astype(cp.float16)))
-        self.lib,self.profile=build(ring,self.gain,fixed=self.fixed,cooperative=cooperative)
+        self.adapt=getattr(expert,"adapt",None)
+        if self.adapt is not None:
+            if not p.end or self.adapt.shape!=(3,N) or self.adapt.dtype!=F:raise ValueError("adaptive count layout")
+            self.fixed=False
+        self.lib,self.profile=build(ring,self.gain,fixed=self.fixed,cooperative=cooperative,
+                                    adaptive=self.adapt is not None)
         self.profile["constant_lif"]=self.fixed
         self.mm=Matmul()
         self.buf=cp.empty(self.lib.size_res(),cp.uint8)
-        j=Job();j.w=ptr(self.w);j.gain=ptr(self.gain)
+        j=Job();j.w=ptr(self.w);j.gain=ptr(self.gain);j.adapt=ptr(self.adapt)
         check(self.lib.prep_res(ct.byref(j),ptr(self.buf),cp.cuda.get_current_stream().ptr))
         self.layouts={}
     def layout(self,k,n):

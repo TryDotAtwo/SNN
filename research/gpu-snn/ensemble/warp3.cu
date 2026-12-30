@@ -30,6 +30,11 @@ struct Job {
     const int *ring;                   // [target -> source, source -> target] 12 + 12
     const float *gain;                 // presynaptic multipliers on the MMA path only
     float *dgain;                      // one partial derivative per replica and Tensor cell
+#if ADAPTIVE_CURRENT
+    const float *adapt;                // [rho, membrane, spike] per neuron
+    H *trace;                          // pre-tick current, training only
+    float *dcurrent,*dadapt;           // across segments and replica gradients
+#endif
 };
 enum { FROZEN, INPUT, FULL, REPLAY, CUT, EPROP, LOCAL, GENETIC };
 __device__ __forceinline__ size_t at(Job j,int r,int t){return size_t(r)*j.ticks+t;}
@@ -124,6 +129,14 @@ __device__ __forceinline__ P from_history(Job j,int r,int t,int q){
 template<bool World,bool Replay>
 __global__ void run(Job j,int lo,int hi){
     __shared__ Bank p;
+#if ADAPTIVE_CURRENT
+    __shared__ P kinetics[3][J][32];
+    for(int i=threadIdx.x;i<J*32;i+=blockDim.x){
+        #pragma unroll
+        for(int k=0;k<3;++k)kinetics[k][i/32][lane()]=weight(j.adapt+k*C+64*(i/32));
+    }
+    P slow[J]={};
+#endif
     populate(p,j.w);
     int r=(blockIdx.x*blockDim.x+threadIdx.x)/32,l=lane();
     if(r>=j.batch)return;
@@ -187,9 +200,21 @@ __global__ void run(Job j,int lo,int hi){
         #pragma unroll
         for(int h=0;h<J;++h){
             P current=h<A/2?__hadd2(a[h],in):a[h];
+#if ADAPTIVE_CURRENT
+            if(j.trace){
+                H *a=j.trace+at(j,r,t)*C+h*64+l;
+                a[0]=__low2half(slow[h]);a[32]=__high2half(slow[h]);
+            }
+            current=__hsub2(current,slow[h]);
+#endif
             P pre=__hfma2(p.leak[h][l],v[h],current);
             sp[h]=firing(pre,p.th[h][l]);
             v[h]=reset(pre,p.th[h][l]);
+#if ADAPTIVE_CURRENT
+            P next=__hmul2(kinetics[0][h][l],slow[h]);
+            next=__hfma2(kinetics[2][h][l],sp[h],next);
+            slow[h]=__hfma2(kinetics[1][h][l],pre,next);
+#endif
             if constexpr(!World){
                 if(tape){tape[h*64+l]=__low2half(pre);tape[h*64+32+l]=__high2half(pre);}
                 if constexpr(!Replay){
@@ -238,6 +263,11 @@ template<bool Diagonal>
 __global__ void reverse(Job j,int lo,int hi){
     __shared__ RowWeights tr[M][32];
     __shared__ float w[NP-B];
+#if ADAPTIVE_CURRENT
+    __shared__ H kinetics[3*C];
+    for(int i=threadIdx.x;i<3*C;i+=blockDim.x)kinetics[i]=__float2half_rn(j.adapt[i]);
+    float dw[N]={};
+#endif
     int l=lane(),r=(blockIdx.x*blockDim.x+threadIdx.x)/32;
     if constexpr(!Diagonal){
         for(int m=threadIdx.x/32;m<M;m+=blockDim.x/32){
@@ -261,6 +291,9 @@ __global__ void reverse(Job j,int lo,int hi){
         #pragma unroll
         for(int q=0;q<N;++q){
             dv[q]=keep[32*q+l];
+#if ADAPTIVE_CURRENT
+            dw[q]=j.dcurrent[size_t(r)*C+32*q+l];
+#endif
             if constexpr(!Diagonal)ds[q]=keep[C+32*q+l];
         }
     }
@@ -275,8 +308,21 @@ __global__ void reverse(Job j,int lo,int hi){
             int i=q*32+l;
             float th=w[U-B+i],a=__half2float(v[i]);
             float e=signal(j,r,t,i)+(Diagonal?0:ds[q]);
+#if ADAPTIVE_CURRENT
+            float g=dw[q];
+            e=fmaf(__half2float(kinetics[2*C+i]),g,e);
+#endif
             float d=e*phi(a,th);
             float b=d+(a>=th?0.f:dv[q]);
+#if ADAPTIVE_CURRENT
+            b=fmaf(__half2float(kinetics[C+i]),g,b);
+            dw[q]=fmaf(__half2float(kinetics[i]),g,-b);
+            // The previous slow state influences the drive with sign -1.
+            float *aux=j.dadapt+size_t(r)*3*C+i;
+            aux[0]=fmaf(g,__half2float(j.trace[at(j,r,t)*C+i]),aux[0]);
+            aux[C]=fmaf(g,a,aux[C]);
+            aux[2*C]=fmaf(g,float(a>=th),aux[2*C]);
+#endif
             if constexpr(!Diagonal){
                 if(j.mode!=INPUT)grad[U+i]-=d;
                 delta[i]=b;
@@ -327,6 +373,9 @@ __global__ void reverse(Job j,int lo,int hi){
         #pragma unroll
         for(int q=0;q<N;++q){
             keep[q*32+l]=dv[q];
+#if ADAPTIVE_CURRENT
+            j.dcurrent[size_t(r)*C+q*32+l]=dw[q];
+#endif
             if constexpr(!Diagonal)keep[C+q*32+l]=ds[q];
         }
     }
@@ -516,6 +565,10 @@ extern "C" int seed3(unsigned seed,float *p){
 }
 extern "C" int forward3(Job* src,float* out,int* blocks,cudaStream_t st){
     Job j=*src;
+#if ADAPTIVE_CURRENT
+    if(!j.adapt || j.world || (j.mode!=FROZEN && j.mode!=FULL) || (j.mode==FULL && !j.trace))
+        return int(cudaErrorNotSupported);
+#endif
     int b=blocks[j.world?2:0],grid=(j.batch*32+b-1)/b;
     if(j.world)run<true,false><<<grid,b,0,st>>>(j,0,j.ticks);
     else run<false,false><<<grid,b,0,st>>>(j,0,j.ticks);
@@ -529,6 +582,9 @@ extern "C" int forward3(Job* src,float* out,int* blocks,cudaStream_t st){
 }
 extern "C" int backward3(Job* src,int* blocks,cudaStream_t st){
     Job j=*src;
+#if ADAPTIVE_CURRENT
+    if(j.mode!=FULL || !j.trace || !j.dcurrent || !j.dadapt)return int(cudaErrorNotSupported);
+#endif
     if(j.mode==EPROP || j.mode==LOCAL){
         if(j.ring || j.gain)return int(cudaErrorNotSupported);
         int b=blocks[7];
