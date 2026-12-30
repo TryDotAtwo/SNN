@@ -55,7 +55,7 @@ def load(name, seed):
     elif name == "control":
         p = _plant()
         v = rng.normal(size=(N, 2))
-        v *= np.sqrt(rng.random(N, 1)) / np.linalg.norm(v, axis=1, keepdims=True)
+        v *= np.sqrt(rng.random((N, 1))) / np.linalg.norm(v, axis=1, keepdims=True)
         state = v @ np.linalg.inv(np.linalg.cholesky(p["P"]))
         k, dt = 1, p["dt"]
     else:
