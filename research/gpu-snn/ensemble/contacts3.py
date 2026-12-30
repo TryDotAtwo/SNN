@@ -10,6 +10,7 @@ from train3 import Model,Problem,adam,optimize,choose_memory
 import choice
 
 KINDS=("random_ring","learn_ring","gain","factor","combined")
+STATIC=("synapses","fold_synapses")
 M=12
 A=128*M
 R=M*256
@@ -42,11 +43,15 @@ def current_weights(model):
 
 class ContactModel(Model):
     def __init__(self,p,kind,implementation=2,start=None):
-        if kind not in KINDS+("direct",):raise ValueError("unknown structure")
+        if kind not in KINDS+STATIC+("direct",):raise ValueError("unknown structure")
         if implementation not in (2,3,4):raise ValueError("need recurrent adjoints")
         super().__init__(p,implementation)
         self.kind=kind
-        self.factor=kind in ("factor","combined")
+        self.factor=kind in ("factor","combined","fold_synapses")
+        if kind in STATIC:
+            # The mask is used by the optimizer. ContactModel's forward pass
+            # always reads the true leak and threshold, never the mask.
+            self.gate[6400:]=0.
         self.rewire=kind in ("learn_ring","combined")
         self.ring=self.gain=None
         if start is not None:
@@ -135,7 +140,7 @@ def verify_contacts(p):
 def describe(out,model,weights):
     ring,gain=weights[3:]
     if ring is not None:validate_ring(ring)
-    out.update(method=model.kind,optimizer_parameters=P+sum(x.size for x in model.extra.values()),
+    out.update(method=model.kind,optimizer_parameters=(6400 if model.kind in STATIC else P)+sum(x.size for x in model.extra.values()),
                exported_core_parameters=P+(0 if gain is None else A),
                changed_addresses=0 if ring is None else int((ring[:M]!=(cp.arange(M)+1)%M).sum()),
                changed_amplitudes=0 if gain is None else int((gain.astype(cp.float16)!=1.).sum()))
@@ -181,6 +186,12 @@ class Expert:
             p=SimpleNamespace(gpu=engine,**cf,**{k:cp.asarray(z[k]) for k in cls.ATTR})
             ws=[cp.asarray(z["w%d"%i]) if "w%d"%i in z else None for i in range(5)]
         return cls(p,ws,name)
+    def prepare(self,batch=1,world=None):
+        """Bind a repeated GPU service to this model and keep the graph alive."""
+        from resident3 import Kernel
+        b=Kernel(self).bind(batch,world)
+        b.raw.fill(0)
+        return b.capture()
     def finetune(self,x,y,*,seed,**kwargs):
         family=("end_class" if self.p.end else "step_class") if self.p.cls else "regression"
         return fit_contacts(x,y,family=family,seed=seed,increment=self.p.increment,start=self,**kwargs)
@@ -239,7 +250,7 @@ def fit_contacts(x,y,*,family,seed,mask=None,fit_count=None,metric=None,incremen
     # Random order is an experimental control; do not change an existing graph
     # merely to randomize it. For one tick no recurrent source can fire in time.
     if structures is None:
-        structures=("direct","gain","factor","learn_ring","combined") if p.t>1 else ("direct",)
+        structures=("direct","gain","factor","learn_ring","combined")+STATIC if p.t>1 else ("direct",)
     plan=choose_memory(history,p.updates*len(structures))
     execution=MODES.index(plan["action"])
     for kind in structures:

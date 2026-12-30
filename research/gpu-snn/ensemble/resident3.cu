@@ -8,6 +8,9 @@
 #ifndef CELL_ORDER
 #define CELL_ORDER 0,1,2,3,4,5,6,7,8,9,10,11
 #endif
+#ifndef CONSTANT_LIF
+#define CONSTANT_LIF 0
+#endif
 #ifndef AMPLITUDE
 #define AMPLITUDE 0
 #endif
@@ -106,14 +109,15 @@ __global__ void source(Job j){
 template<int Kind>
 __global__ void step(Job j,const Packed *__restrict__ p){
     constexpr bool bare=Kind==FIXED || Kind==VARIABLE;
+    constexpr bool literal=Kind==FIXED || (CONSTANT_LIF && !bare);
     constexpr bool final_state=bare || Kind==CORE;
     constexpr bool use_amplitude=AMPLITUDE && !bare;
     constexpr int order[]={CELL_ORDER};
-    __shared__ uint2 dyn[Kind==FIXED?1:J*32];
+    __shared__ uint2 dyn[literal?1:J*32];
     __shared__ unsigned amp[use_amplitude?A*32:1];
     int l=lane(),r=(blockIdx.x*blockDim.x+threadIdx.x)/32;
-    if constexpr(Kind!=FIXED){
-        for(int i=threadIdx.x;i<J*32;i+=blockDim.x)dyn[i]=p->lt[i/32][l];
+    if constexpr(!literal || use_amplitude){
+        if constexpr(!literal)for(int i=threadIdx.x;i<J*32;i+=blockDim.x)dyn[i]=p->lt[i/32][l];
         if constexpr(use_amplitude){
             for(int i=threadIdx.x;i<A*32;i+=blockDim.x)amp[i]=pack_half2(p->gain[i/32][l]);
         }
@@ -148,7 +152,7 @@ __global__ void step(Job j,const Packed *__restrict__ p){
         unsigned lo=0,hi=0;
         auto update=[&](int h,P input){
             P leak=__float2half2_rn(FAST_LIF_LEAK),threshold=__float2half2_rn(1.f);
-            if constexpr(Kind!=FIXED){
+            if constexpr(!literal){
                 unsigned a,b;
                 unsigned addr=static_cast<unsigned>(__cvta_generic_to_shared(dyn+h*32+l));
                 asm volatile("ld.shared.v2.u32 {%0,%1},[%2];":"=r"(a),"=r"(b):"r"(addr):"memory");
