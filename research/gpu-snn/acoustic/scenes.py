@@ -221,7 +221,7 @@ def produce(folder, name, wav, plan, expected):
 
 def labels(folder, name):
     with (folder/(name+'.csv')).open() as f:
-        return np.array([int(row['left']) for row in csv.DictReader(f)],dtype='u1')
+        return np.array([int(row.get('target',row['left'])) for row in csv.DictReader(f)],dtype='u1')
 
 
 def dataset(folder, fold, waves, rooms):

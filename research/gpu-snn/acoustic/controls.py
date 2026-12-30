@@ -22,6 +22,13 @@ POOLS = 10
 def transform(x, variant):
     # B x ticks x frequency x local-feature x ear
     x = x.float().reshape(-1,T,B,5,2)
+    if variant == 'onebit':
+        # Direction estimate from the first bin, without labels or a
+        # reference track. Only this bit crosses the blackout.
+        e = x[:,:T//POOLS,:,0,:].to(torch.int64)
+        bit = (e*e).sum(dim=(1,2)).argmax(1)
+        x = torch.where(bit[:,None,None,None,None].bool(),x.flip(-1),x)
+        x[:,:2*(T//POOLS)] = 0.
     if variant == 'mono':
         values = torch.log1p(x[...,0])
     elif variant == 'stereo':
@@ -48,7 +55,7 @@ class Compact(nn.Module):
         # neighbouring hops. The feedforward control uses two such stages.
         self.input = nn.Sequential(nn.BatchNorm1d(width),
                    nn.Conv1d(width,C,3,padding=1,bias=False),nn.BatchNorm1d(C),nn.ReLU())
-        if variant == 'local':
+        if variant in ('local','onebit'):
             self.second = nn.Sequential(nn.Conv1d(C,C,3,padding=1,bias=False),nn.BatchNorm1d(C),nn.ReLU())
         else:
             self.second = nn.GRU(C,C,batch_first=True)
@@ -56,7 +63,7 @@ class Compact(nn.Module):
 
     def forward(self,x):
         x = self.input(x)
-        if self.variant == 'local':
+        if self.variant in ('local','onebit'):
             x = self.second(x)
         else:
             x = self.second(x.transpose(1,2))[0].transpose(1,2)
@@ -134,7 +141,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('data',type=Path)
     parser.add_argument('--folds',nargs='+',type=int,default=[0,1,2])
-    parser.add_argument('--variants',nargs='+',choices=['mono','stereo','spatial','local'],
+    parser.add_argument('--variants',nargs='+',choices=['mono','stereo','spatial','local','onebit'],
                         default=['spatial','local','stereo','mono'])
     a = parser.parse_args()
     torch.set_num_threads(1)
