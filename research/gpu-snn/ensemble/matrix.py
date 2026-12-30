@@ -44,7 +44,7 @@ class Trained:
         # actual population, hidden spike dynamics and the decoded D2H answer.
         a=self.affine
         x=cp.asarray(data,dtype=cp.float32)
-        x=cp.tanh(x.reshape(-1,x.shape[-1])@a[:-1]+a[-1]).reshape(*x.shape[:2],32)
+        x=learn.encode(x,a)
         z=self.device.job(x,**self.recipe)
         self.device.run(z)
         out=self.device.read(z,self.model)
@@ -199,11 +199,10 @@ class Study:
             start=clock()
             reply=runner.predict(sample)
             latency=clock()-start
-            # A single input and a batched launch must implement identical
-            # physical decisions. The only allowed difference is projection
-            # rounding from a different BLAS row count, reported explicitly.
+            # Guard thresholded dynamics against batch-dependent projection.
             ref=scores[:1,-1:] if self.end else scores[:1]
             delta=float(np.max(np.abs(ref-reply)))
+            if delta!=0: raise RuntimeError("single/batch disagreement in "+key+"/"+head)
             closed,extra=evaluate.simulate(self.dev,self.name,self.task,self.fit,self.x,self.affine,recipe,m)
             result=evaluate.evaluate(self.name,self.task,self.fit,scores,closed)
             row=dict(id=key+"/"+head,latency_s=latency,read_batch_s=read_s,
