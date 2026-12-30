@@ -7,9 +7,8 @@ import tarfile
 from urllib.request import urlopen
 
 BABIS = (
-    ("https://dl.fbaipublicfiles.com/babi/babi.tar.gz",
-     "f7f0bee187efca0d81c3daac1b162cda4eb7f9505dee5ad6846eabbed3dbf92e"),
-    ("https://s3.amazonaws.com/text-datasets/babi_tasks_1-20_v1-2.tar.gz", None),
+    ("https://s3.amazonaws.com/text-datasets/babi_tasks_1-20_v1-2.tar.gz",
+     "84f5296ab9a1ad0dc9464e08c491d65cd08830fca3acae9ab86f75e0fb81573c"),
 )
 WIKI = ("https://huggingface.co/datasets/Salesforce/wikitext/resolve/"
         "b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-2-raw-v1/")
@@ -32,21 +31,22 @@ def download(url, filename, digest=None):
 
 
 def read_questions(lines):
-    story = []
+    story, serial = [], -1
     for raw in lines:
         number, text = raw.decode("utf-8").strip().split(" ", 1)
         if int(number) == 1:
             story = []
+            serial += 1
         fields = text.split("\t")
         # preserve case, lexical identity, and punctuation; never feed line ids
         words = re.findall(r"\w+|[^\s\w]", fields[0])
         if len(fields) == 1:
             story.extend(words)
         else:
-            yield tuple(story + words), fields[1]
+            yield tuple(story + words), fields[1], serial
 
 
-def babi(tasks, variant="en-valid-10k", root="/tmp", splits=("train", "valid", "test")):
+def babi(tasks, variant="en-10k", root="/tmp", splits=("train", "test")):
     # Return current questions with all previous statements, no previous
     # answers nor support ids. Training vocabulary is strictly train-only.
     errors = []
@@ -71,18 +71,26 @@ def babi(tasks, variant="en-valid-10k", root="/tmp", splits=("train", "valid", "
                     if (task, split) in files:
                         raise ValueError("duplicate corpus member")
                     files.add((task, split))
-                    out[split].extend((x, y, task) for x, y in read_questions(tf.extractfile(f)))
+                    out[split].extend((x, y, task, episode) for x, y, episode in read_questions(tf.extractfile(f)))
             if len(files) != len(tasks)*len(splits):
                 raise ValueError(f"missing files for {variant}, found {sorted(files)}")
         except Exception as exc:
             errors.append((url, repr(exc)))
             print("SOURCE_UNAVAILABLE", url, repr(exc), flush=True)
             continue
-        words = sorted({w for x, y, _ in out["train"] for w in (*x, y)})
+        # Hold out the last tenth of the training stories, as a development
+        # partition. Never split different questions on the same story.
+        if "valid" not in splits:
+            sizes = {task: 1+max(e for _,_,t,e in out["train"] if t==task) for task in tasks}
+            rows = out.pop("train")
+            out["train"], out["valid"] = [], []
+            for x,y,t,e in rows:
+                out["train" if 10*e < 9*sizes[t] else "valid"].append((x,y,t,e))
+        words = sorted({w for x, y, _, _ in out["train"] for w in (*x, y)})
         vocab = ["<pad>", "<unk>"] + words
         idx = {w: i for i, w in enumerate(vocab)}
         return vocab, {split: [([idx.get(w,1) for w in x], idx.get(y,1), task)
-                               for x,y,task in rows] for split, rows in out.items()}
+                               for x,y,task,_ in rows] for split, rows in out.items()}
     raise RuntimeError(errors)
 
 
