@@ -11,13 +11,12 @@ import numpy as np
 from fit import Fabric, W, I, LOW_BIAS, need, offset
 
 
-def convert(a, model, out):
+def convert(a, model, out, local=False):
     fitted=json.loads((model/'fit.json').read_text())
     task=fitted['task']
     m=a.m
     p=np.fromfile(model/'weights.f32le',dtype='<f4')
-    need(len(p)==m['parameters'] and len(fitted['paths'])==fitted['width'] and
-         len(fitted['paths'])==len(task['signs']),'not all routes protected')
+    need(len(p)==m['parameters'] and (local or len(fitted['paths'])==fitted['width']==len(task['signs'])),'not all routes protected')
     paths={z[-1]:z for z in fitted['paths']}
     onset,turn=task['onset'],task['switch']
     end=m['ticks']
@@ -28,9 +27,9 @@ def convert(a, model, out):
     keys=[]
     for port in sorted(map(int,task['signs'])):
         target=a.site[port]
-        query=int(task['away'][str(port)])
+        query=port if local else int(task['away'][str(port)])
         s=task['signs'][str(port)]
-        route=paths[target]
+        route=[target] if local else paths[target]
         delay=len(route)-1
         t=a.tiles[target]
         n=len(t)
@@ -70,7 +69,7 @@ def convert(a, model, out):
     (out.parent/'ports.json').write_text(json.dumps(protocol,indent=2)+'\n')
     fitted['slots']=keys
     (out/'fit.json').write_text(json.dumps(fitted,indent=2)+'\n')
-    print('WAVE',out,len(keys),'bits',len(paths),'rings',flush=True)
+    print('WAVE',out,len(keys),'bits',len(task['signs']),'rings',flush=True)
 
 
 if __name__=='__main__':
