@@ -12,7 +12,7 @@ rev=sys.argv[1]
 if not re.fullmatch("[a-f0-9]{40}",rev): raise ValueError("require immutable revision")
 base="research/gpu-snn/ensemble/"
 paths={"region_snn.cu","region_relay.cu","research/gpu-snn/build.py"}
-paths.update(base+p for p in """matrix.py learn.py device.py evaluate.py choice.py compact_panel.py
+paths.update(base+p for p in """matrix.py auto.py learn.py device.py evaluate.py choice.py compact_panel.py
 reference_panel.py service_panel.py physical.py address.py detection.py events.py signals.py
 audio_tasks.py sources.py native_build.py heads.cu trajectory.cu native.cuh population.cu green.cuh
 enter.inl leave.inl""".split())
