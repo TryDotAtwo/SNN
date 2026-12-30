@@ -2,7 +2,7 @@
 
 **Утрата адресов клеток и смешивание источников дают разный эффект.** На графе из README и его измеренных покрытиях на два и три миллиона клеток число спайков каждого региона можно восстановить точно по совместному снимку региональных сумм. Даже если в неизвестной позиции одну такую сумму подменить произвольным целым, исходный вектор всё ещё определён однозначно. При двух подменах гарантии уже нет. Адреса отдельных спайков внутри передающей группы из 30 клеток в общем случае не восстанавливаются даже без ошибок.
 
-[Воспроизводимый расчёт](https://github.com/TryDotAtwo/SNN/blob/f6a1f90e933b45afb3af7027b72a0eceaa94f9c5/research/gpu-snn/population_observation.mjs) · [численные результаты](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/blob/0fc033dc1a1fd0f57c798f5e18bf72379dd1d5ea/research/gpu-snn/observation/population.log) · [базовая связность](literature/strong.md) · [что происходит без единого кадра](phase-results.md)
+[Воспроизводимый расчёт](https://github.com/TryDotAtwo/SNN/blob/f6a1f90e933b45afb3af7027b72a0eceaa94f9c5/research/gpu-snn/population_observation.mjs) · [численные результаты](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/blob/0fc033dc1a1fd0f57c798f5e18bf72379dd1d5ea/research/gpu-snn/observation/population.log) · [базовая связность](literature/strong.md) · [что происходит без единого кадра](phase-results.md) · [если ошибка произошла до рассылки](literature/source-faults.md)
 
 ## Точная постановка
 

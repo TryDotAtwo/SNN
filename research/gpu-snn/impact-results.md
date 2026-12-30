@@ -2,7 +2,7 @@
 
 **В синтетической сети отклик глобален. В классификаторе речи при выбранных одиночных воздействиях все ответы сохранились.** Это разные модели и разные правила выбора момента. Сравнение показывает, какие уровни поведения нужно различать. Оно не оценивает эффект обучения на одном и том же графе.
 
-[Протокол до измерений](https://github.com/TryDotAtwo/SNN/blob/e516565ea6749051c14c78992cc291a10ddc31da/research/gpu-snn/impact-protocol.md) · [источники](literature/perturbation.md) · [измерительная программа](https://github.com/TryDotAtwo/SNN/tree/adb1bf2632abf76b4a04e90b52edfb593cce994c/research/gpu-snn) · [первый запуск и сведения о восстановлении](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/6f9ce3e7cc8c5d80316791a4133336b74e627954/research/gpu-snn/impact/rtx5090-adb1bf2/first)
+[Протокол до измерений](https://github.com/TryDotAtwo/SNN/blob/e516565ea6749051c14c78992cc291a10ddc31da/research/gpu-snn/impact-protocol.md) · [источники](literature/perturbation.md) · [точность восстановления и пределы применимости одиночной потери](literature/source-faults.md) · [измерительная программа](https://github.com/TryDotAtwo/SNN/tree/adb1bf2632abf76b4a04e90b52edfb593cce994c/research/gpu-snn) · [первый запуск и сведения о восстановлении](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/6f9ce3e7cc8c5d80316791a4133336b74e627954/research/gpu-snn/impact/rtx5090-adb1bf2/first)
 
 ## Что было изменено
 
