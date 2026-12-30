@@ -147,8 +147,9 @@ class EventMatrix:
 
 class Scaled:
     def __init__(self,x,mu,sd):
-        self.x=x;self.mu=mu;self.sd=sd;self.shape=x.shape
+        self.x=x;self.mu=mu;self.sd=sd;self.shape=(x.cut,x.t,x.d)
     def __getitem__(self,ix):
+        if isinstance(ix,slice):ix=slice(*ix.indices(self.shape[0]))
         x=self.x[ix]
         x-=self.mu;x/=self.sd
         return x
