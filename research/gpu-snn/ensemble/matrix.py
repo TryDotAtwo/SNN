@@ -63,7 +63,7 @@ class Study:
         self.end=task["family"]=="end_class"
         self.classification=task["family"]!="regression"
         self.n=task["ntrain"]
-        self.fit=choice.split(self.n)
+        self.fit=int(task["fit_count"]) if "fit_count" in task else choice.split(self.n)
         # Respect groups instead of splitting one speaker or one mixture pair.
         if "episodes" in task["private"]:
             groups=task["meta"]["train_speakers"]//(1 if self.classification else 2)
@@ -306,6 +306,8 @@ class Study:
         self.report["reserved_device_bytes"]=int(cp.get_default_memory_pool().total_bytes())
         self.report["status"]="complete"
         self.checkpoint()
+        if self.report.get('restored') and self.report['selected_snn']['choice'] not in {r['id'] for r in self.report['rows'][self.report['restored']['rows']:]}:
+            return None  # restored summaries are not checkpoints of private parameters
         return self.best
 
 
