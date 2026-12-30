@@ -1,14 +1,14 @@
 """Recover a speaker template at the end of the cue or the silent gap."""
 import argparse
 import csv
+import sys
 from pathlib import Path
-from tempfile import TemporaryDirectory
 import numpy as np
 import torch
 import compact
 import summarize
 import receiver
-from paired import load,write
+from paired import load
 from witness import profile,read_counts
 
 
@@ -48,12 +48,12 @@ def fit(x,z,test):
     return (test-cx)@beta+cz,int(rank)
 
 
-def analyze(root,f,folder,records,outputs,mode):
+def analyze(root,f):
     d=root/'trials'/str(f)
     tr=primary(d,'train')
     te=primary(d,'test')
     raw=recording(d,'train',len(tr))
-    # One occurrence per training prefix. No indexing by speaker identity.
+    # Use each distinct training prefix once. No matching across test rows.
     unique=np.unique(raw[:,:40].reshape(len(raw),-1),axis=0,return_index=True)[1]
     selected=raw[unique]
     test=recording(d,'test',len(te))
@@ -61,91 +61,74 @@ def analyze(root,f,folder,records,outputs,mode):
     z=template(model,selected,True)[:,0]
     late=template(model,test,False)
     labels=np.array([int(row['target']) for row in te])
-    with (folder/'test.csv').open('w',newline='') as out:
-        w=csv.DictWriter(out,fieldnames=list(te[0]))
-        w.writeheader()
-        w.writerows(te)
-
+    people,ends=summarize.endpoints(np.array([int(v['pair']) for v in te[::4]]))
+    same=np.array([int(v['same_group']) for v in te[::4]],dtype=bool)
+    stats={}
     def project(name,x,t):
         guess,rank=fit(x,z,t)
         score=-np.mean((guess[:,None,:]-late)**2,axis=2)
         assert np.isfinite(score).all()
-        pred=score.argmax(1)
-        records.append(dict(fold=f,name=name,examples=len(x),features=x.shape[1],
-                            rank=rank,n=len(t),correct=int((pred==labels).sum())))
-        with (folder/(name+'-test.csv')).open('w',newline='') as out:
-            w=csv.writer(out)
-            w.writerow(['row','pred','time_ns','score0','score1'])
-            for i,u in enumerate(score):
-                w.writerow([i,int(pred[i]),-1,*u.tolist()])
-        outputs.append(name)
-
-    def averaged(raw):
-        return np.log1p(raw[:,:40,::2].astype(float)).mean(1)
+        hit=(score.argmax(1)==labels).reshape(-1,4)
+        # Only aggregate correct counts leave this function.
+        counts=np.column_stack((hit.sum(1),
+                         (hit[:,:2]&hit[:,2:]).sum(1),
+                         (~hit[:,:2]&~hit[:,2:]).sum(1),hit.all(1)))
+        for group,ix in [('all',np.ones(len(hit),bool)),('same',same)]:
+            local=counts[ix]
+            lost=np.zeros((people,5),dtype=np.int64)
+            for side in ends[ix].T:
+                np.add.at(lost[:,0],side,4)
+                np.add.at(lost[:,1:],side,local)
+            stats[name,group]=(np.r_[local.size,local.sum(0)],lost,len(x),rank)
+    def averaged(values):
+        return np.log1p(values[:,:40,::2].astype(float)).mean(1)
     project('spectrum',averaged(selected),averaged(test))
     for arm in ['joint','blocks']:
         size=profile(root,arm)['cells']
         ports=np.arange(2*compact.BANDS)*len(size)//(2*compact.BANDS)
         away=np.ones(len(size),bool)
         away[ports]=False
-        for tag in mode:
-            data=d if tag=='original' else root/'restore'/str(f)
-            train=read_counts(data,arm,'train')
-            evaluation=read_counts(data,arm,'test')
-            assert len(train)==len(tr) and len(evaluation)>=len(te)
-            for title,index in [('active',3),('gap',5)]:
-                x=train[unique,index,:]/(10*size)
-                t=evaluation[:len(te),index,:]/(10*size)
-                name=arm+'-'+tag+'-'+title
-                project(name,x,t)
-                project(name+'-away',x[:,away],t[:,away])
-            # Reuse existing predictions from the ordinary head.
-            name=arm+'-'+tag+'-native'
-            rows=load(data/(arm+'-test.csv'))[:len(te)]
-            with (folder/(name+'-test.csv')).open('w',newline='') as out:
-                w=csv.DictWriter(out,fieldnames=list(rows[0]))
-                w.writeheader()
-                w.writerows(rows)
-            outputs.append(name)
+        # Retrospective read-only access to the original observations.
+        train=read_counts(d,arm,'train')
+        evaluation=read_counts(d,arm,'test')
+        assert len(train)==len(tr) and len(evaluation)>=len(te)
+        for title,index in [('active',3),('gap',5)]:
+            x=train[unique,index,:]/(10*size)
+            t=evaluation[:len(te),index,:]/(10*size)
+            name=arm+'-'+title
+            project(name,x,t)
+            project(name+'-away',x[:,away],t[:,away])
+    return stats
 
 
-def run(root,mode):
-    target=root/'template'
-    target.mkdir(exist_ok=True)
-    fits=[]
-    totals={}
-    cases=[]
-    with TemporaryDirectory() as tmp:
-        for f in range(3):
-            folder=Path(tmp)/str(f)
-            folder.mkdir()
-            arms=[]
-            analyze(root,f,folder,fits,arms,mode)
-            if f==0: names=arms
-            else: assert names==arms
-            summarize.accumulate(folder,names,totals)
-            y=np.asarray([int(v['target']) for v in load(folder/'test.csv')])
-            for name in names:
-                hit,delta,_,_=summarize.predictions(folder,name,y)
-                mask=hit@np.array([1,2,4,8])
-                for j,(value,m) in enumerate(zip(mask,delta.sum(1))):
-                    cases.append(dict(fold=f,arm=name,block=j,hit_mask=value,D=m))
-    sens,diff=[],[]
-    for key,pieces in totals.items():
-        summarize.summarize(key,pieces,names,sens,diff)
-    for file,rows in [('fits',fits),('cases',cases),('sensitivity',sens),('differences',diff)]:
-        write(target/(file+'.csv'),rows)
-    for v in sens:
-        if v['same_group']=='all':
-            print('TEMPLATE',v['arm'],v['n'],*[round(v[k],6) for k in
-                  ('accuracy','both','wrong','full','accuracy_min','accuracy_max')],flush=True)
-    print('TEMPLATE_READY',flush=True)
+def run(root):
+    panels=[analyze(root,f) for f in range(3)]
+    writer=csv.writer(sys.stdout,lineterminator='\n')
+    writer.writerow(['fold','arm','group','n','correct','both','wrong','full',
+                     'accuracy','omit_low','omit_high','examples','rank',
+                     'vs_partition','difference_low','difference_high'])
+    def pooled(panel,key):
+        parts=[p[key] for p in panel]
+        total=sum(v[0] for v in parts)
+        deleted=total[None,:]-np.concatenate([v[1] for v in parts])
+        assert total[1]==total[0]//2+total[2]-total[3] and (deleted[:,0]>0).all()
+        return total,total[1]/total[0],deleted[:,1]/deleted[:,0]
+    for fold,group in [(str(i),[v]) for i,v in enumerate(panels)]+[('all',panels)]:
+        for key in panels[0]:
+            name,subset=key
+            total,acc,omitted=pooled(group,key)
+            extra=['']*3
+            if name.startswith('joint-'):
+                _,acc2,omitted2=pooled(group,(name.replace('joint-','blocks-'),subset))
+                delta=omitted-omitted2
+                extra=[acc-acc2,delta.min(),delta.max()]
+            meta=group[0][key][2:] if len(group)==1 else ['','']
+            writer.writerow([fold,name,subset,*total,acc,omitted.min(),omitted.max(),*meta,*extra])
 
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('root',type=Path)
-    p.add_argument('--original-only',action='store_true')
     opt=p.parse_args()
     torch.set_num_threads(1)
-    run(opt.root.resolve(),['original'] if opt.original_only else ['original','restored'])
+    run(opt.root.resolve())

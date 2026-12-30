@@ -28,7 +28,8 @@ def validate(p):
         x=np.load(p,allow_pickle=False,mmap_mode='r')
         assert x.dtype==np.uint16 and x.ndim==2 and x.shape[1]==9980
     elif p.name=='weights.f32le':
-        size=int(dict(v.split('=',1) for v in (p.parent/'summary.txt').read_text().splitlines())['parameters'])
+        model=p.parent.parent if p.parent.name.startswith('epoch-') else p.parent
+        size=int(dict(v.split('=',1) for v in (model/'summary.txt').read_text().splitlines())['parameters'])
         x=np.fromfile(p,dtype='<f4')
         assert x.size==size and np.isfinite(x).all()
     else:
@@ -157,8 +158,50 @@ def voices(root,folder):
     bundle(root,folder,'voice-outcomes',files)
 
 
+def transfer(root,folder):
+    files=['template-summary.csv','restored-summary.csv']
+    for name in files:
+        with (root/name).open() as f:
+            reader=csv.DictReader(f)
+            assert {'fold','arm','n','correct','both','wrong','full'}<=set(reader.fieldnames)
+            count=0
+            for row in reader:
+                n,correct,both,wrong,full=(int(row[k]) for k in ['n','correct','both','wrong','full'])
+                assert n%4==0 and n>0 and correct==n//2+both-wrong and 0<=2*full<=both
+                count+=1
+            if not count: raise ValueError('no summary')
+    bundle(root,folder,'speech-transfer',files)
+
+
+def supplement(root,folder):
+    files=['receiver/receive.csv','receiver/allocations.csv','receiver.log','age.log']
+    def best(arm):
+        p=root/'queries'/'0'/arm/'summary.txt'
+        return int(dict(v.split('=',1) for v in p.read_text().splitlines())['best_epoch'])
+    choices=sorted(set(map(best,ARMS)))
+    if len(choices)>1:
+        files+=['age/age.csv','age/offset.csv','families.log',
+                'families/synaptic-effects.csv','families/synaptic.npz','families/cellular.npz',
+                'fields.log','families/local-effects.csv','families/local.npz','families/drive.npz',
+                'drive.log','families/regional-effects.csv','families/regional.npz','families/input.npz',
+                'families/addresses.csv','families/zero.csv',
+                'ports.log','families/restore_write-effects.csv','families/levels.csv',
+                'families/restore_write.npz','families/restore_question.npz','families/mean_write.npz']
+        for arm in ARMS:
+            d='age/'+arm+'/'
+            files+=['age/'+arm+'.log',d+'epochs.csv',d+'summary.txt']
+            # Keep an extra best checkpoint only when it is a distinct epoch.
+            best_study=int(dict(v.split('=',1) for v in (root/d/'summary.txt').read_text().splitlines())['best_epoch'])
+            if best_study not in choices:
+                files.append(d+'weights.f32le')
+            for e in [0]+choices:
+                directory=d+'epoch-'+str(e)+'/'
+                files+=[directory+'weights.f32le',directory+'answers.npz',directory+'offset.npz']
+    bundle(root,folder,'checkpoint-and-receiver',files)
+
+
 if __name__=='__main__':
-    choices={f.__name__:f for f in (geometry,query_results,query_traces,merge,voices,crossover,effects)}
+    choices={f.__name__:f for f in (geometry,query_results,query_traces,merge,voices,crossover,effects,supplement,transfer)}
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('work',type=Path)
     parser.add_argument('parts',nargs='+',choices=list(choices))
