@@ -8,6 +8,25 @@ from scipy.optimize import minimize_scalar
 F=cp.float32
 
 
+
+_project=cp.RawKernel(r'''
+extern "C" __global__ void project(const float* x,const float* p,float* y,int d){
+    unsigned lane=threadIdx.x, row=blockIdx.x;
+    float a=p[32*d+lane];
+    for(int i=0;i<d;++i) a=fmaf(x[(size_t)row*d+i],p[32*i+lane],a);
+    y[(size_t)row*32+lane]=tanhf(a);
+}
+''',"project")
+
+
+def encode(x,p):
+    x=cp.ascontiguousarray(x,dtype=F)
+    n,t,d=x.shape
+    out=cp.empty((n,t,32),dtype=F)
+    _project((n*t,),(32,),(x,p,out,np.int32(d)))
+    return out
+
+
 def design(data,stop,seed):
     """Train-only input scale. Differential current bounded by the LIF threshold."""
     n,t,d=data.shape
@@ -23,7 +42,7 @@ def design(data,stop,seed):
     proj=proj/cp.where(sd>0,sd,F(1))[:,None]
     bias=-mu@proj
     affine=cp.ascontiguousarray(cp.vstack([proj,bias]),dtype=F)
-    x=cp.tanh(x.reshape(-1,d)@proj+bias).reshape(n,t,32)
+    x=encode(x,affine)
     return x,affine
 
 
