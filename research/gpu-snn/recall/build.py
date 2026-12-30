@@ -35,8 +35,20 @@ def compile_pair(out):
         for f in (root/'training').iterdir():
             if f.name != 'shd':
                 (t.parent/f.name).symlink_to(f)
-        install_host(t)
+        # The shared TU also ships a beam-search API with three child moves
+        # and one parent. It requires >=4 logits and has no role in binary
+        # classification. Omit that API completely from this temporary build.
         p = t/'shd_full_cuda.cu'
+        raw = p.read_text()
+        s, beam = raw.split('extern "C" void* beam_create(')
+        assert 'void shd_destroy(' in s and 'shd_' not in ''.join(
+            line.split('(')[0] for line in beam.splitlines() if line.startswith('extern "C"'))
+        s = change(s,'static_assert(beam_bands <= bands && beam_moves <= classes);',
+                   'static_assert(beam_bands <= bands && classes == 2);')
+        s = change(s,'static_assert(beam_family_size <= classes);',
+                   'static_assert(beam_family_size == beam_moves + 1);')
+        p.write_text(s)
+        install_host(t)
         projection(p)
         # Read the actual logits used by classify(), after the inference timer.
         s = change(p.read_text(),'static unsigned answer_out;',
