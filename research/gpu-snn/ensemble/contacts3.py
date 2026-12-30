@@ -186,15 +186,41 @@ class Expert:
             p=SimpleNamespace(gpu=engine,**cf,**{k:cp.asarray(z[k]) for k in cls.ATTR})
             ws=[cp.asarray(z["w%d"%i]) if "w%d"%i in z else None for i in range(5)]
         return cls(p,ws,name)
-    def prepare(self,batch=1,world=None):
-        """Bind a repeated GPU service to this model and keep the graph alive."""
+    def prepare(self,batch=1,world=None,*,strict=False):
+        """Bind a repeated service. Sequence readout can reorder FP32 sums.
+        strict=True retains the reference implementation and its reduction order.
+        """
         from resident3 import Kernel
-        b=Kernel(self).bind(batch,world)
-        b.raw.fill(0)
-        return b.capture()
+        import subprocess
+        if strict:return PortableService(self,world,"strict")
+        try:
+            b=Kernel(self).bind(batch,world)
+            b.raw.fill(0)
+            b.path="resident"
+            return b.capture()
+        except (OSError,RuntimeError,NotImplementedError,ValueError,AttributeError,
+                subprocess.CalledProcessError,cp.cuda.memory.OutOfMemoryError) as exc:
+            return PortableService(self,world,type(exc).__name__)
     def finetune(self,x,y,*,seed,**kwargs):
         family=("end_class" if self.p.end else "step_class") if self.p.cls else "regression"
         return fit_contacts(x,y,family=family,seed=seed,increment=self.p.increment,start=self,**kwargs)
+
+class PortableService:
+    def __init__(self,expert,world,reason):
+        self.expert=expert;self.world=world;self.path="generic";self.reason=reason
+    def predict(self,x):return self.expert.predict(x,self.world)
+
+class ReadoutModel(Model):
+    """Keep an existing graph and gain vector intact during cheap adaptation."""
+    def __init__(self,p,mode,start):
+        super().__init__(p,mode)
+        self.extra=(None,None)
+        if start is not None:
+            self.params=[v.copy() for v in start.weights[:3]]
+            self.extra=start.weights[3:]
+    def train_args(self,w,x,y,m):return w,dict(ring=self.extra[0],gain=self.extra[1])
+    def copy_weights(self):return super().copy_weights()+self.extra
+    def forward_args(self,weights):return extra_args(weights)
 
 def prepare_start(p,start,x,y):
     if start is None:return
@@ -240,6 +266,7 @@ def fit_contacts(x,y,*,family,seed,mask=None,fit_count=None,metric=None,incremen
         if metric is not None:loss=metric(a,z,m)
         elif p.cls:loss=np.mean(a[m].argmax(-1)!=z[m].argmax(-1))
         else:loss=np.mean((a[m].astype(float)-z[m])**2)
+        if not np.isfinite(loss):raise ArithmeticError("invalid validation loss")
         return {"loss":float(loss)}
     best=None;log=[]
     if start is not None:
@@ -249,15 +276,35 @@ def fit_contacts(x,y,*,family,seed,mask=None,fit_count=None,metric=None,incremen
         best=loss,Expert(p,start.weights,start.name)
     # Random order is an experimental control; do not change an existing graph
     # merely to randomize it. For one tick no recurrent source can fire in time.
+    native=start is None or all(v is None for v in start.weights[3:])
     if structures is None:
-        structures=("direct","gain","factor","learn_ring","combined")+STATIC if p.t>1 else ("direct",)
-    plan=choose_memory(history,p.updates*len(structures))
-    execution=MODES.index(plan["action"])
+        structures=("frozen","input","direct")
+        if p.t>1:
+            structures+=("truncated",)
+            if native:structures+=("eprop","local","evolution")
+            structures+=("gain","factor","learn_ring","combined")+STATIC
+    structures=tuple(structures)
+    count=sum(k in KINDS+STATIC+("direct","evolution") for k in structures)
+    full=choose_memory(history,p.updates*count) if count else None
     for kind in structures:
-        model=ContactModel(p,kind,execution,start=start)
-        report,model,w,val=optimize(p,execution,score,model=model)
-        report["execution_plan"]=plan
-        log.append(describe(report,model,w))
+        if kind in ("frozen","input"):
+            mode=MODES.index(kind)
+            model=ReadoutModel(p,mode,start)
+        elif kind in ("eprop","local","evolution"):
+            if not native:raise ValueError("local traces and mutation require the native cycle without gains")
+            mode=MODES.index(kind)
+            implementation=MODES.index(full["action"]) if kind=="evolution" else mode
+            model=Model(p,mode,implementation)
+            if start is not None:model.params=[v.copy() for v in start.weights[:3]]
+        else:
+            mode=MODES.index(full["action"]) if kind not in MODES else MODES.index(kind)
+            model=ContactModel(p,"direct" if kind in MODES else kind,mode,start=start)
+        report,model,w,val=optimize(p,mode,score,model=model,rows=history)
+        if isinstance(model,ContactModel):
+            describe(report,model,w)
+            report["method"]=kind
+        report["execution_plan"]=full if mode in (2,3,7) and kind not in ("bptt","checkpoint") else None
+        log.append(report)
         if best is None or val["loss"]<best[0]:best=val["loss"],Expert(p,w,kind)
     if best is None:raise ValueError("no candidates")
     best[1].evidence=log

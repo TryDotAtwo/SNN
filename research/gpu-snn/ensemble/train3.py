@@ -345,37 +345,15 @@ def optimize(p,mode,validate,*,rows=(),seconds=None,notify=None,model=None):
     if mode==7:out["masked_recurrent_weights"]=int((weights[0][:3072]==0).sum())
     return out,model,weights,scores
 
-class Prediction:
-    def __init__(self,model,weights,log):
-        self.model,self.weights,self.evidence=model,weights,log
-        self.name=min(log,key=lambda a:a["val_loss"])["method"]
-    def predict(self,x):
-        return self.model.predict(x,self.weights)
+def fit(x,y,*,family,seed,mask=None,fit_count=None,metric=None,increment=False,engine=None,
+        start=None,structures=None,passes=None,history=()):
+    """Search single-expert training methods and return a data-free checkpoint.
 
-def fit(x,y,*,family,seed,mask=None,fit_count=None,metric=None,increment=False,engine=None):
-    """Search on ordered development arrays; keep the chosen validation checkpoint.
-    Prediction evaluates a supplied input sequence. Use run3 for interacting worlds."""
-    x=np.asarray(x,np.float32);y=np.asarray(y,np.float32)
-    if mask is None:
-        mask=np.ones(x.shape[:2],bool)
-        if family=="end_class":mask[:,:-1]=False
-    mask=np.asarray(mask,bool)
-    n=fit_count if fit_count is not None else choice.split(len(x))
-    if n>=len(x):raise ValueError("validation split required")
-    p=Problem(engine or Engine(seed),x,y,mask,n,seed,family,increment=increment)
-    p.centre_readout()
-    def val(model,weights):
-        z=np.concatenate([model.predict(x[start:start+p.batch],weights)
-                          for start in range(n,len(x),p.batch)])
-        truth=y[n:];m=mask[n:]
-        if p.end:truth=truth[:,-1:];m=m[:,-1:]
-        if metric is not None:loss=metric(truth,z,m)
-        elif p.cls:loss=np.mean(z[m].argmax(-1)!=truth[m].argmax(-1))
-        else:loss=np.mean((z[m].astype(float)-truth[m])**2)
-        return {"loss":float(loss)}
-    log=[];best=None
-    for mode in range(len(MODES)):
-        out,model,weights,_=optimize(p,mode,val,rows=log)
-        log.append(out)
-        if best is None or out["val_loss"]<best[0]:best=out["val_loss"],model,weights
-    return Prediction(best[1],best[2],log)
+    The ordered development set includes validation. Do not pass the test set.
+    Optional history is paired timing evidence for full-gradient execution on
+    this graph, data layout and hardware. No extra timing trial is required.
+    """
+    from contacts3 import fit_contacts
+    return fit_contacts(x,y,family=family,seed=seed,mask=mask,fit_count=fit_count,
+                        metric=metric,increment=increment,engine=engine,start=start,
+                        structures=structures,passes=passes,history=history)
