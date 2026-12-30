@@ -135,7 +135,7 @@ class Layout:
         # the group responses and the packed base.
         a = groups*d*4
         b = d*grid.bits/8
-        ratio = math.sqrt(a*free / (b*(col*row+pair*free)))
+        ratio = math.sqrt(a / (b*(col*row+pair*free)))
         v = min(m,max(1,int(free*ratio/(1+col*ratio))))
         v = min(v,(free-row)//(col+pair))
         t = min(n,max(1,(free-col*v)//(row+pair*v)))
