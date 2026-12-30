@@ -225,6 +225,45 @@ class Bound:
         self.load(x)
         return self.launch().get()
 
+def bind_service(expert,batch,world,*,remaining=1,history=()):
+    """Choose a resident readout. A shape-only estimate is used when there
+    is no applicable paired timing history. Both variants share the same
+    build, packed weights and captured inputs. No benchmark is run on bind.
+    """
+    if batch<=0 or remaining<=0:raise ValueError("positive requests and batch required")
+    if not world or world[0]!=3 or expert.p.k<2:
+        return Kernel(expert).bind(batch,world)
+    if history:
+        # Include any path-specific compilation or switching costs.
+        plan=choice.schedule(history,["serial","cooperative"],remaining,probes=["additional_timing"])
+        if plan["action"]=="serial":
+            b=Kernel(expert).bind(batch,world)
+            b.readout_plan=plan
+            return b
+    try:
+        kernel=Kernel(expert,cooperative=True)
+        team=kernel.team_layout(batch)
+        old=kernel.layout(6,batch)
+        classes=expert.p.k
+        width=team["threads"]//32
+        if not history:
+            # Hiding a reduction behind new waves of recurrent work is
+            # uncertain. Keep serial in that case, or if no pass is saved.
+            serial=classes*old["waves"]
+            parallel=math.ceil(classes/width)*team["waves"]
+            action="cooperative" if team["waves"]<=old["waves"] and parallel<serial else "serial"
+            plan=dict(action=action,estimate="sequential class passes at equal or fewer CTA waves",
+                      serial_passes=serial,team_passes=parallel,team_warps=width,
+                      serial_waves=old["waves"],team_waves=team["waves"],probe=False)
+        b=kernel.bind(batch,world)
+        if plan["action"]=="serial":b.kind=6;b.width=old["threads"]
+    except (OSError,RuntimeError,ValueError,AttributeError,subprocess.CalledProcessError,
+            cp.cuda.memory.OutOfMemoryError) as exc:
+        b=Kernel(expert).bind(batch,world)
+        plan=dict(action="serial",fallback=type(exc).__name__)
+    b.readout_plan=plan
+    return b
+
 def choose(expert,x,*,remaining,history=(),world=None):
     """Repeated service with matched, caller-observed costs (seconds).
     Use 'generic' and 'resident' rows for the same device, input size and output
@@ -237,7 +276,7 @@ def choose(expert,x,*,remaining,history=(),world=None):
     plan=choice.schedule(history,["generic","resident"],remaining,probes=["rebuild"])
     if plan["action"]=="resident":
         try:
-            b=Kernel(expert).bind(len(x),world)
+            b=bind_service(expert,len(x),world,remaining=remaining)
             b.load(x);b.capture()
             return lambda:b.predict(x),plan
         except (OSError,RuntimeError,ValueError,AttributeError,subprocess.CalledProcessError) as exc:

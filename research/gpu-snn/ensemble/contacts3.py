@@ -186,15 +186,15 @@ class Expert:
             p=SimpleNamespace(gpu=engine,**cf,**{k:cp.asarray(z[k]) for k in cls.ATTR})
             ws=[cp.asarray(z["w%d"%i]) if "w%d"%i in z else None for i in range(5)]
         return cls(p,ws,name)
-    def prepare(self,batch=1,world=None,*,strict=False):
+    def prepare(self,batch=1,world=None,*,strict=False,remaining=1,readout_history=()):
         """Bind a repeated service. Sequence readout can reorder FP32 sums.
         strict=True retains the reference implementation and its reduction order.
         """
-        from resident3 import Kernel
+        from resident3 import bind_service
         import subprocess
         if strict:return PortableService(self,world,"strict")
         try:
-            b=Kernel(self).bind(batch,world)
+            b=bind_service(self,batch,world,remaining=remaining,history=readout_history)
             b.raw.fill(0)
             b.path="resident"
             return b.capture()
