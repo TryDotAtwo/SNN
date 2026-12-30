@@ -131,6 +131,11 @@ def merge(root,folder=None):
         x.flush()
 
 
+def effects(root,folder):
+    bundle(root,folder,'routing-effects',['crossover/'+key+'.csv' for key in
+                                         ['topology','loads','perturbation']])
+
+
 def crossover(root,folder):
     files=['crossover/'+a+'-'+b+'.npz' for a in ARMS for b in ARMS]
     files+=['queries/0/learned.txt','identified.log','logical-report/total.csv',
@@ -153,7 +158,7 @@ def voices(root,folder):
 
 
 if __name__=='__main__':
-    choices={f.__name__:f for f in (geometry,query_results,query_traces,merge,voices,crossover)}
+    choices={f.__name__:f for f in (geometry,query_results,query_traces,merge,voices,crossover,effects)}
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('work',type=Path)
     parser.add_argument('parts',nargs='+',choices=list(choices))
