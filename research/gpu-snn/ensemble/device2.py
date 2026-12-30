@@ -32,7 +32,10 @@ class Array(Device):
             return super().schedule(w,self._logical,1,mode,force_pages)
         return super().schedule(w,width,loop,mode,force_pages)
 
-    def job(self,x,width,w,link="local",donors=None,**kw):
+    def job(self,x,width,emit,interval,w=None,link="local",donors=None,**kw):
+        if w is None or link=="archive":
+            return super().job(x,width,emit,interval,w=w,**kw)
+        kw.update(emit=emit,interval=interval)
         global_boxes=link!="local"
         gpu_width=0 if global_boxes else width
         self._logical=width if global_boxes else 0
