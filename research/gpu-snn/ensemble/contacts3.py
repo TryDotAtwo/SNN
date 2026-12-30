@@ -175,17 +175,26 @@ class Expert:
         cf.update(name=self.name,portal=self.p.gpu.portal,format=1)
         state={k:cp.asnumpy(getattr(self.p,k)) for k in self.ATTR}
         state.update({"w%d"%i:cp.asnumpy(v) for i,v in enumerate(self.weights) if v is not None})
+        if hasattr(self,"adapt"):
+            cf["format"]=2
+            state["adapt"]=self.adapt.get()
         np.savez(path,config=json.dumps(cf),**state)
     @classmethod
     def load(cls,path,engine):
         import json
         with np.load(path,allow_pickle=False) as z:
             cf=json.loads(str(z["config"]))
-            if cf.pop("format")!=1 or cf.pop("portal")!=engine.portal:raise ValueError("incompatible portal")
+            form=cf.pop("format")
+            if form not in (1,2) or cf.pop("portal")!=engine.portal:raise ValueError("incompatible portal")
+            if form==2 and not engine.adaptive:engine=Engine(engine.seed,"adaptive_build",adaptive=True)
+            if form==1 and engine.adaptive:engine=Engine(engine.seed)
             name=cf.pop("name")
             p=SimpleNamespace(gpu=engine,**cf,**{k:cp.asarray(z[k]) for k in cls.ATTR})
             ws=[cp.asarray(z["w%d"%i]) if "w%d"%i in z else None for i in range(5)]
-        return cls(p,ws,name)
+            if form==2:
+                from currents import Fitted
+                return Fitted(p,ws+[cp.asarray(z["adapt"])],name)
+        return Expert(p,ws,name)
     def prepare(self,batch=1,world=None,*,strict=False,remaining=1,readout_history=()):
         """Bind a repeated service. Sequence readout can reorder FP32 sums.
         strict=True retains the reference implementation and its reduction order.

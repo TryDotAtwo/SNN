@@ -96,7 +96,7 @@ extern "C" __global__ void scatter(const long long *p,const int *col,
 ""","scatter")
 
 class EventMatrix:
-    def __init__(self,name,part,seed):
+    def __init__(self,name,part,seed,*,rotate_train=False):
         t,d,k=dimension(name)
         self.name=name;self.t=t;self.d=d;self.k=k
         data=speech if name=="shd" else vision
@@ -116,10 +116,11 @@ class EventMatrix:
         if part=="test":
             order=np.arange(len(y));self.cut=None
         elif name=="shd":
-            # No speaker code is retained or published.
+            # Optional private fold map for aggregate-only development comparisons.
             g,inv=np.unique(groups,return_inverse=True);inv=inv.ravel()
             if len(g)<2:raise RuntimeError("no training groups")
             held=rng.integers(len(g))
+            if rotate_train:self._fold=(inv,held,len(g),y)
             ids=np.flatnonzero(inv!=held);val=np.flatnonzero(inv==held)
             self.cut=len(ids);order=np.r_[ids,val];meta.update(train_groups=len(g),held_groups=1)
         else:
@@ -136,6 +137,14 @@ class EventMatrix:
         warp=cp.cuda.runtime.getDeviceProperties(cp.cuda.Device().id)["warpSize"]
         nmax=SCATTER.attributes["max_threads_per_block"]
         self.block=min(nmax,warp*max(1,(len(cols)+warp*len(y)-1)//(warp*len(y))))
+    def rotate(self,offset):
+        inv,held,n,y=self._fold
+        if not 0<offset<n:raise ValueError("unused development group required")
+        keep=inv!=(held+offset)%n
+        order=np.r_[np.flatnonzero(keep),np.flatnonzero(~keep)]
+        self.y=y[order]
+        self.cut=int(keep.sum())
+        self.map=cp.asarray(order,cp.int32)
     def __len__(self):return self.shape[0]
     def __getitem__(self,ix):
         ids=cp.ascontiguousarray(self.map[ix])

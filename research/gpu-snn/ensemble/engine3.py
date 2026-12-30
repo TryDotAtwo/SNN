@@ -72,6 +72,7 @@ def window(t):
 
 class Engine:
     def __init__(self,seed,folder="build3",*,adaptive=False):
+        self.seed=seed
         self.adaptive=adaptive
         so,meta=build(folder,adaptive)
         f=self.lib=ct.CDLL(str(so))
