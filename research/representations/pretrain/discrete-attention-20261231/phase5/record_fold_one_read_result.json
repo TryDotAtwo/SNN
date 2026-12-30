@@ -1,0 +1,59 @@
+{
+  "spec": [
+    10,
+    32,
+    3,
+    [
+      1
+    ],
+    2,
+    [
+      2,
+      1,
+      0,
+      0
+    ]
+  ],
+  "gates": [
+    2,
+    0
+  ],
+  "wire_hex": "010a2003010102020100000200",
+  "wire_bytes": 13,
+  "net_nats": 2462.1913181446766,
+  "gain_nats": 2534.278624922911,
+  "bg_bpb": 2.2444900586258423,
+  "fit_bpb": 2.1885849943382705,
+  "match_depth": {
+    "1": 654
+  },
+  "hits": 654,
+  "misses": 654,
+  "train_docs": 1308,
+  "train_bytes": 65400,
+  "candidates": 3012,
+  "role_summaries": [
+    {
+      "outer": 10,
+      "inner": 32,
+      "arities": [
+        3,
+        4
+      ],
+      "examined": 3000,
+      "best_net": 2462.1913181446766,
+      "seconds": 18.61241220201191
+    },
+    {
+      "outer": 32,
+      "inner": 10,
+      "arities": [
+        2
+      ],
+      "examined": 12,
+      "best_net": 0,
+      "seconds": 0.1049829050025437
+    }
+  ],
+  "seconds": 19.134211659998982
+}

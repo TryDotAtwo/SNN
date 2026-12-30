@@ -1,0 +1,77 @@
+{
+  "frozen_sha256": {
+    "layout": "36faecfc1a313c3bb11a08b8558314ecdf8312260de242cd6b69d6dd448b54a6",
+    "pattern": "955c0d0e6d6c230a050822aee390e7b53b54edba8b796fcd5fe33845c1c10258"
+  },
+  "cap_train_max_line": 11,
+  "all_symbol_256_direct_checks_per_model": 5,
+  "results": {
+    "layout": {
+      "2": {
+        "n": 1308,
+        "full_bpb": 4.814584755613309,
+        "answer_bpb": 0.7058030231355364,
+        "choice_bits": 1.0132296296827676,
+        "mean_signed_logit": 4.0742129344042444e-18,
+        "choice_correct": 654,
+        "choice_all_four": 0,
+        "prob_complete_correct": 0.233648870598698,
+        "prob_either_legal": 0.46729774119739564,
+        "greedy_prefix": 348,
+        "greedy_complete": 348,
+        "greedy_all_four": 0,
+        "greedy_LF": 1308
+      },
+      "4": {
+        "n": 760,
+        "full_bpb": 6.42030640267897,
+        "answer_bpb": 5.215232386321284,
+        "choice_bits": 7.94352120939406,
+        "mean_signed_logit": -2.5133153570029784e-10,
+        "choice_correct": 380,
+        "choice_all_four": 0,
+        "prob_complete_correct": 0.11991384203317153,
+        "prob_either_legal": 0.23982768406634242,
+        "greedy_prefix": 108,
+        "greedy_complete": 108,
+        "greedy_all_four": 0,
+        "greedy_LF": 760
+      }
+    },
+    "pattern": {
+      "2": {
+        "n": 1308,
+        "full_bpb": 4.5131860758100455,
+        "answer_bpb": 0.18589732598747521,
+        "choice_bits": 0.18045175299622537,
+        "mean_signed_logit": 9.261480770866084,
+        "choice_correct": 1246,
+        "choice_all_four": 296,
+        "prob_complete_correct": 0.6956582004963673,
+        "prob_either_legal": 0.7806833835723386,
+        "greedy_prefix": 1246,
+        "greedy_complete": 1246,
+        "greedy_all_four": 296,
+        "greedy_LF": 1308
+      },
+      "4": {
+        "n": 760,
+        "full_bpb": 6.304016595132898,
+        "answer_bpb": 6.5881330044338835,
+        "choice_bits": 7.377772836436973,
+        "mean_signed_logit": 0.49201044442585323,
+        "choice_correct": 390,
+        "choice_all_four": 5,
+        "prob_complete_correct": 0.199538101958744,
+        "prob_either_legal": 0.3385369883415833,
+        "greedy_prefix": 196,
+        "greedy_complete": 196,
+        "greedy_all_four": 5,
+        "greedy_LF": 760
+      }
+    }
+  },
+  "wall_s": 23.804850037005963,
+  "synthetic_final_opened": false,
+  "n3_new_data_opened": false
+}

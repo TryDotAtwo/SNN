@@ -1,0 +1,64 @@
+{
+  "comparisons": {
+    "fit335": {
+      "selected356": {
+        "rows": 356,
+        "story_has_bracketed_slot": 356,
+        "both_query_args_in_story_slots": 356,
+        "not_even_alpha_matched": 326,
+        "raw_exact": 26,
+        "alpha_match_total": 30,
+        "alpha_only_beyond_exact": 4,
+        "alpha_any_equal_label": 30,
+        "alpha_conflicting_train_labels": 0,
+        "alpha_train_mode_correct_if_covered": 30,
+        "alpha_only_mode_correct": 4
+      },
+      "official_validation2020": {
+        "rows": 2020,
+        "story_has_bracketed_slot": 2020,
+        "both_query_args_in_story_slots": 2020,
+        "not_even_alpha_matched": 1969,
+        "raw_exact": 26,
+        "alpha_match_total": 51,
+        "alpha_only_beyond_exact": 25,
+        "alpha_any_equal_label": 51,
+        "alpha_conflicting_train_labels": 0,
+        "alpha_train_mode_correct_if_covered": 51,
+        "alpha_only_mode_correct": 25
+      }
+    },
+    "official_train9074": {
+      "selected356": {
+        "rows": 356,
+        "story_has_bracketed_slot": 356,
+        "both_query_args_in_story_slots": 356,
+        "not_even_alpha_matched": 133,
+        "raw_exact": 162,
+        "alpha_match_total": 223,
+        "alpha_only_beyond_exact": 61,
+        "alpha_any_equal_label": 223,
+        "alpha_conflicting_train_labels": 0,
+        "alpha_train_mode_correct_if_covered": 223,
+        "alpha_only_mode_correct": 61
+      },
+      "official_validation2020": {
+        "rows": 2020,
+        "story_has_bracketed_slot": 2020,
+        "both_query_args_in_story_slots": 2020,
+        "not_even_alpha_matched": 695,
+        "raw_exact": 1019,
+        "alpha_match_total": 1325,
+        "alpha_only_beyond_exact": 306,
+        "alpha_any_equal_label": 1325,
+        "alpha_conflicting_train_labels": 1,
+        "alpha_train_mode_correct_if_covered": 1324,
+        "alpha_only_mode_correct": 306
+      }
+    }
+  },
+  "train": 9074,
+  "val": 2020,
+  "heldout_test_opened": false,
+  "wall_s": 11.205283032002626
+}

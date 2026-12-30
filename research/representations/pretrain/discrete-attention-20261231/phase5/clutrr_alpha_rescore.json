@@ -1,0 +1,83 @@
+{
+  "hashes": {
+    "lex": "ff897a623e1e65cf89165cdc2545c0b6a79c84a73f25c16cccc8158cf814c5ef",
+    "joint": "affd9f79c342e8c6bc51cd5fd810066563244572d0d9abdac2387541a14a8b36"
+  },
+  "nclasses": 18,
+  "results": {
+    "alpha_unmatched": {
+      "n": 133,
+      "bytes": 21931,
+      "answer_bytes": 1210,
+      "whole_bpb": [
+        2.236449271480148,
+        2.2404063254029616
+      ],
+      "ans_bpb": [
+        1.3346038884155498,
+        1.3256857272740208
+      ],
+      "joint_loglik_gain_nats": 60.15280230515782,
+      "joint_answer_gain_nats": -7.4797338837463485,
+      "correct_joint_lex_supervisedNB": [
+        9,
+        9,
+        30
+      ],
+      "improvements": 0,
+      "regressions": 0,
+      "candidate_scores_changed": 50,
+      "argmax_label_changed": 0
+    },
+    "alpha_equivalent_beyond_literal": {
+      "n": 61,
+      "bytes": 8160,
+      "answer_bytes": 546,
+      "whole_bpb": [
+        2.107672951725322,
+        2.110260101921237
+      ],
+      "ans_bpb": [
+        1.3100132760206074,
+        1.3031719985599668
+      ],
+      "joint_loglik_gain_nats": 14.633131050106385,
+      "joint_answer_gain_nats": -2.5891386520660262,
+      "correct_joint_lex_supervisedNB": [
+        5,
+        5,
+        22
+      ],
+      "improvements": 0,
+      "regressions": 0,
+      "candidate_scores_changed": 19,
+      "argmax_label_changed": 0
+    },
+    "old_literal_clean_reconciled": {
+      "n": 194,
+      "bytes": 30091,
+      "answer_bytes": 1756,
+      "whole_bpb": [
+        2.201528040241592,
+        2.2051136071944986
+      ],
+      "ans_bpb": [
+        1.3269578323975324,
+        1.3186854448834322
+      ],
+      "joint_loglik_gain_nats": 74.78593335526966,
+      "joint_answer_gain_nats": -10.068872535812488,
+      "correct_joint_lex_supervisedNB": [
+        14,
+        14,
+        52
+      ],
+      "improvements": 0,
+      "regressions": 0,
+      "candidate_scores_changed": 69,
+      "argmax_label_changed": 0
+    }
+  },
+  "no_final": true,
+  "wall_s": 18.799347394990036
+}

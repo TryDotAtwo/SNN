@@ -1,0 +1,80 @@
+{
+  "protocol": "Already opened n2/n4 dev. Frozen pattern and corrected layout. The original unnormalized layout 14ab… is retired.",
+  "frozen_sha256": {
+    "pattern": "429174f9ebe53d1cad15cf6551461d467cccbaee105f22c01ed9ccad27fe1578",
+    "layout": "41d9bd5539bbcb89a6131b947fb7b2472ddd0fe7ee38ac989e878cc134af0520"
+  },
+  "results": {
+    "pattern": {
+      "2": {
+        "n": 1308,
+        "full_bpb": 4.741816979570934,
+        "answer_bpb": 0.7180750898485987,
+        "choice_bits": 0.18110784279711087,
+        "mean_signed_logit": 9.2614807708661,
+        "choice_correct": 1246,
+        "choice_all_four": 296,
+        "prob_complete_correct": 0.23087596032030555,
+        "prob_either_legal": 0.25928662337198727,
+        "greedy_prefix": 1246,
+        "greedy_complete": 0,
+        "greedy_all_four": 0,
+        "greedy_LF": 0
+      },
+      "4": {
+        "n": 760,
+        "full_bpb": 6.529669008235952,
+        "answer_bpb": 7.118904284729834,
+        "choice_bits": 7.368180852972678,
+        "mean_signed_logit": 0.492010444425854,
+        "choice_correct": 390,
+        "choice_all_four": 5,
+        "prob_complete_correct": 0.06652014775753053,
+        "prob_either_legal": 0.11288191616242146,
+        "greedy_prefix": 196,
+        "greedy_complete": 0,
+        "greedy_all_four": 0,
+        "greedy_LF": 0
+      }
+    },
+    "layout": {
+      "2": {
+        "n": 1308,
+        "full_bpb": 5.016596149720354,
+        "answer_bpb": 1.2457726948696002,
+        "choice_bits": 1.0159488962947218,
+        "mean_signed_logit": 4.0742129344042444e-18,
+        "choice_correct": 654,
+        "choice_all_four": 0,
+        "prob_complete_correct": 0.07633223630202571,
+        "prob_either_legal": 0.15266447260405097,
+        "greedy_prefix": 348,
+        "greedy_complete": 0,
+        "greedy_all_four": 0,
+        "greedy_LF": 0
+      },
+      "4": {
+        "n": 760,
+        "full_bpb": 6.343032737635827,
+        "answer_bpb": 5.756596593489864,
+        "choice_bits": 7.940034064612508,
+        "mean_signed_logit": -2.5133146090632566e-10,
+        "choice_correct": 380,
+        "choice_all_four": 0,
+        "prob_complete_correct": 0.03929514191419796,
+        "prob_either_legal": 0.07859028382839581,
+        "greedy_prefix": 108,
+        "greedy_complete": 0,
+        "greedy_all_four": 0,
+        "greedy_LF": 0
+      }
+    }
+  },
+  "wall_s": {
+    "pattern": 20.998021998995682,
+    "layout": 28.343500314003904
+  },
+  "greedy_cap": 11,
+  "checks": 5,
+  "synthetic_final_opened": false
+}
