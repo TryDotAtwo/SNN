@@ -36,6 +36,8 @@ def make(work,out,folds,which):
         # Setup interruption, when present, is part of the run record.
         if not (work/logs[-1]).exists():
             logs.pop()
+        if (work/'delayed-report/delayed-total.csv').is_file():
+            cols+=['delayed-total','routing-total','side-total','call-times','support']
         bundle(work,out,'cue-tables',logs+['delayed-report/'+f+'.csv' for f in cols])
     if 'routing_report' in which:
         bundle(work,out,'cue-routing',['routing.log','delayed-report/routing.csv','delayed-report/routing-pairs.csv'])

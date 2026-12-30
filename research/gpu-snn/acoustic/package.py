@@ -104,6 +104,8 @@ def make(work,folder,which,folds):
     if 'report' in which:
         files=['report/'+k+'.csv' for k in ('conditions','uncertainty','paired','unique','matching','matching-pairs')]
         files+=[k+'.log' for k in SMALL+['direct','gen','net','observe']]
+        if (work/'report/main-total.csv').is_file():
+            files+=['report/'+s+'.csv' for s in ('main-total','pairs-total','association-total','call-times','support')]
         group('tables',files)
 
 
