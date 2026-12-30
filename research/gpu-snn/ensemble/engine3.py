@@ -18,7 +18,7 @@ INT="batch ticks seg terminal mode world channels classes".split()
 MODES=("frozen","input","bptt","checkpoint","truncated","eprop","local","evolution")
 
 class Job(ct.Structure):
-    _fields_=[(p,ct.c_void_p) for p in PTR]+[(p,ct.c_int) for p in INT]+[("portal",ct.c_float)]
+    _fields_=[(p,ct.c_void_p) for p in PTR]+[(p,ct.c_int) for p in INT]+[("portal",ct.c_float)]+[(k,ct.c_void_p) for k in ("ring","gain","dgain")]
 
 def sync():cp.cuda.get_current_stream().synchronize()
 
@@ -100,7 +100,7 @@ class Engine:
         self.profile["layout"]=shape
         self.wave=self.sms*shape[0]["warps_per_sm"]
         return shape
-    def forward(self,w,x,terminal,mode,*,seg=None,world=None):
+    def forward(self,w,x,terminal,mode,*,seg=None,world=None,ring=None,gain=None):
         if x.dtype!=F or w.dtype!=F or w.shape!=(P,) or x.shape[-1]!=32:raise ValueError("shape")
         b,t,_=x.shape
         j=Job()
@@ -108,6 +108,12 @@ class Engine:
         j.seg=window(t) if seg is None else int(seg)
         if not 1<=j.seg<=t:raise ValueError("segment")
         arrays=dict(w=w,x=x,z=cp.empty((b,t,N//32),cp.uint32))
+        if ring is not None:
+            if ring.dtype!=cp.int32 or ring.shape!=(24,):raise ValueError("routing layout")
+            arrays["ring"]=ring
+        if gain is not None:
+            if gain.dtype!=F or gain.shape!=(1536,):raise ValueError("presynaptic layout")
+            arrays["gain"]=gain
         if world:
             j.world,init,enc,dec,law=world
             j.channels,j.classes=enc.shape[0]-1,len(dec)
@@ -129,6 +135,7 @@ class Engine:
                  dx=cp.empty((b,t,32),F),g=cp.zeros((b,P),F))
         if j.mode==3:new["v"]=cp.empty((b,j.seg,N),cp.float16)
         if j.mode not in (5,6):new["delta"]=cp.empty((b,j.seg,N),F)
+        if "gain" in a:new["dgain"]=cp.zeros((b,1536),F)
         a.update(new)
         for k,v in new.items():setattr(j,k,ptr(v))
         check(self.lib.backward3(ct.byref(j),ct.byref(self.blocks),cp.cuda.get_current_stream().ptr))

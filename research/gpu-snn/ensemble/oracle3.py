@@ -13,7 +13,7 @@ def _half(a):
     return np.asarray(a, dtype=np.float16).astype(np.float32)
 
 
-def reference(w, portal, pre, error, *, cut=None, diagonal=False):
+def reference(w, portal, pre, error, *, cut=None, diagonal=False, ring=None, gain=None):
     """Return (parameter gradient, projected-current gradient) for one warp.
 
     cut is the positive segment length from tick zero. The boundary stops
@@ -65,7 +65,11 @@ def reference(w, portal, pre, error, *, cut=None, diagonal=False):
     source = dest[8*(r//8)+c, r%8]
     offset = 128*np.arange(tiles)[:, None, None]
     out_idx = offset + dest
-    in_idx = np.roll(offset, -1, axis=0) + source
+    selected = np.roll(offset, -1, axis=0) if ring is None else offset[np.asarray(ring)[:tiles]]
+    in_idx = selected + source
+    gain_grad = np.zeros(tensor * lanes, np.float32)
+    if gain is not None:
+        gain = _half(gain)
     sign = np.where(np.arange(rows) % 2, -1, 1).astype(np.float32)
     dv = np.zeros_like(th)
     ds = np.zeros_like(th)
@@ -94,15 +98,23 @@ def reference(w, portal, pre, error, *, cut=None, diagonal=False):
         # traces kernel instead accumulates FP32 eligibility products.
         if not diagonal:
             d = _half(d)
-        gm += d @ prev.ravel()[in_idx].swapaxes(1, 2)
+        presyn = prev.ravel()[in_idx]
+        if gain is not None:
+            presyn = presyn * gain[in_idx]
+        gm += d @ presyn.swapaxes(1, 2)
         dv = leak*delta
         if diagonal:
             continue
         # in_idx is a permutation of all tensor cells, so assign once
         # before adding the overlapping CUDA fan-in and portal terms.
         ds.reshape(-1)[in_idx] = mat.swapaxes(1, 2) @ d
+        if gain is not None:
+            gain_grad += ds[:tensor].ravel() * prev[:tensor].ravel()
+            ds[:tensor] *= gain.reshape(tensor, lanes)
         ds[:groups] += edges[:, 0]*delta[tensor:]
         ds[4:4+groups] += edges[:, 1]*delta[tensor:]
         ds[tensor:] = back*delta[:groups]
         ds[tensor, :portal_lanes] += np.float32(portal)*delta.sum(dtype=np.float32)
+    if gain is not None:
+        return grad, dx, gain_grad
     return grad, dx

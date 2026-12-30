@@ -175,9 +175,13 @@ class Model:
         w,e,h=self.params
         return w*self.gate,e.copy(),h.copy()
 
+    def forward_args(self,weights):
+        return {}
     def predict(self,x,weights=None,world=None):
         p=self.p
-        w,a,h=self.copy_weights() if weights is None else weights
+        weights=self.copy_weights() if weights is None else weights
+        w,a,h=weights[:3]
+        extra=self.forward_args(weights)
         x=cp.asarray(x,F,order="C")
         if x.ndim!=3 or x.shape[1:]!=(p.t,p.d):raise ValueError("input layout")
         if world:
@@ -189,10 +193,10 @@ class Model:
             z=cp.tanh(first@enc[:-1]+enc[-1])
             # Only the first state is projected. run<true> generates the next.
             z=cp.broadcast_to(z[:,None],(len(x),p.t,32))
-            y,_=p.gpu.forward(w,z,False,0,world=(kind,first,enc,reader,law))
+            y,_=p.gpu.forward(w,z,False,0,world=(kind,first,enc,reader,law),**extra)
         else:
             z=cp.tanh(((x-p.mu)/p.sd)@a[:-1]+a[-1])
-            y,_=p.gpu.forward(w,z,p.end,0)
+            y,_=p.gpu.forward(w,z,p.end,0,**extra)
             y=((y-p.centre).reshape(-1,N)@h[:-1]+h[-1]).reshape(len(x),p.h,p.k)
             y=y*p.ys+p.y0
             if p.increment:y+=x
@@ -219,13 +223,18 @@ class Model:
         self.wins+=success.astype(cp.int32)
         self.fitness_extra+=2*len(x)
 
+    def train_args(self,w,x,y,m):
+        if self.mode==7:self.propose(x,y,m)
+        return w*self.gate,{}
+    def extra_update(self,ctx,dg,mass,c1,c2):
+        pass
     def step(self,ix,*,update=True):
         p=self.p
         w,a,h=self.params
         xb=p.x[ix];y=p.y[ix];m=p.mask[ix]
         x=cp.tanh(xb@a[:-1]+a[-1])
-        if self.mode==7:self.propose(x,y,m)
-        z,ctx=p.gpu.forward(w*self.gate,x,p.end,self.native)
+        effective,extra=self.train_args(w,x,y,m)
+        z,ctx=p.gpu.forward(effective,x,p.end,self.native,**extra)
         z-=p.centre
         flat=z.reshape(-1,N)
         logits=(flat@h[:-1]+h[-1]).reshape(len(ix),p.h,p.k)
@@ -245,6 +254,7 @@ class Model:
         if update:
             self.age+=1
             c1=F(1/(1-.9**self.age));c2=F(1/(1-.999**self.age))
+            self.extra_update(ctx,dg,mass,c1,c2)
             for i,d in enumerate((dg,da,dh)):
                 if d is None:continue
                 adam(d,mass,c1,c2,self.gate if i==0 else F(1),self.params[i],self.m[i],self.v[i])
@@ -254,7 +264,7 @@ class Model:
         return value/mass
 
 def state_changes(p,weights):
-    w,e,h=weights
+    w,e,h=weights[:3]
     delta=(w.astype(cp.float16)!=p.gpu.base.astype(cp.float16))
     out={}
     for name,lo,hi in [("mma",0,3072),("tensor_bias",3072,4608),
@@ -279,11 +289,12 @@ def choose_memory(rows,remaining):
     if not evidence:return dict(action="bptt",reason="no paired history")
     return choice.schedule(evidence,["bptt","checkpoint"],remaining,probes=["additional_timing"])
 
-def optimize(p,mode,validate,*,rows=(),seconds=None,notify=None):
+def optimize(p,mode,validate,*,rows=(),seconds=None,notify=None,model=None):
     start=timed()
     decision=choose_memory(rows,p.updates) if mode==7 else None
     execution=MODES.index(decision["action"]) if decision else mode
-    model=Model(p,mode,execution)
+    if model is None:model=Model(p,mode,execution)
+    execution=model.native
     setup=timed()-start
     train_s=0.;nobs=0;curve=[]
     best=None

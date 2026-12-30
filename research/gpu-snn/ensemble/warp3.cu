@@ -27,6 +27,9 @@ struct Job {
     float *answers;
     int batch,ticks,seg,terminal,mode,world,channels,classes;
     float portal;
+    const int *ring;                   // [target -> source, source -> target] 12 + 12
+    const float *gain;                 // presynaptic multipliers on the MMA path only
+    float *dgain;                      // one partial derivative per replica and Tensor cell
 };
 enum { FROZEN, INPUT, FULL, REPLAY, CUT, EPROP, LOCAL, GENETIC };
 __device__ __forceinline__ size_t at(Job j,int r,int t){return size_t(r)*j.ticks+t;}
@@ -112,6 +115,12 @@ __device__ __noinline__ float advance(Job j,int r,int t,float *state){
     return tanhf(x);
 }
 
+// Direct addressing is retained for the original ring. During address search
+// the previous words are already materialized for backpropagation. Dynamic
+// indexing into sp[] here would make a register array escape into local memory.
+__device__ __forceinline__ P from_history(Job j,int r,int t,int q){
+    return __floats2half2_rn(spike(j,r,t,q,lane()),spike(j,r,t,q+1,lane()));
+}
 template<bool World,bool Replay>
 __global__ void run(Job j,int lo,int hi){
     __shared__ Bank p;
@@ -143,7 +152,17 @@ __global__ void run(Job j,int lo,int hi){
         #pragma unroll
         for(int m=0;m<M;++m){
             int src=region_snn::next_tile<1>(m);
-            SpikeTile source={{pack_half2(sp[2*src]),pack_half2(sp[2*src+1])}};
+            P left=sp[2*src],right=sp[2*src+1];
+            if(j.ring){
+                src=j.ring[m];
+                left=from_history(j,r,t-1,4*src);
+                right=from_history(j,r,t-1,4*src+2);
+            }
+            if(j.gain){
+                left=__hmul2(left,weight(j.gain+128*src));
+                right=__hmul2(right,weight(j.gain+128*src+64));
+            }
+            SpikeTile source={{pack_half2(left),pack_half2(right)}};
             SpikeTile sum={{pack_half2(p.b[2*m][l]),pack_half2(p.b[2*m+1][l])}};
             add_half_synapses(sum,p.mm[m][l],source);
             a[2*m]=unpack_half2(sum.b[0]);a[2*m+1]=unpack_half2(sum.b[1]);
@@ -180,6 +199,7 @@ __global__ void run(Job j,int lo,int hi){
                 }
             }
         }
+        if constexpr(!World && !Replay){ if(j.ring)__syncwarp(); }
         if constexpr(World){
             // Pass register fragments explicitly through the published word layout.
             #pragma unroll
@@ -270,16 +290,27 @@ __global__ void reverse(Job j,int lo,int hi){
         if constexpr(!Diagonal){
             float portal=reduce(feedback)*j.portal;
             #pragma unroll
-            for(int m=0;m<M;++m){
+            for(int i=0;i<M;++i){
+                // Index gradients by source to keep ds[] static in registers.
+                constexpr int last=M-1;
+                int m=j.ring?j.ring[M+i]:(i?i-1:last);
                 const float* d=delta+128*m+l;
                 SpikeTile x={{
                     pack_half2(transpose(__floats2half2_rn(d[0],d[32]))),
                     pack_half2(transpose(__floats2half2_rn(d[64],d[96])))}};
                 float out[4]={};
                 add_synapses(out,tr[m][l],x);
-                int src=4*region_snn::next_tile<1>(m);
+                int src=4*i;
                 transpose(out[0],out[1],ds[src],ds[src+1]);
                 transpose(out[2],out[3],ds[src+2],ds[src+3]);
+                if(j.gain){
+                    #pragma unroll
+                    for(int k=0;k<4;++k){
+                        int q=src+k,idx=q*32+l;
+                        j.dgain[size_t(r)*A*32+idx]+=ds[q]*spike(j,r,t-1,q,l);
+                        ds[q]*=f16(j.gain[idx]);
+                    }
+                }
             }
             #pragma unroll
             for(int g=0;g<F;++g){
@@ -307,7 +338,7 @@ __global__ void reverse(Job j,int lo,int hi){
 __global__ void tensor_grad(Job j,int lo,int hi){
     int a=(blockIdx.x*blockDim.x+threadIdx.x)/32,l=lane(),r=a/M,m=a%M;
     if(r>=j.batch)return;
-    int src=4*region_snn::next_tile<1>(m),row=l/4,col=2*(l&3);
+    int src=4*(j.ring?j.ring[m]:region_snn::next_tile<1>(m)),row=l/4,col=2*(l&3);
     float *dst=j.g+size_t(r)*NP+256*m;
     float acc[2][4];
     #pragma unroll
@@ -332,6 +363,10 @@ __global__ void tensor_grad(Job j,int lo,int hi){
                 int i=src+2*p+(row&1),ln=4*col+row/2;
                 float s0=real?spike(j,r,q-1,i,ln):0;
                 float s1=real?spike(j,r,q-1,i,ln+4):0;
+                if(j.gain){
+                    s0*=j.gain[32*i+ln];
+                    s1*=j.gain[32*i+ln+4];
+                }
                 y[p].b[b]=pack_half2(__floats2half2_rn(s0,s1));
             }
         }
@@ -495,6 +530,7 @@ extern "C" int forward3(Job* src,float* out,int* blocks,cudaStream_t st){
 extern "C" int backward3(Job* src,int* blocks,cudaStream_t st){
     Job j=*src;
     if(j.mode==EPROP || j.mode==LOCAL){
+        if(j.ring || j.gain)return int(cudaErrorNotSupported);
         int b=blocks[7];
         traces<<<(j.batch*(B+C)+b-1)/b,b,0,st>>>(j);
         TRY(cudaGetLastError());
