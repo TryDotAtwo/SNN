@@ -167,10 +167,10 @@ class Cross(Trial):
                         raise RuntimeError("initial command control mismatch")
                     details["first_command_control"]=True
                 if mode==2 and period==self.interval:
-                    start=clock()
+                    start=time.perf_counter()
                     refit=head2.decoder(self,other,core["syn"])
                     wait()
-                    duration=clock()-start
+                    duration=time.perf_counter()-start
                     self.score("skip_readapt",width,act,other,"hierarchy",use=refit,
                                source=f"{tag}/{width}")
                     self.report["rows"][-1]["train_head_s"]=duration
@@ -239,7 +239,7 @@ def fit(x,y,*,family,seed,mask=None,max_loss=None,metric=None,require_spikes=Fal
 
 def run(args):
     begin=time.perf_counter()
-    build()
+    if not args.reuse_build: build()
     primary=json.loads(args.primary.read_text())
     assert primary["task"]==args.task and primary["status"]=="complete"
     seed=primary["seed"]
@@ -270,6 +270,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("task",choices=sorted(evaluate.adapters))
     p.add_argument("--revision",required=True)
+    p.add_argument("--reuse-build",action="store_true",help="same GPU and unchanged C++/CUDA sources only")
     p.add_argument("--primary",required=True,type=Path)
     p.add_argument("--out",required=True,type=Path)
     with threadpool_limits(limits=1):
