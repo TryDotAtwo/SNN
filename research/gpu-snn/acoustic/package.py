@@ -47,7 +47,7 @@ def validate(p):
         if BAD.search(text):
             raise ValueError('excluded field in '+str(p))
         if p.name.endswith('-test.csv'):
-            assert len(text.splitlines())==8001
+            assert len(text.splitlines())==(16001 if 'cue' in p.parts else 8001)
         if p.name.endswith('-match.csv'):
             assert len(text.splitlines())==4001
 
