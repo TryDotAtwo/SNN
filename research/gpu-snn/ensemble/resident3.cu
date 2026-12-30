@@ -97,7 +97,50 @@ __global__ void pack(Job j,Packed *dest){
     if(AMPLITUDE && s<A)dest->gain[s][l]=weight(j.gain+64*s);
 }
 
-enum { FIXED, VARIABLE, CORE, COUNT, BITS, CLOSED };
+// A producer warp computes all 1984 cells. The additional warps see only
+// its packed spikes and help with independent class readouts. The order of
+// FMA and shuffle operations within each dot product is unchanged.
+struct Votes {
+    unsigned bits[64];
+    float values[32];
+    int ids[32];
+};
+__device__ __forceinline__ float parallel_token(Job j,int r,int t,Votes *box,unsigned lo,unsigned hi){
+    int l=lane(),w=threadIdx.x/32,n=blockDim.x/32;
+    if(!w){box->bits[l]=lo;box->bits[32+l]=hi;}
+    __syncthreads();
+    lo=box->bits[l];hi=box->bits[32+l];
+    float best=-INFINITY;
+    int token=j.classes;
+    for(int k=w;k<j.classes;k+=n){
+        const float *a=j.reader+size_t(k)*(C+1);
+        float sum=0.f;
+        #pragma unroll
+        for(int h=0;h<J;h++){
+            unsigned v=(h<16?lo:hi)>>(h&15);
+            sum=fmaf(float(v&1u),a[64*h+l],sum);
+            sum=fmaf(float((v>>16)&1u),a[64*h+32+l],sum);
+        }
+        float y=reduce(sum)+a[C];
+        if(y>best){best=y;token=k;}
+        if(!l)j.answers[at(j,r,t)*j.classes+k]=y;
+    }
+    if(!l){box->values[w]=best;box->ids[w]=token;}
+    __syncthreads();
+    if(w)return 0.f;
+    best=l<n?box->values[l]:-INFINITY;
+    token=l<n?box->ids[l]:j.classes;
+    #pragma unroll
+    for(int offset=16;offset;offset>>=1){
+        float other=__shfl_xor_sync(ALL,best,offset);
+        int id=__shfl_xor_sync(ALL,token,offset);
+        if(other>best || (other==best && id<token)){token=id;best=other;}
+    }
+    if(token==j.classes)token=0;
+    return tanhf(j.encoder[token*32+l]+j.encoder[j.channels*32+l]);
+}
+
+enum { FIXED, VARIABLE, CORE, COUNT, BITS, CLOSED, TEAM };
 __global__ void source(Job j){
     // Real original specialization with no external packets, isolated run.
     __shared__ unsigned cache[region_snn::shared_parameter_words+region_snn::max_regions_per_block];
@@ -115,7 +158,9 @@ __global__ void step(Job j,const Packed *__restrict__ p){
     constexpr int order[]={CELL_ORDER};
     __shared__ uint2 dyn[literal?1:J*32];
     __shared__ unsigned amp[use_amplitude?A*32:1];
-    int l=lane(),r=(blockIdx.x*blockDim.x+threadIdx.x)/32;
+    constexpr bool team=Kind==TEAM;
+    __shared__ Votes votes;
+    int l=lane(),r=team?blockIdx.x:(blockIdx.x*blockDim.x+threadIdx.x)/32;
     if constexpr(!literal || use_amplitude){
         if constexpr(!literal)for(int i=threadIdx.x;i<J*32;i+=blockDim.x)dyn[i]=p->lt[i/32][l];
         if constexpr(use_amplitude){
@@ -137,19 +182,20 @@ __global__ void step(Job j,const Packed *__restrict__ p){
     P v[J]={},sp[J]={};
     unsigned count[J]={};
     float state[3]={},initial=0.f;
-    if constexpr(Kind==CLOSED){
+    if constexpr(Kind==CLOSED || team){
         if(j.world!=3)for(int k=0;k<j.channels;++k)state[k]=j.initial[r*j.channels+k];
         initial=j.x[r*32+l];
     }
     #pragma unroll 1
     for(int t=0;t<j.ticks;++t){
+        unsigned lo=0,hi=0;
+        if(!team || threadIdx.x<32){
         P drive=__float2half2_rn(0.f);
         if constexpr(!bare){
-            float x=Kind==CLOSED?initial:j.x[at(j,r,t)*32+l];
+            float x=(Kind==CLOSED || team)?initial:j.x[at(j,r,t)*32+l];
             unsigned bits=__ballot_sync(ALL,l<region_snn::portal_lanes && (pack_half2(sp[A])&65535u));
             drive=__hadd2(__float2half2_rn(__popc(bits)*j.portal),__floats2half2_rn(x,-x));
         }
-        unsigned lo=0,hi=0;
         auto update=[&](int h,P input){
             P leak=__float2half2_rn(FAST_LIF_LEAK),threshold=__float2half2_rn(1.f);
             if constexpr(!literal){
@@ -163,7 +209,7 @@ __global__ void step(Job j,const Packed *__restrict__ p){
             sp[h]=unpack_half2(f&0x3c003c00u);
             v[h]=unpack_half2(pack_half2(value)&~f);
             if constexpr(Kind==COUNT)count[h]+=f&0x00010001u;
-            if constexpr(Kind==BITS || Kind==CLOSED){
+            if constexpr(Kind==BITS || Kind==CLOSED || team){
                 unsigned x=(f&0x00010001u)<<(h&15);
                 if(h<16)lo|=x;else hi|=x;
             }
@@ -204,6 +250,8 @@ __global__ void step(Job j,const Packed *__restrict__ p){
             dst[0]=lo;dst[32]=hi;
         }
         if constexpr(Kind==CLOSED)initial=advance(j,r,t,state,lo,hi);
+        }
+        if constexpr(team)initial=parallel_token(j,r,t,&votes,lo,hi);
     }
     if constexpr(final_state || Kind==COUNT){
         #pragma unroll
@@ -250,6 +298,9 @@ Entry get(int k){
         case 5:return (Entry)step<BITS>;
         case 6:return (Entry)step<CLOSED>;
         case 7:return (Entry)decode;
+#if ENABLE_TEAM
+        case 8:return (Entry)step<TEAM>;
+#endif
         default:return nullptr;
     }
 }
@@ -292,8 +343,36 @@ extern "C" int layout_res(int k,int count,int sm,int *a){
 extern "C" int launch_res(Job* j,Packed *p,int k,int block,cudaStream_t st){
     int count=j->batch*(k==7?j->ticks*j->classes:1);
     if(count<=0 || block<32 || block%32)return int(cudaErrorInvalidConfiguration);
+    if(k==8){
+        if(j->world!=3 || j->classes!=j->channels || j->classes<1)return int(cudaErrorInvalidValue);
+        void *args[]={j,&p};
+        return int(cudaLaunchKernel(get(k),dim3(j->batch),dim3(block),args,0,st));
+    }
     if(k==4 && j->ticks>65535)return int(cudaErrorInvalidValue);
     if(k==0 && block>region_snn::block_threads)return int(cudaErrorInvalidConfiguration);
     void *args[]={j,&p};
     return int(cudaLaunchKernel(get(k),dim3((count+block/32-1)/(block/32)),dim3(block),args,0,st));
 }
+
+#if ENABLE_TEAM
+extern "C" int layout_team(int records,int classes,int sms,int *a){
+    auto fn=get(8);
+    cudaFuncAttributes f{};
+    CHECK(cudaFuncGetAttributes(&f,fn));
+    int selected=0,cost=0,active=0,waves=0;
+    for(int w=1;w<=std::min(classes,f.maxThreadsPerBlock/32);++w){
+        int blocks=0;
+        CHECK(cudaOccupancyMaxActiveBlocksPerMultiprocessor(&blocks,fn,32*w,0));
+        if(!blocks)continue;
+        int rounds=(records+sms*blocks-1)/(sms*blocks);
+        int work=rounds*((classes+w-1)/w);
+        if(!selected || work<cost){
+            cost=work;active=blocks;selected=w;waves=rounds;
+        }
+    }
+    if(!selected)return int(cudaErrorInvalidConfiguration);
+    int v[]={selected*32,active*selected,active,f.numRegs,int(f.localSizeBytes),int(f.sharedSizeBytes),waves};
+    std::copy_n(v,7,a);
+    return 0;
+}
+#endif

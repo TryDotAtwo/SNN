@@ -22,7 +22,7 @@ def cycle(ring):
     while len(order)<12:order.append(route[order[-1]])
     return order
 
-def build(ring,gain,path="resident3",*,fixed=False):
+def build(ring,gain,path="resident3",*,fixed=False,cooperative=False):
     started=time.perf_counter()
     order=cycle(ring)
     folder=Path(path).resolve()
@@ -32,6 +32,7 @@ def build(ring,gain,path="resident3",*,fixed=False):
     flags=["nvcc","-std=c++17","-O3","-arch=sm_"+arch,"-Xcompiler=-fPIC","-Xptxas=-v",
            "-I"+str(ROOT),"-DHYBRID_REGION_RESIDENT_CTAS=46","-DHYBRID_REGION_COMPUTE_WARPS=11",
            "-DAMPLITUDE="+str(int(gain is not None)),"-DCONSTANT_LIF="+str(int(fixed))]
+    if cooperative:flags.append("-DENABLE_TEAM=1")
     # nvcc treats commas in a -D option as argument separators. Pass the
     # validated integer constants through the translation unit instead.
     order_string=",".join(map(str,order))
@@ -62,6 +63,9 @@ def build(ring,gain,path="resident3",*,fixed=False):
     for name,args in dict(size_res=[],prep_res=[V,V,V],layout_res=[I,I,I,V],
                           launch_res=[V,V,I,I,V]).items():
         f=getattr(lib,name);f.argtypes=args;f.restype=I
+    if cooperative:
+        lib.layout_team.argtypes=[I,I,I,V]
+        lib.layout_team.restype=I
     return lib,dict(info,elapsed_s=time.perf_counter()-started,fresh=fresh)
 
 class Matmul:
@@ -94,12 +98,13 @@ class Matmul:
                 V(ptr(a)),k,ct.c_longlong(m*k),*third,ct.c_longlong(m*n),len(a)))
 
 class Kernel:
-    def __init__(self,expert):
+    def __init__(self,expert,*,cooperative=False):
+        self.cooperative=cooperative
         self.expert=expert
         self.p=p=expert.p
         self.w,self.a,self.h,ring,self.gain=expert.weights
         self.fixed=bool(cp.array_equal(self.w[6400:].astype(cp.float16),p.gpu.base[6400:].astype(cp.float16)))
-        self.lib,self.profile=build(ring,self.gain,fixed=self.fixed)
+        self.lib,self.profile=build(ring,self.gain,fixed=self.fixed,cooperative=cooperative)
         self.profile["constant_lif"]=self.fixed
         self.mm=Matmul()
         self.buf=cp.empty(self.lib.size_res(),cp.uint8)
@@ -114,6 +119,11 @@ class Kernel:
             check(self.lib.layout_res(k,n,self.p.gpu.sms,ct.byref(rec)))
             self.layouts[key]=dict(zip("threads warps_per_sm max_warps_per_sm regs local shared waves".split(),rec))
         return self.layouts[key]
+    def team_layout(self,n):
+        if not self.cooperative:raise ValueError("cooperative readout was not compiled")
+        rec=(I*7)()
+        check(self.lib.layout_team(n,self.p.k,self.p.gpu.sms,ct.byref(rec)))
+        return dict(zip("threads warps_per_sm blocks_per_sm regs local shared waves".split(),rec))
     def launch(self,j,k,block):
         check(self.lib.launch_res(ct.byref(j),ptr(self.buf),k,block,cp.cuda.get_current_stream().ptr))
     def bind(self,batch,world=None):
@@ -133,13 +143,13 @@ class Bound:
                 (kind==3 and p.d!=p.k) or kind not in (1,2,3) or p.end):raise ValueError("closed layout")
             if kind!=3 and (law is None or law.dtype!=cp.float64 or law.size!=(4 if kind==1 else 11)):
                 raise ValueError("closed law")
-            self.kind=6
+            self.kind=8 if kind==3 and kernel.cooperative else 6
         else:
             if p.end and p.t>65535:raise ValueError("packed terminal counters unavailable")
             self.kind=4 if p.end else 5
         j=self.job=Job()
         j.batch,j.ticks,j.portal,j.channels,j.classes=batch,p.t,p.gpu.portal,p.d,p.k
-        self.width=kernel.layout(self.kind,batch)["threads"]
+        self.width=(kernel.team_layout(batch) if self.kind==8 else kernel.layout(self.kind,batch))["threads"]
         self.core_width=kernel.layout(3,batch)["threads"]
         self.a=kernel.a;self.h=h=kernel.h
         self.raw=cp.empty((batch,1 if world else p.t,p.d),F)
