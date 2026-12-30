@@ -81,12 +81,14 @@ def compare(tasks,report):
         w=c["selected_width"]
         assert w==choose(q for q in a["rows"] if q["variant"]=="evolution")["width"]
         got={k:short(q) for (k,j),q in by.items() if j==w}
+        def grouped(q):
+            return bool(q["width"]) and q["variant"]!="connected_transfer"
         v=dict(n=[len(r["rows"]) for r in (a,b,c)],compact=short(by["compact",0]),
-               connected=short(choose(q for q in live if not q["width"])),
-               main=short(choose(main)),main_ensemble=short(choose(q for q in main if q["width"])),
-               extended=short(choose(live)),ensemble=short(choose(q for q in live if q["width"])),
-               primary_spike=short(choose(q for q in main if q["width"] and q["head"]!="linear")),
-               spike=short(choose(q for q in live if q["width"] and q["head"] not in ("linear","fold_linear"))),
+               connected=short(choose(q for q in live if not grouped(q))),
+               main=short(choose(main)),main_ensemble=short(choose(q for q in main if grouped(q))),
+               extended=short(choose(live)),ensemble=short(choose(q for q in live if grouped(q))),
+               primary_spike=short(choose(q for q in main if grouped(q) and q["head"]!="linear")),
+               spike=short(choose(q for q in live if grouped(q) and q["head"] not in ("linear","fold_linear"))),
                compact_test=by["compact",0]["test"],selected=selected,chosen_width=w,at_width=got,
                gene_counts_match=c["changed_gene_counts_match"],widths=a["widths"],
                time_s=[r["elapsed_s"] for r in (a,b,c)])
@@ -107,6 +109,14 @@ def compare(tasks,report):
             assert base["scc_count"]==504//width
             assert by["full_open",width]["test_loss"]==by["combined",width]["test_loss"]
             g=a["genetics"][str(width)]
+            plans["local_visible_sms"].append(base["sms_used"])
+            plans["full_visible_sms"].append(full["sms_used"])
+            plans["local_bytes"].append(base["job_live_bytes"])
+            plans["return_bytes"].append(full["return_bytes_per_record"])
+            plans["genetic_s"].append(g["seconds"])
+            plans["sparse_slots"].append(plan("sparse")["bridge_slots"])
+            plans["external_sparse"].append(plan("sparse")["external_contacts"])
+            plans["external_dense"].append(plan("dense")["external_contacts"])
             for k in ("local","marginal","evolution"):
                 plans["active_fraction_"+k].append(g["changes"][k]["threshold"]/(14*504))
             plans["learned_scc"].append(graph["scc_count"])
@@ -121,7 +131,13 @@ def compare(tasks,report):
             plans["live_bytes_"+str(full["mode"])].append(full.get("page_live",full["job_live_bytes"]))
             for k in ("baseline","full","linear","upper","direct_recurrent"):
                 times[k].append(by[k,width]["latency_s"]*1000)
+        plans["connected_pairs"].append(a["architectures"]["connected/0"]["plan"]["distinct_pairs"])
+        plans["remapped"].append(a["architectures"]["connected/0"]["plan"]["remapped_slots"])
+        plans["repairs"].append(a["architectures"]["connected/0"]["plan"]["repaired_slots"])
         for s in a["stream"].values():
+            if "partition" in s["green"]:
+                part=s["green"]["partition"]
+                if part["allocated"]: rate["reserved_sms"].append(part["head_sms"])
             for k in ("green","ordinary"):
                 if s[k].get("exact_match"):
                     rate[k+"_serial"].append(s[k]["resident_to_host_ns"]/s["serial_event"]["resident_to_host_ns"])
