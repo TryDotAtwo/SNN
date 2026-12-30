@@ -25,6 +25,31 @@ __device__ inline float reduce(float x){
     for(int d=16;d;d/=2) x+=__shfl_down_sync(full,x,d);
     return x;
 }
+// Each local decision is computed once, then tallied in the CTA.
+// Choose one warp per row, using atomic shared histogram updates.
+__global__ void plurality(Job j, Read m, int at){
+    extern __shared__ unsigned tally[];
+    int r=blockIdx.x, s=at<0 ? blockIdx.y : at, lane=threadIdx.x;
+    int width=j.w/m.groups, k=j.classes;
+    const size_t row=size_t(r)*j.slots+s;
+    const float* x=j.message+row*j.w;
+    for(int c=lane;c<k;c+=32) tally[c]=0;
+    __syncwarp();
+    for(int g=lane;g<m.groups;g+=32){
+        int choice=0;
+        float best=-INFINITY;
+        for(int c=0;c<k;++c){
+            float a=m.coeff[(j.w+g)*k+c];
+            for(int i=g*width;i<(g+1)*width;++i)
+                a=fmaf(x[i],m.coeff[i*k+c],a);
+            if(a>best){ best=a; choice=c; }
+        }
+        atomicAdd(tally+choice,1u);
+    }
+    __syncwarp();
+    for(int c=lane;c<k;c+=32) j.answer[row*k+c]=float(tally[c])/m.groups;
+}
+
 __global__ void readout(Job j, Read m, int at){
     const int lane=threadIdx.x;
     const int r=blockIdx.x, c=blockIdx.y, k=j.classes;
@@ -121,7 +146,9 @@ __global__ void move(Job j, World p, int t){
 #define CHECK(X) do{int rc=(X);if(rc) return rc;}while(0)
 extern "C" int read_call(ensemble::Job* j,ensemble::Read* m,cudaStream_t st){
     if(m->kind==3) return head_call(j,-1,1,st);
-    ensemble::readout<<<dim3(j->n,j->classes),32,0,st>>>(*j,*m,-1);
+    if(m->kind==4 && j->slots<=65535 && j->classes*4<=49152)
+        ensemble::plurality<<<dim3(j->n,j->slots),32,j->classes*4,st>>>(*j,*m,-1);
+    else ensemble::readout<<<dim3(j->n,j->classes),32,0,st>>>(*j,*m,-1);
     return cudaGetLastError();
 }
 
@@ -149,6 +176,9 @@ extern "C" int pages(ensemble::Job* src,ensemble::Read* model,ensemble::World* w
             forecast.syn=model->infer_syn;
             forecast.audit+=j.n*32*3;
             CHECK(head_call(&forecast,t,1,st));
+        }else if(model->kind==4 && j.classes*4<=49152){
+            plurality<<<j.n,32,j.classes*4,st>>>(j,*model,t);
+            CHECK(cudaGetLastError());
         }else{
             readout<<<dim3(j.n,j.classes),32,0,st>>>(j,*model,t);
             CHECK(cudaGetLastError());
