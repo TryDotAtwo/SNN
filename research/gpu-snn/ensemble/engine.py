@@ -61,7 +61,8 @@ class Liquid:
             return 0
         if width*32 > self.kernel.max_threads_per_block:
             return 0
-        return self.cp.cuda.runtime.occupancyMaxActiveBlocksPerMultiprocessor(
+        from cupy_backends.cuda.api import driver
+        return driver.occupancyMaxActiveBlocksPerMultiprocessor(
             self.kernel.kernel.ptr,32*width,128*width)
 
     def run(self,x,width):
