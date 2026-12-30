@@ -1,0 +1,215 @@
+{
+  "data": "No new evaluator examples beyond earlier CLUTRR validation or factor TRAIN.",
+  "factor_train_masks": {
+    "10": {
+      "prompts": 1308,
+      "any_possible_at_first": 1308,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 3196,
+      "candidate_byte_copyable_steps": 580
+    },
+    "32": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1308,
+      "paths": 2616,
+      "path_steps": 7848
+    },
+    "48": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1052,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 396,
+      "candidate_byte_copyable_steps": 396
+    },
+    "49": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 684,
+      "candidate_byte_copyable_steps": 684,
+      "all_branches_forced_background_for_entire_answer": 956
+    },
+    "50": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 736,
+      "candidate_byte_copyable_steps": 736,
+      "all_branches_forced_background_for_entire_answer": 856
+    },
+    "51": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1072,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 344,
+      "candidate_byte_copyable_steps": 344
+    },
+    "52": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 996,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 552,
+      "candidate_byte_copyable_steps": 512
+    },
+    "53": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1092,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 392,
+      "candidate_byte_copyable_steps": 392
+    },
+    "54": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 984,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 648,
+      "candidate_byte_copyable_steps": 600
+    },
+    "55": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 480,
+      "candidate_byte_copyable_steps": 480,
+      "all_branches_forced_background_for_entire_answer": 984
+    },
+    "56": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1000,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 460,
+      "candidate_byte_copyable_steps": 424
+    },
+    "57": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 476,
+      "candidate_byte_copyable_steps": 476,
+      "all_branches_forced_background_for_entire_answer": 1004
+    },
+    "63": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1308,
+      "paths": 2616,
+      "path_steps": 7848
+    },
+    "97": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1056,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 420,
+      "candidate_byte_copyable_steps": 420
+    },
+    "98": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1032,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 404,
+      "candidate_byte_copyable_steps": 404
+    },
+    "99": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1032,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 456,
+      "candidate_byte_copyable_steps": 424
+    },
+    "100": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 1100,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 344,
+      "candidate_byte_copyable_steps": 344
+    },
+    "101": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 992,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 460,
+      "candidate_byte_copyable_steps": 460
+    },
+    "102": {
+      "prompts": 1308,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 948,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 440,
+      "candidate_byte_copyable_steps": 440
+    },
+    "10,32": {
+      "prompts": 1308,
+      "any_possible_at_first": 1308,
+      "paths": 2616,
+      "path_steps": 7848,
+      "any_possible_steps": 5232,
+      "candidate_byte_copyable_steps": 5232
+    }
+  },
+  "registered_space_mask_summary": {
+    "prompts": 1308,
+    "any_possible_at_first": 0,
+    "all_branches_forced_background_for_entire_answer": 1308,
+    "paths": 2616,
+    "path_steps": 7848
+  },
+  "clutrr_registered_space_mask": {
+    "train": {
+      "prompts": 335,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 335,
+      "paths": 6030,
+      "path_steps": 56280
+    },
+    "previously_inspected_validation": {
+      "prompts": 356,
+      "any_possible_at_first": 0,
+      "all_branches_forced_background_for_entire_answer": 356,
+      "paths": 6408,
+      "path_steps": 59808
+    }
+  },
+  "source_train": {
+    "population": 9074,
+    "docs": 335,
+    "bytes": 65436,
+    "digest": "53a559fba4dba2482b949af3152d293b38fe14cf3d88c4b101fd7ed79e2d0463"
+  },
+  "source_validation": {
+    "population": 2020,
+    "docs": 356,
+    "bytes": 65494,
+    "digest": "40edfb24d786712cd610d42b3c1f2f6d2fc29b445b0f0706e9533c6b819be8fe"
+  },
+  "seconds": 7.06115092599066
+}

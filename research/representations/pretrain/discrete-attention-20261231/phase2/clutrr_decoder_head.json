@@ -1,0 +1,1 @@
+{"denominator":4,"weight":3,"off":false,"op":{"delimiters":[32],"mix_gate":"relation-copy","read":["h",0],"writes":[],"decoder_blob_hex":"0000015b"}}

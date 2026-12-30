@@ -1,0 +1,22 @@
+{
+  "train_only_integrity_controls": [
+    {
+      "facts": 4,
+      "train_quartets": 8,
+      "tested_additive_rules": 625,
+      "distinct_prompts": 32,
+      "max_additive_strict_correct_of_four": 3,
+      "minimum_additive_cohort_logloss_bits": 1.0
+    },
+    {
+      "facts": 6,
+      "train_quartets": 8,
+      "tested_additive_rules": 625,
+      "distinct_prompts": 32,
+      "max_additive_strict_correct_of_four": 3,
+      "minimum_additive_cohort_logloss_bits": 1.0
+    }
+  ],
+  "development_examined": false,
+  "final_examined": false
+}

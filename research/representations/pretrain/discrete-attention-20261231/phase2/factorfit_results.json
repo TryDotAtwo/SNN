@@ -1,0 +1,94 @@
+{
+  "training_quartets": 327,
+  "training_bytes": 65400,
+  "raw_train_digest": "633aee1fe09f68552fab44818df01a8cf3c7ab39a27d80f3dfc235a7e2589013",
+  "fit_meta": {
+    "train_gain_nats": 1725.687901842054,
+    "raw_bytes": 65400,
+    "masks": 19,
+    "front_mask_budget": 1,
+    "omitted_mask_gain_upper_nats": 13430.722916018845,
+    "evaluated_write_fronts": 30,
+    "active_expr_front_pairs": 523,
+    "distinct_active_subexpressions": 74,
+    "training_gain_by_max_read_count": [
+      1464.208284991922,
+      1725.687901842054,
+      1725.687901842054
+    ]
+  },
+  "trained_head": {
+    "off": false,
+    "denominator": 4,
+    "weight": 1,
+    "op": {
+      "delimiters": [
+        32
+      ],
+      "writes": [
+        [
+          [
+            "h",
+            0
+          ],
+          [
+            "h",
+            1
+          ],
+          [
+            "h",
+            0
+          ]
+        ]
+      ],
+      "read": [
+        "g",
+        [
+          "h",
+          2
+        ],
+        [
+          "h",
+          1
+        ]
+      ],
+      "mix_gate": "relation-copy"
+    }
+  },
+  "checkpoint_bytes": 10520,
+  "checkpoint_sha": "8fbe0d9a9d9d9d7efee8cc7361e9724a9e7103e5b6d51abc78a892d75795c654",
+  "training_raw_and_contrast": {
+    "base": {
+      "documents": 1308,
+      "complete_quartets": 327,
+      "correct": 654,
+      "all_four_correct": 0,
+      "conditional_two_answer_bits": 1.0342054308964652,
+      "signed_interaction": 0.0,
+      "raw_answer_bpb": 2.527549894755123,
+      "raw_full_bpb": 2.244490058625843
+    },
+    "fitted": {
+      "documents": 1308,
+      "complete_quartets": 327,
+      "correct": 654,
+      "all_four_correct": 0,
+      "conditional_two_answer_bits": 1.0342054308964652,
+      "signed_interaction": 0.0,
+      "raw_answer_bpb": 2.527549894755123,
+      "raw_full_bpb": 2.206422147645569
+    }
+  },
+  "gate_result": "STOP; development and final not opened",
+  "development_results": null,
+  "development_digest": null,
+  "final_examined": false,
+  "seconds": {
+    "fit_and_cache_background": 0.0964223100017989,
+    "fit_relational_synthesis": 8.303605284992955,
+    "train_diagnostic": 0.6611139849992469,
+    "all_wall": 9.145552187997964,
+    "all_cpu": 9.128931756
+  },
+  "peak_process_KiB": 21772
+}

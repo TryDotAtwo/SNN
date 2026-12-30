@@ -1,0 +1,1 @@
+{"denominator":4,"off":false,"op":{"delimiters":[32],"mix_gate":"relation-copy","read":["g",["h",0],["h",0]],"writes":[[["h",2],["h",2],["h",1]]]},"weight":1}
