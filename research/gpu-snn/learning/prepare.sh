@@ -19,7 +19,7 @@ python3 -u "$R/partition.py" native.txt partition.txt | tee partition.log
 SNN_PARTITION="$PWD/partition.txt" ./graph_export >isolated.txt
 python3 -u "$R/query.py" queries | tee input.log
 python3 -u "$R/build.py" build >build.log 2>&1
-nvcc "${flags[@]}" -x cu -DHYBRID_REGION_SCHEDULER_LAYOUT=1 -I"$repo" \
+nvcc -arch=native "${flags[@]}" -x cu -DHYBRID_REGION_SCHEDULER_LAYOUT=1 -I"$repo" \
     -c "$L/layout.cpp" -o layout.o
 nvcc layout.o -Lbuild/clock -lshd_cuda -Xlinker -rpath -Xlinker "$PWD/build/clock" -o layout
 ./layout connected 2
