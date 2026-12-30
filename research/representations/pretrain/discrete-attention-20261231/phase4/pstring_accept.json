@@ -1,0 +1,73 @@
+{
+  "posthoc_used_dev": true,
+  "unassisted_sampling_semantics": "exact target incl LF before anything else; temperature one/no truncation, no verifier masking",
+  "source_sha256": "c53fc511c30d845130a0b68f8895573f72637f174233b4709b27bd0823834285",
+  "development": {
+    "2": {
+      "Pword": {
+        "prompts": 1308,
+        "single_sample_exact_answer": 0.14268540155995862,
+        "single_sample_either_legal_answer": 0.1426854018193969,
+        "average_conditional_probability_if_full_string_constrained_per_prompt": 0.9999999978703613,
+        "single_sample_correct_identifier_prefix": 0.9639978252110165,
+        "truth_given_valid_over_uniform_prompt_then_sample": 0.9999999981817462,
+        "mean_true_answer_bits": 2.908850999547896,
+        "mean_legal_set_bits": 2.908850996475477,
+        "mean_choice_bits": 3.0724192503547672e-09,
+        "single_sample_either_legal_stem": 0.9639978269919041,
+        "mean_full_legal_given_legal_stem_per_prompt": 0.14802709687819943,
+        "mean_legal_stem_bits": 0.0529267678671242,
+        "mean_legal_termination_given_legal_stem_bits": 2.8559242286083526
+      },
+      "WB": {
+        "prompts": 1308,
+        "single_sample_exact_answer": 7.615867601204096e-09,
+        "single_sample_either_legal_answer": 1.5231735202408193e-08,
+        "average_conditional_probability_if_full_string_constrained_per_prompt": 0.5,
+        "single_sample_correct_identifier_prefix": 5.324673724828749e-08,
+        "truth_given_valid_over_uniform_prompt_then_sample": 0.5,
+        "mean_true_answer_bits": 27.35360652231265,
+        "mean_legal_set_bits": 26.148174352659,
+        "mean_choice_bits": 1.2054321696536503,
+        "single_sample_either_legal_stem": 1.0649347449657498e-07,
+        "mean_full_legal_given_legal_stem_per_prompt": 0.14621003620643291,
+        "mean_legal_stem_bits": 23.31250046101095,
+        "mean_legal_termination_given_legal_stem_bits": 2.8356738916480477
+      }
+    },
+    "4": {
+      "Pword": {
+        "prompts": 760,
+        "single_sample_exact_answer": 7.416774261994362e-09,
+        "single_sample_either_legal_answer": 1.4833548523988723e-08,
+        "average_conditional_probability_if_full_string_constrained_per_prompt": 0.5,
+        "single_sample_correct_identifier_prefix": 5.21128512531934e-08,
+        "truth_given_valid_over_uniform_prompt_then_sample": 0.5,
+        "mean_true_answer_bits": 27.382601174554598,
+        "mean_legal_set_bits": 26.174574075545454,
+        "mean_choice_bits": 1.2080270990091442,
+        "single_sample_either_legal_stem": 1.042257025063868e-07,
+        "mean_full_legal_given_legal_stem_per_prompt": 0.14395846896962752,
+        "mean_legal_stem_bits": 23.3165254250132,
+        "mean_legal_termination_given_legal_stem_bits": 2.858048650532258
+      },
+      "WB": {
+        "prompts": 760,
+        "single_sample_exact_answer": 7.416774261994362e-09,
+        "single_sample_either_legal_answer": 1.4833548523988723e-08,
+        "average_conditional_probability_if_full_string_constrained_per_prompt": 0.5,
+        "single_sample_correct_identifier_prefix": 5.21128512531934e-08,
+        "truth_given_valid_over_uniform_prompt_then_sample": 0.5,
+        "mean_true_answer_bits": 27.382601174554598,
+        "mean_legal_set_bits": 26.174574075545454,
+        "mean_choice_bits": 1.2080270990091442,
+        "single_sample_either_legal_stem": 1.042257025063868e-07,
+        "mean_full_legal_given_legal_stem_per_prompt": 0.14395846896962752,
+        "mean_legal_stem_bits": 23.3165254250132,
+        "mean_legal_termination_given_legal_stem_bits": 2.858048650532258
+      }
+    }
+  },
+  "wall_seconds": 2.525595297003747,
+  "final_opened": false
+}

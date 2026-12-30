@@ -1,0 +1,91 @@
+[
+  {
+    "name": "lag2",
+    "packed_hex": "00",
+    "encoded_bits": 1,
+    "codec_gain_nats": 0,
+    "cp": {
+      "D": 4,
+      "gate": {},
+      "decoder": {}
+    },
+    "diag": {
+      "raw_gain": 0,
+      "feasible_net": 0,
+      "upper_net": 0,
+      "table_bits": 0,
+      "lp": null,
+      "lp_upper_before_header": null,
+      "initial_dimensions": [
+        280,
+        1156,
+        86440
+      ],
+      "post_dimensions": [
+        70,
+        70,
+        696
+      ],
+      "completed_exact_finite_search": true,
+      "assignments_scored": 0,
+      "projected_cell_work": 0,
+      "cell_work_budget": 86440,
+      "original_edges": 696,
+      "retained_edges": 0
+    },
+    "bytes": 65436,
+    "elapsed_s": 0.6705560419941321,
+    "prep_s": 0.2902591729944106,
+    "literal_source_bits": 0,
+    "after_source_net": 0,
+    "after_source_upper": 0
+  },
+  {
+    "name": "kmp",
+    "packed_hex": "9b7ab0040332872080817425b1b0",
+    "encoded_bits": 110,
+    "codec_gain_nats": 77.48754335260452,
+    "cp": {
+      "D": 4,
+      "gate": {
+        "101": 1,
+        "114": 1
+      },
+      "decoder": {
+        "32": 32,
+        "93": 9,
+        "108": 108
+      }
+    },
+    "diag": {
+      "raw_gain": 77.48754335260452,
+      "feasible_net": 15.79744428276939,
+      "upper_net": 15.79744428276939,
+      "table_bits": 89,
+      "lp": null,
+      "lp_upper_before_header": null,
+      "initial_dimensions": [
+        196,
+        380,
+        32528
+      ],
+      "post_dimensions": [
+        60,
+        47,
+        892
+      ],
+      "completed_exact_finite_search": true,
+      "assignments_scored": 192,
+      "projected_cell_work": 17664,
+      "cell_work_budget": 32528,
+      "original_edges": 332,
+      "retained_edges": 30
+    },
+    "bytes": 65436,
+    "elapsed_s": 0.5963315239932854,
+    "prep_s": 0.2647628130071098,
+    "literal_source_bits": 744,
+    "after_source_net": -499.90405805382994,
+    "after_source_upper": -499.90405805382994
+  }
+]

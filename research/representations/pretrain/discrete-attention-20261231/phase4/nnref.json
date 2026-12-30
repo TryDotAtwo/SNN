@@ -1,0 +1,105 @@
+{
+  "config": {
+    "fmt": "softmax-gpt-byte-v1",
+    "alphabet": [
+      10,
+      32,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      63,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102
+    ],
+    "d": 12,
+    "heads": 2,
+    "blocks": 2,
+    "v": 20,
+    "other_uniform": true,
+    "sinusoidal": 10000,
+    "layernorm_epsilon": 0.00001,
+    "ff_expansion": 4
+  },
+  "parameters": 4064,
+  "weight_dtype": "fp32 on wire and read; some forward math promotes to fp64 via sinusoid tables; float64 training",
+  "checkpoint_bytes": 16484,
+  "checkpoint_sha256": "834e142b0408bfe4f7e30b4bc3b54f5efcc4a4ea9325157447917cb1fded3939",
+  "cap_bytes": 16765,
+  "train_seed": 3059064317426819611,
+  "training_examples": 1308,
+  "training_bytes": 65400,
+  "train_sha": "633aee1fe09f68552fab44818df01a8cf3c7ab39a27d80f3dfc235a7e2589013",
+  "correctness_checks": {
+    "toy_directional_analytic": -0.3103350588270114,
+    "toy_directional_fd": -0.31033505875259726,
+    "byte_vector_sum": 1.0000000000000002
+  },
+  "initial_training": {
+    "n": 1308,
+    "all4": 0,
+    "correct": 655,
+    "raw_bpb": 4.909168345291736,
+    "answer_bpb": 4.959637064196993,
+    "mean_choice_bits": 1.4290912199944157,
+    "mean_signed_logit": -0.0000049549612817515465,
+    "sampled_gold_probability": 0.00006644943627288671,
+    "sampled_legal_probability": 0.00013289975737652802
+  },
+  "frozen_training": {
+    "n": 1308,
+    "all4": 0,
+    "correct": 657,
+    "raw_bpb": 2.741936312760209,
+    "answer_bpb": 2.8188322644123494,
+    "mean_choice_bits": 1.2869608061433653,
+    "mean_signed_logit": -0.0001247575813472381,
+    "sampled_gold_probability": 0.004176486004630273,
+    "sampled_legal_probability": 0.008352908790884121
+  },
+  "used_development_only": {
+    "2": {
+      "n": 1308,
+      "all4": 0,
+      "correct": 654,
+      "raw_bpb": 3.8847525824607203,
+      "answer_bpb": 4.126525540015166,
+      "mean_choice_bits": 1.9152216497200025,
+      "mean_signed_logit": -0.00007577022823602062,
+      "sampled_gold_probability": 0.0006068452637455693,
+      "sampled_legal_probability": 0.001213783649266233
+    },
+    "4": {
+      "n": 760,
+      "all4": 0,
+      "correct": 380,
+      "raw_bpb": 4.497709162593311,
+      "answer_bpb": 4.696719584836797,
+      "mean_choice_bits": 1.9252915397530062,
+      "mean_signed_logit": 0.0000630157484436698,
+      "sampled_gold_probability": 0.00022200952383038942,
+      "sampled_legal_probability": 0.00044401821437012106
+    }
+  },
+  "official_test_opened": false,
+  "factor_final_opened": false,
+  "time_s": {
+    "self_checks": 0.07794897700659931,
+    "initial_evaluation": 2.6582606799929636,
+    "training": 9.764021977010998,
+    "frozen_train_dev_and_serialization": 9.063997222998296,
+    "all_wall": 21.648329729010584,
+    "all_cpu": 21.595468163
+  },
+  "process_peak_KiB": 29784
+}

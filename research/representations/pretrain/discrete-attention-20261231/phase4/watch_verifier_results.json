@@ -1,0 +1,1 @@
+{"clutrr_and_pairs_vs_delayed":{"result":"EQUIVALENT","sketches":5,"states":1069},"factor_vs_guard":{"result":"EQUIVALENT","sketches":2,"states":117},"deliberately_wrong_guard":{"result":"DIFFERENT","witness":[0,0],"sketches":1,"states":4},"source_families_distinct":{"result":"DIFFERENT","witness":[0,0,1],"sketches":2,"states":94},"seconds":0.04728209400491323,"maxrssKiB":8448}

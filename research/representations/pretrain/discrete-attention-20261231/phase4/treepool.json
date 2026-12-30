@@ -1,0 +1,295 @@
+{
+  "meta": {
+    "k": 20,
+    "mix": 0.0,
+    "order": [
+      "Pword",
+      "TinyTransformer"
+    ],
+    "selector": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "tree": [
+      [
+        19,
+        12
+      ],
+      [
+        20,
+        16
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        15,
+        21
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        18,
+        17
+      ],
+      [
+        6,
+        3
+      ],
+      [
+        8,
+        22
+      ],
+      [
+        4,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        26,
+        27
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        0,
+        30
+      ],
+      [
+        31,
+        32
+      ],
+      [
+        33,
+        1
+      ],
+      [
+        34,
+        35
+      ],
+      [
+        36,
+        37
+      ]
+    ]
+  },
+  "train_bytes": 65400,
+  "input_reader_overhead_s": 1.9401300460012862,
+  "fit_tree_and_lambda_s": 0.17817905900301412,
+  "frozen_scoring_s": 14.013406455007498,
+  "total_s": 16.32869048100838,
+  "process_peak_KiB": 116484,
+  "wire_bytes": 33521,
+  "learner_metadata_bytes": 272,
+  "sha256": "19fe7bd94ea361ea102e9733f2aa2cb25f34e94e497e43aafb5b691d6d58a83d",
+  "full_train_gain_vs_pword_nats": 737.0145457048789,
+  "node_additive_sum_nats": 737.014545704877,
+  "results": {
+    "train": {
+      "pool": {
+        "n": 1308,
+        "all4": 327,
+        "correct": 1308,
+        "full_bpb": 1.4139684503128411,
+        "answer_bpb": 0.5676664742023118,
+        "choice_bits": 0.0007796712416857409,
+        "mean_signed_logit": 7.966460255628492,
+        "sampled_correct": 0.31304858340862296,
+        "sampled_legal": 0.31321307541232835
+      },
+      "optimized_linear": {
+        "n": 1308,
+        "all4": 327,
+        "correct": 1308,
+        "full_bpb": 1.4302266648411521,
+        "answer_bpb": 0.5628432316833986,
+        "choice_bits": 0.0007785040725348014,
+        "mean_signed_logit": 7.9664646157559655,
+        "sampled_correct": 0.31584827699512985,
+        "sampled_legal": 0.31601362649954046
+      },
+      "document_bayes_equal": {
+        "n": 1308,
+        "all4": 327,
+        "correct": 1308,
+        "full_bpb": 1.4502266648411515,
+        "answer_bpb": 0.5628432316834006,
+        "choice_bits": 0.0007785040725349162,
+        "mean_signed_logit": 7.966464615755652,
+        "sampled_correct": 0.3158482769951282,
+        "sampled_legal": 0.3160136264995387
+      },
+      "Pword": {
+        "n": 1308,
+        "all4": 327,
+        "correct": 1308,
+        "full_bpb": 1.4302266648411521,
+        "answer_bpb": 0.5628432316833986,
+        "choice_bits": 0.0007785040725348014,
+        "mean_signed_logit": 7.9664646157559655,
+        "sampled_correct": 0.31584827699512985,
+        "sampled_legal": 0.31601362649954046
+      },
+      "TinyTransformer": {
+        "n": 1308,
+        "all4": 0,
+        "correct": 657,
+        "full_bpb": 2.741936312760209,
+        "answer_bpb": 2.8188322644123494,
+        "choice_bits": 1.286960806143367,
+        "mean_signed_logit": -0.00012475758134723503,
+        "sampled_correct": 0.004176486004630273,
+        "sampled_legal": 0.008352908790884121
+      }
+    },
+    "used_dev2": {
+      "pool": {
+        "n": 1308,
+        "all4": 327,
+        "correct": 1308,
+        "full_bpb": 4.902244387906007,
+        "answer_bpb": 1.0341657333843355,
+        "choice_bits": 4.268684055287664e-09,
+        "mean_signed_logit": 20.692069200873778,
+        "sampled_correct": 0.1338640895363158,
+        "sampled_legal": 0.13386408978745087
+      },
+      "optimized_linear": {
+        "n": 1308,
+        "all4": 327,
+        "correct": 1308,
+        "full_bpb": 4.915859053734434,
+        "answer_bpb": 0.9696169998492992,
+        "choice_bits": 3.0724192523081857e-09,
+        "mean_signed_logit": 20.768884618396985,
+        "sampled_correct": 0.14268540155995854,
+        "sampled_legal": 0.14268540181939723
+      },
+      "document_bayes_equal": {
+        "n": 1308,
+        "all4": 0,
+        "correct": 654,
+        "full_bpb": 3.9047525823030473,
+        "answer_bpb": 4.1265255373873035,
+        "choice_bits": 1.9152216423952522,
+        "mean_signed_logit": -7.576476357234899e-05,
+        "sampled_correct": 0.0006068452637691418,
+        "sampled_legal": 0.001213783649289791
+      },
+      "Pword": {
+        "n": 1308,
+        "all4": 327,
+        "correct": 1308,
+        "full_bpb": 4.915859053734434,
+        "answer_bpb": 0.9696169998492992,
+        "choice_bits": 3.0724192523081857e-09,
+        "mean_signed_logit": 20.768884618396985,
+        "sampled_correct": 0.14268540155995854,
+        "sampled_legal": 0.14268540181939723
+      },
+      "TinyTransformer": {
+        "n": 1308,
+        "all4": 0,
+        "correct": 654,
+        "full_bpb": 3.8847525824607203,
+        "answer_bpb": 4.126525540015166,
+        "choice_bits": 1.9152216497200003,
+        "mean_signed_logit": -7.577022823601451e-05,
+        "sampled_correct": 0.0006068452637455693,
+        "sampled_legal": 0.001213783649266233
+      }
+    },
+    "used_dev4": {
+      "pool": {
+        "n": 760,
+        "all4": 0,
+        "correct": 380,
+        "full_bpb": 8.602822606759496,
+        "answer_bpb": 9.24020476801048,
+        "choice_bits": 1.350868286551488,
+        "mean_signed_logit": 2.847365383274137e-05,
+        "sampled_correct": 6.790433574035476e-09,
+        "sampled_legal": 1.358083150736785e-08
+      },
+      "optimized_linear": {
+        "n": 760,
+        "all4": 0,
+        "correct": 380,
+        "full_bpb": 8.604320052963459,
+        "answer_bpb": 9.127533724851528,
+        "choice_bits": 1.2080270990091426,
+        "mean_signed_logit": 0.0,
+        "sampled_correct": 7.4167742619943426e-09,
+        "sampled_legal": 1.4833548523988726e-08
+      },
+      "document_bayes_equal": {
+        "n": 760,
+        "all4": 0,
+        "correct": 380,
+        "full_bpb": 4.5093370695700585,
+        "answer_bpb": 4.696719584836793,
+        "choice_bits": 1.9252915397530064,
+        "mean_signed_logit": 6.301574844323155e-05,
+        "sampled_correct": 0.0002220095238303902,
+        "sampled_legal": 0.00044401821437012226
+      },
+      "Pword": {
+        "n": 760,
+        "all4": 0,
+        "correct": 380,
+        "full_bpb": 8.604320052963459,
+        "answer_bpb": 9.127533724851528,
+        "choice_bits": 1.2080270990091426,
+        "mean_signed_logit": 0.0,
+        "sampled_correct": 7.4167742619943426e-09,
+        "sampled_legal": 1.4833548523988726e-08
+      },
+      "TinyTransformer": {
+        "n": 760,
+        "all4": 0,
+        "correct": 380,
+        "full_bpb": 4.497709162593311,
+        "answer_bpb": 4.696719584836797,
+        "choice_bits": 1.9252915397530093,
+        "mean_signed_logit": 6.301574844366396e-05,
+        "sampled_correct": 0.00022200952383038942,
+        "sampled_legal": 0.00044401821437012106
+      }
+    }
+  },
+  "official_test_opened": false,
+  "synthetic_final_opened": false
+}
