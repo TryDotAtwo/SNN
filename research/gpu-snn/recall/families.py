@@ -64,7 +64,7 @@ def layout(root, shape, ports, base, final):
     return result
 
 
-def run(root, families):
+def run(root, families, transform=None):
     assert families and len(set(families))==len(families)
     d=root/'queries/0'
     c=root/'crossover'
@@ -104,6 +104,8 @@ def run(root, families):
         if not set(include).issubset(SYN+CELL): raise ValueError(include)
         mask=np.isin(group,include) | np.isin(group,['routes','readout'])
         values=np.where(mask,trained,initial)
+        if transform is not None:
+            transform(title,initial,values,group)
         saved=out/(title+'.npz')
         if saved.exists(): raise FileExistsError(saved)
         with TemporaryDirectory(dir=a) as path:
