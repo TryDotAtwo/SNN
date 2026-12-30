@@ -14,8 +14,8 @@ base="research/gpu-snn/ensemble/"
 paths={"region_snn_device.cuh"}
 paths.update(base+p for p in """device.py evaluate.py choice.py compact_panel.py
 physical.py address.py detection.py events.py signals.py audio_tasks.py sources.py
-tasks3.py warp3.cu oracle3.py engine3.py train3.py run3.py contacts3.py run_contacts3.py resident3.py resident3.cu bench_resident3.py static3.py review_contacts3.py api3.py continue3.py review3.py
-peer_run.py peers.py peers.cu peer_service.py native_events.py reference_snn.py""".split())
+tasks3.py warp3.cu oracle3.py engine3.py train3.py run3.py contacts3.py run_contacts3.py resident3.py resident3.cu bench_resident3.py static3.py review_contacts3.py api3.py currents.py api_current.py continue3.py review3.py
+peer_summary.py group_summary.py held_groups.py adaptive_warp.py ingress.py exchange.py resume_nmnist.py decode_cost.py api_decode.py peer_run.py peers.py peers.cu peer_service.py native_events.py reference_snn.py""".split())
 
 
 def read(path):

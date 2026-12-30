@@ -80,6 +80,9 @@ class Problem:
                  +4*self.h*(5*N+2*(N//32)*self.k+4*self.k))
         # parameters, two Adam states, best copy, mutation candidate, gradient,
         # masked parameters and update intermediates on both sides of the step.
+        if self.gpu.adaptive:
+            scratch+=2*N*self.t+4*4*N
+            persistent+=4*3*N
         available=free-12*persistent
         if available<scratch:raise MemoryError("one record does not fit the training panel")
         return min(self.fit,self.gpu.wave,available//scratch)

@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 """Train contact amplitudes, compile-time routing and foldable MMA parameters."""
-import itertools,math
+import itertools,math,copy,subprocess,time
 from types import SimpleNamespace
 from pathlib import Path
 import numpy as np
@@ -260,6 +260,9 @@ def fit_contacts(x,y,*,family,seed,mask=None,fit_count=None,metric=None,incremen
     mask=np.asarray(mask,bool)
     n=choice.split(len(x)) if fit_count is None else fit_count
     if n>=len(x):raise ValueError("reserve a validation set")
+    resuming_current=hasattr(start,"adapt")
+    if resuming_current and not getattr(engine,"adaptive",False):engine=start.p.gpu
+    if not resuming_current and getattr(engine,"adaptive",False):engine=Engine(seed)
     engine=engine or (start.p.gpu if start is not None else Engine(seed))
     p=Problem(engine,x,y,mask,n,seed,family,increment=increment)
     if passes is not None:
@@ -279,24 +282,69 @@ def fit_contacts(x,y,*,family,seed,mask=None,fit_count=None,metric=None,incremen
         return {"loss":float(loss)}
     best=None;log=[]
     if start is not None:
-        a=ContactModel(p,"direct",start=start)
-        loss=score(a,start.weights)["loss"]
+        if resuming_current:
+            from currents import Fitted,Current
+            a=Current(p,"direct","both",start)
+            weights=start.weights+(start.adapt,)
+            kept=Fitted(p,weights,start.name)
+        else:
+            a=ContactModel(p,"direct",start=start)
+            weights=start.weights
+            kept=Expert(p,weights,start.name)
+        loss=score(a,weights)["loss"]
         log.append(dict(method="unchanged",best_step=0,val_loss=loss,search_s=0.))
-        best=loss,Expert(p,start.weights,start.name)
+        best=loss,kept
     # Random order is an experimental control; do not change an existing graph
     # merely to randomize it. For one tick no recurrent source can fire in time.
     native=start is None or all(v is None for v in start.weights[3:])
+    automatic=structures is None
+    if automatic and resuming_current:structures=("current","current_factor")
     if structures is None:
         structures=("frozen","input","direct")
         if p.t>1:
             structures+=("truncated",)
             if native:structures+=("eprop","local","evolution")
             structures+=("gain","factor","learn_ring","combined")+STATIC
+            if p.end and native:structures+=("current","current_factor")
     structures=tuple(structures)
+    current_names=("current","current_factor","current_spike")
+    if resuming_current and any(k not in current_names for k in structures):
+        raise ValueError("adaptive fine-tuning requires a current-preserving structure")
+    adapted=p if engine.adaptive else None
+    unavailable=None
     count=sum(k in KINDS+STATIC+("direct","evolution") for k in structures)
     full=choose_memory(history,p.updates*count) if count else None
     for kind in structures:
-        if kind in ("frozen","input"):
+        q=p
+        build_s=0.
+        if kind in current_names:
+            from currents import Fitted,Current
+            if not p.end or not native:raise ValueError("adaptive current requires a native terminal expert")
+            if unavailable:
+                log.append(dict(method=kind,status="deferred",reason=unavailable))
+                continue
+            if adapted is None:
+                tic=time.perf_counter()
+                try:
+                    candidate=copy.copy(p)
+                    candidate.gpu=Engine(seed,"adaptive_build",adaptive=True)
+                    candidate.limit=candidate.capacity()
+                    candidate.batches=math.ceil(candidate.fit/candidate.limit)
+                    candidate.batch=math.ceil(candidate.fit/candidate.batches)
+                    candidate.gpu.configure(candidate.batch,p.t,p.end)
+                    candidate.updates=p.passes*candidate.batches
+                    adapted=candidate
+                except (OSError,RuntimeError,MemoryError,subprocess.CalledProcessError) as exc:
+                    if not automatic:raise
+                    unavailable=type(exc).__name__
+                    log.append(dict(method=kind,status="deferred",reason=unavailable,
+                                    setup_s=time.perf_counter()-tic))
+                    continue
+                build_s=time.perf_counter()-tic
+            q=adapted;mode=2
+            model=Current(q,"factor" if kind=="current_factor" else "direct",
+                          "spike" if kind=="current_spike" else "both",start)
+        elif kind in ("frozen","input"):
             mode=MODES.index(kind)
             model=ReadoutModel(p,mode,start)
         elif kind in ("eprop","local","evolution"):
@@ -308,13 +356,21 @@ def fit_contacts(x,y,*,family,seed,mask=None,fit_count=None,metric=None,incremen
         else:
             mode=MODES.index(full["action"]) if kind not in MODES else MODES.index(kind)
             model=ContactModel(p,"direct" if kind in MODES else kind,mode,start=start)
-        report,model,w,val=optimize(p,mode,score,model=model,rows=history)
+        report,model,w,val=optimize(q,mode,score,model=model,rows=history)
         if isinstance(model,ContactModel):
-            describe(report,model,w)
+            describe(report,model,w[:5])
             report["method"]=kind
         report["execution_plan"]=full if mode in (2,3,7) and kind not in ("bptt","checkpoint") else None
+        if kind in current_names:
+            active=(2 if kind=="current_spike" else 3)*N
+            report.update(kinetic_parameters=active,adaptive_setup_s=build_s,
+                          execution_plan=dict(action="bptt",reason="full gradient for the adaptive state"))
+            report["optimizer_parameters"]+=active
+            report["exported_core_parameters"]+=active
         log.append(report)
-        if best is None or val["loss"]<best[0]:best=val["loss"],Expert(p,w,kind)
+        if best is None or val["loss"]<best[0]:
+            checkpoint=Fitted(q,w,kind) if kind in current_names else Expert(p,w,kind)
+            best=val["loss"],checkpoint
     if best is None:raise ValueError("no candidates")
     best[1].evidence=log
     return best[1]
