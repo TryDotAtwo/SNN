@@ -1,0 +1,35 @@
+{
+  "raw_docs": 335,
+  "total_prefix_rows": 10071,
+  "all_rows": {
+    "exact_rows": 10071,
+    "exact_both": 149,
+    "exact_connected": 149,
+    "exact_pairs": 149,
+    "exact_ambig": 0,
+    "substring_rows": 10071,
+    "substring_both": 199,
+    "substring_connected": 193,
+    "substring_pairs": 196,
+    "substring_ambig": 3
+  },
+  "external_answer_boundary": {
+    "exact_rows": 335,
+    "exact_both": 149,
+    "exact_connected": 149,
+    "exact_pairs": 149,
+    "exact_ambig": 0,
+    "substring_rows": 335,
+    "substring_both": 149,
+    "substring_connected": 149,
+    "substring_pairs": 149,
+    "substring_ambig": 0
+  },
+  "answer_connection_counts": {
+    "exact_connections_by_count_1": 149,
+    "substring_connections_by_count_1": 149,
+    "exact_connections_by_count_0": 186,
+    "substring_connections_by_count_0": 186
+  },
+  "wall": 0.10338015499291942
+}

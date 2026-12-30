@@ -1,0 +1,96 @@
+{
+  "docs": 335,
+  "raw_bytes": 65436,
+  "active_contexts": 234,
+  "different_label_features": 173,
+  "path_solves": 2237,
+  "deterministic_shortcuts": 1725,
+  "feature_prep_s": 1.491032287987764,
+  "models": [
+    {
+      "net": 0.0,
+      "raw_gain": 0.0,
+      "active": false,
+      "name": "statefree",
+      "best_active": {
+        "raw_gain": 12.782147733754542,
+        "net": -42.66962671104108,
+        "active": true,
+        "name": "statefree",
+        "label": null,
+        "tick": 1,
+        "emitted_bytes": 7,
+        "module_bytes": 10,
+        "nonzero": 234
+      },
+      "raw_best": {
+        "raw_gain": 12.782147733754542,
+        "net": -42.66962671104108,
+        "active": true,
+        "name": "statefree",
+        "label": null,
+        "tick": 1,
+        "emitted_bytes": 7,
+        "module_bytes": 10,
+        "nonzero": 234
+      }
+    },
+    {
+      "net": 0.0,
+      "raw_gain": 0.0,
+      "active": false,
+      "name": "presence",
+      "best_active": {
+        "raw_gain": 38.782059515904834,
+        "net": -11.124537484411228,
+        "active": true,
+        "name": "presence",
+        "label": 21,
+        "tick": 1,
+        "emitted_bytes": 5,
+        "module_bytes": 9,
+        "nonzero": 20
+      },
+      "raw_best": {
+        "raw_gain": 38.782059515904834,
+        "net": -11.124537484411228,
+        "active": true,
+        "name": "presence",
+        "label": 21,
+        "tick": 1,
+        "emitted_bytes": 5,
+        "module_bytes": 9,
+        "nonzero": 20
+      }
+    },
+    {
+      "net": 0.0,
+      "raw_gain": 0.0,
+      "active": false,
+      "name": "parity",
+      "best_active": {
+        "raw_gain": 16.983154970468227,
+        "net": -27.37826458536827,
+        "active": true,
+        "name": "parity",
+        "label": 76,
+        "tick": 2,
+        "emitted_bytes": 4,
+        "module_bytes": 8,
+        "nonzero": 15
+      },
+      "raw_best": {
+        "raw_gain": 30.560918168677368,
+        "net": -30.43603372059782,
+        "active": true,
+        "name": "parity",
+        "label": 110,
+        "tick": 3,
+        "emitted_bytes": 7,
+        "module_bytes": 11,
+        "nonzero": 2
+      }
+    }
+  ],
+  "elapsed_s": 1.521011687000282
+}

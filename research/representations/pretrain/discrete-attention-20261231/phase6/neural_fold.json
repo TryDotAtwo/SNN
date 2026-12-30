@@ -1,0 +1,385 @@
+{
+  "wire_bytes": [
+    16484,
+    16498
+  ],
+  "native_wire": "010a200302000102000100000300",
+  "nn_sha256": "834e142b0408bfe4f7e30b4bc3b54f5efcc4a4ea9325157447917cb1fded3939",
+  "bridge_sha256": "3e715ee8a9b4e78fba7ea5e6554d8271f45fe82a486ff80632ad9b37e1d765b6",
+  "cap": 11,
+  "causality_and_prefill_max_abs": 1.3322676295501878e-15,
+  "all_wall_s": 110.6564836579928,
+  "unopened_final": true,
+  "results": {
+    "used_n2_L2": {
+      "digest": "48410f40bcaa6e9c86b1bf9d52caa1fbe1c83e9e1baac77acd4925ca1e4e6633",
+      "metrics": {
+        "base": {
+          "n": 1308,
+          "nbytes": 65400,
+          "ansbytes": 3924,
+          "orbits": 327,
+          "greedy_complete": 0,
+          "greedy_orbits": 0,
+          "rank_correct": 654,
+          "rank_orbits": 0,
+          "err": 1.1102230246251565e-15,
+          "greedy_cpu_reference_wall_s_incl_prefill": 5.2322518360000005,
+          "per_actual_generated_byte": {
+            "n": 3949,
+            "mean_us": 1324.859077234743,
+            "p50_us": 883.982,
+            "p95_us": 3509.4655999999995
+          },
+          "prefill": {
+            "n": 1308,
+            "mean_us": 0.29307339449541286,
+            "p50_us": 0.253,
+            "p95_us": 0.412
+          },
+          "time_to_first_byte": {
+            "n": 1308,
+            "mean_us": 1300.6935863914373,
+            "p50_us": 880.322,
+            "p95_us": 3331.3247999999994
+          },
+          "full_bpb": 3.88475258246072,
+          "answer_bpb": 4.126525540015166,
+          "binary_choice_bits": 1.9152216497199999,
+          "mean_model_probability_complete_gold": 0.0006068452637455693
+        },
+        "bridge": {
+          "n": 1308,
+          "nbytes": 65400,
+          "ansbytes": 3924,
+          "orbits": 327,
+          "greedy_complete": 1308,
+          "greedy_orbits": 327,
+          "rank_correct": 1308,
+          "rank_orbits": 327,
+          "err": 8.881784197001252e-16,
+          "greedy_cpu_reference_wall_s_incl_prefill": 5.441160656,
+          "per_actual_generated_byte": {
+            "n": 3924,
+            "mean_us": 1374.929154943935,
+            "p50_us": 921.788,
+            "p95_us": 3586.3161499999997
+          },
+          "prefill": {
+            "n": 1308,
+            "mean_us": 35.12129357798165,
+            "p50_us": 21.428,
+            "p95_us": 45.18839999999997
+          },
+          "time_to_first_byte": {
+            "n": 1308,
+            "mean_us": 1432.6899487767585,
+            "p50_us": 953.318,
+            "p95_us": 3775.6573499999977
+          },
+          "full_bpb": 3.6454559648965024,
+          "answer_bpb": 0.13824858061157935,
+          "binary_choice_bits": 0.00029174227180201964,
+          "mean_model_probability_complete_gold": 0.7501517113159352
+        },
+        "paired_whole_gain_nats": 10847.752536153843
+      }
+    },
+    "used_n4_L2": {
+      "digest": "3f696258983c8be9f3c3d8dc61dd1bf6259d4e35d6cb3c0aa207d575ad468868",
+      "metrics": {
+        "base": {
+          "n": 760,
+          "nbytes": 65360,
+          "ansbytes": 2280,
+          "orbits": 190,
+          "greedy_complete": 0,
+          "greedy_orbits": 0,
+          "rank_correct": 380,
+          "rank_orbits": 0,
+          "err": 8.881784197001252e-16,
+          "greedy_cpu_reference_wall_s_incl_prefill": 1.596457966,
+          "per_actual_generated_byte": {
+            "n": 761,
+            "mean_us": 2097.4953088042053,
+            "p50_us": 1544.702,
+            "p95_us": 4709.502
+          },
+          "prefill": {
+            "n": 760,
+            "mean_us": 0.3474157894736842,
+            "p50_us": 0.275,
+            "p95_us": 0.43704999999999994
+          },
+          "time_to_first_byte": {
+            "n": 760,
+            "mean_us": 2092.439325,
+            "p50_us": 1542.7755,
+            "p95_us": 4624.837099999996
+          },
+          "full_bpb": 4.4977091625933125,
+          "answer_bpb": 4.696719584836797,
+          "binary_choice_bits": 1.9252915397530086,
+          "mean_model_probability_complete_gold": 0.0002220095238303894
+        },
+        "bridge": {
+          "n": 760,
+          "nbytes": 65360,
+          "ansbytes": 2280,
+          "orbits": 190,
+          "greedy_complete": 760,
+          "greedy_orbits": 190,
+          "rank_correct": 760,
+          "rank_orbits": 190,
+          "err": 8.881784197001252e-16,
+          "greedy_cpu_reference_wall_s_incl_prefill": 4.966065058,
+          "per_actual_generated_byte": {
+            "n": 2280,
+            "mean_us": 2161.496637719298,
+            "p50_us": 1651.053,
+            "p95_us": 4551.570999999996
+          },
+          "prefill": {
+            "n": 760,
+            "mean_us": 49.80621578947368,
+            "p50_us": 27.956,
+            "p95_us": 52.42764999999998
+          },
+          "time_to_first_byte": {
+            "n": 760,
+            "mean_us": 2208.2445934210527,
+            "p50_us": 1641.416,
+            "p95_us": 5030.87739999999
+          },
+          "full_bpb": 4.338694883465738,
+          "answer_bpb": 0.13831024984640775,
+          "binary_choice_bits": 0.00010674258146111818,
+          "mean_model_probability_complete_gold": 0.7500555023809576
+        },
+        "paired_whole_gain_nats": 7203.99875872185
+      }
+    },
+    "consumed_n3_L1": {
+      "digest": "2fb24003f362d2f78d878e12013b9d080e34901b30b84411b7da076f12efa1f9",
+      "metrics": {
+        "base": {
+          "n": 1724,
+          "nbytes": 65512,
+          "ansbytes": 5172,
+          "orbits": 862,
+          "greedy_complete": 0,
+          "greedy_orbits": 0,
+          "rank_correct": 863,
+          "rank_orbits": 7,
+          "err": 8.881784197001252e-16,
+          "greedy_cpu_reference_wall_s_incl_prefill": 23.904529136,
+          "per_actual_generated_byte": {
+            "n": 18399,
+            "mean_us": 1299.200944888309,
+            "p50_us": 762.553,
+            "p95_us": 3905.1056999999996
+          },
+          "prefill": {
+            "n": 1724,
+            "mean_us": 0.3079762180974478,
+            "p50_us": 0.262,
+            "p95_us": 0.416
+          },
+          "time_to_first_byte": {
+            "n": 1724,
+            "mean_us": 1203.158211136891,
+            "p50_us": 702.93,
+            "p95_us": 3704.5458
+          },
+          "full_bpb": 4.137546244824317,
+          "answer_bpb": 6.207928321804571,
+          "binary_choice_bits": 1.6736674839015817,
+          "mean_model_probability_complete_gold": 0.000010023519095329154
+        },
+        "bridge": {
+          "n": 1724,
+          "nbytes": 65512,
+          "ansbytes": 5172,
+          "orbits": 862,
+          "greedy_complete": 0,
+          "greedy_orbits": 0,
+          "rank_correct": 863,
+          "rank_orbits": 7,
+          "err": 8.881784197001252e-16,
+          "greedy_cpu_reference_wall_s_incl_prefill": 23.959694997,
+          "per_actual_generated_byte": {
+            "n": 18399,
+            "mean_us": 1299.2471622914288,
+            "p50_us": 771.017,
+            "p95_us": 3916.7171999999987
+          },
+          "prefill": {
+            "n": 1724,
+            "mean_us": 31.81349071925754,
+            "p50_us": 20.708,
+            "p95_us": 33.98529999999981
+          },
+          "time_to_first_byte": {
+            "n": 1724,
+            "mean_us": 1258.8775458236657,
+            "p50_us": 728.0985,
+            "p95_us": 3855.05215
+          },
+          "full_bpb": 4.137546244824317,
+          "answer_bpb": 6.207928321804571,
+          "binary_choice_bits": 1.6736674839015817,
+          "mean_model_probability_complete_gold": 0.000010023519095329154
+        },
+        "paired_whole_gain_nats": 0
+      }
+    },
+    "consumed_n3_L2": {
+      "digest": "b48df860c1fff1d4968a28f832faf0b318fbb4cac51170c6668452bd35147027",
+      "metrics": {
+        "base": {
+          "n": 960,
+          "nbytes": 65280,
+          "ansbytes": 2880,
+          "orbits": 240,
+          "greedy_complete": 0,
+          "greedy_orbits": 0,
+          "rank_correct": 481,
+          "rank_orbits": 0,
+          "err": 1.2212453270876722e-15,
+          "greedy_cpu_reference_wall_s_incl_prefill": 7.714335313,
+          "per_actual_generated_byte": {
+            "n": 3970,
+            "mean_us": 1942.9439430730479,
+            "p50_us": 1284.03,
+            "p95_us": 5255.563999999998
+          },
+          "prefill": {
+            "n": 960,
+            "mean_us": 0.8831864583333333,
+            "p50_us": 0.282,
+            "p95_us": 0.4830999999999999
+          },
+          "time_to_first_byte": {
+            "n": 960,
+            "mean_us": 1810.208446875,
+            "p50_us": 1252.7075,
+            "p95_us": 4855.720299999999
+          },
+          "full_bpb": 4.345966749138326,
+          "answer_bpb": 4.399176023235949,
+          "binary_choice_bits": 1.700276520188803,
+          "mean_model_probability_complete_gold": 0.0002972644823714146
+        },
+        "bridge": {
+          "n": 960,
+          "nbytes": 65280,
+          "ansbytes": 2880,
+          "orbits": 240,
+          "greedy_complete": 960,
+          "greedy_orbits": 240,
+          "rank_correct": 960,
+          "rank_orbits": 240,
+          "err": 8.881784197001252e-16,
+          "greedy_cpu_reference_wall_s_incl_prefill": 5.472332956000001,
+          "per_actual_generated_byte": {
+            "n": 2880,
+            "mean_us": 1886.7612288194446,
+            "p50_us": 1259.16,
+            "p95_us": 5416.403849999995
+          },
+          "prefill": {
+            "n": 960,
+            "mean_us": 40.06314270833333,
+            "p50_us": 27.7405,
+            "p95_us": 69.05379999999981
+          },
+          "time_to_first_byte": {
+            "n": 960,
+            "mean_us": 1955.2537177083334,
+            "p50_us": 1287.4275,
+            "p95_us": 5774.871199999995
+          },
+          "full_bpb": 4.157986844668888,
+          "answer_bpb": 0.13829818859534762,
+          "binary_choice_bits": 0.0001429475346933373,
+          "mean_model_probability_complete_gold": 0.7500743161205926
+        },
+        "paired_whole_gain_nats": 8505.836518439515
+      }
+    },
+    "consumed_n3_L3": {
+      "digest": "6dc3d78eb627f6c825f319104891dced6ba0b27c8cb5cb9aa6080fe5a0d6982b",
+      "metrics": {
+        "base": {
+          "n": 668,
+          "nbytes": 65464,
+          "ansbytes": 2004,
+          "orbits": 167,
+          "greedy_complete": 0,
+          "greedy_orbits": 0,
+          "rank_correct": 333,
+          "rank_orbits": 0,
+          "err": 7.771561172376096e-16,
+          "greedy_cpu_reference_wall_s_incl_prefill": 4.109053307,
+          "per_actual_generated_byte": {
+            "n": 1402,
+            "mean_us": 2930.5701419400857,
+            "p50_us": 1954.689,
+            "p95_us": 7830.356700000002
+          },
+          "prefill": {
+            "n": 668,
+            "mean_us": 0.5897724550898203,
+            "p50_us": 0.296,
+            "p95_us": 0.46864999999999996
+          },
+          "time_to_first_byte": {
+            "n": 668,
+            "mean_us": 2952.9463952095807,
+            "p50_us": 1960.933,
+            "p95_us": 7653.958399999999
+          },
+          "full_bpb": 4.658921217696163,
+          "answer_bpb": 5.0002704217344895,
+          "binary_choice_bits": 1.9611972772301243,
+          "mean_model_probability_complete_gold": 0.00013610750748242398
+        },
+        "bridge": {
+          "n": 668,
+          "nbytes": 65464,
+          "ansbytes": 2004,
+          "orbits": 167,
+          "greedy_complete": 668,
+          "greedy_orbits": 167,
+          "rank_correct": 668,
+          "rank_orbits": 167,
+          "err": 8.881784197001252e-16,
+          "greedy_cpu_reference_wall_s_incl_prefill": 6.3003187370000004,
+          "per_actual_generated_byte": {
+            "n": 2004,
+            "mean_us": 3123.7856127744512,
+            "p50_us": 1981.3505,
+            "p95_us": 8363.65365
+          },
+          "prefill": {
+            "n": 668,
+            "mean_us": 60.258037425149695,
+            "p50_us": 33.3935,
+            "p95_us": 114.75589999999993
+          },
+          "time_to_first_byte": {
+            "n": 668,
+            "mean_us": 3177.4677619760478,
+            "p50_us": 2022.435,
+            "p95_us": 8048.433399999998
+          },
+          "full_bpb": 4.51008612368963,
+          "answer_bpb": 0.13832401752101928,
+          "binary_choice_bits": 0.00006543882701951744,
+          "mean_model_probability_complete_gold": 0.750034026876871
+        },
+        "paired_whole_gain_nats": 6753.569061996609
+      }
+    }
+  }
+}

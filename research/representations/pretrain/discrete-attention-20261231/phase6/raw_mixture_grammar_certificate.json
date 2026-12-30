@@ -1,0 +1,1 @@
+{"calls":1824,"nonzero_gate_programs":27360,"documents":838,"proved_gap_nats_upper":0.017432334623094906,"no_extra_bit_pays":true,"interpretation":"concavity bound for any continuous weight vector on these programs; 0.5 < ln(2), not a generalization bound","seconds":54.019436880000285}

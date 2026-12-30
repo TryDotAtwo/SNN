@@ -1,0 +1,766 @@
+{
+  "nbytes": [
+    3663,
+    3646
+  ],
+  "sha": [
+    "da4cca461fb6609e9f0e691fc64df6e9cd53e3b5fb7859ccc013a0ad1d4088b0",
+    "4052ee9ac8ed2a401e9d1d61dc365777c3a4e94f90f1b2bc1445eed4737d1ec1"
+  ],
+  "train_bytes": 65364,
+  "cap": 9,
+  "wall_total_s": 4.961057245993288,
+  "wall_s": {
+    "3.posterior": 0.6540840269881301,
+    "3.reset_each_record": 0.7393445009947754,
+    "3.global_single": 0.44254087599983905,
+    "3.background": 0.4959742150094826,
+    "5.posterior": 0.5645060090027982,
+    "5.reset_each_record": 0.8017910920025315,
+    "5.global_single": 0.6356399699870963,
+    "5.background": 0.561632875003852
+  },
+  "results": {
+    "3": {
+      "digest": "f779ef5c015d3f2e727d1fe7436f65a68ddaba624309d568d70ece707bbdf65c",
+      "pairs": 419,
+      "scores": {
+        "posterior": {
+          "raw_bytes": 65364,
+          "full_raw_bpb": 10.446504197933193,
+          "max_norm_error_in_prefix_checks": 1.1102230246251565e-16,
+          "metrics": {
+            "Q1_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 663,
+              "both": 244,
+              "rank": 663,
+              "rankboth": 244,
+              "ended": 838,
+              "mean_p": 0.5933770883226185,
+              "n_distinct_binary": 350,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 793,
+              "both": 374,
+              "rank": 793,
+              "rankboth": 374,
+              "ended": 838,
+              "mean_p": 0.7097255370040011,
+              "n_distinct_binary": 384,
+              "conditional_bits_among_genuinely_distinct": 0.2343750000488873
+            },
+            "Q2_own_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 646,
+              "both": 227,
+              "rank": 646,
+              "rankboth": 227,
+              "ended": 838,
+              "mean_p": 0.5781622911863873,
+              "n_distinct_binary": 384,
+              "conditional_bits_among_genuinely_distinct": 13.441034325400716
+            },
+            "Q1_conflict": {
+              "n": 350,
+              "pairs": 175,
+              "greedy": 175,
+              "both": 0,
+              "rank": 175,
+              "rankboth": 0,
+              "ended": 350,
+              "mean_p": 0.3750000000167028,
+              "n_distinct_binary": 350,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_both_conflict": {
+              "n": 294,
+              "pairs": 147,
+              "greedy": 294,
+              "both": 147,
+              "rank": 294,
+              "rankboth": 147,
+              "ended": 294,
+              "mean_p": 0.7500000000002711,
+              "n_distinct_binary": 294,
+              "conditional_bits_among_genuinely_distinct": 6.385262457794548e-11
+            },
+            "Q2_own_both_conflict": {
+              "n": 294,
+              "pairs": 147,
+              "greedy": 147,
+              "both": 0,
+              "rank": 147,
+              "rankboth": 0,
+              "ended": 294,
+              "mean_p": 0.3750000000167329,
+              "n_distinct_binary": 294,
+              "conditional_bits_among_genuinely_distinct": 17.249514220931548
+            },
+            "Q2_external_first_uninformative_second_conflict": {
+              "n": 90,
+              "pairs": 45,
+              "greedy": 45,
+              "both": 0,
+              "rank": 45,
+              "rankboth": 0,
+              "ended": 90,
+              "mean_p": 0.37500000001720724,
+              "n_distinct_binary": 90,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            }
+          }
+        },
+        "reset_each_record": {
+          "raw_bytes": 65364,
+          "full_raw_bpb": 10.451002086679013,
+          "max_norm_error_in_prefix_checks": 0.0,
+          "metrics": {
+            "Q1_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 663,
+              "both": 244,
+              "rank": 663,
+              "rankboth": 244,
+              "ended": 838,
+              "mean_p": 0.5933770883226186,
+              "n_distinct_binary": 350,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 646,
+              "both": 227,
+              "rank": 646,
+              "rankboth": 227,
+              "ended": 838,
+              "mean_p": 0.5781622911863873,
+              "n_distinct_binary": 384,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_own_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 646,
+              "both": 227,
+              "rank": 646,
+              "rankboth": 227,
+              "ended": 838,
+              "mean_p": 0.5781622911863873,
+              "n_distinct_binary": 384,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q1_conflict": {
+              "n": 350,
+              "pairs": 175,
+              "greedy": 175,
+              "both": 0,
+              "rank": 175,
+              "rankboth": 0,
+              "ended": 350,
+              "mean_p": 0.3750000000167028,
+              "n_distinct_binary": 350,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_both_conflict": {
+              "n": 294,
+              "pairs": 147,
+              "greedy": 147,
+              "both": 0,
+              "rank": 147,
+              "rankboth": 0,
+              "ended": 294,
+              "mean_p": 0.37500000001673284,
+              "n_distinct_binary": 294,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_own_both_conflict": {
+              "n": 294,
+              "pairs": 147,
+              "greedy": 147,
+              "both": 0,
+              "rank": 147,
+              "rankboth": 0,
+              "ended": 294,
+              "mean_p": 0.37500000001673284,
+              "n_distinct_binary": 294,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_first_uninformative_second_conflict": {
+              "n": 90,
+              "pairs": 45,
+              "greedy": 45,
+              "both": 0,
+              "rank": 45,
+              "rankboth": 0,
+              "ended": 90,
+              "mean_p": 0.3750000000172073,
+              "n_distinct_binary": 90,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            }
+          }
+        },
+        "global_single": {
+          "raw_bytes": 65364,
+          "full_raw_bpb": 10.63911604234551,
+          "max_norm_error_in_prefix_checks": 0.0,
+          "metrics": {
+            "Q1_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 663,
+              "both": 244,
+              "rank": 663,
+              "rankboth": 244,
+              "ended": 838,
+              "mean_p": 0.5933770883226186,
+              "n_distinct_binary": 350,
+              "conditional_bits_among_genuinely_distinct": 17.768144532632274
+            },
+            "Q2_external_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 646,
+              "both": 227,
+              "rank": 646,
+              "rankboth": 227,
+              "ended": 838,
+              "mean_p": 0.5781622911863872,
+              "n_distinct_binary": 384,
+              "conditional_bits_among_genuinely_distinct": 17.73705732230272
+            },
+            "Q2_own_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 646,
+              "both": 227,
+              "rank": 646,
+              "rankboth": 227,
+              "ended": 838,
+              "mean_p": 0.5781622911863872,
+              "n_distinct_binary": 384,
+              "conditional_bits_among_genuinely_distinct": 17.73705732230272
+            },
+            "Q1_conflict": {
+              "n": 350,
+              "pairs": 175,
+              "greedy": 175,
+              "both": 0,
+              "rank": 175,
+              "rankboth": 0,
+              "ended": 350,
+              "mean_p": 0.37500000001670286,
+              "n_distinct_binary": 350,
+              "conditional_bits_among_genuinely_distinct": 17.768144532632274
+            },
+            "Q2_external_both_conflict": {
+              "n": 294,
+              "pairs": 147,
+              "greedy": 147,
+              "both": 0,
+              "rank": 147,
+              "rankboth": 0,
+              "ended": 294,
+              "mean_p": 0.37500000001673284,
+              "n_distinct_binary": 294,
+              "conditional_bits_among_genuinely_distinct": 17.733360408395853
+            },
+            "Q2_own_both_conflict": {
+              "n": 294,
+              "pairs": 147,
+              "greedy": 147,
+              "both": 0,
+              "rank": 147,
+              "rankboth": 0,
+              "ended": 294,
+              "mean_p": 0.37500000001673284,
+              "n_distinct_binary": 294,
+              "conditional_bits_among_genuinely_distinct": 17.733360408395853
+            },
+            "Q2_external_first_uninformative_second_conflict": {
+              "n": 90,
+              "pairs": 45,
+              "greedy": 45,
+              "both": 0,
+              "rank": 45,
+              "rankboth": 0,
+              "ended": 90,
+              "mean_p": 0.3750000000172073,
+              "n_distinct_binary": 90,
+              "conditional_bits_among_genuinely_distinct": 17.749133907731828
+            }
+          }
+        },
+        "background": {
+          "raw_bytes": 65364,
+          "full_raw_bpb": 11.298623292635948,
+          "max_norm_error_in_prefix_checks": 0.0,
+          "metrics": {
+            "Q1_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 0,
+              "both": 0,
+              "rank": 663,
+              "rankboth": 244,
+              "ended": 0,
+              "mean_p": 6.851655695259275e-11,
+              "n_distinct_binary": 350,
+              "conditional_bits_among_genuinely_distinct": 1.0633923745917573
+            },
+            "Q2_external_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 0,
+              "both": 0,
+              "rank": 646,
+              "rankboth": 227,
+              "ended": 0,
+              "mean_p": 6.774503960458153e-11,
+              "n_distinct_binary": 384,
+              "conditional_bits_among_genuinely_distinct": 1.07228401869449
+            },
+            "Q2_own_all": {
+              "n": 838,
+              "pairs": 419,
+              "greedy": 0,
+              "both": 0,
+              "rank": 646,
+              "rankboth": 227,
+              "ended": 0,
+              "mean_p": 6.774503960458153e-11,
+              "n_distinct_binary": 384,
+              "conditional_bits_among_genuinely_distinct": 1.07228401869449
+            },
+            "Q1_conflict": {
+              "n": 350,
+              "pairs": 175,
+              "greedy": 0,
+              "both": 0,
+              "rank": 175,
+              "rankboth": 0,
+              "ended": 0,
+              "mean_p": 6.681137162430415e-11,
+              "n_distinct_binary": 350,
+              "conditional_bits_among_genuinely_distinct": 1.0633923745917573
+            },
+            "Q2_external_both_conflict": {
+              "n": 294,
+              "pairs": 147,
+              "greedy": 0,
+              "both": 0,
+              "rank": 147,
+              "rankboth": 0,
+              "ended": 0,
+              "mean_p": 6.693105852561284e-11,
+              "n_distinct_binary": 294,
+              "conditional_bits_among_genuinely_distinct": 1.0770925020948272
+            },
+            "Q2_own_both_conflict": {
+              "n": 294,
+              "pairs": 147,
+              "greedy": 0,
+              "both": 0,
+              "rank": 147,
+              "rankboth": 0,
+              "ended": 0,
+              "mean_p": 6.693105852561284e-11,
+              "n_distinct_binary": 294,
+              "conditional_bits_among_genuinely_distinct": 1.0770925020948272
+            },
+            "Q2_external_first_uninformative_second_conflict": {
+              "n": 90,
+              "pairs": 45,
+              "greedy": 0,
+              "both": 0,
+              "rank": 45,
+              "rankboth": 0,
+              "ended": 0,
+              "mean_p": 6.882918206348516e-11,
+              "n_distinct_binary": 90,
+              "conditional_bits_among_genuinely_distinct": 1.0565763062533902
+            }
+          }
+        }
+      }
+    },
+    "5": {
+      "digest": "24ba4c31eb1e7567b39cfcbe133a01d1d2bad0d542449d35c491e5d369971e5a",
+      "pairs": 286,
+      "scores": {
+        "posterior": {
+          "raw_bytes": 65208,
+          "full_raw_bpb": 10.734256429843937,
+          "max_norm_error_in_prefix_checks": 1.1102230246251565e-16,
+          "metrics": {
+            "Q1_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 420,
+              "both": 134,
+              "rank": 420,
+              "rankboth": 134,
+              "ended": 572,
+              "mean_p": 0.5506993007159979,
+              "n_distinct_binary": 304,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 509,
+              "both": 223,
+              "rank": 509,
+              "rankboth": 223,
+              "ended": 572,
+              "mean_p": 0.6673951049061879,
+              "n_distinct_binary": 320,
+              "conditional_bits_among_genuinely_distinct": 0.39375000004108607
+            },
+            "Q2_own_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 412,
+              "both": 126,
+              "rank": 412,
+              "rankboth": 126,
+              "ended": 572,
+              "mean_p": 0.5402097902268582,
+              "n_distinct_binary": 320,
+              "conditional_bits_among_genuinely_distinct": 10.812860546797154
+            },
+            "Q1_conflict": {
+              "n": 304,
+              "pairs": 152,
+              "greedy": 152,
+              "both": 0,
+              "rank": 152,
+              "rankboth": 0,
+              "ended": 304,
+              "mean_p": 0.37500000001727324,
+              "n_distinct_binary": 304,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_both_conflict": {
+              "n": 194,
+              "pairs": 97,
+              "greedy": 194,
+              "both": 97,
+              "rank": 194,
+              "rankboth": 97,
+              "ended": 194,
+              "mean_p": 0.74999999999994,
+              "n_distinct_binary": 194,
+              "conditional_bits_among_genuinely_distinct": 6.777075815802044e-11
+            },
+            "Q2_own_both_conflict": {
+              "n": 194,
+              "pairs": 97,
+              "greedy": 97,
+              "both": 0,
+              "rank": 97,
+              "rankboth": 0,
+              "ended": 194,
+              "mean_p": 0.37500000001758554,
+              "n_distinct_binary": 194,
+              "conditional_bits_among_genuinely_distinct": 17.186161726675717
+            },
+            "Q2_external_first_uninformative_second_conflict": {
+              "n": 126,
+              "pairs": 63,
+              "greedy": 63,
+              "both": 0,
+              "rank": 63,
+              "rankboth": 0,
+              "ended": 126,
+              "mean_p": 0.37500000001625455,
+              "n_distinct_binary": 126,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            }
+          }
+        },
+        "reset_each_record": {
+          "raw_bytes": 65208,
+          "full_raw_bpb": 10.737231524924104,
+          "max_norm_error_in_prefix_checks": 0.0,
+          "metrics": {
+            "Q1_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 420,
+              "both": 134,
+              "rank": 420,
+              "rankboth": 134,
+              "ended": 572,
+              "mean_p": 0.5506993007159979,
+              "n_distinct_binary": 304,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 412,
+              "both": 126,
+              "rank": 412,
+              "rankboth": 126,
+              "ended": 572,
+              "mean_p": 0.5402097902268582,
+              "n_distinct_binary": 320,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_own_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 412,
+              "both": 126,
+              "rank": 412,
+              "rankboth": 126,
+              "ended": 572,
+              "mean_p": 0.5402097902268582,
+              "n_distinct_binary": 320,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q1_conflict": {
+              "n": 304,
+              "pairs": 152,
+              "greedy": 152,
+              "both": 0,
+              "rank": 152,
+              "rankboth": 0,
+              "ended": 304,
+              "mean_p": 0.37500000001727324,
+              "n_distinct_binary": 304,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_both_conflict": {
+              "n": 194,
+              "pairs": 97,
+              "greedy": 97,
+              "both": 0,
+              "rank": 97,
+              "rankboth": 0,
+              "ended": 194,
+              "mean_p": 0.37500000001758554,
+              "n_distinct_binary": 194,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_own_both_conflict": {
+              "n": 194,
+              "pairs": 97,
+              "greedy": 97,
+              "both": 0,
+              "rank": 97,
+              "rankboth": 0,
+              "ended": 194,
+              "mean_p": 0.37500000001758554,
+              "n_distinct_binary": 194,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            },
+            "Q2_external_first_uninformative_second_conflict": {
+              "n": 126,
+              "pairs": 63,
+              "greedy": 63,
+              "both": 0,
+              "rank": 63,
+              "rankboth": 0,
+              "ended": 126,
+              "mean_p": 0.37500000001625455,
+              "n_distinct_binary": 126,
+              "conditional_bits_among_genuinely_distinct": 1.0
+            }
+          }
+        },
+        "global_single": {
+          "raw_bytes": 65208,
+          "full_raw_bpb": 10.897317640391572,
+          "max_norm_error_in_prefix_checks": 0.0,
+          "metrics": {
+            "Q1_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 420,
+              "both": 134,
+              "rank": 420,
+              "rankboth": 134,
+              "ended": 572,
+              "mean_p": 0.5506993007159979,
+              "n_distinct_binary": 304,
+              "conditional_bits_among_genuinely_distinct": 17.70847472502802
+            },
+            "Q2_external_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 412,
+              "both": 126,
+              "rank": 412,
+              "rankboth": 126,
+              "ended": 572,
+              "mean_p": 0.5402097902268582,
+              "n_distinct_binary": 320,
+              "conditional_bits_among_genuinely_distinct": 17.748497190607175
+            },
+            "Q2_own_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 412,
+              "both": 126,
+              "rank": 412,
+              "rankboth": 126,
+              "ended": 572,
+              "mean_p": 0.5402097902268582,
+              "n_distinct_binary": 320,
+              "conditional_bits_among_genuinely_distinct": 17.748497190607175
+            },
+            "Q1_conflict": {
+              "n": 304,
+              "pairs": 152,
+              "greedy": 152,
+              "both": 0,
+              "rank": 152,
+              "rankboth": 0,
+              "ended": 304,
+              "mean_p": 0.37500000001727324,
+              "n_distinct_binary": 304,
+              "conditional_bits_among_genuinely_distinct": 17.70847472502802
+            },
+            "Q2_external_both_conflict": {
+              "n": 194,
+              "pairs": 97,
+              "greedy": 97,
+              "both": 0,
+              "rank": 97,
+              "rankboth": 0,
+              "ended": 194,
+              "mean_p": 0.37500000001758554,
+              "n_distinct_binary": 194,
+              "conditional_bits_among_genuinely_distinct": 17.70543342215673
+            },
+            "Q2_own_both_conflict": {
+              "n": 194,
+              "pairs": 97,
+              "greedy": 97,
+              "both": 0,
+              "rank": 97,
+              "rankboth": 0,
+              "ended": 194,
+              "mean_p": 0.37500000001758554,
+              "n_distinct_binary": 194,
+              "conditional_bits_among_genuinely_distinct": 17.70543342215673
+            },
+            "Q2_external_first_uninformative_second_conflict": {
+              "n": 126,
+              "pairs": 63,
+              "greedy": 63,
+              "both": 0,
+              "rank": 63,
+              "rankboth": 0,
+              "ended": 126,
+              "mean_p": 0.3750000000162546,
+              "n_distinct_binary": 126,
+              "conditional_bits_among_genuinely_distinct": 17.814801722983248
+            }
+          }
+        },
+        "background": {
+          "raw_bytes": 65208,
+          "full_raw_bpb": 11.315566049970013,
+          "max_norm_error_in_prefix_checks": 0.0,
+          "metrics": {
+            "Q1_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 0,
+              "both": 0,
+              "rank": 420,
+              "rankboth": 134,
+              "ended": 0,
+              "mean_p": 6.678907167319295e-11,
+              "n_distinct_binary": 304,
+              "conditional_bits_among_genuinely_distinct": 1.0689890369959354
+            },
+            "Q2_external_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 0,
+              "both": 0,
+              "rank": 412,
+              "rankboth": 126,
+              "ended": 0,
+              "mean_p": 6.827058542791428e-11,
+              "n_distinct_binary": 320,
+              "conditional_bits_among_genuinely_distinct": 1.0606145910307272
+            },
+            "Q2_own_all": {
+              "n": 572,
+              "pairs": 286,
+              "greedy": 0,
+              "both": 0,
+              "rank": 412,
+              "rankboth": 126,
+              "ended": 0,
+              "mean_p": 6.827058542791428e-11,
+              "n_distinct_binary": 320,
+              "conditional_bits_among_genuinely_distinct": 1.0606145910307272
+            },
+            "Q1_conflict": {
+              "n": 304,
+              "pairs": 152,
+              "greedy": 0,
+              "both": 0,
+              "rank": 152,
+              "rankboth": 0,
+              "ended": 0,
+              "mean_p": 6.909309985172363e-11,
+              "n_distinct_binary": 304,
+              "conditional_bits_among_genuinely_distinct": 1.0689890369959354
+            },
+            "Q2_external_both_conflict": {
+              "n": 194,
+              "pairs": 97,
+              "greedy": 0,
+              "both": 0,
+              "rank": 97,
+              "rankboth": 0,
+              "ended": 0,
+              "mean_p": 7.034247318526178e-11,
+              "n_distinct_binary": 194,
+              "conditional_bits_among_genuinely_distinct": 1.06002968185022
+            },
+            "Q2_own_both_conflict": {
+              "n": 194,
+              "pairs": 97,
+              "greedy": 0,
+              "both": 0,
+              "rank": 97,
+              "rankboth": 0,
+              "ended": 0,
+              "mean_p": 7.034247318526178e-11,
+              "n_distinct_binary": 194,
+              "conditional_bits_among_genuinely_distinct": 1.06002968185022
+            },
+            "Q2_external_first_uninformative_second_conflict": {
+              "n": 126,
+              "pairs": 63,
+              "greedy": 0,
+              "both": 0,
+              "rank": 63,
+              "rankboth": 0,
+              "ended": 0,
+              "mean_p": 6.501881247618677e-11,
+              "n_distinct_binary": 126,
+              "conditional_bits_among_genuinely_distinct": 1.0615151654832533
+            }
+          }
+        }
+      }
+    }
+  },
+  "official_test": false
+}

@@ -1,0 +1,114 @@
+{
+  "results": {
+    "3": {
+      "n": 668,
+      "digest": "6dc3d78eb627f6c825f319104891dced6ba0b27c8cb5cb9aa6080fe5a0d6982b",
+      "greedy_correct_both": 668,
+      "bitwise_equal_successor_laws_and_native_states": 668,
+      "sum_to_1_max_abs": 6.661338147750939e-16,
+      "per_doc_including_successor_us_ratio_of_sums": 3.7232319689147593,
+      "scalar": {
+        "both": {
+          "n": 668,
+          "mean_us": 16710.34171706587,
+          "p50_us": 12569.7795,
+          "p95_us": 37813.390799999994
+        },
+        "emission": {
+          "n": 668,
+          "mean_us": 12607.003426646706,
+          "p50_us": 9492.4105,
+          "p95_us": 29206.400249999995
+        },
+        "successor": {
+          "n": 668,
+          "mean_us": 4103.338290419162,
+          "p50_us": 2717.4405,
+          "p95_us": 10109.28655
+        },
+        "base_calls": 2672,
+        "chunks": 0,
+        "bypassed": 0
+      },
+      "certified": {
+        "both": {
+          "n": 668,
+          "mean_us": 4488.128017964072,
+          "p50_us": 2939.413,
+          "p95_us": 11114.084149999999
+        },
+        "emission": {
+          "n": 668,
+          "mean_us": 94.2027005988024,
+          "p50_us": 43.7725,
+          "p95_us": 149.45744999999997
+        },
+        "successor": {
+          "n": 668,
+          "mean_us": 4393.92531736527,
+          "p50_us": 2848.5115,
+          "p95_us": 10978.744299999997
+        },
+        "base_calls": 668,
+        "chunks": 668,
+        "bypassed": 2004
+      }
+    },
+    "1": {
+      "n": 1724,
+      "digest": "2fb24003f362d2f78d878e12013b9d080e34901b30b84411b7da076f12efa1f9",
+      "greedy_correct_both": 0,
+      "bitwise_equal_successor_laws_and_native_states": 1724,
+      "sum_to_1_max_abs": 1.1102230246251565e-15,
+      "per_doc_including_successor_us_ratio_of_sums": 0.9775588230554112,
+      "scalar": {
+        "both": {
+          "n": 1724,
+          "mean_us": 14095.993189095128,
+          "p50_us": 10624.1005,
+          "p95_us": 32486.794749999954
+        },
+        "emission": {
+          "n": 1724,
+          "mean_us": 12820.170709396752,
+          "p50_us": 9611.8135,
+          "p95_us": 29342.125299999985
+        },
+        "successor": {
+          "n": 1724,
+          "mean_us": 1275.822479698376,
+          "p50_us": 872.384,
+          "p95_us": 3696.405049999998
+        },
+        "base_calls": 20123,
+        "chunks": 0,
+        "bypassed": 0
+      },
+      "certified": {
+        "both": {
+          "n": 1724,
+          "mean_us": 14419.585662412994,
+          "p50_us": 10708.0665,
+          "p95_us": 33920.02524999999
+        },
+        "emission": {
+          "n": 1724,
+          "mean_us": 13067.022570185614,
+          "p50_us": 9683.423,
+          "p95_us": 30808.309099999977
+        },
+        "successor": {
+          "n": 1724,
+          "mean_us": 1352.563092227378,
+          "p50_us": 882.959,
+          "p95_us": 3869.111249999999
+        },
+        "base_calls": 20123,
+        "chunks": 0,
+        "bypassed": 0
+      }
+    }
+  },
+  "peak_rss_whole_process_KiB": 27784,
+  "final_not_opened": true
+}

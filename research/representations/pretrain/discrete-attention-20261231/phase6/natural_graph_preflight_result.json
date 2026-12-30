@@ -1,0 +1,49 @@
+{
+  "raw_docs": 335,
+  "total_prefix_rows": 10071,
+  "all_rows": {
+    "exact_rows": 10071,
+    "exact_both": 39,
+    "exact_connected": 29,
+    "exact_pairs": 29,
+    "exact_ambig": 0,
+    "substring_rows": 10071,
+    "substring_both": 523,
+    "substring_connected": 284,
+    "substring_pairs": 386,
+    "substring_ambig": 61,
+    "affix_rows": 10071,
+    "affix_both": 237,
+    "affix_connected": 122,
+    "affix_pairs": 133,
+    "affix_ambig": 11
+  },
+  "external_answer_boundary": {
+    "exact_rows": 335,
+    "exact_both": 0,
+    "exact_connected": 0,
+    "exact_pairs": 0,
+    "exact_ambig": 0,
+    "substring_rows": 335,
+    "substring_both": 130,
+    "substring_connected": 62,
+    "substring_pairs": 72,
+    "substring_ambig": 7,
+    "affix_rows": 335,
+    "affix_both": 120,
+    "affix_connected": 49,
+    "affix_pairs": 51,
+    "affix_ambig": 2
+  },
+  "answer_connection_counts": {
+    "exact_connections_by_count_0": 335,
+    "substring_connections_by_count_0": 273,
+    "affix_connections_by_count_0": 286,
+    "substring_connections_by_count_1": 55,
+    "affix_connections_by_count_1": 47,
+    "substring_connections_by_count_2": 4,
+    "affix_connections_by_count_2": 2,
+    "substring_connections_by_count_3": 3
+  },
+  "wall": 2.5881601639994187
+}
