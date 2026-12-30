@@ -1,0 +1,11 @@
+# First standalone raw-byte learners and honest negative controls
+
+Independently checked work-in-progress. These artifacts do not establish a competitive language model or GPU speedup.
+
+- [Raw-byte latent parser and memory learner](raw_lm/README.md): proper prediction before consumption, normalized latent parse/bind/write/read paths, tied primitive grids, data-driven splits, direct score checks, optional rational verification. Verified on small fixtures. Seven-byte document already reached 127 states; tiny held-out gain from copying was almost unchanged when relation writes were disabled. This makes state explosion and learning useful composition the next bottlenecks.
+- [External CLUTRR screen](clutrr/README.md), archived actual fitted checkpoint and source: on 335/356 selected training/validation records the learned one-byte register was disabled. The selected model is exactly Witten–Bell. A post-hoc data-integrity audit found extensive overlaps in this specific pinned public repackaging; the negative conclusion holds on the strict nonoverlap subset. Official test remains untouched. This does not prove every optimizer or model in the class necessarily fails.
+- [Resumable resource-aware selector](resumable/README.md): exact one-observation minimax planner under declared finite toll scenarios and canonical additive result. 33,010 resume controls; a native CPU execution passes cross-mode accumulation but does not amortize exploratory calibration. Distinguish target-count cap from wall time or work consumed.
+
+- [Certified sparse likelihood](certified/latent_sparse_evaluator.md) and [raw-register evaluator](certified/raw_register_certified.md): actual dyadic outward enclosures and exact reference verification, shared-DAG residual and strongest partial-window replay comparisons. One training-only fixture certified a true gain; localized acceleration disappears against the stronger window baseline, dense cases can lose. No language quality or accelerator result.
+
+Next research step is a genuinely learned, bounded-state composition operator on raw input, an independent fresh evaluation with baseline and ablation, and only then GPU measurement if it changes the implementation decision. No claim of 70B quality or 10,000 tokens/s.

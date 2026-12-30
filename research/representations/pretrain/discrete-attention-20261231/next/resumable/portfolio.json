@@ -1,0 +1,69 @@
+{
+  "regime_policy_comparisons": 88,
+  "hard_budget_resume_checks": 33010,
+  "adaptive_strict_wins": 9,
+  "example_stationary": [
+    {
+      "model": "stationary",
+      "h": 4,
+      "switch": 0,
+      "probe_overhead": 0,
+      "action": "probe",
+      "stop": 12,
+      "achieved_worst": 9,
+      "worst_gap_to_clairvoyant": 5
+    },
+    {
+      "model": "stationary",
+      "h": 4,
+      "switch": 1,
+      "probe_overhead": 0,
+      "action": "probe",
+      "stop": 12,
+      "achieved_worst": 10,
+      "worst_gap_to_clairvoyant": 5
+    },
+    {
+      "model": "stationary",
+      "h": 4,
+      "switch": 3,
+      "probe_overhead": 0,
+      "action": "fixed",
+      "stop": 12,
+      "achieved_worst": 12,
+      "worst_gap_to_clairvoyant": 5
+    },
+    {
+      "model": "stationary",
+      "h": 4,
+      "switch": 12,
+      "probe_overhead": 0,
+      "action": "fixed",
+      "stop": 12,
+      "achieved_worst": 12,
+      "worst_gap_to_clairvoyant": 0
+    }
+  ],
+  "independent_zero_switch": [
+    {
+      "model": "independent",
+      "h": 3,
+      "switch": 0,
+      "probe_overhead": 0,
+      "action": "fixed",
+      "stop": 9,
+      "achieved_worst": 9,
+      "worst_gap_to_clairvoyant": 6
+    },
+    {
+      "model": "independent",
+      "h": 3,
+      "switch": 0,
+      "probe_overhead": 1,
+      "action": "fixed",
+      "stop": 9,
+      "achieved_worst": 9,
+      "worst_gap_to_clairvoyant": 6
+    }
+  ]
+}

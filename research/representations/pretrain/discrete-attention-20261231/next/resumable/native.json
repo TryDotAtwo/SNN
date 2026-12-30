@@ -1,0 +1,88 @@
+{
+  "clock_model_certified": false,
+  "work_units_in_hard_budget": "returned byte targets",
+  "native_model": "same canonical number of targets, default zero, 256-byte reset, collapsed routing",
+  "train_shape_timing_ns": [
+    {
+      "2": [
+        469861,
+        900664,
+        302217
+      ],
+      "256": [
+        30500734,
+        3033303,
+        293751
+      ]
+    },
+    {
+      "2": [
+        390082,
+        3734496,
+        278637
+      ],
+      "256": [
+        28688581,
+        2766645,
+        457470
+      ]
+    }
+  ],
+  "calibration_targets": 786432,
+  "calibration_service_ns": 71816441,
+  "calibration_wall_ns": 159699657,
+  "shape_expert": {
+    "2": 2,
+    "256": 2
+  },
+  "policy": {
+    "kind": "fixed",
+    "first": 2,
+    "follow": {},
+    "worst": 1472214,
+    "stop_now_worst": 1472214,
+    "specific_hot_incumbent": 1472214
+  },
+  "planning_ns": 110715,
+  "out_of_model_fallback": false,
+  "run_log": [
+    {
+      "window_id": 0,
+      "backend": 2,
+      "expert": 2,
+      "ns": 434595
+    },
+    {
+      "window_id": 1,
+      "backend": 2,
+      "expert": 2,
+      "ns": 294945
+    },
+    {
+      "window_id": 2,
+      "backend": 2,
+      "expert": 2,
+      "ns": 312625
+    },
+    {
+      "window_id": 3,
+      "backend": 2,
+      "expert": 2,
+      "ns": 1593910
+    }
+  ],
+  "checkpoint_serialization_ns": 96067,
+  "total_returned_targets": 262144,
+  "native_service_ns": 2636075,
+  "adaptive_wall_ns": 2818411,
+  "fixed_expert_comparison_wall_ns": [
+    73033096,
+    12315306,
+    1167821,
+    1353529
+  ],
+  "conditioning_and_audit_whole_script_ns": 296586466,
+  "baseline_correct": 66042,
+  "best_gain": 501,
+  "sum_vector_sha": "6d6238b69f47181ab064bcc1ed2bd03be3b206019089a75f523d6cc11463b66a"
+}

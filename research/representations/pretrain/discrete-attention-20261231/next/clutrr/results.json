@@ -1,0 +1,96 @@
+{
+  "dataset": "CLUTRR gen_train23_test2to10; official test not accessed",
+  "train": {
+    "population": 9074,
+    "docs": 335,
+    "bytes": 65436,
+    "digest": "53a559fba4dba2482b949af3152d293b38fe14cf3d88c4b101fd7ed79e2d0463"
+  },
+  "validation": {
+    "population": 2020,
+    "docs": 356,
+    "bytes": 65494,
+    "digest": "40edfb24d786712cd610d42b3c1f2f6d2fc29b445b0f0706e9533c6b819be8fe"
+  },
+  "identical_train_val_prompt_count": 26,
+  "unseen_validation_label_docs": 0,
+  "heads_order": [
+    "latent-register",
+    "same-table Witten-Bell",
+    "same-table PPM-C"
+  ],
+  "answer_extra": [
+    "train majority",
+    "supervised word naive Bayes"
+  ],
+  "metrics": {
+    "docs": 356,
+    "bytes": 65494,
+    "answer_bytes_incl_LF": 3130,
+    "full_bpb": [
+      2.254564513215592,
+      2.254564513215592,
+      2.2857589978561683
+    ],
+    "answer_bpb": [
+      1.3535548854401764,
+      1.3535548854401764,
+      1.3747207123910592
+    ],
+    "closed_set_correct": [
+      29,
+      29,
+      29,
+      31,
+      95
+    ],
+    "local_vs_register_paired": {
+      "register_only": 0,
+      "local_only": 0
+    },
+    "full_nll_better_vs_bg": 0,
+    "full_ll_gain_vs_bg_nats": -8.242295734817162e-13
+  },
+  "frozen_model": {
+    "sha256": "4bf8825466d5f4585edb250e5a710bcc37728041841d105a55fd9061d729031d",
+    "json_bytes": 39990,
+    "predictive_json_bytes": 39702,
+    "base_only_json_bytes": 39624,
+    "nb_json_bytes": 38645,
+    "train_trace": {
+      "accepted_full_scores": [
+        -137025.39919456406,
+        -114287.89968848249,
+        -114271.04881739769,
+        -114267.88431460073,
+        -114267.88431460073,
+        -114267.88431460073,
+        -114267.88431460073,
+        -114267.88431460073
+      ],
+      "baseline_nats": -98758.4921335953,
+      "bytes": 65436,
+      "docs": 335,
+      "selected_nats": -98758.4921335953
+    },
+    "emit_leaves": 1,
+    "write_leaves": 1,
+    "train_labels": 18,
+    "train_majority_count": 42
+  },
+  "cost_seconds": {
+    "train_fetch_decode": 9.451172148998012,
+    "train_register_fit_wall": 15.566206891002366,
+    "train_register_fit_cpu": 15.434774362,
+    "restore_plus_indexes": 0.002230370999313891,
+    "naivebayes_train": 0.006176975002745166,
+    "val_fetch_decode": 2.8895553559996188,
+    "three_heads_true_path_seconds": 1.0063847451092442,
+    "all_answer_controls_seconds": 1.0476933640311472,
+    "reference_per_position_audit_seconds": 1.1051232478348538,
+    "whole_evaluation": 3.166823010004009,
+    "whole_script": 31.164815876996727
+  },
+  "max_abs_reference_difference": 1.7763568394002505e-15,
+  "peak_child_rss_kib": 78704
+}
