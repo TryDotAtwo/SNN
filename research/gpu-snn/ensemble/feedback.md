@@ -38,3 +38,15 @@ For identical n, p, q and a *common* address, one shared group index suffices an
 * Separate information access from recurrence. Compare the actual return, a matched constant or independent replay, a locally available query and a compact store. Charge every command, direct query, padding word and synchronization.
 * Contrast aligned and independent address tuples. Compare a period with an eligible final reply to one whose next reply misses the deadline. Do not count a late correct answer as useful.
 * The proof permits computed publications. Sending a mask twice or exposing a dense class potential changes the transcript. A capacity advantage need not survive materializing the local selection network or its clock. Measure both.
+
+## Exact mean accuracy with one forward bit and no useful return
+
+The entropy bound above need not be tight. Take independent fair record bits and a uniform independent address. Permit unlimited processing before publishing exactly one bit. Two possible messages give the head two answer strings, one bit per address. On the coordinates where these strings agree the mean loss is one half. On the d differing coordinates the best encoder picks the nearer string. The gain in expected *total* correct coordinates above n/2 is $\mathbb E|S_d|/2$, with $S_d$ the sum of d independent uniform signs. The absolute value is convex, so adding another independent sign cannot decrease this expectation. Antipodal full-length strings attain the maximum. For instance the sender transmits the majority bit, breaking ties arbitrarily, and the head uses it for every address. This remains optimal with public or private randomness by conditioning.
+
+For even n the resulting accuracy is
+
+$$
+\frac12+\frac{\binom{n}{n/2}}{2^{n+1}} .
+$$
+
+This follows by summing the positive half of the binomial distribution with weight $2k-n$, using $(2k-n)\binom{n}{k}=n(\binom{n-1}{k-1}-\binom{n-1}{k})$. A content-independent return cannot improve the bound. In contrast a timely address on the return channel or direct address access permits exact retrieval. The experiment in [address.py](address.py) explicitly distinguishes this one-bit channel from the ordinary application head, which observes many real-valued spike counts and does not obey this limit. The one-bit realization uses a binary register store and a warp ballot. It isolates information access, with no claim of learned memory or benefit of spiking recurrence.
