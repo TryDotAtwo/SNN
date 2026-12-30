@@ -53,7 +53,7 @@ class Metric(c.Structure):
                 ('n',c.c_uint32),('updates',c.c_uint32)]
 
 
-def scores(build, d, model, mask, split='test', collect=False):
+def scores(build, d, model, mask, split='test', collect=False, *, frames=None, counts=None, export_graph=True):
     lib = c.CDLL(str(build/'clock/libshd_cuda.so'))
     def fn(name, types, ret=c.c_int):
         f = getattr(lib,name)
@@ -73,6 +73,7 @@ def scores(build, d, model, mask, split='test', collect=False):
     width = fn('study_width',[])()
     start = fn('study_offset',[])()
     feat = fn('study_features',[p])
+    raw = fn('study_counts',[p])
 
     os.environ['SNN_RETAIN'] = str(mask)
     assert not os.getenv('STUDY_TRAIN_ARM') and not os.getenv('STUDY_SPLIT')
@@ -90,6 +91,11 @@ def scores(build, d, model, mask, split='test', collect=False):
         check(restore(h,w.ctypes.data,w.size))
         y = labels(d,split)
         rows = np.memmap(d/(split+'.u8'),dtype='u1',mode='r',shape=(len(y),T,NF))
+        if frames is not None:
+            assert frames.shape == rows.shape and frames.dtype == rows.dtype and frames.flags.c_contiguous
+            rows = frames
+        if counts is not None:
+            assert counts.shape == (len(y),width) and counts.dtype == np.uint32 and counts.flags.c_contiguous
         dummy, row, m = c.c_ubyte(0), u(0), Metric()
         check(upload(h,rows.ctypes.data,c.byref(dummy),1,1))
         yhat = np.empty((len(y),CLASSES),dtype='f')
@@ -109,7 +115,9 @@ def scores(build, d, model, mask, split='test', collect=False):
                 raise ValueError('readout contract')
             if collect:
                 check(feat(features[j].ctypes.data))
-        if split=='test':
+            if counts is not None:
+                check(raw(counts[j].ctypes.data))
+        if split=='test' and export_graph:
             print('SUPPORT', d.name,model,mask,flush=True)
             graph(None)
             c.CDLL(None).fflush(None)
