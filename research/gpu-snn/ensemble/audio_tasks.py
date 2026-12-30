@@ -79,7 +79,7 @@ def _speech(pool, rng):
             yield z, np.eye(11, dtype=np.float32)[target], digits
 
 
-def _separation(pool, rng):
+def _separation(pool, rng, aligned=False):
     for items in pool:
         rng.shuffle(items)
     for left, right in zip(pool[::2], pool[1::2]):
@@ -88,6 +88,7 @@ def _separation(pool, rng):
                 a, b = b, a
             # Positive onset difference and at least one overlapping sample.
             offset = int(rng.integers(1, len(a)))
+            if aligned: offset=0  # consume the same draw to preserve paired mixtures
             n = max(len(a), offset+len(b))
             refs = np.stack([np.pad(a, (0, n-len(a))),
                              np.pad(b, (offset, n-offset-len(b)))])
@@ -98,8 +99,11 @@ def _separation(pool, rng):
             yield _spec(refs.sum(axis=0)), target, (refs, min(len(a)-offset, len(b))/n)
 
 
-def load(name, seed):
+def load(name, seed, aligned=False):
     build = {"speech": _speech, "separation": _separation}[name]
+    if aligned:
+        if name!="separation": raise ValueError("alignment applies only to mixtures")
+        build=lambda pool,rng: _separation(pool,rng,True)
     rng = np.random.default_rng(seed)
     pool = _read(name == "separation")
     rng.shuffle(pool)
