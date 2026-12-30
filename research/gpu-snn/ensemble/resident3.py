@@ -1,0 +1,203 @@
+# SPDX-License-Identifier: Apache-2.0
+"""Compile a saved 1984-cell expert to a CUDA-only forward pass."""
+from pathlib import Path
+import ctypes as ct
+import hashlib,math,os,json,time,subprocess
+import numpy as np
+import cupy as cp
+from engine3 import F,N,ROOT,HERE,check,ptr,sync
+from contacts3 import validate_ring
+import choice
+
+I,V=ct.c_int,ct.c_void_p
+class Job(ct.Structure):
+    _fields_=([(s,V) for s in "w gain x reader encoder initial law z answers".split()]+
+              [(s,I) for s in "batch ticks channels classes world".split()]+[("portal",ct.c_float)])
+
+def cycle(ring):
+    if ring is None:return list(range(12))
+    validate_ring(ring)
+    route=ring.get().tolist()
+    order=[0]
+    while len(order)<12:order.append(route[order[-1]])
+    return order
+
+def build(ring,gain,path="resident3"):
+    started=time.perf_counter()
+    order=cycle(ring)
+    folder=Path(path).resolve()
+    folder.mkdir(exist_ok=True)
+    arch=cp.cuda.Device().compute_capability
+    src=HERE/"resident3.cu"
+    flags=["nvcc","-std=c++17","-O3","-arch=sm_"+arch,"-Xcompiler=-fPIC","-Xptxas=-v",
+           "-I"+str(ROOT),"-DHYBRID_REGION_RESIDENT_CTAS=46","-DHYBRID_REGION_COMPUTE_WARPS=11",
+           "-DAMPLITUDE="+str(int(gain is not None))]
+    # nvcc treats commas in a -D option as argument separators. Pass the
+    # validated integer constants through the translation unit instead.
+    order_string=",".join(map(str,order))
+    version=subprocess.check_output(["nvcc","--version"],text=True).splitlines()[-1]
+    deps=subprocess.check_output(flags+["-MM",str(src)],text=True)
+    digest=hashlib.sha256(repr((flags,version,order_string)).encode())
+    for f in sorted(deps.replace("\\\n"," ").split(":",1)[1].split()):digest.update(Path(f).read_bytes())
+    key=digest.hexdigest()
+    so=folder/(key+".so");meta=folder/(key+".json")
+    if not so.exists() or not meta.exists():
+        cu=folder/(key+".cu")
+        cu.write_text("#define CELL_ORDER "+order_string+"\n#include \""+str(src)+"\"\n")
+        r=subprocess.run(flags+["--shared",str(cu),"-o",str(so)],stdout=subprocess.PIPE,
+                         stderr=subprocess.STDOUT,text=True)
+        (folder/(key+".log")).write_text(r.stdout)
+        if r.returncode:raise RuntimeError(r.stdout[:1800])
+        sass=subprocess.check_output(["cuobjdump","--dump-sass",str(so)],text=True)
+        stats={}
+        for body in sass.split("Function : ")[1:]:
+            tag=body.splitlines()[0].strip()
+            if "8resident" in tag:
+                stats[tag]=dict(hmma=body.count("HMMA."),hfma2=body.count("HFMA2"),
+                                local_load=body.count("LDL."),local_store=body.count("STL."))
+        info=dict(compiler=version,arch=arch,compile_s=time.perf_counter()-started,sass=stats)
+        meta.write_text(json.dumps(info));fresh=True
+    else:info=json.loads(meta.read_text());fresh=False
+    lib=ct.CDLL(str(so))
+    for name,args in dict(size_res=[],prep_res=[V,V,V],layout_res=[I,I,I,V],
+                          launch_res=[V,V,I,I,V]).items():
+        f=getattr(lib,name);f.argtypes=args;f.restype=I
+    return lib,dict(info,elapsed_s=time.perf_counter()-started,fresh=fresh)
+
+class Kernel:
+    def __init__(self,expert):
+        self.expert=expert
+        self.p=p=expert.p
+        self.w,self.a,self.h,ring,self.gain=expert.weights
+        self.lib,self.profile=build(ring,self.gain)
+        self.buf=cp.empty(self.lib.size_res(),cp.uint8)
+        j=Job();j.w=ptr(self.w);j.gain=ptr(self.gain)
+        check(self.lib.prep_res(ct.byref(j),ptr(self.buf),cp.cuda.get_current_stream().ptr))
+        self.layouts={}
+    def layout(self,k,n):
+        key=k,int(n)
+        if n<1 or n>2**31-1024:raise ValueError("launch count")
+        if key not in self.layouts:
+            rec=(I*7)()
+            check(self.lib.layout_res(k,n,self.p.gpu.sms,ct.byref(rec)))
+            self.layouts[key]=dict(zip("threads warps_per_sm max_warps_per_sm regs local shared waves".split(),rec))
+        return self.layouts[key]
+    def launch(self,j,k,block):
+        check(self.lib.launch_res(ct.byref(j),ptr(self.buf),k,block,cp.cuda.get_current_stream().ptr))
+    def bind(self,batch,world=None):
+        return Bound(self,batch,world)
+
+class Bound:
+    """One preallocated shape. Output is borrowed until the next call.
+    A closed loop consumes only x[:,0]. All ticks run on the device.
+    """
+    def __init__(self,kernel,batch,world=None):
+        self.kernel=kernel
+        p=self.p=kernel.p
+        self.world=world
+        if world:
+            kind,law=world
+            if ((kind==1 and (p.d,p.k)!=(3,3)) or (kind==2 and (p.d,p.k)!=(2,1)) or
+                (kind==3 and p.d!=p.k) or kind not in (1,2,3) or p.end):raise ValueError("closed layout")
+            if kind!=3 and (law is None or law.dtype!=cp.float64 or law.size!=(4 if kind==1 else 11)):
+                raise ValueError("closed law")
+            self.kind=6
+        else:
+            if p.end and p.t>65535:raise ValueError("packed terminal counters unavailable")
+            self.kind=4 if p.end else 5
+        j=self.job=Job()
+        j.batch,j.ticks,j.portal,j.channels,j.classes=batch,p.t,p.gpu.portal,p.d,p.k
+        self.width=kernel.layout(self.kind,batch)["threads"]
+        self.core_width=kernel.layout(3,batch)["threads"]
+        self.a=kernel.a;self.h=h=kernel.h
+        self.raw=cp.empty((batch,1 if world else p.t,p.d),F)
+        self.obs=cp.empty_like(self.raw)
+        self.drive=cp.empty((*self.raw.shape[:2],32),F)
+        j.x=ptr(self.drive)
+        self.out=cp.empty((batch,p.h,p.k),F)
+        self.z=None;self.counts=None
+        if self.kind==4:
+            self.counts=cp.empty((batch,N),F)
+            j.answers=ptr(self.counts)
+        else:
+            self.reader=cp.ascontiguousarray(cp.vstack([h[:-1]*p.ys,(h[-1]-p.centre@h[:-1])*p.ys+p.y0]).T)
+            j.reader=ptr(self.reader);j.answers=ptr(self.out)
+            if world:
+                enc=self.a[:-1]/p.sd[:,None]
+                self.a=cp.vstack([enc,self.a[-1]-p.mu@enc])
+                j.encoder=ptr(self.a);j.initial=ptr(self.raw)
+                j.world=kind;j.law=ptr(law)
+            else:
+                self.z=cp.empty((batch,p.t,64),cp.uint32)
+                j.z=ptr(self.z)
+                self.decode_width=kernel.layout(7,batch*p.t*p.k)["threads"]
+        self.graph=None
+    def encode(self):
+        p=self.p
+        if self.world:x=self.raw
+        else:
+            cp.subtract(self.raw,p.mu,out=self.obs)
+            cp.divide(self.obs,p.sd,out=self.obs)
+            x=self.obs
+        if self.world:cp.matmul(x[:,0],self.a[:-1],out=self.drive[:,0])
+        else:cp.matmul(x,self.a[:-1],out=self.drive)
+        cp.add(self.drive,self.a[-1],out=self.drive);cp.tanh(self.drive,out=self.drive)
+    def run(self):
+        self.kernel.launch(self.job,self.kind,self.width)
+    def decode(self):
+        p=self.p
+        if self.kind==4:
+            cp.subtract(self.counts,p.centre,out=self.counts)
+            cp.matmul(self.counts,self.h[:-1],out=self.out[:,0])
+            cp.add(self.out,self.h[-1],out=self.out)
+            cp.multiply(self.out,p.ys,out=self.out)
+            cp.add(self.out,p.y0,out=self.out)
+        elif self.kind==5:
+            self.kernel.launch(self.job,7,self.decode_width)
+            if p.increment:cp.add(self.out,self.raw,out=self.out)
+    def pipeline(self):
+        self.encode();self.run();self.decode()
+    def capture(self):
+        # All buffers are persistent. Replay on the caller's stream.
+        sync()
+        s=cp.cuda.Stream(non_blocking=True)
+        with s:
+            self.pipeline()
+            s.synchronize()
+            s.begin_capture()
+            try:self.pipeline()
+            finally:self.graph=s.end_capture()
+            self.graph.launch(s)
+            s.synchronize()
+        return self
+    def launch(self):
+        if self.graph is None:self.pipeline()
+        else:self.graph.launch(cp.cuda.get_current_stream())
+        return self.out
+    def load(self,x):
+        if self.world:x=x[:,:1]
+        if x.shape!=self.raw.shape:raise ValueError("input layout")
+        if isinstance(x,cp.ndarray):cp.copyto(self.raw,x)
+        else:self.raw.set(np.ascontiguousarray(x,dtype=np.float32))
+    def predict(self,x):
+        self.load(x)
+        return self.launch().get()
+
+def choose(expert,x,*,remaining,history=(),world=None):
+    """Repeated service with matched, caller-observed costs (seconds).
+    Use 'generic' and 'resident' rows for the same device, input size and output
+    tolerance only. Include compilation in switch.resident on a cold start.
+    A single prediction works even when no compilation history is available.
+    """
+    if remaining<=0:raise ValueError("number of remaining calls")
+    def fallback():return expert.predict(x,world)
+    if not history or expert.p.end and expert.p.t>65535:return fallback,{"action":"generic"}
+    plan=choice.schedule(history,["generic","resident"],remaining,probes=["rebuild"])
+    if plan["action"]=="resident":
+        try:
+            b=Kernel(expert).bind(len(x),world)
+            b.load(x);b.capture()
+            return lambda:b.predict(x),plan
+        except (OSError,RuntimeError,ValueError,subprocess.CalledProcessError) as exc:
+            plan.update(action="generic",failed=type(exc).__name__)
+    return fallback,plan

@@ -1,0 +1,295 @@
+// SPDX-License-Identifier: Apache-2.0
+// Single-warp inference only. No optimizer, backpropagation, history of
+// voltages, or device-side index lookup in a learned cycle.
+#include "region_snn_device.cuh"
+#include <algorithm>
+#include <cmath>
+#include <cstdint>
+#ifndef CELL_ORDER
+#define CELL_ORDER 0,1,2,3,4,5,6,7,8,9,10,11
+#endif
+#ifndef AMPLITUDE
+#define AMPLITUDE 0
+#endif
+namespace resident {
+using namespace fast_warp;
+using P=__half2;
+using H=__half;
+constexpr unsigned ALL=0xffffffffu;
+constexpr int C=region_snn::cells,M=region_snn::tiles,J=C/64,A=2*M,G=region_snn::pairs;
+constexpr int B=M*256,W=B+A*64,D=W+G*128,R=D+G*64,L=R+G*64,U=L+C;
+static_assert(C==1984 && M==12 && G==7 && L==region_snn::weight_stride);
+static_assert(!region_snn::clique && region_snn::tensor_fanin==16 && region_snn::inputs==2);
+struct Job {
+    const float *w,*gain,*x,*reader,*encoder,*initial;
+    const double *law;
+    unsigned *z;
+    float *answers;
+    int batch,ticks,channels,classes,world;
+    float portal;
+};
+__device__ __forceinline__ size_t at(Job j,int r,int t){return size_t(r)*j.ticks+t;}
+__device__ __forceinline__ int lane(){return threadIdx.x&31;}
+__device__ __forceinline__ P weight(const float *v,int d=32){return __floats2half2_rn(v[lane()],v[lane()+d]);}
+__device__ __forceinline__ float reduce(float x){
+    #pragma unroll
+    for(int d=16;d;d>>=1)x+=__shfl_xor_sync(ALL,x,d);
+    return x;
+}
+__device__ __noinline__ float advance(Job j,int r,int t,float *state,unsigned lo,unsigned hi){
+    int l=lane(),token=0;
+    float best=-INFINITY,u[3]={};
+    for(int k=0;k<j.classes;++k){
+        const float *w=j.reader+size_t(k)*(C+1);
+        float sum=0.f;
+        #pragma unroll
+        for(int s=0;s<J;++s){
+            unsigned bits=(s<16?lo:hi)>>(s&15);
+            float2 a={float(bits&1u),float((bits>>16)&1u)};
+            sum=fmaf(a.x,w[64*s+l],sum);
+            sum=fmaf(a.y,w[64*s+32+l],sum);
+        }
+        float y=reduce(sum)+w[C];
+        if(j.world==1)y+=state[k];
+        if(k<3)u[k]=y;
+        if(y>best){best=y;token=k;}
+        if(!l)j.answers[at(j,r,t)*j.classes+k]=y;
+    }
+    if(j.world==3)return tanhf(j.encoder[token*32+l]+j.encoder[j.channels*32+l]);
+    auto a=j.law;
+    if(j.world==1){
+        double d[3],norm=0,rad=a[3];
+        for(int i=0;i<3;++i){d[i]=fmin(rad,fmax(-rad,double(u[i])-a[i]));norm+=d[i]*d[i];}
+        for(int i=0;i<3;++i)state[i]=float(a[i]+d[i]/fmax(1.,sqrt(norm)/rad));
+    }else{
+        double y=fmin(a[10],fmax(-a[10],double(u[0])));
+        double m=a[0]*state[0]+a[1]*state[1]+a[4]*y;
+        double v=a[2]*state[0]+a[3]*state[1]+a[5]*y;
+        double scale=sqrt(fmax(1.,m*(a[6]*m+a[7]*v)+v*(a[8]*m+a[9]*v)));
+        state[0]=float(m/scale);state[1]=float(v/scale);
+    }
+    float x=j.encoder[j.channels*32+l];
+    for(int d=0;d<j.channels;++d)x=fmaf(state[d],j.encoder[32*d+l],x);
+    return tanhf(x);
+}
+
+
+struct Packed {
+    RowWeights mm[M][32];
+    P b[J][32],edge[G][2][32],back[G][32];
+    uint2 lt[J][32];
+    P gain[A][32];
+};
+__global__ void pack(Job j,Packed *dest){
+    int l=lane(),s=threadIdx.x/32;
+    if(s>=J)return;
+    if(s<M)dest->mm[s][l]=load_rows(j.w+s*256,l);
+    dest->b[s][l]=weight(j.w+(s<A?B+64*s:D+64*(s-A)));
+    dest->lt[s][l]=make_uint2(pack_half2(weight(j.w+L+64*s)),pack_half2(weight(j.w+U+64*s)));
+    if(s<G){
+        dest->edge[s][0][l]=weight(j.w+W+128*s,64);
+        dest->edge[s][1][l]=weight(j.w+W+128*s+32,64);
+        dest->back[s][l]=weight(j.w+R+64*s);
+    }
+    if(AMPLITUDE && s<A)dest->gain[s][l]=weight(j.gain+64*s);
+}
+
+enum { FIXED, VARIABLE, CORE, COUNT, BITS, CLOSED };
+__global__ void source(Job j){
+    // Real original specialization with no external packets, isolated run.
+    __shared__ unsigned cache[region_snn::shared_parameter_words+region_snn::max_regions_per_block];
+    if((blockIdx.x*blockDim.x+threadIdx.x)/32>=j.batch)return;
+    region_snn::update<1,false,false,false>(j.w,j.z+size_t(j.batch)*C,nullptr,j.answers,j.z,
+                                            j.ticks,0,nullptr,cache);
+}
+
+template<int Kind>
+__global__ void step(Job j,const Packed *__restrict__ p){
+    constexpr bool bare=Kind==FIXED || Kind==VARIABLE;
+    constexpr bool final_state=bare || Kind==CORE;
+    constexpr bool use_amplitude=AMPLITUDE && !bare;
+    constexpr int order[]={CELL_ORDER};
+    __shared__ uint2 dyn[Kind==FIXED?1:J*32];
+    __shared__ unsigned amp[use_amplitude?A*32:1];
+    int l=lane(),r=(blockIdx.x*blockDim.x+threadIdx.x)/32;
+    if constexpr(Kind!=FIXED){
+        for(int i=threadIdx.x;i<J*32;i+=blockDim.x)dyn[i]=p->lt[i/32][l];
+        if constexpr(use_amplitude){
+            for(int i=threadIdx.x;i<A*32;i+=blockDim.x)amp[i]=pack_half2(p->gain[i/32][l]);
+        }
+        __syncthreads();
+    }
+    if(r>=j.batch)return;
+    RowWeights row[M];
+    P bias[J],edge[G][2],back[G];
+    #pragma unroll
+    for(int m=0;m<M;++m)row[m]=p->mm[m][l];
+    #pragma unroll
+    for(int s=0;s<J;++s)bias[s]=p->b[s][l];
+    #pragma unroll
+    for(int g=0;g<G;++g){
+        edge[g][0]=p->edge[g][0][l];edge[g][1]=p->edge[g][1][l];back[g]=p->back[g][l];
+    }
+    P v[J]={},sp[J]={};
+    unsigned count[J]={};
+    float state[3]={},initial=0.f;
+    if constexpr(Kind==CLOSED){
+        if(j.world!=3)for(int k=0;k<j.channels;++k)state[k]=j.initial[r*j.channels+k];
+        initial=j.x[r*32+l];
+    }
+    #pragma unroll 1
+    for(int t=0;t<j.ticks;++t){
+        P drive=__float2half2_rn(0.f);
+        if constexpr(!bare){
+            float x=Kind==CLOSED?initial:j.x[at(j,r,t)*32+l];
+            unsigned bits=__ballot_sync(ALL,l<region_snn::portal_lanes && (pack_half2(sp[A])&65535u));
+            drive=__hadd2(__float2half2_rn(__popc(bits)*j.portal),__floats2half2_rn(x,-x));
+        }
+        unsigned lo=0,hi=0;
+        auto update=[&](int h,P input){
+            P leak=__float2half2_rn(FAST_LIF_LEAK),threshold=__float2half2_rn(1.f);
+            if constexpr(Kind!=FIXED){
+                unsigned a,b;
+                unsigned addr=static_cast<unsigned>(__cvta_generic_to_shared(dyn+h*32+l));
+                asm volatile("ld.shared.v2.u32 {%0,%1},[%2];":"=r"(a),"=r"(b):"r"(addr):"memory");
+                leak=unpack_half2(a);threshold=unpack_half2(b);
+            }
+            P value=__hfma2(leak,v[h],input);
+            unsigned f=__hge2_mask(value,threshold);
+            sp[h]=unpack_half2(f&0x3c003c00u);
+            v[h]=unpack_half2(pack_half2(value)&~f);
+            if constexpr(Kind==COUNT)count[h]+=f&0x00010001u;
+            if constexpr(Kind==BITS || Kind==CLOSED){
+                unsigned x=(f&0x00010001u)<<(h&15);
+                if(h<16)lo|=x;else hi|=x;
+            }
+        };
+        P old[G];
+        #pragma unroll
+        for(int g=0;g<G;++g){
+            int u=region_snn::tensor_slot<1>(g);
+            old[g]=sp[A+g];
+            P y=__hadd2(bias[A+g],drive);
+            y=__hfma2(edge[g][0],sp[u],y);
+            y=__hfma2(edge[g][1],sp[u+2],y);
+            update(A+g,y);
+        }
+        // Follow the selected cycle, keeping exactly two words across the wrap.
+        P first=sp[2*order[0]],second=sp[2*order[0]+1];
+        #pragma unroll
+        for(int i=0;i<M;++i){
+            int m=order[i],src=order[(i+1)%M];
+            P a=i==M-1?first:sp[2*src],b=i==M-1?second:sp[2*src+1];
+            if constexpr(use_amplitude){
+                a=__hmul2(a,unpack_half2(amp[64*src+l]));
+                b=__hmul2(b,unpack_half2(amp[64*src+32+l]));
+            }
+            SpikeTile z={{pack_half2(a),pack_half2(b)}};
+            SpikeTile acc={{pack_half2(bias[2*m]),pack_half2(bias[2*m+1])}};
+            add_half_synapses(acc,row[m],z);
+            #pragma unroll
+            for(int k=0;k<2;++k){
+                int h=2*m+k;
+                P q=unpack_half2(acc.b[k]);
+                if(h<G)q=__hfma2(back[h],old[h],q);
+                update(h,__hadd2(q,drive));
+            }
+        }
+        if constexpr(Kind==BITS){
+            unsigned *dst=j.z+at(j,r,t)*64+l;
+            dst[0]=lo;dst[32]=hi;
+        }
+        if constexpr(Kind==CLOSED)initial=advance(j,r,t,state,lo,hi);
+    }
+    if constexpr(final_state || Kind==COUNT){
+        #pragma unroll
+        for(int h=0;h<J;++h){
+            size_t a=size_t(r)*C+64*h+l;
+            if constexpr(Kind==COUNT){
+                float norm=rsqrtf(float(j.ticks));
+                j.answers[a]=float(count[h]&65535u)*norm;j.answers[a+32]=float(count[h]>>16)*norm;
+            }else{
+                j.answers[a]=__half2float(__low2half(v[h]));j.answers[a+32]=__half2float(__high2half(v[h]));
+                j.z[a]=(pack_half2(sp[h])&65535u)!=0;j.z[a+32]=(pack_half2(sp[h])>>16)!=0;
+            }
+        }
+    }
+}
+
+// Decode one output in one warp directly from 2 x uint32 per source lane.
+// No [batch,time,1984] array of FP32 features in this path.
+__global__ void decode(Job j){
+    size_t i=(size_t(blockIdx.x)*blockDim.x+threadIdx.x)/32;
+    if(i>=size_t(j.batch)*j.ticks*j.classes)return;
+    int l=lane(),k=i%j.classes;
+    auto q=j.z+(i/j.classes)*64+l;
+    auto w=j.reader+size_t(k)*(C+1);
+    unsigned a=q[0],b=q[32];
+    float value=0.f;
+    #pragma unroll
+    for(int h=0;h<J;++h){
+        unsigned pair=(h<16?a:b)>>(h&15);
+        value=fmaf(float(pair&1u),w[64*h+l],value);
+        value=fmaf(float((pair>>16)&1u),w[64*h+32+l],value);
+    }
+    value=reduce(value)+w[C];
+    if(!l)j.answers[i]=value;
+}
+using Entry=const void*;
+Entry get(int k){
+    switch(k){
+        case 0:return (Entry)source;
+        case 1:return (Entry)step<FIXED>;
+        case 2:return (Entry)step<VARIABLE>;
+        case 3:return (Entry)step<CORE>;
+        case 4:return (Entry)step<COUNT>;
+        case 5:return (Entry)step<BITS>;
+        case 6:return (Entry)step<CLOSED>;
+        case 7:return (Entry)decode;
+        default:return nullptr;
+    }
+}
+} // namespace resident
+
+using namespace resident;
+#define CHECK(x) do {auto e=(x);if(e!=cudaSuccess)return int(e);}while(0)
+extern "C" int size_res(){return sizeof(Packed);}
+extern "C" int prep_res(Job* j,Packed* dst,cudaStream_t stream){
+    pack<<<1,J*32,0,stream>>>(*j,dst);
+    return cudaGetLastError();
+}
+extern "C" int layout_res(int k,int count,int sm,int *a){
+    auto fn=get(k);
+    cudaFuncAttributes f{};
+    CHECK(cudaFuncGetAttributes(&f,fn));
+    int limit=std::min(f.maxThreadsPerBlock,k==0?region_snn::block_threads:1024);
+    int warp=0,best=0,fill=0,rounds=0,waste=0,capacity=0;
+    for(int n=32;n<=limit;n+=32){
+        int blocks=0;
+        CHECK(cudaOccupancyMaxActiveBlocksPerMultiprocessor(&blocks,fn,n,0));
+        if(!blocks)continue;
+        int w=n/32;
+        int grid=(count+w-1)/w;
+        int waves=(grid+blocks*sm-1)/(blocks*sm);
+        int used=std::min(grid,sm),extra=grid*w-count;
+        capacity=std::max(capacity,blocks*w);
+        // A short workload spreads over SMs first. For a full wave avoid
+        // launching an extra wave, then reduce idle lanes and share setup.
+        if(!warp || waves<rounds || (waves==rounds && (used>fill || (used==fill &&
+           (extra<waste || (extra==waste && blocks*w>=best)))))){
+            rounds=waves;fill=used;warp=w;waste=extra;best=blocks*w;
+        }
+    }
+    if(!warp)return int(cudaErrorInvalidConfiguration);
+    int v[]={warp*32,best,capacity,f.numRegs,int(f.localSizeBytes),int(f.sharedSizeBytes),rounds};
+    std::copy_n(v,7,a);
+    return 0;
+}
+extern "C" int launch_res(Job* j,Packed *p,int k,int block,cudaStream_t st){
+    int count=j->batch*(k==7?j->ticks*j->classes:1);
+    if(count<=0 || block<32 || block%32)return int(cudaErrorInvalidConfiguration);
+    if(k==4 && j->ticks>65535)return int(cudaErrorInvalidValue);
+    if(k==0 && block>region_snn::block_threads)return int(cudaErrorInvalidConfiguration);
+    void *args[]={j,&p};
+    return int(cudaLaunchKernel(get(k),dim3((count+block/32-1)/(block/32)),dim3(block),args,0,st));
+}
