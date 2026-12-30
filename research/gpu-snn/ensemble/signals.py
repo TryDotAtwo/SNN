@@ -19,8 +19,63 @@ def acquire(source, cache):
     return data,hashlib.sha256(data).hexdigest()
 
 
+ARCHIVE={
+    'Wafer':(11198387,1000,6164,152,2),
+    'ItalyPowerDemand':(11197656,67,1029,24,2),
+    'TwoPatterns':(11198356,1000,4000,128,4),
+    'StarLightCurves':(11198308,1000,8236,1024,3),
+    'Trace':(11198344,100,100,275,4),
+    'Lightning7':(11197706,70,73,319,7),
+}
+
+
+def archive(name,cache):
+    zid,n,m,length,classes=ARCHIVE[name]
+
+    def split(blob,size):
+        x=np.empty((size,length),'f')
+        labels=[]
+        with io.TextIOWrapper(io.BytesIO(blob), encoding='utf-8-sig') as f:
+            if not any(s.strip().lower()=='@data' for s in f):
+                raise ValueError('missing data section')
+            for s in f:
+                if not s.strip() or s.lstrip().startswith('#'): continue
+                row,label=s.strip().rsplit(':',1)
+                values=row.split(',')
+                if len(values)!=length or len(labels)>=size: raise ValueError('shape mismatch')
+                x[len(labels)]=values; labels.append(label.strip())
+        if len(labels)!=size or not np.isfinite(x).all(): raise ValueError('bad series')
+        return x,labels
+    failures=[]
+    urls=[f'https://www.timeseriesclassification.com/aeon-toolkit/{name}.zip',
+          f'https://zenodo.org/records/{zid}/files/{name}.zip',
+          f'https://zenodo.org/records/{zid}/files/{name}_{{}}.ts?download=1']
+    for idx,url in enumerate(urls):
+        try:
+            parts=['TRAIN','TEST']
+            if '{}' in url:
+                files=[acquire(url.format(p),cache/(name+'_'+p+'.ts')) for p in parts]
+                raw=[pair[0] for pair in files]
+                digest=[pair[1] for pair in files]
+            else:
+                blob,digest=acquire(url,cache/(name+str(idx)+'.zip'))
+                with zipfile.ZipFile(io.BytesIO(blob)) as f:
+                    members={Path(k).name.lower():k for k in f.namelist()}
+                    raw=[f.read(members[(name+'_'+p+'.ts').lower()]) for p in parts]
+            a,b=split(raw[0],n); c,d=split(raw[1],m)
+            codes,yi=np.unique(b,return_inverse=True)
+            mapping={k:i for i,k in enumerate(codes)}
+            if len(codes)!=classes or set(d)-mapping.keys(): raise ValueError('class mismatch')
+            return (np.vstack((a,c)),np.r_[yi,[mapping[k] for k in d]],n,
+                    dict(url=url,sha256=digest,labels=codes.tolist(),dataset=name))
+        except (OSError,ValueError,KeyError,zipfile.BadZipFile) as exc:
+            failures.append(str(exc)[:100])
+    raise RuntimeError((name,failures))
+
+
 def records(name, seed, cache='inputs'):
     cache=Path(cache)
+    if name in ARCHIVE: return archive(name,cache)
     if name=='control':
         url='https://archive.ics.uci.edu/static/public/139/synthetic+control+chart+time+series.zip'
         blob,digest=acquire(url,cache/'control.zip')
