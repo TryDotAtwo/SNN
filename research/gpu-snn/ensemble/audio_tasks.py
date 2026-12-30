@@ -117,11 +117,10 @@ def load(name, seed):
         x[i, :length, B] = np.arange(1, length+1)*H/FS
         y[i, :length] = target
         mask[i, :length] = True
-        if i >= ntrain:
-            private.append(aux if name == "speech" else (z, *aux))
+        private.append(aux if name == "speech" else (z, *aux))
     return dict(x=x, y=y, mask=mask, ntrain=ntrain,
                 family="step_class" if name == "speech" else "regression",
-                private=dict(test=private, seed=int(seed)),
+                private=dict(test=private[ntrain:], episodes=private, seed=int(seed)),
                 meta=dict(source="FSDD v1.0.10", sample_rate=FS, hop_samples=H,
                           window_samples=W, bands=B, train_speakers=4, test_speakers=2))
 
