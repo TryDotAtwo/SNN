@@ -40,7 +40,7 @@ def hardware(net):
     return info
 
 
-def compact_panel(x,y,n,xp):
+def compact_panel(x,y,n,xp,keep=None):
     start=time.perf_counter()
     out={}
     for mode in ('level','delta','spectrum','joint'):
@@ -48,17 +48,20 @@ def compact_panel(x,y,n,xp):
         for nonlinear in (False,True):
             # Exact RBF on signed levels and amplitude spectra are the
             # raw Euclidean and phase-invariant similarity controls.
-            if nonlinear and mode not in ('level','spectrum'): continue
+            if nonlinear and mode not in (('level','spectrum','delta') if keep is not None else ('level','spectrum')): continue
             model,stats,z=fit_score(f,y,n,nonlinear)
-            out[mode+('_rbf' if nonlinear else '')]=stats
+            key=mode+('_rbf' if nonlinear else '')
+            out[key]=stats
+            if keep is not None: keep[key]=(mode,model)
     # Same temporal fitting protocol, bypassing the reservoir.
     raw=np.stack((x,np.diff(x,axis=1,prepend=x[:,:1])),axis=-1)
     _,a,_=fit_score(raw.mean(axis=1),y,n)
-    _,out['direct_if']=temporal(raw,y,n,a['alpha'],xp,False)
+    direct,out['direct_if']=temporal(raw,y,n,a['alpha'],xp,False)
+    if keep is not None: keep['direct_if']=('direct_if',direct)
     return dict(heads=out,seconds=time.perf_counter()-start)
 
 
-def panel(x,y,n,net,width,folder,tag,require_gpu):
+def panel(x,y,n,net,width,folder,tag,require_gpu,keep=None):
     start=time.perf_counter()
     xp=net.cp if net.kernel is not None else np
     occ=net.blocks_per_sm(width)
@@ -84,20 +87,27 @@ def panel(x,y,n,net,width,folder,tag,require_gpu):
                active_contacts=net.w*128*(16+int((net.params[4]!=0).sum())),
                mean_rates=f.mean(axis=(0,1,3),dtype='d').tolist(),
                silent_neurons=int((m.sum(0)==0).sum()),always_on=int((m.min(0)==1).sum()))
+    if keep is not None:
+        keep['train_activity']=float(m[:n].mean(dtype='d'))
+        keep['m']=m
+        keep['member_models']=[]
     for k,nonlinear in [('mean',False),('radial',True)]:
         model,stats[k],z=fit_score(m,y,n,nonlinear)
+        if keep is not None: keep[k]=model
         if not nonlinear:
             np.savez(folder/(tag+'_count.npz'),w=model[0],bias=model[1])
     estimators=[]; member_logits=[]
     if width<net.w:
         for s in range(0,net.w,width):
-            _,a,z=fit_score(m[:,s*256:(s+width)*256],y,n)
+            member,a,z=fit_score(m[:,s*256:(s+width)*256],y,n)
+            if keep is not None: keep['member_models'].append(member)
             estimators.append(a); member_logits.append(z)
         stats['members']=estimators
         stats['pool']=ensemble(y[n:],member_logits)
         pick=min(range(len(estimators)),key=lambda j:estimators[j]['loo'])
         stats['train_choice']=pick
     model,stats['upper']=temporal(words,y,n,stats['mean']['alpha'],xp)
+    if keep is not None: keep['if']=model
     np.savez(folder/(tag+'_if.npz'),w=model[0],bias=model[1])
     stats['seconds']=time.perf_counter()-start
     if occ: stats['pool_reserved_bytes']=xp.get_default_memory_pool().total_bytes()
