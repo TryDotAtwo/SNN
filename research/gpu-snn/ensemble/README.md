@@ -2,6 +2,12 @@
 
 Research log, starting from [the original project](https://github.com/TryDotAtwo/SNN/tree/c70b43800d9e204d0620afd323213df773584d17). Code Apache-2.0. Original text and measurements CC BY 4.0.
 
+## Один обучаемый варп на 1984 нейрона
+
+[Результаты по десяти задачам](results3.md) · [Метод, API и запуск](method3.md) · [Модель и дообучение](contacts3.py) · [CUDA-инференс](resident3.cu) · [Агрегаты](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/3dbc475045868888186e83530417a56f9a8bcca1/research/gpu-snn/ensemble/generation3)
+
+Реплики на разных входах объединяют градиенты перед одним обновлением общей модели. Проверены полный и усечённый обратный проход, пересчёт, следы, локальные ошибки, эволюция масок, новые веса и перестановки адресов. На исходных десяти задачах коэффициенты исходящих спайков улучшили восемь результатов по отношению к прямому BPTT. Подстановка фиксированных констант вернула одиночный изолированный проход в пределы 5% от исходной задержки в трёх сравнениях.
+
 ## Вторая серия на 999 936 нейронах
 
 **[Эволюция, иерархия и адресный возврат](results2.md)** · [Метод и запуск](method2.md) · [Подбор модели](cross2.py) · [Пересчёт сводки](review2.py) · [34 архива на HF](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/e9e2c8a107fee4b6eb25a4d3d65740aec3039b1d/research/gpu-snn/ensemble/generation2)
