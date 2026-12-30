@@ -48,12 +48,15 @@ def load_panel(d, split):
         condition, load, address, new = key
         if new not in (0, 1) or load <= 0 or address < 0:
             raise ValueError(f'Invalid query metadata at row {start}')
+        block = target[start:start+4].reshape(2, 2)
+        if (not np.isin(block, (0, 1)).all() or block.sum() != 2
+                or np.any(block[0] == block[1]) or np.any(block[:, 0] == block[:, 1])):
+            raise ValueError(f'Unbalanced or nonalternating quartet at row {start}')
         for k in range(4):
             i = start + k
             q = rows[i]
             x, b = divmod(k, 2)
             if (int(q['row']) != i or int(q['cue']) != x or int(q['flip']) != b
-                    or target[i] != (x ^ b)
                     or (q['condition'], int(q['load']), int(q['address']), int(q['new'])) != key):
                 raise ValueError(f'Invalid query quartet at row {i}')
         for scene in ('all', condition):
