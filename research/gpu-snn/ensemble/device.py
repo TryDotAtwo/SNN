@@ -19,7 +19,7 @@ class Job(C.Structure):
 
 
 class Read(C.Structure):
-    _fields_ = [(k,P) for k in ("coeff","scratch","stats")] + [("kind",I),("groups",I)]
+    _fields_ = [(k,P) for k in ("coeff","scratch","stats")] + [("kind",I),("groups",I),("infer_syn",P)]
 
 
 class World(C.Structure):
@@ -283,7 +283,7 @@ class Device:
         scratch=cp.empty((j.n,2,k),cp.float32) if model["kind"]==2 else None
         z.scratch=scratch
         return Read(addr(model["coeff"]),addr(scratch),addr(model.get("stats")),
-                    model["kind"],model.get("groups",1))
+                    model["kind"],model.get("groups",1),addr(model.get("syn")))
 
     def read(self,z,model):
         m=self.predict(z,model)
