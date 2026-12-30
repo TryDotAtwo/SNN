@@ -1,0 +1,14 @@
+Wed Dec 30 19:56:27 UTC 2026
+
+real	0m1.463s
+user	0m1.378s
+sys	0m0.085s
+{"native_decisions": 12, "match": true, "sweep": {"before": 1451248699261936171, "after": 2463153570760347906, "read_changes": 13, "write_changes": 1, "joint": 1, "single": 0, "scale": 144115188075855872}, "start": {"n": 9, "nll": 1.2789996336470437, "bits": 1.845206428761391, "correct": 2}, "end": {"n": 9, "nll": 0.49883290651655976, "bits": 0.7196637604636686, "correct": 8}}
+{"train": 10914816, "valid": 1144064, "context": 256, "width": 128, "seed": 0, "elapsed_s": 0.08678743313066661, "peak_kib": 125212}
+{"mode": "memoryless", "step": 0, "update_s": 0.602342015132308, "stats": {}, "validation": {"n": 1144064, "nll": 3.036933809430089, "bits": 4.381369346372818, "correct": 331002}, "eval_s": 1.6258699079044163, "weight_payload": 73728, "elapsed_s": 2.3215561620891094, "peak_kib": 392004}
+{"mode": "read", "step": 1, "update_s": 39.26075094984844, "stats": {"before": 2402024614988054131, "after": 2527710159347508544, "read_changes": 28697, "write_changes": 0, "joint": 0, "single": 0, "scale": 68719476736}, "validation": {"n": 1144064, "nll": 2.8697235052505006, "bits": 4.1401358697473905, "correct": 380078}, "eval_s": 1.6652034630533308, "weight_payload": 73728, "elapsed_s": 43.25245284312405, "peak_kib": 475724}
+Terminated
+
+real	1m43.202s
+user	1m44.181s
+sys	0m0.724s
