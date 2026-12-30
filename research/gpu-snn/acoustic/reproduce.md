@@ -90,6 +90,30 @@ python3 -u "$A/totals.py" . delayed
 python3 -u "$A/package_delayed.py" . public --which baseline snn counts routing routing_report report
 ```
 
+The additional CPU analyses use the frozen, saved outputs. Run them
+from the same directory. The default fold order matches the published rows.
+
+```bash
+OPENBLAS_NUM_THREADS="$workers" python3 "$A/retention_groups.py" cue --out groups
+OPENBLAS_NUM_THREADS="$workers" python3 "$A/temporal_transfer.py" cue --out transfer
+OPENBLAS_NUM_THREADS="$workers" python3 "$A/binding.py" cue --out binding
+python3 "$A/apply_side.py" cue --out apply
+python3 "$A/direction_loss.py" cue --out direction
+python3 "$A/frozen_side.py" cue --out frozen
+python3 "$A/wire_codec.py" folds cue --out wire-cost.csv
+```
+
+The first six commands above use only the public numerical outputs.
+The final command needs both locally generated sets of microphone packets.
+Unpack cue-baseline-F, cue-snn-F, cue-routing-F and each cue-ARM-spikes-F
+into the same directory for every fold, retaining the cue/F subpaths.
+The same schedules appear in multiple archives. The source revisions for
+these analyses are [regional](https://github.com/TryDotAtwo/SNN/commit/2acb9821c79eb9045cfd4bfcc864f68f596d3eeb),
+[temporal](https://github.com/TryDotAtwo/SNN/commit/521fe6022fd82d4ee4a5e9864ffa3e22fafa626d),
+[paired target readout](https://github.com/TryDotAtwo/SNN/commit/4e54fc5fde6e524fa5f20d04bbf07cc9821fd027)
+[log loss](https://github.com/TryDotAtwo/SNN/commit/eab2d6455755186a9a5f36e456bdf781b4d61775)
+and [no refit](https://github.com/TryDotAtwo/SNN/commit/af22872d1837bf037bcce5824ef0e34aff3a809b).
+
 See [retention](retention.md) and [readout routing](routing.md).
 The reference run reused one host and one build. Independent CPU jobs could
 overlap ongoing GPU training. All full-network jobs used one GPU sequentially.
