@@ -14,7 +14,7 @@ __global__ void unroll(const float* x,const float* par,const float* recurrent,
     bool valid=h<H;
     float alpha=valid?par[h]:0.f, beta=(Adapt && valid)?par[H+h]:0.f;
     float a=(Adapt && valid)?par[2*H+h]:0.f, q=(Adapt && valid)?par[3*H+h]:0.f;
-    float u=0.f,w=0.f,s=0.f;
+    float u=0.f,w=0.f,s=0.f,count=0.f;
     for(int t=0;t<T;++t){
         if(Rec){
             if(t)__syncthreads();
@@ -33,13 +33,15 @@ __global__ void unroll(const float* x,const float* par,const float* recurrent,
             if(Adapt)w=beta*w+a*u+q*s;
             u=alpha*(u-s)+(1.f-alpha)*(current-w);
             s=(u>1.f);
-            if(record){
+            if(record>0){
                 us[idx]=u;
                 if(Adapt)ws[idx]=w;
             }
-            zs[idx]=s;
+            if(record<0)count+=s;
+            else zs[idx]=s;
         }
     }
+    if(valid && record<0)zs[b*H+h]=count*rsqrtf(float(T));
 }
 
 template<bool Rec,bool Adapt>
