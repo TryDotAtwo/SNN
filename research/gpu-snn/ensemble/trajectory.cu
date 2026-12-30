@@ -10,6 +10,7 @@ struct Read {
     const float* stats;  // IF center and gain
     int kind;            // 0 linear, 1 polynomial, 2 output IF, 3 hidden, 4 vote
     int groups;
+    const float* infer_syn;
 };
 struct World {
     const float* project; // affine current map [D+1,32], or alphabet table
@@ -145,6 +146,7 @@ extern "C" int pages(ensemble::Job* src,ensemble::Read* model,ensemble::World* w
         if(model->kind==3){
             Job forecast=j;
             forecast.commands=nullptr;
+            forecast.syn=model->infer_syn;
             forecast.audit+=j.n*32*3;
             CHECK(head_call(&forecast,t,1,st));
         }else{
