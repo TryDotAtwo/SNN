@@ -1,112 +1,101 @@
-"""Restore only the voice input gains in private inference copies, without fitting."""
+"""Class-only, in-memory voice gain intervention. Emit six aggregate rows."""
+import sys
+sys.dont_write_bytecode = True
+
 import argparse
 import csv
 import ctypes
-import os
 from pathlib import Path
-from tempfile import TemporaryDirectory
+import re
 
 import numpy as np
 
-from evaluate import CLASSES, base
-from witness import profile
-from paired import write
+from receiver import Receiver
 
 
-# training/shd/shd_full_cuda.cu: constexpr float input_gain = 0.22f.
 INITIAL = np.float32(0.22)
 
 
-def mix_labels(d, split):
-    with (d / f'{split}.csv').open(newline='') as f:
-        rows = list(csv.DictReader(f))
-    n = sum(r['condition'] == 'mix' for r in rows)
-    if not n or any(int(r['row']) != i or (r['condition'] == 'mix') != (i < n)
-                    for i, r in enumerate(rows)):
-        raise ValueError('Expected ordered mix prefix')
-    if (d / f'{split}.u8').stat().st_size != len(rows) * base.T * base.NF:
-        raise ValueError('Unexpected packet extent')
-    return np.array([int(r['target']) for r in rows[:n]], dtype=np.uint8)
-
-
-def restore(d, dest, arm, edges, readout_end):
-    project, = [s.split(',') for s in (d / f'{arm}.log').read_text().splitlines()
-                if s.startswith('PROJECT,')]
-    count, removed, warps, stride, first, bias, reverse = map(int, project[2:])
-    if (project[1] != 'joint' or removed != 0 or warps <= 0 or stride <= 0
-            or count != warps * (bias - first + stride - reverse)):
-        raise ValueError('Unexpected PROJECT layout')
-    model = d / arm
-    summary = dict(s.split('=', 1) for s in (model / 'summary.txt').read_text().splitlines())
-    path = model / 'weights.f32le'
-    if int(summary['classes']) != CLASSES or path.stat().st_size != 4 * int(summary['parameters']):
-        raise ValueError('Unexpected checkpoint dimensions')
-    w = np.fromfile(path, dtype='<f4')
-    # From the tail: directed edges, three quantization steps per warp,
-    # then the per-port gains. The inference head is left untouched.
-    stop = len(w) - edges - 3 * warps
-    start = stop - base.NF
-    if start < max(warps * stride, readout_end) or not np.isfinite(w).all():
-        raise ValueError('Invalid weight layout or nonfinite checkpoint')
+def intervene(receiver, d, arm):
+    # The native constructor reports the three trailing parameter extents.
+    log = (d / f'{arm}.log').read_text()
+    layouts = set(re.findall(r'input_gains=(\d+)\s+quant_steps=(\d+)\s+transport_edges=(\d+)', log))
+    layout, = layouts
+    ports, steps, edges = map(int, layout)
+    project, = [s.split(',') for s in log.splitlines() if s.startswith('PROJECT,')]
+    warps, stride = map(int, project[4:6])
+    w = np.fromfile(d / arm / 'weights.f32le', dtype='<f4')
+    stop = w.size - edges - steps
+    start = stop - ports
+    if (ports != 140 or steps != 3 * warps or start < warps * stride
+            or not np.isfinite(w).all()):
+        raise ValueError('Invalid checkpoint layout')
     gain = w[start:stop].astype(np.float64)
-    if len(gain) != base.NF or np.any((gain < 0) | (gain > 2)):
-        raise ValueError('Invalid input gain range')
+    if np.any((gain < 0) | (gain > 2)):
+        raise ValueError('Invalid input gain')
     delta = float(INITIAL) - gain
     w[start:stop] = INITIAL
-    dest.mkdir(exist_ok=True, parents=True)
-    w.tofile(dest / 'weights.f32le')
-    return dict(fold=int(d.name), arm=arm, n=len(gain), zero=int((gain == 0).sum()),
-                mean=gain.mean(), minimum=gain.min(), maximum=gain.max(), std=gain.std(),
+    receiver.check(receiver.lib.shd_restore(receiver.h, w.ctypes.data, w.size))
+    return dict(gain_n=ports, zero=int((gain == 0).sum()), mean=gain.mean(),
+                minimum=gain.min(), maximum=gain.max(), std=gain.std(),
                 restored=float(INITIAL), changed=int(np.count_nonzero(delta)),
                 delta_l1=np.abs(delta).sum(), delta_l2=np.linalg.norm(delta),
                 delta_maxabs=np.abs(delta).max())
 
 
-def replay(build, scratch, out, arm, split, n, width):
-    counts = np.empty((n, width), dtype=np.uint32)
-    # The model path is absolute. Only the packet link lives in scratch.
-    logits, times, _ = base.scores(build, scratch, str(out / arm), 31, split,
-                                   counts=counts, export_graph=False)
-    if not np.isfinite(logits).all() or counts.max() > np.iinfo(np.uint16).max:
-        raise ValueError('Invalid readout or counts outside uint16')
-    base.save(out, arm, logits, times, split)
-    np.save(out / f'{arm}-{split}-counts.npy', counts.astype(np.uint16), allow_pickle=False)
-
-
-def run(root):
-    build = root / 'build'
-    work = root / 'restore'
-    lib = ctypes.CDLL(str(build / 'clock/libshd_cuda.so'))
-    width = lib.study_width()
-    readout_end = lib.study_offset() + (width + 1) * CLASSES
-    base.CLASSES = CLASSES
-    for key in ('STUDY_TRAIN_ARM', 'STUDY_SPLIT', 'SNN_RETAIN', 'SNN_PARTITION'):
-        os.environ.pop(key, None)
-    stats = []
-    for fold in range(3):
-        d, out = root / 'trials' / str(fold), work / str(fold)
-        labels = {part: mix_labels(d, part) for part in ('train', 'test')}
-        base.labels = lambda directory, split: labels[split]
-        with TemporaryDirectory(dir=d) as tmp:
-            scratch = Path(tmp)
-            for split in labels:
-                os.link(d / f'{split}.u8', scratch / f'{split}.u8')
-            for arm in ('joint', 'blocks'):
-                if arm == 'blocks':
-                    os.environ['SNN_PARTITION'] = str((root / 'partition.txt').resolve(strict=True))
+def measure(root, fold, arm):
+    d = root / 'trials' / str(fold)
+    receiver = Receiver(root / 'build', d, arm, root)
+    try:
+        stats = intervene(receiver, d, arm)
+        n = correct = both = wrong = full = 0
+        # One reusable host packet. Only the two early correctness bits
+        # are needed to complete the fixed-mixture pairs (0,2) and (1,3).
+        packet = np.empty((100, 140), dtype=np.uint8)
+        with (d / 'test.csv').open(newline='') as labels, \
+                (d / 'test.u8').open('rb', buffering=0) as stream:
+            for row in csv.DictReader(labels):
+                if row['condition'] != 'mix':
+                    break
+                k = n % 4
+                if int(row['row']) != n or (int(row['cue']), int(row['flip'])) != divmod(k, 2):
+                    raise ValueError('Unexpected mix quartet order')
+                if stream.readinto(packet) != packet.nbytes:
+                    raise ValueError('Incomplete mix packet')
+                hit = receiver(packet) == int(row['target'])
+                if k == 0:
+                    first = 0
+                    complete = True
+                if k < 2:
+                    first |= int(hit) << k
                 else:
-                    os.environ.pop('SNN_PARTITION', None)
-                shape = profile(root, arm)
-                if width != 10 * len(shape) or not np.array_equal(shape['roi'], np.arange(len(shape))):
-                    raise ValueError('Graph and clock feature layout disagree')
-                edges = int(shape['degree'].sum())
-                stats.append(restore(d, out / arm, arm, edges, readout_end))
-                for split, y in labels.items():
-                    replay(build, scratch, out, arm, split, len(y), width)
-    write(work / 'gains.csv', stats)
+                    earlier = (first >> (k - 2)) & 1
+                    both += earlier and hit
+                    wrong += not (earlier or hit)
+                complete = complete and hit
+                if k == 3:
+                    full += complete
+                n += 1
+                correct += hit
+        if not n or n % 4:
+            raise ValueError('Incomplete mix prefix')
+        return dict(fold=fold, arm=arm, n=n, correct=correct, both=both,
+                    wrong=wrong, full=full, **stats)
+    finally:
+        receiver.close()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('root', type=Path)
+    root = parser.parse_args().root.resolve()
+    rows = [measure(root, fold, arm) for fold in range(3) for arm in ('joint', 'blocks')]
+    ctypes.CDLL(None).fflush(None)
+    print('AGGREGATES', flush=True)
+    writer = csv.DictWriter(sys.stdout, fieldnames=list(rows[0]), lineterminator='\n')
+    writer.writeheader()
+    writer.writerows(rows)
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('root', type=Path)
-    run(parser.parse_args().root.resolve())
+    main()
