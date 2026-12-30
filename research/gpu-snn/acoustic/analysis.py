@@ -80,8 +80,8 @@ def results(d, arms, pairs, interactions, prefix=()):
                         both10=int((a[::2]&a[1::2]).sum()),both2=int((choice[::2]&choice[1::2]).sum()),
                         assignment_wins=int((pairmargin>0).sum()),assignment_ties=int((pairmargin==0).sum()),
                         n_intact=int(intact[idx].sum()),hit_intact=int(a[intact[idx]].sum()),
-                        valid_time_n=int((t>=0).sum()),p50_us=float(np.median(t)/1000),
-                        p95_us=float(np.percentile(t,95)/1000))
+                        valid_time_n=int((t>=0).sum()),p50_us=float(np.median(t)/1000) if (t>=0).all() else '',
+                        p95_us=float(np.percentile(t,95)/1000) if (t>=0).all() else '')
                     pairs.append(comp)
                 for first, second in prefix:
                     a,b=props[first],props[second]
@@ -96,6 +96,8 @@ def results(d, arms, pairs, interactions, prefix=()):
                                both_right=int((h&g).sum()),both_wrong=int((~h&~g).sum()))
                     interactions.append((rec,excess.reshape(50,20).mean(1),delta2.reshape(50,20).mean(1)))
     idx=np.flatnonzero((room==MAIN[0])&(cross==MAIN[1])&(noise==MAIN[2]))
+    if 'cut' not in props:
+        return dict(fold=fold)
     joint=props['joint']['hit'][idx]
     residual={key:int((joint & ~props['cut']['hit'][idx] & ~props[key]['hit'][idx]).sum())
               for key in props if key not in ('joint','cut','acute')}
@@ -111,7 +113,8 @@ def report(root,folds,arms,out):
     for fold in folds:
         extra.append(results(root/str(fold),arms,pairs,contrasts,comparisons))
     write(out/'conditions.csv',pairs)
-    write(out/'unique.csv',extra)
+    if 'cut' in arms:
+        write(out/'unique.csv',extra)
     write(out/'paired.csv',[v[0] for v in contrasts])
     groups = {}
     for row,b,c in contrasts:
