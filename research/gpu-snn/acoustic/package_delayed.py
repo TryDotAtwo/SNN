@@ -21,6 +21,12 @@ def make(work,out,folds,which):
             files=meta+[a+b for a in ARMS for b in ('-test.csv','-counts.csv','-side.npz','-timeline.npz')]
             files+=[a+b for a in ['joint','cut'] for b in ('.log','/epochs.csv','/summary.txt','/weights.f32le')]
             add('snn',files)
+        if 'routing' in which:
+            files=[]
+            for a in ('joint','cut'):
+                files.extend([a+'-router.csv',a+'-router.npz'])
+                files.extend([a+'-'+m+'-test.csv' for m in ('pooled','gated','reversed')])
+            add('routing',files)
         if 'counts' in which:
             for arm in ARMS:
                 add(arm+'-spikes',[arm+'-counts.npz',arm+'-early.npz'])
@@ -31,6 +37,8 @@ def make(work,out,folds,which):
         if not (work/logs[-1]).exists():
             logs.pop()
         bundle(work,out,'cue-tables',logs+['delayed-report/'+f+'.csv' for f in cols])
+    if 'routing_report' in which:
+        bundle(work,out,'cue-routing',['routing.log','delayed-report/routing.csv','delayed-report/routing-pairs.csv'])
 
 
 if __name__=='__main__':
