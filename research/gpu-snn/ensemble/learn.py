@@ -39,7 +39,7 @@ def quantize_time(t,terminal,limit=None):
 def views(w,width,t):
     # Log-uniform coverage of resolvable integration lengths [1,T].
     g=w//width
-    return cp.repeat(1.-1./cp.geomspace(1.,float(t),g,dtype=F),width).astype(F)
+    return cp.repeat(1.-1./cp.exp(cp.linspace(0.,math.log(t),g,dtype=F)),width).astype(F)
 
 
 def ridge(x,y):
