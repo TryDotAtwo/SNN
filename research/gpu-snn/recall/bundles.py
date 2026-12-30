@@ -133,6 +133,8 @@ def merge(root,folder=None):
 
 def crossover(root,folder):
     files=['crossover/'+a+'-'+b+'.npz' for a in ARMS for b in ARMS]
+    files+=['queries/0/learned.txt','identified.log','logical-report/total.csv',
+            'crossover/explicit-test.csv']
     bundle(root,folder,'late-crossover',files+['crossover/test.csv','crossover/summary.csv','crossover.log'])
 
 
@@ -144,7 +146,7 @@ def voices(root,folder):
         for name in ['compact','flatfit','input-bin','joint-bin','joint-gap','blocks-bin','blocks-gap']:
             files.extend([d+name+k for k in ['.json','-epochs.csv','-test.csv','-weights.npz']])
         bundle(root,folder,'voice-models-'+str(fold),files)
-    files=['report/'+v+'.csv' for v in ('witness','evidence','panels','cases','summary','sensitivity','differences')]
+    files=['report/'+v+'.csv' for v in ('witness','evidence','panels','cases','summary','sensitivity','differences','total')]
     files+=['panels/'+str(i)+'/panel.json' for i in range(3)]
     files+=['panels.log','probe.log','voice-runs.log','voices.log']
     bundle(root,folder,'voice-outcomes',files)
