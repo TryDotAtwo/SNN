@@ -18,8 +18,8 @@ def word(x):
     return np.where(x, 1, np.iinfo(np.uint8).max).astype(np.uint8)
 
 
-def generate(d, ports, rng, split, rounds, old):
-    total = rounds*K*len(DELAYS)*2*4
+def generate(d, ports, rng, split, rounds, old, *, delays=DELAYS, placements=(0,1)):
+    total = rounds*K*len(delays)*len(placements)*4
     x = np.memmap(d/(split+'.u8'), dtype='u1', mode='w+', shape=(total,T,NF))
     y = np.empty(total, dtype='u1')
     active = np.zeros(K,dtype=bool)
@@ -42,9 +42,9 @@ def generate(d, ports, rng, split, rounds, old):
                 tag = (j, np.packbits(active).tobytes(), np.packbits(active & (bits>0)).tobytes())
                 histories.add(tag)
                 fresh = int(tag not in old)
-                for gap in DELAYS:
+                for gap in delays:
                     a = QUERY - gap - 2*HALF
-                    for remote in (0,1):
+                    for remote in placements:
                         name = ('other' if remote else 'same') + str(gap)
                         query = ports[j,remote]
                         for bit in (0,1):
