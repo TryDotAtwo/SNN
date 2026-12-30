@@ -16,7 +16,7 @@ paths.update(base+p for p in """matrix.py auto.py learn.py device.py evaluate.py
 reference_panel.py service_panel.py physical.py address.py detection.py events.py signals.py
 audio_tasks.py sources.py native_build.py heads.cu trajectory.cu native.cuh population.cu green.cuh
 enter.inl leave.inl build2.py council.cuh routes2.py device2.py head2.py evolve2.py
-study2.py run2.py summarize2.py""".split())
+study2.py run2.py summarize2.py identity2.py cross2.py deploy2.py contrast2.py review2.py""".split())
 
 
 def read(path):
