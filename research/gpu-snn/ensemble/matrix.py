@@ -230,7 +230,12 @@ class Study:
         label="warp" if width==1 else "cta"+str(width)
         w=self.dev.w
         common=dict(width=width,emit=self.emit,interval=self.interval,terminal=self.end)
-        base,_=self.panel(label+"_fixed",common,service=True)
+        if label+"_fixed" in self.report["architectures"]:
+            # Counts were private volatile GPU state. Rebuild only the features
+            # needed to recover the gradient, retaining all measured answers.
+            base=self.execute(common)
+        else:
+            base,_=self.panel(label+"_fixed",common,service=True)
         start=clock()
         inverted=self.dev.weights_for(cp.ones(w,dtype=cp.bool_))
         other=self.execute(dict(common,weights=inverted))
@@ -244,8 +249,10 @@ class Study:
         self.report.setdefault("adaptation",{})[label]=info
         del a,b,inverted,other
         independent=dict(common,weights=self.dev.weights_for(local))
-        self.panel(label+"_independent",independent)
-        self.panel(label+"_views",dict(common,filters=learn.views(w,width,self.t)))
+        if label+"_independent" not in self.report["architectures"]:
+            self.panel(label+"_independent",independent)
+        if label+"_views" not in self.report["architectures"]:
+            self.panel(label+"_views",dict(common,filters=learn.views(w,width,self.t)))
         joint_recipe=dict(common,weights=self.dev.weights_for(joint))
         trained,spike=self.panel(label+"_joint",joint_recipe)
         assignment=learn.specialize(self.fitrows(trained["message"]),
@@ -276,12 +283,14 @@ class Study:
             self.panel(label+"_deleted",dict(common,drop=True),False)
 
     def run(self):
-        self.report["reference"]=reference_panel.compare(self.dev,self.x)
-        self.checkpoint()
-        if self.name=="memory": self.report["limited"]=address.limited(self.task)
-        self.compact()
-        self.raw()
-        self.panel("connected",dict(width=0,emit=self.emit,interval=self.interval,terminal=self.end))
+        if "reference" not in self.report:
+            self.report["reference"]=reference_panel.compare(self.dev,self.x)
+            self.checkpoint()
+        if self.name=="memory" and "limited" not in self.report: self.report["limited"]=address.limited(self.task)
+        if not self.report["rows"]: self.compact()
+        if "raw_upper" not in self.report: self.raw()
+        if "connected" not in self.report["architectures"]:
+            self.panel("connected",dict(width=0,emit=self.emit,interval=self.interval,terminal=self.end))
         widths=self.dev.widths(self.dev.w)
         if not widths: raise RuntimeError("no multi-warp factor fits the archived population")
         # Distinct physical scales with equal-size experts. Each legal divisor
@@ -316,6 +325,19 @@ def run(name,seed,revision,destination):
     task=evaluate.adapters[name].load(name,seed)
     report.update(source=task["meta"],prepare_task_s=clock()-before,status="in_progress")
     study=Study(name,task,seed,device,report,checkpoint)
+    previous=os.environ.get("RESUME_PREFIX")
+    if previous and Path(previous).is_file():
+        prior=json.loads(Path(previous).read_text())
+        assert all(prior[k]==report[k] for k in ("source","task","shape","fit","seed"))
+        assert prior["device"]["gpu"]==report["device"]["gpu"]
+        allowed={"connected","warp_fixed","warp_independent","warp_views"}
+        if set(prior["architectures"])<=allowed:
+            for key in ("reference","limited","raw_upper","architectures","rows","stream"):
+                if key in prior: report[key]=prior[key]
+            report["restored"]=dict(source_revision=prior["revision"],elapsed_s=prior["elapsed_s"],
+                rows=len(prior["rows"]),private_predictions_restored=False)
+            study.candidates.extend([{k:row[k] for k in ("id","val_loss","latency_s")}
+                                      for row in report["rows"] if row["id"]!="compact"])
     checkpoint()
     show("ready",task=name,shape=report["shape"],gpu=device.name)
     trained=study.run()
