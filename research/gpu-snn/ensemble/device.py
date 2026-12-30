@@ -192,7 +192,7 @@ class Device:
 
     def job(self,x,width,emit,interval,loop=0,w=None,weights=None,filters=None,
             syn=None,assignment=None,replay=None,address=None,query_tick=0,terminal=False,
-            force_pages=False,leak=None):
+            force_pages=False,leak=None,drop=False):
         n,t,d=x.shape
         w=self.w if w is None else w
         if d!=32 or x.dtype!=cp.float32 or not(0<w<=self.w) or interval%emit:
@@ -202,6 +202,11 @@ class Device:
         key=(w,width,b)
         if key not in self.routes: self.routes[key]=mapping(self.original,w,width,b)
         plan,route=self.routes[key]
+        if drop:
+            if width!=1: raise ValueError("deletion control uses isolated warp groups")
+            plan=plan.copy()
+            plan[:,4:]=0
+            route=dict(route,incoming_contacts=0,distinct_pairs=0)
         slots=math.ceil(t/emit)
         z=Bundle(weights=self.weights[:w] if weights is None else weights,plan=plan,
                  input=x,filters=filters,signs=self.signs[:w],assignment=assignment,
