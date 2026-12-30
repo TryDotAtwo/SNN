@@ -47,7 +47,13 @@ class Array(Device):
                 a,stats=make(self.original,w,width,b,link,donors)
                 self.graphs[key]=cp.asarray(a),stats
             self.routes[(w,gpu_width,b)]=self.graphs[key]
+            # The phase-one ABI used mode 3 for a prerecorded payload.
+            # All transmitted controls here are computed online; allocate
+            # their common live-controller buffers, then select the routing.
+            control=kw.get("loop",0)
+            if control: kw["loop"]=2
             z=super().job(x,gpu_width,w=w,query_tick=max(1,width),**kw)
+            z.j.loop=control
         finally:
             self._logical=0
         if z.j.loop:
