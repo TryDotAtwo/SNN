@@ -1,0 +1,29 @@
+{
+  "statefree": {
+    "raw_gain": 786.936651682651,
+    "upper_raw_gain": 786.977607281897,
+    "gap": 0.04095559924601844,
+    "steps": 3
+  },
+  "best_bag_upper": {
+    "raw_gain": 804.3259963920032,
+    "upper_raw_gain": 804.3651568469672,
+    "gap": 0.03916045496404763,
+    "steps": 3,
+    "cue_literal_bytes": 5,
+    "max_raw_extra_over_incumbent": 17.42850516431622
+  },
+  "best_path_upper": {
+    "raw_gain": 802.6842390408844,
+    "upper_raw_gain": 803.298686186688,
+    "gap": 0.6144471458035241,
+    "steps": 11,
+    "cue_literal_bytes": 4,
+    "max_raw_extra_over_incumbent": 16.362034504036956
+  },
+  "unique_vectors": 666,
+  "max_gap": 0.6871327479299509,
+  "first_hit_solves": 2375,
+  "flat": 1267,
+  "wall_s": 0.3210323170060292
+}

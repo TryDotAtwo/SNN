@@ -1,0 +1,16 @@
+# Natural corpus: can a verbatim historical span even spell the answer?
+
+On the same 133 previously examined CLUTRR validation prompts with no exact or name-renaming-equivalent match in the official training data, score factual capability before tuning any retrieval algorithm.
+
+| Oracle, no resource limits or false positives | Correct stems in support |
+|---|---:|
+| The entire terminated answer is literally a contiguous string in the prior prompt | 0/133 |
+| Any prior contiguous case-sensitive span for the stem + a freely supplied LF | 41/133 |
+| Same but source span must be an ASCII word, not inside another word | 34/133 |
+| Any number of prior byte substrings, in arbitrary order and with repetition, plus LF | 107/133 |
+
+The most generous one-span bound includes accidental matches inside names/other words; it says nothing about whether a rule can identify these 41 strings. For 26 prompts, at least one byte of the gold relation name is absent altogether: not even an unlimited number of verbatim copies/concatenations can spell the stem without another emission source. All 13 sampled labels ending in “-in-law” lacked a source hyphen. Of all 133, the minimum fragments required were 1: 41; 2: 6; 3: 19; 4: 16; 5: 9; 6: 8; 7: 4; 8: 2; 9: 2; impossible: 26. The exact dynamic program for minimum number of pieces allows *any* static substring of the prompt: dp[stop]=min(start: stem[start:stop] appears in prefix) {1+dp[start]}. This is an overly generous representation envelope, not a trained method or accuracy.
+
+For any one-shot mixture of a proper baseline B over *whole* LF-terminated strings and an atomic copy source supported on these verbatim stems, holding B fixed: outside the source support P(y)=(1−w)B(y)≤B(y); when supported, P(y)≤1. Therefore even with an oracle choosing the exact right emitted span and a new cost-free gate per observed row, the total gain in strict answer log likelihood is at most the total baseline surprisal of supported truths. For the frozen lexical-only comparator this is **403.36 out of 1,604.08 bits (25.15%)** (word-only 345.98 bits). A model with arbitrary gated new literal bytes, transformed names/relations, intermediate writes learned across documents, or partial-copy/backoff within the answer is *not* bounded by the 41 complete answers. Rank accuracy can change even when gold string mass does not increase, e.g. from downweighting a wrong competitor. The empirical 9/133 accuracy of a previously fitted low-bit lexical model is a different quantity.
+
+Implication: improvement beyond this bound on the same observed deficit cannot come only from better selection of one past spelling at answer start. An abstract relation-to-word decoder, a mixture with a free generative component or multiple operations are meaningful alternatives. This is an audit on a public, already-used dev subset, not proof of general natural-language reasoning, not an evaluation of a fresh final, and no training used labels or answer position. Run with the original frozen lexical checkpoint, pinned CLUTRR and existing aliases in the alpha-rescore driver. Evaluation costs 18.99 s; no GPU, no raw text redistributed.

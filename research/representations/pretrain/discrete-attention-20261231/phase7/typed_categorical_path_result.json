@@ -1,0 +1,37 @@
+{
+  "eligible": 149,
+  "output_types": 18,
+  "cue_types": 683,
+  "base_active_nats": -1180.2910383011576,
+  "models": {
+    "statefree_D4": {
+      "raw_gain": 167.80519858787352,
+      "net": 12.540230142445822,
+      "module_bytes": 28
+    },
+    "statefree_empirical": {
+      "raw_gain": 786.3747233354546,
+      "net": -361.4770076718147,
+      "module_bytes": 207,
+      "rate": 255
+    },
+    "presence_D4": {
+      "raw_gain": 169.88464012955376,
+      "net": -13.106215538271893,
+      "cue_bytes": 2,
+      "module_bytes": 33
+    },
+    "parity_D4": {
+      "raw_gain": 167.40149417604198,
+      "net": -10.044184047303997,
+      "cue_bytes": 1,
+      "module_bytes": 32,
+      "soft_contexts": 1
+    }
+  },
+  "first_hit_solves": 2375,
+  "flat_solves": 1267,
+  "posterior_signatures": 396,
+  "prep_s": 0.2241039240034297,
+  "wall_s": 9.710137001995463
+}

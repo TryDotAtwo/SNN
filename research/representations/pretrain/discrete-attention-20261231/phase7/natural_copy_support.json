@@ -1,0 +1,137 @@
+{
+  "alpha_clean_rows": 133,
+  "lexical_checkpoint_sha": "ff897a623e1e65cf89165cdc2545c0b6a79c84a73f25c16cccc8158cf814c5ef",
+  "oracle_counts": {
+    "all": 133,
+    "arbitrary_previous_contiguous_stem_plus_free_LF": 41,
+    "word_boundary_whole_stem_plus_free_LF": 34,
+    "literal_full_stem_and_LF": 0,
+    "arbitrarily_many_static_substrings_plus_free_LF": 107,
+    "no_literal_byte_source": 26
+  },
+  "lexical_observed_complete_answer_bits_by_subset": {
+    "all": 1604.0797300015647,
+    "arbitrarily_many_static_substrings_plus_free_LF": 1186.7536850022213,
+    "arbitrary_previous_contiguous_stem_plus_free_LF": 403.3552919919698,
+    "word_boundary_whole_stem_plus_free_LF": 345.9755764455884,
+    "no_literal_byte_source": 417.3260449993437
+  },
+  "minimum_number_of_any_verbatim_prompt_substrings_to_spell_stem": {
+    "6": 8,
+    "4": 16,
+    "1": 41,
+    "7": 4,
+    "3": 19,
+    "impossible": 26,
+    "2": 6,
+    "9": 2,
+    "5": 9,
+    "8": 2
+  },
+  "missing_input_byte_rows_by_ascii": {
+    "98": 4,
+    "117": 3,
+    "103": 3,
+    "99": 1,
+    "45": 13,
+    "109": 4,
+    "108": 1,
+    "112": 1,
+    "119": 2,
+    "100": 1
+  },
+  "labels_by_counts": {
+    "granddaughter": {
+      "all": 12,
+      "whole_stem": 4,
+      "any_fragments": 12
+    },
+    "grandson": {
+      "all": 10,
+      "whole_stem": 4,
+      "any_fragments": 9
+    },
+    "brother": {
+      "all": 15,
+      "whole_stem": 6,
+      "any_fragments": 11
+    },
+    "grandmother": {
+      "all": 12,
+      "whole_stem": 1,
+      "any_fragments": 10
+    },
+    "father": {
+      "all": 9,
+      "whole_stem": 4,
+      "any_fragments": 9
+    },
+    "son": {
+      "all": 7,
+      "whole_stem": 6,
+      "any_fragments": 7
+    },
+    "sister": {
+      "all": 19,
+      "whole_stem": 5,
+      "any_fragments": 19
+    },
+    "niece": {
+      "all": 4,
+      "whole_stem": 0,
+      "any_fragments": 4
+    },
+    "daughter": {
+      "all": 7,
+      "whole_stem": 4,
+      "any_fragments": 6
+    },
+    "aunt": {
+      "all": 4,
+      "whole_stem": 0,
+      "any_fragments": 3
+    },
+    "uncle": {
+      "all": 5,
+      "whole_stem": 0,
+      "any_fragments": 4
+    },
+    "grandfather": {
+      "all": 7,
+      "whole_stem": 3,
+      "any_fragments": 6
+    },
+    "mother": {
+      "all": 5,
+      "whole_stem": 4,
+      "any_fragments": 4
+    },
+    "nephew": {
+      "all": 4,
+      "whole_stem": 0,
+      "any_fragments": 3
+    },
+    "father-in-law": {
+      "all": 5,
+      "whole_stem": 0,
+      "any_fragments": 0
+    },
+    "son-in-law": {
+      "all": 2,
+      "whole_stem": 0,
+      "any_fragments": 0
+    },
+    "mother-in-law": {
+      "all": 4,
+      "whole_stem": 0,
+      "any_fragments": 0
+    },
+    "daughter-in-law": {
+      "all": 2,
+      "whole_stem": 0,
+      "any_fragments": 0
+    }
+  },
+  "official_final_opened": false,
+  "wall_s": 18.99268974599545
+}
