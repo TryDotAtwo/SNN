@@ -37,14 +37,25 @@ $$H(D+1+p+K)+K+r H(H-1)\le C,$$
 
 Linux, CUDA 12.8 с nvcc и cuobjdump, NumPy 2, SciPy, scikit-learn, threadpoolctl, cupy-cuda12x 13.6.0. Для SHD и N-MNIST также PyTorch 2.8.0, h5py и spikingjelly 0.0.0.0.14. Для каждого задания берите версию из его архива результатов. Папка результатов должна быть на вычислительном узле. Каталоги private-* содержат обученные веса и не предназначены для публикации. Передаются только JSON с агрегатами.
 
+Чтобы воспроизвести сравнение вместе с нужными версиями источников на GPU, выберите задание из image, series, forecast, speech, separation, memory, anomaly, control, symbol, events, shd, nmnist. Для каждого задания укажите пустую рабочую папку. Независимые задания можно запустить на разных узлах. Ключ --diagnostics нужен для разбора входа и адаптации на двух событийных задачах и для оптимизации чтения при генерации текста. Если нужна только основная панель, уберите ключ.
+
 ~~~bash
-REV=fa456c48a4f8ed488e083aba92ed6ee430116d3d
-base=https://raw.githubusercontent.com/TryDotAtwo/SNN/$REV/research/gpu-snn/ensemble
-curl -fsSL "$base/bootstrap_peers.py" -o bootstrap_peers.py
-python3 bootstrap_peers.py "$REV"
-export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
-cd research/gpu-snn/ensemble
-python3 peer_run.py "$task" "$REV" "$PWD/results" inf
+SRC=b705dbf113c3e6d761f51650aa47f34cb7a3229f
+BASE=https://raw.githubusercontent.com/TryDotAtwo/SNN/$SRC/research/gpu-snn/ensemble
+curl -fsSL "$BASE/reproduce_peers.py" -o reproduce_peers.py
+python3 reproduce_peers.py shd "$PWD/runs" --diagnostics
 ~~~
 
-Допустимые задания — image, series, forecast, speech, separation, memory, anomaly, control, symbol, events, shd, nmnist. Каждый запуск включает всё сравнение по одной задаче. Серия распределяется по отдельным GPU.
+[Сценарий](reproduce_peers.py) загружает первоначальный [исходный код](https://github.com/TryDotAtwo/SNN/tree/fa456c48a4f8ed488e083aba92ed6ee430116d3d/research/gpu-snn/ensemble) и применяет только дополнения нужного этапа. В запуске N-MNIST старая библиотека SpikingJelly обратилась к упразднённому псевдониму numpy.int. До этого сохранились семь обученных моделей. [Исправление совместимости](resume_nmnist.py) восстановило их до оценки на тесте и отработало в отдельном процессе. При новом старте сценарий сразу использует исправление и обучает все восемь моделей. Имена исходных архивов из-за этого будут различаться.
+
+Для проверки главной таблицы без обучения нужны Python и доступ к публичным архивам. Следующие команды восстанавливают её из двенадцати первичных JSON. В последней команде используются сводные результаты по девяти отложенным группам SHD.
+
+~~~bash
+for f in peer_summary.py group_summary.py; do
+    curl -fsSL "$BASE/$f" -o "$f"
+done
+python3 peer_summary.py 97c9458974138c38536f1ba5496ab3aa59c5fea2 ddab5adbfbf5d5c37c7e3e3f6fb742fa8aba079d "$PWD"
+python3 group_summary.py 6a04b39f926da92afd3a311d4bf6accb3759b245 "$SRC" "$PWD"
+~~~
+
+[Перекрёстную проверку по дикторам](held_groups.md) выполняли отдельно после первой диагностики. Тогда уже были известны официальные тестовые результаты. В ней повторно не использовали тестовые примеры, не выбирали число проходов по отложенной группе и не подстраивали модель под конкретного диктора.

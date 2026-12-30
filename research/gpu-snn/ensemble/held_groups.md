@@ -6,4 +6,22 @@
 
 Два уже работающих узла получают раздельные части переходов. Номера частей задают только распределение исполнения. Вводить новый параметр в модель или подбирать его по имени задания не требуется. Уточнение нужно, поскольку один диктор не определяет разброс выигрыша. Другие зерна вместо новых групп этого не проверяют.
 
-Для воспроизведения в загруженном дереве соответствующей версии на совместимом сервере с GPU выполните python3 held_groups.py "$part" 2 "$revision" "$folder" inf для part 0 и 1. Остальные исходные файлы обучения и данных указаны в [протоколе](peer_protocol.md). Частичные результаты восстанавливаются на том же узле. Группы или записи в индивидуальном виде не сохраняются в отчёте.
+[Результаты](peer_results.md) · [Исходные суммы двух частей](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/6a04b39f926da92afd3a311d4bf6accb3759b245/research/gpu-snn/ensemble/generation4)
+
+Для воспроизведения на совместимых GPU выполните отдельно с part=0 и part=1 в независимых директориях. По возможности использовать локальный кэш исходных общедоступных данных. Нужны зависимости из [протокола](peer_protocol.md).
+
+~~~bash
+REV=42d16d758bd40df24c9d23a0a238f47d9f0332bf
+base=https://raw.githubusercontent.com/TryDotAtwo/SNN/$REV/research/gpu-snn/ensemble
+curl -fsSL "$base/bootstrap_peers.py" -o bootstrap_peers.py
+python3 bootstrap_peers.py "$REV"
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+cd research/gpu-snn/ensemble
+for f in currents.py ingress.py held_groups.py; do
+    curl -fsSL "$base/$f" -o "$f"
+done
+mkdir -p results
+python3 held_groups.py "$part" 2 "$REV" "$PWD/results" inf
+~~~
+
+Частичные результаты восстанавливаются после сохранения минимум двух групп на том же узле. Сами группы или записи в индивидуальном виде не сохраняются в отчёте. Пересчёт таблиц по опубликованным архивам выполняет [group_summary.py](group_summary.py).

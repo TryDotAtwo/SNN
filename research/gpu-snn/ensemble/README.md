@@ -2,6 +2,14 @@
 
 Research log, starting from [the original project](https://github.com/TryDotAtwo/SNN/tree/c70b43800d9e204d0620afd323213df773584d17). Code Apache-2.0. Original text and measurements CC BY 4.0.
 
+## Сравнение с другими спайковыми сетями
+
+[Двенадцать сравнений, 87 обучений](peer_results.md) · [Методика и запуск](peer_protocol.md) · [Литература и внешние реализации](peer_design.md) · [Адаптивный варп и дообучение](adaptive_warp.md) · [Агрегаты](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/503140c68f8b43f1a946663547e1a63f3b3c36bf/research/gpu-snn/ensemble/generation4)
+
+Варп выиграл пять из десяти исходных задач у выбранной по валидации SNN. На полном SHD у него 66,65% против 88,12% у однослойной adLIF. На полном N-MNIST получено 96,43% против 97,95% у adLIF и 98,54% у свёрточной LIF на SpikingJelly. На позднем адресе и тексте каждый из трёх варпов обошёл каждую из четырёх однослойных SNN в этой серии.
+
+В отдельной [проверке переноса на девять дикторов](held_groups.md) добавление тока с обучаемой зависимостью от спайка и потенциала помогло на всех девяти группах при 18 проходах. Точность по записям выросла с 50,56% до 54,87%. У adLIF с проекцией на 32 канала на этих разбиениях 68,58%. [Параллельное считывание](decode_cost.md) ускорило самостоятельную генерацию 67 символов на одной записи с 6,552 до 0,804 мс при тех же выходах.
+
 ## Один обучаемый варп на 1984 нейрона
 
 [Результаты по десяти задачам](results3.md) · [Метод, API и запуск](method3.md) · [Модель и дообучение](contacts3.py) · [CUDA-инференс](resident3.cu) · [Агрегаты](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/3dbc475045868888186e83530417a56f9a8bcca1/research/gpu-snn/ensemble/generation3)
