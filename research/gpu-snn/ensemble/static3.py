@@ -45,6 +45,14 @@ def run(task,rev,folder,deadline,public):
     if path.exists():
         rpt=json.loads(path.read_text())
         if rpt["status"]=="complete":emit("done",task);return
+    elif public and (root/(task+"-c61747df10b11f2c959e57033d596540b23586d5.json")).exists():
+        # Only the final public check changed. The optimizer and benchmark
+        # already completed. Preserve them and identify their original revision.
+        prior=json.loads((root/(task+"-c61747df10b11f2c959e57033d596540b23586d5.json")).read_text())
+        if (prior["task"]!=task or prior["parent"]!=TRAIN or prior["revision"]!="c61747df10b11f2c959e57033d596540b23586d5" or
+            [r["method"] for r in prior["rows"]]!=list(STATIC) or len(prior["serve"])!=1):
+            raise ValueError("incompatible resume")
+        rpt=dict(prior,revision=rev,previous=prior["revision"])
     completed={r["method"] for r in rpt["rows"]}
     impl=MODES.index(old["decision"]["action"])
     for kind in STATIC:
@@ -82,9 +90,13 @@ def run(task,rev,folder,deadline,public):
                          structures=("direct",),passes=1)
         observed=fine.evidence[1]["val_loss"]
         expected=next(r for r in old["rows"] if r["method"]=="warm_direct")["curve"][0]["val_loss"]
-        if observed!=expected:raise ArithmeticError(("warm start",observed,expected))
+        # tasks3 reports 1-correct/n, whereas fit_contacts uses errors/n.
+        # Compare their discrete error counts on exactly the same decisions.
+        if data["family"]!="end_class":raise ValueError("use terminal classification for this check")
+        if round(observed*(n-cut))!=round(expected*(n-cut)):
+            raise ArithmeticError(("warm start",observed,expected))
         a=fine.predict(x[n:n+1]);b=fine.prepare().predict(x[n:n+1])
-        rpt["public_fit"]=dict(validation=observed,matched=True,selected=fine.name,
+        rpt["public_fit"]=dict(validation=observed,complement_loss=expected,matched=True,decisions=n-cut,errors=round(observed*(n-cut)),selected=fine.name,
                                 max_delta=float(abs(a-b).max()))
         emit("public",rpt["public_fit"])
     rpt.update(status="complete",elapsed_s=timed()-begin)
