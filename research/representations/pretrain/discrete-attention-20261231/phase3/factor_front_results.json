@@ -1,0 +1,136 @@
+{
+  "train_only": true,
+  "input_digest": "633aee1fe09f68552fab44818df01a8cf3c7ab39a27d80f3dfc235a7e2589013",
+  "results": {
+    "original": {
+      "head": {
+        "denominator": 4,
+        "off": false,
+        "op": {
+          "delimiters": [
+            32
+          ],
+          "mix_gate": "relation-copy",
+          "read": [
+            "g",
+            [
+              "h",
+              2
+            ],
+            [
+              "h",
+              1
+            ]
+          ],
+          "writes": [
+            [
+              [
+                "h",
+                0
+              ],
+              [
+                "h",
+                1
+              ],
+              [
+                "h",
+                0
+              ]
+            ]
+          ]
+        },
+        "weight": 1
+      },
+      "support": {
+        "all_branches_bytes": 7848,
+        "all_branches_any_possible": 0,
+        "all_branches_correct_byte_possible": 0,
+        "all_branches_routed": 0,
+        "all_branches_correct_byte_routed": 0,
+        "gold_branch_bytes": 3924,
+        "gold_branch_any_possible": 0,
+        "gold_branch_correct_byte_possible": 0,
+        "gold_branch_routed": 0,
+        "gold_branch_correct_byte_routed": 0,
+        "exposed_branches": 0,
+        "exposed_gold": 0
+      },
+      "quality": {
+        "documents": 1308,
+        "complete_quartets": 327,
+        "correct": 654,
+        "all_four_correct": 0,
+        "conditional_two_answer_bits": 1.0342054308964652,
+        "signed_interaction": 0.0,
+        "raw_answer_bpb": 2.527549894755123,
+        "raw_full_bpb": 2.206422147645569
+      }
+    },
+    "supplementary": {
+      "head": {
+        "off": false,
+        "denominator": 4,
+        "weight": 1,
+        "op": {
+          "delimiters": [
+            32,
+            10
+          ],
+          "writes": [
+            [
+              [
+                "h",
+                2
+              ],
+              [
+                "h",
+                2
+              ],
+              [
+                "h",
+                1
+              ]
+            ]
+          ],
+          "read": [
+            "g",
+            [
+              "h",
+              0
+            ],
+            [
+              "h",
+              0
+            ]
+          ],
+          "mix_gate": "relation-copy"
+        }
+      },
+      "support": {
+        "all_branches_bytes": 7848,
+        "all_branches_any_possible": 5232,
+        "all_branches_correct_byte_possible": 5232,
+        "all_branches_routed": 0,
+        "all_branches_correct_byte_routed": 0,
+        "gold_branch_bytes": 3924,
+        "gold_branch_any_possible": 2616,
+        "gold_branch_correct_byte_possible": 2616,
+        "gold_branch_routed": 0,
+        "gold_branch_correct_byte_routed": 0,
+        "exposed_branches": 0,
+        "exposed_gold": 0
+      },
+      "quality": {
+        "documents": 1308,
+        "complete_quartets": 327,
+        "correct": 654,
+        "all_four_correct": 0,
+        "conditional_two_answer_bits": 1.0342054308964652,
+        "signed_interaction": 0.0,
+        "raw_answer_bpb": 2.527549894755123,
+        "raw_full_bpb": 2.221260495258397
+      }
+    }
+  },
+  "time_s": 3.3492746760020964
+}

@@ -1,0 +1,81 @@
+{
+  "frozen_sha256": {
+    "lex": "ff897a623e1e65cf89165cdc2545c0b6a79c84a73f25c16cccc8158cf814c5ef",
+    "joint": "affd9f79c342e8c6bc51cd5fd810066563244572d0d9abdac2387541a14a8b36"
+  },
+  "comparisons": "joint lexical/native first; optimized lexical-only second; already used dev",
+  "results": {
+    "all": {
+      "rows": 356,
+      "bytes": 65494,
+      "answer_bytes": 3130,
+      "bpb": [
+        2.222610465809769,
+        2.226419013246953
+      ],
+      "answer_bpb": [
+        1.3600282560370673,
+        1.3535548854401764
+      ],
+      "correct": [
+        29,
+        29
+      ],
+      "improvements": 0,
+      "regressions": 0,
+      "raw_gain_nats": 172.89655733288444,
+      "answer_gain_nats": -14.044305548998256,
+      "changed_true_stream_positions": 443,
+      "prompts_with_at_least_one_changed_candidate_path": 118
+    },
+    "not-in-fitted-train": {
+      "rows": 330,
+      "bytes": 59522,
+      "answer_bytes": 2881,
+      "bpb": [
+        2.2273510454781023,
+        2.2314287102547494
+      ],
+      "answer_bpb": [
+        1.3632160082321543,
+        1.3563272152890824
+      ],
+      "correct": [
+        28,
+        28
+      ],
+      "improvements": 0,
+      "regressions": 0,
+      "raw_gain_nats": 168.23428095103785,
+      "answer_gain_nats": -13.756623476546476,
+      "changed_true_stream_positions": 410,
+      "prompts_with_at_least_one_changed_candidate_path": 114
+    },
+    "not-in-entire-official-train": {
+      "rows": 194,
+      "bytes": 30091,
+      "answer_bytes": 1756,
+      "bpb": [
+        2.201528040241592,
+        2.2051136071944986
+      ],
+      "answer_bpb": [
+        1.3269578323975324,
+        1.3186854448834322
+      ],
+      "correct": [
+        14,
+        14
+      ],
+      "improvements": 0,
+      "regressions": 0,
+      "raw_gain_nats": 74.78593335526612,
+      "answer_gain_nats": -10.068872535812337,
+      "changed_true_stream_positions": 220,
+      "prompts_with_at_least_one_changed_candidate_path": 69
+    }
+  },
+  "full_eval_wall_s": 8.423152599003515,
+  "total_wall_s": 31.22050290599873,
+  "official_test_opened": false
+}

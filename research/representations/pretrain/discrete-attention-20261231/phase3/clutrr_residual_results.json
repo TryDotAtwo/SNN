@@ -1,0 +1,140 @@
+{
+  "frozen_sha256": "1611b016db4e1af34aa96cf804c6ab4e61d591f39dd8e2ef2228e288b8804651",
+  "compressed_bytes": 10789,
+  "uncompressed_bytes": 41674,
+  "sources": [
+    {
+      "cells": {
+        "139": 2,
+        "149": 2,
+        "155": 2,
+        "183": 1,
+        "195": 2,
+        "197": 2,
+        "199": 2,
+        "201": 2,
+        "202": 2,
+        "205": 2,
+        "209": 1,
+        "211": 2,
+        "215": 2,
+        "217": 2,
+        "219": 2,
+        "221": 2,
+        "223": 2,
+        "229": 2,
+        "231": 2,
+        "233": 2,
+        "239": 2,
+        "65": 1,
+        "79": 2
+      },
+      "context": 1,
+      "delimiters": [
+        101
+      ],
+      "denominator": 4,
+      "read": [
+        "g",
+        [
+          "h",
+          0
+        ],
+        [
+          "h",
+          0
+        ]
+      ],
+      "slots": 3,
+      "write": [
+        [
+          "h",
+          1
+        ],
+        [
+          "h",
+          1
+        ],
+        [
+          "h",
+          0
+        ]
+      ]
+    }
+  ],
+  "comparisons": "candidate first; same frozen BOS-aware Witten-Bell second",
+  "results": {
+    "all": {
+      "rows": 356,
+      "bytes": 65494,
+      "answer_bytes": 3130,
+      "bpb": [
+        2.2183001567914333,
+        2.226180094102558
+      ],
+      "answer_bpb": [
+        1.3580277288906553,
+        1.3535548854401764
+      ],
+      "correct": [
+        30,
+        29
+      ],
+      "improvements": 1,
+      "regressions": 0,
+      "raw_gain_nats": 357.7253678898109,
+      "answer_gain_nats": -9.704060527839234,
+      "changed_true_stream_positions": 648,
+      "prompts_with_at_least_one_changed_candidate_path": 44
+    },
+    "not-in-fitted-train": {
+      "rows": 330,
+      "bytes": 59522,
+      "answer_bytes": 2881,
+      "bpb": [
+        2.2236864840946367,
+        2.231165757567542
+      ],
+      "answer_bpb": [
+        1.361186639100259,
+        1.3563272152890824
+      ],
+      "correct": [
+        29,
+        28
+      ],
+      "improvements": 1,
+      "regressions": 0,
+      "raw_gain_nats": 308.5761737837162,
+      "answer_gain_nats": -9.704060527839234,
+      "changed_true_stream_positions": 574,
+      "prompts_with_at_least_one_changed_candidate_path": 43
+    },
+    "not-in-entire-official-train": {
+      "rows": 194,
+      "bytes": 30091,
+      "answer_bytes": 1756,
+      "bpb": [
+        2.197178801146692,
+        2.204788015638624
+      ],
+      "answer_bpb": [
+        1.324380205703478,
+        1.3186854448834322
+      ],
+      "correct": [
+        14,
+        14
+      ],
+      "improvements": 0,
+      "regressions": 0,
+      "raw_gain_nats": 158.70912894774153,
+      "answer_gain_nats": -6.931471805599453,
+      "changed_true_stream_positions": 285,
+      "prompts_with_at_least_one_changed_candidate_path": 22
+    }
+  },
+  "full_eval_wall_s": 7.864013213998987,
+  "total_wall_s": 24.858920442013186,
+  "official_test_opened": false
+}
