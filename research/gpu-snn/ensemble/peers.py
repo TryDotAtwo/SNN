@@ -108,6 +108,7 @@ class Peer:
         dp=aux.sum(0)
         flat=dx.reshape(-1,h)
         di=cp.vstack((x.reshape(-1,self.p.d).T@flat,flat.sum(0)))
+        if hasattr(self,"input_adjoint"):self.input_adjoint(flat)
         dr=None
         if self.rec:
             # Block the artificial edge between two consecutive records.
