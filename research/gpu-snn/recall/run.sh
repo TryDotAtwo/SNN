@@ -49,7 +49,7 @@ PY
   python3 "$R/bundles.py" . voices
   "$torch" -u "$R/receiver.py" build receiver >receiver.log 2>&1
   "$torch" "$R/template.py" . >template-summary.csv
-  "$torch" -u "$R/restore_voice.py" . | sed '1,/^AGGREGATES$/d' >restored-summary.csv
+  "$torch" -u "$R/restore_voice.py" . | awk '/^AGGREGATES$/ {csv=1; next} csv' >restored-summary.csv
   python3 "$R/bundles.py" . transfer
 fi
 
