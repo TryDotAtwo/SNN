@@ -28,6 +28,30 @@ def _check(path, expected):
     return digest.hexdigest() == expected
 
 
+
+def _author_bundle(root):
+    # Public distribution linked by the dataset author. Accept the nested
+    # official archives only if their contents agree with the Tonic checksums.
+    url = ("https://www.dropbox.com/scl/fo/essikchxlxcqyx9dab5ed/"
+           "AFS2ocTOzK2GJinP-4krJ7w?rlkey=swvhmpuetmlgfe7q7nst6ol39&e=1&dl=1")
+    import shutil
+    with tempfile.TemporaryFile(dir=root) as download:
+        with urlopen(url,timeout=120) as response:
+            shutil.copyfileobj(response,download)
+        with ZipFile(download) as archive:
+            for split,(_,expected) in _SOURCES.items():
+                member=next((m for m in archive.namelist() if
+                            PurePosixPath(m).name.lower()==split+".zip"),None)
+                if member is None: raise ValueError("author bundle layout")
+                with tempfile.NamedTemporaryFile(dir=root,delete=False) as temp:
+                    target=Path(temp.name)
+                    with archive.open(member) as data: shutil.copyfileobj(data,temp)
+                if not _check(target,expected):
+                    target.unlink()
+                    raise ValueError("author archive checksum")
+                target.replace(root/(split+".zip"))
+
+
 def _archive(split):
     key, expected = _SOURCES[split]
     root = Path(os.environ.get("NMNIST_DIR", "nmnist"))
@@ -62,7 +86,8 @@ def _archive(split):
         finally:
             if "part" in locals():
                 part.unlink(missing_ok=True)
-    raise RuntimeError(f"Could not obtain {split}.zip, supply verified NMNIST_DIR") from error
+    _author_bundle(root)
+    return path
 
 
 def decode(data):
