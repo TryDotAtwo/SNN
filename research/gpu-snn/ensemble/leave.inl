@@ -18,7 +18,7 @@
             if((tick+1)%j.emit==0 || tick+1==ticks){
                 int slot=tick/j.emit;
                 if(!lane) j.message[(size_t(r)*j.slots+slot)*j.w+warp]=packet;
-                packet=0;
+                if(!j.first) packet=0; // optional cumulative endpoint counts
                 if constexpr(!Paged){
                     if(j.loop && ((tick+1)%j.interval==0 || tick+1==ticks)){
                         exchange(true);
