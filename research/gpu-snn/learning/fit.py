@@ -114,11 +114,20 @@ class Fabric:
                 e['writable'] for e in row.values()) else 1
         need(m['classes'] == 2 and min(self.boost.values()) >= 1, 'binary checkpoint layout')
 
+    simultaneous = 1
+
+    def interference(self, group_totals):
+        # The sum of the largest q path envelopes. Their physical peaks
+        # need not all occur in one tick, so this is a sufficient condition.
+        if self.simultaneous == 1:
+            return max(group_totals, default=0)
+        return sum(sorted(group_totals, reverse=True)[:self.simultaneous])
+
     def closure(self, paths):
-        """Least integral pulse sizes for single-source broadcast isolation.
+        """Least integral pulse sizes for bounded simultaneous broadcast isolation.
 
         The predecessor of v must beat the simultaneous nuisance from
-        *any one* excited path, including its own path without that source.
+        any allowed subset of paths, including its own without that source.
         A partial path has a receiver at its last site, but no sender there.
         """
         send = {u: (j, v) for j, p in enumerate(paths) for u, v in zip(p, p[1:])}
@@ -140,7 +149,7 @@ class Fabric:
             u = todo.popleft()
             pending.remove(u)
             v = send[u][1]
-            spill = max((sum(sizes[z] for z in g) for g in pred[v]), default=0)
+            spill = self.interference(sum(sizes[z] for z in g) for g in pred[v])
             required = 1 + spill // self.boost[v]
             if required > self.m['portal_lanes']:
                 return None
@@ -152,7 +161,7 @@ class Fabric:
                         pending.add(a)
         worst = {}
         for u, (_, v) in send.items():
-            worst[v] = max((sum(sizes[z] for z in g) for g in pred[v]), default=0)
+            worst[v] = self.interference(sum(sizes[z] for z in g) for g in pred[v])
         return sizes, worst
 
     def distances(self, target, forbidden, depth):
@@ -291,8 +300,8 @@ def compile_weights(a, task, assignment):
         return [half(half(gain)*half(i*UNIT)) for i in
                 (worst[v], a.boost[v]*sizes[parent[v]])]
     def weak(v):
-        return max((sum(sizes[u] for u in route[:-1] if u in a.links[v])
-                    for route in paths), default=0)
+        return a.interference(sum(sizes[u] for u in route[:-1] if u in a.links[v])
+                              for route in paths)
     for v, count in sizes.items():
         if v in parent:
             p[m['incoming_gain']+v] = MAX_GAIN
