@@ -1,0 +1,346 @@
+{
+  "graph": {
+    "scope": "SOURCE ONLY shared latent type/alias auxiliary retention",
+    "parameter_domain": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "full_assignments": 128,
+    "prefix_progress": [
+      {
+        "wire_bytes": 69,
+        "reachable_nodes": 7,
+        "arena_wire_bytes": 32,
+        "live_names": 2,
+        "physical_vars": 2,
+        "auxiliary_vars": 0,
+        "components": 1,
+        "factors": 2,
+        "rows": 6
+      },
+      {
+        "wire_bytes": 95,
+        "reachable_nodes": 9,
+        "arena_wire_bytes": 40,
+        "live_names": 3,
+        "physical_vars": 3,
+        "auxiliary_vars": 0,
+        "components": 1,
+        "factors": 3,
+        "rows": 10
+      },
+      {
+        "wire_bytes": 121,
+        "reachable_nodes": 11,
+        "arena_wire_bytes": 48,
+        "live_names": 4,
+        "physical_vars": 4,
+        "auxiliary_vars": 0,
+        "components": 1,
+        "factors": 4,
+        "rows": 14
+      },
+      {
+        "wire_bytes": 147,
+        "reachable_nodes": 13,
+        "arena_wire_bytes": 56,
+        "live_names": 5,
+        "physical_vars": 5,
+        "auxiliary_vars": 0,
+        "components": 1,
+        "factors": 5,
+        "rows": 18
+      },
+      {
+        "wire_bytes": 173,
+        "reachable_nodes": 15,
+        "arena_wire_bytes": 64,
+        "live_names": 6,
+        "physical_vars": 6,
+        "auxiliary_vars": 0,
+        "components": 1,
+        "factors": 6,
+        "rows": 22
+      },
+      {
+        "wire_bytes": 199,
+        "reachable_nodes": 17,
+        "arena_wire_bytes": 72,
+        "live_names": 7,
+        "physical_vars": 7,
+        "auxiliary_vars": 0,
+        "components": 1,
+        "factors": 7,
+        "rows": 26
+      },
+      {
+        "wire_bytes": 225,
+        "reachable_nodes": 19,
+        "arena_wire_bytes": 80,
+        "live_names": 8,
+        "physical_vars": 8,
+        "auxiliary_vars": 0,
+        "components": 1,
+        "factors": 8,
+        "rows": 30
+      }
+    ],
+    "released_before": {
+      "wire_bytes": 223,
+      "reachable_nodes": 19,
+      "arena_wire_bytes": 80,
+      "live_names": 7,
+      "physical_vars": 8,
+      "auxiliary_vars": 2,
+      "components": 1,
+      "factors": 8,
+      "rows": 30
+    },
+    "retained_after": {
+      "wire_bytes": 206,
+      "reachable_nodes": 17,
+      "arena_wire_bytes": 72,
+      "live_names": 7,
+      "physical_vars": 7,
+      "auxiliary_vars": 1,
+      "components": 1,
+      "factors": 8,
+      "rows": 28
+    },
+    "leaf_elimination": {
+      "original_wire_bytes": 223,
+      "replacement_row_lower": 2,
+      "replacement_wire_lower": 206,
+      "support_proof": {
+        "star": true,
+        "assignment": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rows_scanned": 4,
+        "conditional_values": 2
+      },
+      "query_pairs_upper_before": 48,
+      "adopted": true,
+      "probed": true,
+      "reason": "actual candidate selected",
+      "candidate_wire_bytes": 206,
+      "candidate_rows": 2,
+      "query_pairs_upper_after": 48,
+      "full_mixture_before": 224,
+      "full_mixture_candidate": 207
+    },
+    "star_elimination": {
+      "original_wire_bytes": 206,
+      "replacement_row_lower": 64,
+      "replacement_wire_lower": 495,
+      "support_proof": {
+        "star": true,
+        "assignment": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rows_scanned": 28,
+        "conditional_values": 2
+      },
+      "query_pairs_upper_before": 0,
+      "adopted": false,
+      "probed": false,
+      "reason": "explicit replacement cannot improve this wire"
+    },
+    "query_forecast_before": {
+      "pair_upper": 48,
+      "peak_records_upper": 8
+    },
+    "query_forecast_after": {
+      "pair_upper": 48,
+      "peak_records_upper": 8
+    },
+    "pointwise_pair_rows": 4,
+    "aliased_diagonal_rows": 2,
+    "all_biased_semantic_mass": "5/9",
+    "graph_wire_bytes": 206,
+    "graph_wire_sha": "1d671dcd73bcbc87fa78951089946cb4327c2aaecc857ff99f52295cc3e96ea9",
+    "graph_wire_b64": "TFNHMQcCAgICAgICEQAAAQABAQABAgACAwEAAgMAAQMBAAIFAQECAwEBAgUBAwIDAQMCBQEEAgMBBAIFAQUCAwEFAgUBBgIDAQYCBQEBBwICAwMFBAYFBwYIBwkCAQEIAQECAAEBAQEBAgACAQICAQIEAAAEAAEGAQAGAQEEAgEDBAAABwABCAEACAEBBwIBBAQAAAkAAQoBAAoBAQkCAQUEAAALAAEMAQAMAQELAgEGBAAADQABDgEADgEBDQIBBwQAAA8AARABABABAQ8=",
+    "restore": {
+      "wire_bytes": 206,
+      "reachable_nodes": 17,
+      "arena_wire_bytes": 72,
+      "live_names": 7,
+      "physical_vars": 7,
+      "auxiliary_vars": 1,
+      "components": 1,
+      "factors": 8,
+      "rows": 28
+    },
+    "filter": {
+      "raw_bytes": 10,
+      "terms": 0,
+      "peak_terms": 1,
+      "shared_graph_wire_bytes": 5,
+      "arm_visits": 24,
+      "bundled": 0,
+      "queries": 11,
+      "updates": 11,
+      "coalesced": 0,
+      "normalizers": {
+        "normalizer_reuses": 10
+      },
+      "eliminations": [
+        {
+          "original_wire_bytes": 223,
+          "replacement_row_lower": 2,
+          "replacement_wire_lower": 206,
+          "support_proof": {
+            "star": true,
+            "assignment": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "rows_scanned": 4,
+            "conditional_values": 2
+          },
+          "query_pairs_upper_before": 48,
+          "adopted": true,
+          "probed": true,
+          "reason": "actual candidate selected",
+          "candidate_wire_bytes": 206,
+          "candidate_rows": 2,
+          "query_pairs_upper_after": 48,
+          "full_mixture_before": 224,
+          "full_mixture_candidate": 207
+        },
+        {
+          "original_wire_bytes": 206,
+          "replacement_row_lower": 64,
+          "replacement_wire_lower": 495,
+          "support_proof": {
+            "star": true,
+            "assignment": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "rows_scanned": 28,
+            "conditional_values": 2
+          },
+          "query_pairs_upper_before": 0,
+          "adopted": false,
+          "probed": false,
+          "reason": "explicit replacement cannot improve this wire"
+        }
+      ],
+      "work": {
+        "matching_pairs": 142,
+        "projected_records": 234,
+        "indexed_records": 264,
+        "peak_factor_records": 8,
+        "planned_contractions": 76,
+        "direct": 21,
+        "elimination": 17,
+        "compacted_components": 0
+      },
+      "arena": {
+        "arena_nodes": 61,
+        "apply_records": 120,
+        "apply_cache_hits": 541,
+        "hist_entries": 0,
+        "hist_lane_ops": 0,
+        "care_records": 0,
+        "care_cache_hits": 0,
+        "domain_assignments": 128
+      }
+    },
+    "seconds": 0.018610593004268594,
+    "peak_rss_kib": 20816
+  },
+  "deployment": {
+    "scope": "SOURCE ONLY actual symbolic CP deployment",
+    "input_sha": "1d671dcd73bcbc87fa78951089946cb4327c2aaecc857ff99f52295cc3e96ea9",
+    "symbolic_wire_bytes": 206,
+    "actual_numeric_wire_bytes": 190,
+    "private_component_factors": 8,
+    "query_pair_rows": [
+      [
+        [
+          0,
+          0
+        ],
+        "5/18"
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        "2/9"
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        "2/9"
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        "5/18"
+      ]
+    ],
+    "aliased_rows": [
+      [
+        [
+          0,
+          0
+        ],
+        "1/2"
+      ],
+      [
+        [
+          1,
+          1
+        ],
+        "1/2"
+      ]
+    ],
+    "work": {
+      "matching_pairs": 38,
+      "projected_records": 48,
+      "indexed_records": 64,
+      "peak_factor_records": 8,
+      "planned_contractions": 8,
+      "direct": 2,
+      "elimination": 2,
+      "compacted_components": 0
+    },
+    "seconds": 0.005037363996962085,
+    "peak_rss_kib": 20336
+  }
+}

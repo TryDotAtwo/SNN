@@ -1,0 +1,289 @@
+{
+  "checks": 7,
+  "typed_cp_bytes": 306,
+  "edge_cp_bytes": 163,
+  "typed_type_lanes": 6,
+  "edge_type_lanes": 3,
+  "list_states": 11,
+  "exact": {
+    "status": "equal_tree_weights",
+    "alphabet": [
+      40,
+      41,
+      91,
+      93,
+      120,
+      123,
+      125
+    ],
+    "rounds": 2,
+    "basis_rank": 6,
+    "naive_tuple_evaluations": 358350,
+    "work": {
+      "pair_evaluations": 169,
+      "scalar_ops": 545,
+      "add": 384,
+      "mul": 71,
+      "div": 90,
+      "power": 0,
+      "rank_tests": 188,
+      "peak_value_bits": 8,
+      "peak_basis_rank": 6,
+      "peak_list_witness_refs": 7
+    },
+    "term_wire_bytes": 22,
+    "basis_scalar_wire_payload": 108
+  },
+  "character": {
+    "status": "equal_character_tree_weights",
+    "alphabet": [
+      40,
+      41,
+      91,
+      93,
+      120,
+      123,
+      125
+    ],
+    "character": {
+      "40": "1",
+      "41": "1",
+      "91": "1",
+      "93": "1/3",
+      "120": "1/2",
+      "123": "1",
+      "125": "1"
+    },
+    "trace": [
+      {
+        "status": "tree_mismatch",
+        "rank": 1,
+        "rounds": 0,
+        "naive_tuple_evaluations": 0,
+        "witness_wire_bytes": 6,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "left": "1",
+        "right": "2",
+        "ratio": "1/2",
+        "constraint": {
+          "consistent": true,
+          "dependent": false,
+          "gcd": 1,
+          "rational_root": "1/2"
+        }
+      },
+      {
+        "status": "tree_mismatch",
+        "rank": 5,
+        "rounds": 1,
+        "naive_tuple_evaluations": 67,
+        "witness_wire_bytes": 14,
+        "counts": [
+          0,
+          0,
+          1,
+          1,
+          3,
+          0,
+          0
+        ],
+        "left": "4",
+        "right": "96",
+        "ratio": "1/24",
+        "constraint": {
+          "consistent": true,
+          "dependent": false,
+          "gcd": 1,
+          "rational_root": "1/3"
+        }
+      },
+      {
+        "status": "equal_tree_weights",
+        "rank": 6,
+        "rounds": 2,
+        "naive_tuple_evaluations": 358350,
+        "witness_wire_bytes": 22
+      }
+    ],
+    "gauge": {
+      "rank": 2,
+      "kernel_dimension": 5,
+      "equations": 2,
+      "euclid_pairs": 1,
+      "peak_kernel_bits": 1,
+      "pivot_gcds": [
+        1,
+        1
+      ]
+    },
+    "work": {
+      "pair_evaluations": 192,
+      "scalar_ops": 705,
+      "add": 459,
+      "mul": 101,
+      "div": 131,
+      "power": 14,
+      "rank_tests": 221,
+      "peak_value_bits": 8,
+      "peak_basis_rank": 6,
+      "peak_list_witness_refs": 7
+    },
+    "certificate": {
+      "status": "equal_tree_weights",
+      "alphabet": [
+        40,
+        41,
+        91,
+        93,
+        120,
+        123,
+        125
+      ],
+      "rounds": 2,
+      "basis_rank": 6,
+      "naive_tuple_evaluations": 358350,
+      "work": {
+        "pair_evaluations": 192,
+        "scalar_ops": 705,
+        "add": 459,
+        "mul": 101,
+        "div": 131,
+        "power": 14,
+        "rank_tests": 221,
+        "peak_value_bits": 8,
+        "peak_basis_rank": 6,
+        "peak_list_witness_refs": 7
+      },
+      "term_wire_bytes": 22,
+      "basis_scalar_wire_payload": 108
+    }
+  },
+  "negative": {
+    "status": "no_rational_character",
+    "reason": "dependent multiplicative equation",
+    "trace": [
+      {
+        "status": "tree_mismatch",
+        "rank": 1,
+        "rounds": 0,
+        "naive_tuple_evaluations": 0,
+        "witness_wire_bytes": 6,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "left": "1",
+        "right": "4",
+        "ratio": "1/4",
+        "constraint": {
+          "consistent": true,
+          "dependent": false,
+          "gcd": 1,
+          "rational_root": "1/4"
+        }
+      },
+      {
+        "status": "tree_mismatch",
+        "rank": 2,
+        "rounds": 0,
+        "naive_tuple_evaluations": 0,
+        "witness_wire_bytes": 7,
+        "counts": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "left": "2",
+        "right": "4",
+        "ratio": "1/2",
+        "constraint": {
+          "consistent": false,
+          "dependent": true,
+          "residual": "2",
+          "reason": "dependent multiplicative equation"
+        }
+      }
+    ],
+    "gauge": {
+      "rank": 1,
+      "kernel_dimension": 6,
+      "equations": 1,
+      "euclid_pairs": 0,
+      "peak_kernel_bits": 1,
+      "pivot_gcds": [
+        1
+      ]
+    },
+    "work": {
+      "pair_evaluations": 0,
+      "scalar_ops": 41,
+      "add": 15,
+      "mul": 4,
+      "div": 15,
+      "power": 7,
+      "rank_tests": 3,
+      "peak_value_bits": 5,
+      "peak_basis_rank": 2,
+      "peak_list_witness_refs": 0
+    },
+    "witness": {
+      "status": "tree_mismatch",
+      "tree": 1,
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "tree_nodes": 1,
+      "left": "2",
+      "right_scaled": "1",
+      "alphabet": [
+        40,
+        41,
+        91,
+        93,
+        120,
+        123,
+        125
+      ],
+      "rounds": 0,
+      "basis_rank": 2,
+      "naive_tuple_evaluations": 0,
+      "work": {
+        "pair_evaluations": 0,
+        "scalar_ops": 36,
+        "add": 15,
+        "mul": 4,
+        "div": 12,
+        "power": 5,
+        "rank_tests": 3,
+        "peak_value_bits": 5,
+        "peak_basis_rank": 2,
+        "peak_list_witness_refs": 0
+      },
+      "term_wire_bytes": 7
+    }
+  },
+  "seconds": 0.03451681000296958
+}
