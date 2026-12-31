@@ -1,0 +1,977 @@
+{
+  "scope": "expanded source actual raw code-paid; old transfer fixed gate; no heldout",
+  "status": "unresolved source candidate tail",
+  "best": {
+    "global": {
+      "arm": "global",
+      "id": 5,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 350,
+      "paid_exact": [
+        "1445403286991/2147483648",
+        "2890806573983/4294967296"
+      ],
+      "paid_gain": [
+        673.0683552990668,
+        673.0683552992996
+      ],
+      "raw_gain_before_fee": [
+        3329.0683552990668,
+        3329.0683552992996
+      ],
+      "seconds": 8.054926055,
+      "reused": false,
+      "sha": "6099e30eae25cf350e17baa1161f27a99a63f8fa2f4d7dc04ab236e14f2830b8",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_global_rawselected.bin"
+    },
+    "path": {
+      "arm": "path",
+      "id": 4,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 326,
+      "paid_exact": [
+        "220627227959/2147483648",
+        "27578403495/268435456"
+      ],
+      "paid_gain": [
+        102.73755898652598,
+        102.73755898699164
+      ],
+      "raw_gain_before_fee": [
+        2566.737558986526,
+        2566.7375589869916
+      ],
+      "seconds": 9.697067154,
+      "reused": false,
+      "sha": "91eb2fb3e04bc8472b9092cc105c6370250055a5d6c80af84cca99bb33761328",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_path_rawselected.bin"
+    },
+    "additive": {
+      "arm": "additive",
+      "id": "selected",
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 490,
+      "paid_exact": [
+        "2971652007979/1073741824",
+        "5943304015959/2147483648"
+      ],
+      "paid_gain": [
+        2767.566598932259,
+        2767.5665989327244
+      ],
+      "raw_gain_before_fee": [
+        6543.566598932259,
+        6543.566598932724
+      ],
+      "seconds": 11.083149661,
+      "reused": false,
+      "sha": "2c43df74a408a107905885639e24c1b82f38dd24a148eb45cf36f6af1dcca580",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_additive_rawselected.bin"
+    },
+    "sparse": {
+      "arm": "sparse",
+      "id": 0,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 342,
+      "paid_exact": [
+        "-27095766059/268435456",
+        "-433532256943/4294967296"
+      ],
+      "paid_gain": [
+        -100.93959442898631,
+        -100.93959442875348
+      ],
+      "raw_gain_before_fee": [
+        2491.0604055710137,
+        2491.0604055712465
+      ],
+      "seconds": 6.723632106,
+      "reused": false,
+      "sha": "f04eb10a7a69e2d8617210ca186556ecf8a9158281e6fbd84ef1e5a83b1835c5",
+      "module": "clutrr_phase71_sparse_edges",
+      "class_name": "SparseEdge",
+      "path": "clutrr_phase72_sparse_rawselected.bin"
+    },
+    "transfer_path": {
+      "arm": "transfer_path",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 404,
+      "paid_exact": [
+        "269792945059/1073741824",
+        "1079171780237/4294967296"
+      ],
+      "paid_gain": [
+        251.26426020544022,
+        251.26426020567305
+      ],
+      "raw_gain_before_fee": [
+        3339.26426020544,
+        3339.264260205673
+      ],
+      "seconds": 9.24866208,
+      "reused": false,
+      "sha": "ee6170938354aa4b810d2017a1c114b4295f37b0532e42099d691a9d18aa9133",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_transfer_path_rawselected.bin"
+    },
+    "transfer_additive": {
+      "arm": "transfer_additive",
+      "id": 0,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 454,
+      "paid_exact": [
+        "1105161593169/4294967296",
+        "1105161593171/4294967296"
+      ],
+      "paid_gain": [
+        257.3154850790743,
+        257.31548507953994
+      ],
+      "raw_gain_before_fee": [
+        3745.3154850790743,
+        3745.31548507954
+      ],
+      "seconds": 6.304168363,
+      "reused": false,
+      "sha": "36c3ccc887c2d19814ba0bb18d086659d6e77581b04567b81601934b20086b29",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_transfer_additive_rawselected.bin"
+    }
+  },
+  "rows": [
+    {
+      "arm": "global",
+      "id": 5,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 350,
+      "paid_exact": [
+        "1445403286991/2147483648",
+        "2890806573983/4294967296"
+      ],
+      "paid_gain": [
+        673.0683552990668,
+        673.0683552992996
+      ],
+      "raw_gain_before_fee": [
+        3329.0683552990668,
+        3329.0683552992996
+      ],
+      "seconds": 8.054926055,
+      "reused": false,
+      "sha": "6099e30eae25cf350e17baa1161f27a99a63f8fa2f4d7dc04ab236e14f2830b8",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_global_rawselected.bin"
+    },
+    {
+      "arm": "global",
+      "id": 5,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 351,
+      "paid_exact": [
+        "2786948215321/4294967296",
+        "1393474107661/2147483648"
+      ],
+      "paid_gain": [
+        648.8869468031917,
+        648.8869468034245
+      ],
+      "raw_gain_before_fee": [
+        3312.8869468031917,
+        3312.8869468034245
+      ],
+      "seconds": 9.743875749,
+      "reused": false,
+      "sha": "212369e5a8fbafb721ade798b3c6616fade445851cc5bb756fc0b4ea056c0321",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_global_rawselected.bin"
+    },
+    {
+      "arm": "global",
+      "id": 5,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 350,
+      "paid_exact": [
+        "685017708575/1073741824",
+        "1370035417151/2147483648"
+      ],
+      "paid_gain": [
+        637.9724560072646,
+        637.9724560077302
+      ],
+      "raw_gain_before_fee": [
+        3293.9724560072646,
+        3293.97245600773
+      ],
+      "seconds": 7.750020845,
+      "reused": false,
+      "sha": "9a764bcf4732bb36ec9575a1024aeb3e6cb6f9e4cf719b499a681de3dc30965b",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_global_rawselected.bin"
+    },
+    {
+      "arm": "global",
+      "id": 5,
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 350,
+      "paid_exact": [
+        "-8657891493005/4294967296",
+        "-2164472873251/1073741824"
+      ],
+      "paid_gain": [
+        -2015.8224490017164,
+        -2015.8224490014836
+      ],
+      "raw_gain_before_fee": [
+        640.1775509982836,
+        640.1775509985164
+      ],
+      "seconds": 8.395374699,
+      "reused": false,
+      "sha": "b4d78c86b803309abdb93bd64b34bb2c03434d2e60f7a2f813af59b0df834f11",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_global_rawselected.bin"
+    },
+    {
+      "arm": "path",
+      "id": 4,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 326,
+      "paid_exact": [
+        "-369172609779/536870912",
+        "-1476690439115/2147483648"
+      ],
+      "paid_gain": [
+        -687.6375708337873,
+        -687.6375708333217
+      ],
+      "raw_gain_before_fee": [
+        1776.3624291662127,
+        1776.3624291666783
+      ],
+      "seconds": 11.956863671,
+      "reused": false,
+      "sha": "6c31bb49c839c67b1c88c79fbcf6dcc619edc6348ea621490dfc6c985b42b8ce",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_path_rawselected.bin"
+    },
+    {
+      "arm": "path",
+      "id": 4,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 327,
+      "paid_exact": [
+        "-781433266299/1073741824",
+        "-3125733065195/4294967296"
+      ],
+      "paid_gain": [
+        -727.7664414597675,
+        -727.7664414595347
+      ],
+      "raw_gain_before_fee": [
+        1744.2335585402325,
+        1744.2335585404653
+      ],
+      "seconds": 11.865649312,
+      "reused": false,
+      "sha": "dc6d475a254e8a6f1cf814ca97031118b1d4b64cf725a7d1773ed60a97fdfa43",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_path_rawselected.bin"
+    },
+    {
+      "arm": "path",
+      "id": 4,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 326,
+      "paid_exact": [
+        "220627227959/2147483648",
+        "27578403495/268435456"
+      ],
+      "paid_gain": [
+        102.73755898652598,
+        102.73755898699164
+      ],
+      "raw_gain_before_fee": [
+        2566.737558986526,
+        2566.7375589869916
+      ],
+      "seconds": 9.697067154,
+      "reused": false,
+      "sha": "91eb2fb3e04bc8472b9092cc105c6370250055a5d6c80af84cca99bb33761328",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_path_rawselected.bin"
+    },
+    {
+      "arm": "path",
+      "id": 4,
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 326,
+      "paid_exact": [
+        "-8030594234373/4294967296",
+        "-2007648558593/1073741824"
+      ],
+      "paid_gain": [
+        -1869.76842451212,
+        -1869.7684245118871
+      ],
+      "raw_gain_before_fee": [
+        594.23157548788,
+        594.2315754881129
+      ],
+      "seconds": 8.10297672,
+      "reused": false,
+      "sha": "6cd070b7de7208596bed22efd90cd408e2ae7292cdceac2ec8267e29553e59e9",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_path_rawselected.bin"
+    },
+    {
+      "arm": "additive",
+      "id": "selected",
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 490,
+      "paid_exact": [
+        "2971652007979/1073741824",
+        "5943304015959/2147483648"
+      ],
+      "paid_gain": [
+        2767.566598932259,
+        2767.5665989327244
+      ],
+      "raw_gain_before_fee": [
+        6543.566598932259,
+        6543.566598932724
+      ],
+      "seconds": 11.083149661,
+      "reused": false,
+      "sha": "2c43df74a408a107905885639e24c1b82f38dd24a148eb45cf36f6af1dcca580",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_additive_rawselected.bin"
+    },
+    {
+      "arm": "additive",
+      "id": "selected",
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 491,
+      "paid_exact": [
+        "5925937575233/2147483648",
+        "11851875150467/4294967296"
+      ],
+      "paid_gain": [
+        2759.4797197883017,
+        2759.4797197885346
+      ],
+      "raw_gain_before_fee": [
+        6543.479719788302,
+        6543.479719788535
+      ],
+      "seconds": 10.84316326,
+      "reused": false,
+      "sha": "38eddb7b3d07da663bd968c51287432dbd415e995ce2136212513a782827ccde",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_additive_rawselected.bin"
+    },
+    {
+      "arm": "additive",
+      "id": "selected",
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 490,
+      "paid_exact": [
+        "7251775032605/4294967296",
+        "3625887516303/2147483648"
+      ],
+      "paid_gain": [
+        1688.4354484744836,
+        1688.4354484747164
+      ],
+      "raw_gain_before_fee": [
+        5464.435448474484,
+        5464.435448474716
+      ],
+      "seconds": 14.213602486,
+      "reused": false,
+      "sha": "5ca6fe5889d26e3f1d7d92e25dd5b5b6b703069dc577b4a731005db80f9e973e",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_additive_rawselected.bin"
+    },
+    {
+      "arm": "additive",
+      "id": "selected",
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 490,
+      "paid_exact": [
+        "-12734181947151/4294967296",
+        "-6367090973575/2147483648"
+      ],
+      "paid_gain": [
+        -2964.907779160654,
+        -2964.9077791604213
+      ],
+      "raw_gain_before_fee": [
+        811.0922208393458,
+        811.0922208395787
+      ],
+      "seconds": 7.728415022,
+      "reused": false,
+      "sha": "03305c6469ded82d4d1e57393763aa790fc7a57502572e87b5d6022b40e982c6",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_additive_rawselected.bin"
+    },
+    {
+      "arm": "sparse",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 342,
+      "paid_exact": [
+        "-4902908477191/4294967296",
+        "-4902908477189/4294967296"
+      ],
+      "paid_gain": [
+        -1141.5473365203943,
+        -1141.5473365199286
+      ],
+      "raw_gain_before_fee": [
+        1450.4526634796057,
+        1450.4526634800714
+      ],
+      "seconds": 14.150053128,
+      "reused": false,
+      "sha": "549460a48349c8754480fc106d8685045f748f7bd8b9631b4f4aafe0b1b1671e",
+      "module": "clutrr_phase71_sparse_edges",
+      "class_name": "SparseEdge",
+      "path": "clutrr_phase72_sparse_rawselected.bin"
+    },
+    {
+      "arm": "sparse",
+      "id": 0,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 343,
+      "paid_exact": [
+        "-5113717922465/4294967296",
+        "-5113717922463/4294967296"
+      ],
+      "paid_gain": [
+        -1190.630235351855,
+        -1190.6302353513893
+      ],
+      "raw_gain_before_fee": [
+        1409.369764648145,
+        1409.3697646486107
+      ],
+      "seconds": 11.052696204,
+      "reused": false,
+      "sha": "4e6a421ac288029dbc5d2ee4d562b6527a4b199bfa3f3260a2eafbbd29d13f08",
+      "module": "clutrr_phase71_sparse_edges",
+      "class_name": "SparseEdge",
+      "path": "clutrr_phase72_sparse_rawselected.bin"
+    },
+    {
+      "arm": "sparse",
+      "id": 0,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 342,
+      "paid_exact": [
+        "-27095766059/268435456",
+        "-433532256943/4294967296"
+      ],
+      "paid_gain": [
+        -100.93959442898631,
+        -100.93959442875348
+      ],
+      "raw_gain_before_fee": [
+        2491.0604055710137,
+        2491.0604055712465
+      ],
+      "seconds": 6.723632106,
+      "reused": false,
+      "sha": "f04eb10a7a69e2d8617210ca186556ecf8a9158281e6fbd84ef1e5a83b1835c5",
+      "module": "clutrr_phase71_sparse_edges",
+      "class_name": "SparseEdge",
+      "path": "clutrr_phase72_sparse_rawselected.bin"
+    },
+    {
+      "arm": "sparse",
+      "id": 0,
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 342,
+      "paid_exact": [
+        "-8568476682251/4294967296",
+        "-8568476682249/4294967296"
+      ],
+      "paid_gain": [
+        -1995.0039410616737,
+        -1995.003941061208
+      ],
+      "raw_gain_before_fee": [
+        596.9960589383263,
+        596.996058938792
+      ],
+      "seconds": 7.193062775,
+      "reused": false,
+      "sha": "d9aa1c7a85e161db941ffb22989f71e27b6b0b473614c8830bc8f9df43463b3d",
+      "module": "clutrr_phase71_sparse_edges",
+      "class_name": "SparseEdge",
+      "path": "clutrr_phase72_sparse_rawselected.bin"
+    },
+    {
+      "arm": "transfer_path",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 404,
+      "paid_exact": [
+        "269792945059/1073741824",
+        "1079171780237/4294967296"
+      ],
+      "paid_gain": [
+        251.26426020544022,
+        251.26426020567305
+      ],
+      "raw_gain_before_fee": [
+        3339.26426020544,
+        3339.264260205673
+      ],
+      "seconds": 9.24866208,
+      "reused": false,
+      "sha": "ee6170938354aa4b810d2017a1c114b4295f37b0532e42099d691a9d18aa9133",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_transfer_path_rawselected.bin"
+    },
+    {
+      "arm": "transfer_additive",
+      "id": 0,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 454,
+      "paid_exact": [
+        "1105161593169/4294967296",
+        "1105161593171/4294967296"
+      ],
+      "paid_gain": [
+        257.3154850790743,
+        257.31548507953994
+      ],
+      "raw_gain_before_fee": [
+        3745.3154850790743,
+        3745.31548507954
+      ],
+      "seconds": 6.304168363,
+      "reused": false,
+      "sha": "36c3ccc887c2d19814ba0bb18d086659d6e77581b04567b81601934b20086b29",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_transfer_additive_rawselected.bin"
+    },
+    {
+      "arm": "global",
+      "id": 4,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 327,
+      "paid_exact": [
+        "1679906514261/4294967296",
+        "839953257131/2147483648"
+      ],
+      "paid_gain": [
+        391.13371499371715,
+        391.13371499395
+      ],
+      "raw_gain_before_fee": [
+        2863.133714993717,
+        2863.13371499395
+      ],
+      "seconds": 7.109969211,
+      "reused": false,
+      "sha": "29e58340d72e2cb8ac57891f9d2a94c9d9912e539dd6e6a9854e340c73170de6",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_global_rawselected.bin"
+    },
+    {
+      "arm": "global",
+      "id": 4,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 327,
+      "paid_exact": [
+        "534939709087/1073741824",
+        "1069879418175/2147483648"
+      ],
+      "paid_gain": [
+        498.2014271309599,
+        498.2014271314256
+      ],
+      "raw_gain_before_fee": [
+        2970.20142713096,
+        2970.2014271314256
+      ],
+      "seconds": 10.090615257,
+      "reused": false,
+      "sha": "cb84da5b8371e6698fc433ec7ed0c6666eaa99843e07f19fe08ca7754382adc7",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_global_rawselected.bin"
+    },
+    {
+      "arm": "global",
+      "id": 4,
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 327,
+      "paid_exact": [
+        "-4014862597201/2147483648",
+        "-8029725194401/4294967296"
+      ],
+      "paid_gain": [
+        -1869.566085376311,
+        -1869.5660853760783
+      ],
+      "raw_gain_before_fee": [
+        602.4339146236889,
+        602.4339146239217
+      ],
+      "seconds": 8.934876824,
+      "reused": false,
+      "sha": "3b1da9f536c311ebe3e0224e09a825be57b7210daca8423916beaebcbb6e8dff",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_global_rawselected.bin"
+    },
+    {
+      "arm": "path",
+      "id": 3,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 298,
+      "paid_exact": [
+        "-4168002618123/4294967296",
+        "-4168002618121/4294967296"
+      ],
+      "paid_gain": [
+        -970.4387323285919,
+        -970.4387323281262
+      ],
+      "raw_gain_before_fee": [
+        1269.5612676714081,
+        1269.5612676718738
+      ],
+      "seconds": 9.315961856,
+      "reused": false,
+      "sha": "fcc3cf02c9dfe86a558d61583ff9ba9fcef5a53356113125912900b98c29f67a",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_path_rawselected.bin"
+    },
+    {
+      "arm": "path",
+      "id": 3,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 298,
+      "paid_exact": [
+        "199772766457/4294967296",
+        "99886383229/2147483648"
+      ],
+      "paid_gain": [
+        46.51322179869749,
+        46.51322179893032
+      ],
+      "raw_gain_before_fee": [
+        2286.5132217986975,
+        2286.5132217989303
+      ],
+      "seconds": 8.872327947,
+      "reused": false,
+      "sha": "90f76eebaee6233b4f4467a860c70a6a76da0b1542cf10d2a694384d4a6497b0",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_path_rawselected.bin"
+    },
+    {
+      "arm": "path",
+      "id": 3,
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 298,
+      "paid_exact": [
+        "-3570256383679/2147483648",
+        "-7140512767357/4294967296"
+      ],
+      "paid_gain": [
+        -1662.530183642637,
+        -1662.5301836424042
+      ],
+      "raw_gain_before_fee": [
+        577.469816357363,
+        577.4698163575958
+      ],
+      "seconds": 10.292950608,
+      "reused": false,
+      "sha": "2e56b40818cf562cafedf81e12994d4cdb68ee0a834e7d6335f8a0c480546f53",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_path_rawselected.bin"
+    },
+    {
+      "arm": "additive",
+      "id": "matched",
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 322,
+      "paid_exact": [
+        "-677970441761/4294967296",
+        "-21186576305/134217728"
+      ],
+      "paid_gain": [
+        -157.85229433351196,
+        -157.85229433327913
+      ],
+      "raw_gain_before_fee": [
+        2274.147705666488,
+        2274.147705666721
+      ],
+      "seconds": 7.490263169,
+      "reused": false,
+      "sha": "991796731bc57ad3f4bcc798430299b7f4b83f9cfc45de1f98b7f0ddd311fabc",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_additive_rawselected.bin"
+    },
+    {
+      "arm": "additive",
+      "id": "matched",
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 322,
+      "paid_exact": [
+        "1476505263165/4294967296",
+        "738252631583/2147483648"
+      ],
+      "paid_gain": [
+        343.7756707810331,
+        343.77567078126594
+      ],
+      "raw_gain_before_fee": [
+        2775.775670781033,
+        2775.775670781266
+      ],
+      "seconds": 8.887994546,
+      "reused": false,
+      "sha": "b38338d2debd7ef5d09e702e537566a96156e58edb6ce2c5140b8f82bd4018fb",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_additive_rawselected.bin"
+    },
+    {
+      "arm": "additive",
+      "id": "matched",
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 322,
+      "paid_exact": [
+        "-7851575107607/4294967296",
+        "-3925787553803/2147483648"
+      ],
+      "paid_gain": [
+        -1828.0872860008385,
+        -1828.0872860006057
+      ],
+      "raw_gain_before_fee": [
+        603.9127139991615,
+        603.9127139993943
+      ],
+      "seconds": 7.929042909,
+      "reused": false,
+      "sha": "7ba3302a7a0b7d8c39acdaf9cb69734d1105737e07a49650d927564943cc1754",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head",
+      "path": "clutrr_phase72_additive_rawselected.bin"
+    },
+    {
+      "arm": "global",
+      "id": 3,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 299,
+      "paid_exact": [
+        "-223815274945/536870912",
+        "-895261099779/2147483648"
+      ],
+      "paid_gain": [
+        -416.8884362000972,
+        -416.88843619963154
+      ],
+      "raw_gain_before_fee": [
+        1831.1115637999028,
+        1831.1115638003685
+      ],
+      "seconds": 9.009294666,
+      "reused": false,
+      "sha": "6267faba07557d99feb09f21655eee5e606723a6ba5ea94947ab5601132f5d38",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_global_rawselected.bin"
+    }
+  ],
+  "excluded": [
+    {
+      "arm": "global",
+      "id": 4,
+      "gate": [
+        1,
+        16383
+      ],
+      "upper": "1016041933507/2147483648"
+    },
+    {
+      "arm": "path",
+      "id": 3,
+      "gate": [
+        1,
+        16383
+      ],
+      "upper": "-3815825265369/4294967296"
+    },
+    {
+      "arm": "additive",
+      "id": "matched",
+      "gate": [
+        1,
+        16383
+      ],
+      "upper": "-20362068063/268435456"
+    },
+    {
+      "arm": "global",
+      "id": 3,
+      "gate": [
+        1,
+        16383
+      ],
+      "upper": "-719172423403/2147483648"
+    }
+  ],
+  "actual_native_scores": 28,
+  "seconds": 353.19436761199904,
+  "baseline": {
+    "path": "clutrr_phase72_raw_ppm_copy.bin",
+    "sha": "4f987b6fbde167a3eaad98ae9938ab78478182dc6d51271c7dcc1e811e81da2b",
+    "depth": 10,
+    "capacity": 602511312,
+    "K": 48,
+    "a": 31,
+    "b": 1
+  },
+  "memory": 4054558720,
+  "native_seconds": 312.04104117609216
+}

@@ -1,0 +1,136 @@
+{
+  "scope": "source answer-bank common prior control, not raw OFF; actual same baseline",
+  "best": {
+    "arm": "prior",
+    "id": 0,
+    "gate": [
+      1,
+      1
+    ],
+    "bytes": 216,
+    "paid_exact": [
+      "-1326939210697/2147483648",
+      "-165867401337/268435456"
+    ],
+    "paid_gain": [
+      -617.9042210322805,
+      -617.9042210318148
+    ],
+    "raw_gain_before_fee": [
+      966.0957789677195,
+      966.0957789681852
+    ],
+    "seconds": 10.621783271,
+    "sha": "5127bbc5e66d61d9239a81fbe4c733caebc93c2c7ab4b1c26e1fea2b4ac725a1",
+    "module": "clutrr_phase68_compact",
+    "class_name": "Compact",
+    "path": "clutrr_phase72_prior_rawselected.bin"
+  },
+  "rows": [
+    {
+      "arm": "prior",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 216,
+      "paid_exact": [
+        "-11114510790485/4294967296",
+        "-2778627697621/1073741824"
+      ],
+      "paid_gain": [
+        -2587.798701246502,
+        -2587.798701246269
+      ],
+      "raw_gain_before_fee": [
+        -1003.7987012465019,
+        -1003.798701246269
+      ],
+      "seconds": 10.670019855,
+      "sha": "c0a15ff1350ea21f527d5d8ae4c8adc424aa99f7853b7f6479611b4caab7d864",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_prior_rawselected.bin"
+    },
+    {
+      "arm": "prior",
+      "id": 0,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 217,
+      "paid_exact": [
+        "-177794831393/67108864",
+        "-11378869209151/4294967296"
+      ],
+      "paid_gain": [
+        -2649.3494420200586,
+        -2649.349442019826
+      ],
+      "raw_gain_before_fee": [
+        -1057.3494420200586,
+        -1057.3494420198258
+      ],
+      "seconds": 7.735934291,
+      "sha": "bd7f40fb4e5a42dc49448f31e8dec2fdfa55d3da816410efe2b88f92d71571cc",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_prior_rawselected.bin"
+    },
+    {
+      "arm": "prior",
+      "id": 0,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 216,
+      "paid_exact": [
+        "-1326939210697/2147483648",
+        "-165867401337/268435456"
+      ],
+      "paid_gain": [
+        -617.9042210322805,
+        -617.9042210318148
+      ],
+      "raw_gain_before_fee": [
+        966.0957789677195,
+        966.0957789681852
+      ],
+      "seconds": 10.621783271,
+      "sha": "5127bbc5e66d61d9239a81fbe4c733caebc93c2c7ab4b1c26e1fea2b4ac725a1",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_prior_rawselected.bin"
+    },
+    {
+      "arm": "prior",
+      "id": 0,
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 216,
+      "paid_exact": [
+        "-4710304892833/4294967296",
+        "-147197027901/134217728"
+      ],
+      "paid_gain": [
+        -1096.7033200042788,
+        -1096.703320004046
+      ],
+      "raw_gain_before_fee": [
+        487.2966799957212,
+        487.29667999595404
+      ],
+      "seconds": 11.10695515,
+      "sha": "41b77a159daf8957b6f5410337f30bb598d1b77cb116b82c1604c434059e219c",
+      "module": "clutrr_phase68_compact",
+      "class_name": "Compact",
+      "path": "clutrr_phase72_prior_rawselected.bin"
+    }
+  ],
+  "seconds": 84.20478826999897
+}

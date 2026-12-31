@@ -1,0 +1,205 @@
+{
+  "scope": "source-frozen unused TRAIN prospective natural-language transfer, no official TEST replay",
+  "test_not_generated": true,
+  "source_csv_sha": "38963d01a20789acdd38bc4a338f59070457928072f018657c9cb59e6d7447de",
+  "fit_raw_sha": "79d3fb236d3b2cacfaa751573309309d59aadd76a24c8c153d357dd9504481b3",
+  "holdout_ID_sha": "6dc0da2c4531799508b5db4a526f458430a2a4dd3b39b29cee1903c0f3f956ce",
+  "source_sha": {
+    "prereg_clutrr_phase72.md": "e04fa694b070b80696db52d0572661876f8125374e43d366d66455e6e4b681d1",
+    "prereg_clutrr_phase72_test.md": "4704d8972742dff8b5ad8289a51e985a0eb98878e38e2d31882b7c336f38e596",
+    "clutrr_phase72_adapter.py": "2295efd79557ff84b4dccd861ce76715f21df675425450534207de239ee79d0e",
+    "clutrr_phase72_eval.py": "bf92907aff320327315e83b2db458be1b749221cbfa62f819b515759b8716510",
+    "clutrr_phase72_freeze.py": "69950a29455bb09783b392b0dc0d39a7d102f935caf065056a820376e91b56aa",
+    "clutrr_phase72_fit.raw": "79d3fb236d3b2cacfaa751573309309d59aadd76a24c8c153d357dd9504481b3",
+    "clutrr_phase72_fit_meta.json": "d9d72e7be894fbf068cd909cbeceaa2428253143a606623fba494119726d9c9b",
+    "clutrr_train_only.csv": "38963d01a20789acdd38bc4a338f59070457928072f018657c9cb59e6d7447de",
+    "clutrr_phase72_holdout_ids.json": "6dc0da2c4531799508b5db4a526f458430a2a4dd3b39b29cee1903c0f3f956ce",
+    "clutrr_phase72_support.json": "9257c1428b13d0c38ade6cf581d0cd4686ade871a8432a4374d0ddada5d7d598",
+    "clutrr_phase68_schema.py": "a65ea0d06fa54deed70d09e9de451c71bda6ad27538dacd616e9a4c8175e7ec4",
+    "clutrr_phase68_schema.bin": "cf5c715343a88861ef3c0fff3e2e1f89e2c31c61506eaaf6073d2c482238e805",
+    "clutrr_phase68_heads.py": "a91101e1759324cc5f97fe21cc07e3e750a482a3df5dc4c82fe2865d6e63a51e",
+    "clutrr_phase68_compact.py": "aff83bb77163c2c54df2c20f8f20a4475c517848b3f04d64e80d5edeac27c5a8",
+    "clutrr_phase68_additive.py": "54ffadb04decf39fa1dbbee4ae8e07df6f698d66a3bc4bcfad8c430cc9d2e96a",
+    "clutrr_phase71_edge.py": "7d124d02daf54476d9ee0ad1e1aa6c06aea4ca22c24a3c1f98c1b2dfb1096398",
+    "clutrr_phase71_projection.py": "08520839d100fe9d6d33e0532a71bc008527dc9c77085350cbef1864e66172a6",
+    "clutrr_phase71_joint_birth.py": "a69f5d7fb3bc643572e572f6cdea7a46871dd0ef6ac7965439a508aed3df1eea",
+    "clutrr_phase71_sparse_edges.py": "045d9d8de598a8a362cc29186520b7afac00c5183942836aa68eb4e98a0cbecf",
+    "clutrr_phase72_raw_baseline.py": "06054a8178ffe5f12ff45608a30e8d05e1d45302e9212f7fc504e43f0066fb67",
+    "clutrr_phase72_raw_ppm_result.json": "6ae3717167bcca587b574cb9d3e4bf21578d2ed3aedc25661960320cf683fffc",
+    "clutrr_phase72_raw_ppm_base_selection.json": "c6208d6a31aa8f4418770dbd37fceafac2ff9a7cbb76cc9a463b6ee3962e0801",
+    "clutrr_phase72_heads.py": "244abf92f06b700f02d3a13310e9bb94a1ac80c316a3638fe46c7f5c915ebf56",
+    "clutrr_phase72_heads_result.json": "5bae78d34ba30bfdac1db44ee9747b3c27cb1bca3188a64ce8052ba334deb9c5",
+    "clutrr_phase72_additive.py": "d1f9ab3cb98607c73bb0a7d4f076e4d836be09a0b13637233d76580b4813edca",
+    "clutrr_phase72_additive_result.json": "f52f565d51228a4d4cfc725c64ba6feb7ff22fe1f8d965d3c46824d6d678ca72",
+    "clutrr_phase72_sparse.py": "958d3b859672ad03c596237886d87b1f28cc28c256bf5cfb12a265fb419ea2a4",
+    "clutrr_phase72_sparse_result.json": "22429f8e17760fc4c0244444697d1c5015cce8bc6de88408ec08b895fd109245",
+    "clutrr_phase72_pac.py": "a6d73564e1bc22fc0dd249e3628c806b27b1b1e49c2786ca68396090fae8478c",
+    "clutrr_phase72_pac_selected_result.json": "f838dfecd09d6e6afeb93444f184e641ce52d116d4e3a7d85340e9f57f750078",
+    "clutrr_phase72_pair.py": "0bc785b0d28cacf0fc721eddea98e98493bfcc50f72d2afc9452137d22a064b9",
+    "clutrr_phase72_pair_result.json": "b7a120caf324318d4c5e08f0b948e3fdb5b1e345aa70c70448771a9fe23b4f82",
+    "clutrr_phase72_pair_stream.py": "448ae0449ea58f863c25fffbc7f26d423988a11b2c4397fb4764ae42ae45041e",
+    "clutrr_phase72_pair_stream_result.json": "82d51fc2cddca99954cc12e44bdd0befda0830019b4b9e5ce07f7fab589a489c",
+    "clutrr_phase72_score.py": "211cb7244ddd23d4255dbd689a8daa1f0042ae5ef488932e0a39ada9297c0707",
+    "clutrr_phase72_score_result.json": "896d905357751916c78050b3ef13146ed1f6934ec4ba2154f97cdab9c065f893",
+    "clutrr_phase72_prior_score.py": "4fd17439f21a81695462a76473f1550efa8ff6f836d65e4b66b8dcab6a3e0447",
+    "clutrr_phase72_prior_score_result.json": "095a24a6733f977173975078eba52704156a8aa8eab7eb63489955b2eb61c9f3",
+    "clutrr_phase72_pair_stream_score.py": "a01e6fee743380ef400684f8d2960d839d323d8503557c58ec1891b5991c0736",
+    "clutrr_phase72_pair_stream_score_result.json": "90da61f22fae1942108f876a8a3c3ed94b74cabac0a690430da3674546404562",
+    "path_action_controller.py": "b0942dfd855411ebcd145f963ac1ab1ced1d044bb73f9213f29e0191fdfccc09",
+    "path_action_pair.py": "251ad9134af786a1cf13f205e1669d8d92ba2b4dea07352c86a2e834efc8d3f9",
+    "path_action_spike.py": "696b5f6e9d1437cf6bdb67b4ad783d2907046252f805b5831e7fadc0be8d46a4",
+    "path_action_stream.py": "06ccd86a2403074f3f29ec3a3f52fec68a00ec4a3ce4d5bb5e5893b67fc999dc",
+    "compact_occupancy.py": "81599f646e28f33b316d7fedd4aba6ee0eb55e089a9496925b134bc4b5930641",
+    "interaction_birth.py": "c9b95dbbdcd119ffeeea88ab2f511db2831efa7bb71686c5745ca6d88231addf",
+    "operator_syntax.py": "ed610d839a2e63d61f13825829669ebd53f90ce4fcc29fcd19b1f69239519187",
+    "operator_syntax_fit.py": "9221bf0507593ff4073b3d7d63f04ba5fd5f2e7ff0e02159fbe11bd6c9629f5d",
+    "binary_composition_learning.py": "73035fe3b36aa78a40bf3103c6490c717f6372bfdce6d415afc8046adb8545cc",
+    "raw_lexical_odds.py": "eec26802d2b60dcb8816e6e4f722f80b7bc68a45a5c998cf03ba65f952b134fb",
+    "raw_record_schema.py": "3be54a13cf946e309aa2793a046a20b5482338ba1d5a28c872ab0017cef233fd",
+    "raw_semantic_launch_world.py": "cb6690c2971e4bf27fe1821a42743d285176100762d6497dc21df3d7a32c6576",
+    "semantic_shared_renewal_io.py": "e1dd1546a72e1c29ce269cbd3e0714021319b124f651ab54c36a47911adf402a",
+    "raw_semantic_gate_select_world.py": "b556f134cf8dfeef18535dc4e46f9e31c9be17ea6b612cd1533247c064107775",
+    "raw_semantic_prompt_affine_assay.py": "52dd8f25336a8de66a748c70a2f5664b4e4c6bd99131e81fb298d1491696d075",
+    "semantic_prompt_affine.py": "920cb98d5ba713aa96dbc09c175da1622065f63ac6f812ec282d72bfbd9ddcf2",
+    "semantic_prompt_packet.py": "0c815f1f022610474b80c2d7523e867a134e234a09fa6c348cddfc3f45d5c326",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "ctw_mdl.py": "6c7f9e5fde51e9b16f18a4247b10690bbbfa008911cd42e80f9ed4896a26cc08",
+    "libsemantic_shared_renewal_io.so": "62d509357dd80a012421eb28d806458034f6381ff53f8dc7a35c2fff7cdf8b80",
+    "semantic_prompt_affine": "152f8e11bea8b62b42dcf281782e67ac4654cdaeb108ac60d30d1d9baf465a90",
+    "clutrr_phase72_additive_rawselected.bin": "2c43df74a408a107905885639e24c1b82f38dd24a148eb45cf36f6af1dcca580",
+    "clutrr_phase72_global_rawselected.bin": "6099e30eae25cf350e17baa1161f27a99a63f8fa2f4d7dc04ab236e14f2830b8",
+    "clutrr_phase72_path_rawselected.bin": "91eb2fb3e04bc8472b9092cc105c6370250055a5d6c80af84cca99bb33761328",
+    "clutrr_phase72_sparse_rawselected.bin": "f04eb10a7a69e2d8617210ca186556ecf8a9158281e6fbd84ef1e5a83b1835c5",
+    "clutrr_phase72_transfer_path_rawselected.bin": "ee6170938354aa4b810d2017a1c114b4295f37b0532e42099d691a9d18aa9133",
+    "clutrr_phase72_transfer_additive_rawselected.bin": "36c3ccc887c2d19814ba0bb18d086659d6e77581b04567b81601934b20086b29",
+    "clutrr_phase72_prior_rawselected.bin": "5127bbc5e66d61d9239a81fbe4c733caebc93c2c7ab4b1c26e1fea2b4ac725a1",
+    "clutrr_phase72_pair_stream_rawselected.bin": "6aae4eed97de7aebe005d8769c9a54e403e05788a4fbf72ebd59705f942e1c1c",
+    "clutrr_phase72_raw_ppm_copy.bin": "4f987b6fbde167a3eaad98ae9938ab78478182dc6d51271c7dcc1e811e81da2b",
+    "ctw_core.py": "b227e753389e010ec74a1680a3e7ce5ecbf083f24c3a97d64b0ecb2bf5ac87c9",
+    "certified_log_accumulation.py": "8aae9463bc4cb3ec9a73991e834e3d573f0c3bb54efe177e49fd3979d7773cfb",
+    "gcd_product_compare.py": "fb4658c59e543ec14cc12093353319896b6b3ca3f6f4b261b923f7a58a788ba6",
+    "causal_schema_rpr.py": "d3a62daf31bc6b9cf13a5428227c1f183e454e424de5c035e875456e15036bf6",
+    "raw_semantic_deploy.py": "d9b0f9ea29d8c5e2faf4e2b27631c35b8953bcb22595cc00a4ee3e6b6bccb96e",
+    "graphlog_assay.py": "7e4b91daba25cdefc7dbe1513da0ff11bc4e404fae98e1450f3c7af8329de93d",
+    "grouped_composition_learner.py": "146744f4702b36cc2f71795ea5d8f1dad27921e2cbd00d0a0abc252d78cc650e",
+    "raw_graph_controls.py": "8945b4d8b13f185a0d3b50d816515d5a1c9eb971503b80ddfdd55c299c5602a8",
+    "raw_semantic_context.py": "1fda83ee7ca14022f2466c742e65bac74ea5dc07e0f80b06f81ee79395e6c31f",
+    "raw_semantic_launch.py": "664ac775b12984f961fd156cac403fe1578b1559fc236e2a5c19fee9ad6c8148",
+    "weighted_composition_chart.py": "971e32a6441f79ad8ee82e1faf61455d8071c0b2a885c167ecad9dce5aaed292",
+    "integer_composition_chart.py": "81b8912bb9b273a6acf8c6505b1628215b6f10a28ed888e3af58664adaf795b0",
+    "raw_semantic_heads.py": "169d467c735ccaaeac83909210df233fed52fb5c566a650d91e2fcfc344da1f5",
+    "weighted_grammar_codec.py": "be6f715fb0085c15f6f3a1e79f8edf00106d684dc56e07e567b24e362ec33111",
+    "weighted_grammar_renewal.py": "37aea9b6da50e0f5fbe7349c5f4b8e0ec6b7d6567b6306686daaf197593a6c13",
+    "raw_graph_role_fit.py": "cfb0d92c1f74cd6aacff0fa743c32474e96c2f3043ad14748cda4eda5534504e",
+    "weighted_composition_fit.py": "9d5b49a56888ec2236e4a0cc4b3df8e34dbab497d5a19366f6933ebcc62b9546",
+    "raw_graph_role_deploy.py": "7876a79f27f2dd220984bc466e6c033cf18a9a86d572faf5047a4931cd1fd42e",
+    "weighted_success_composition.py": "0587a77ade2b8bb77ee7b1897ac772f2cfd2d51e389dc7af42ea8f0ca20d6628",
+    "dm_math_phase69_polynomial.py": "c8c0866a54554a7e786afcdb22209669ecafabac40fac440ab15f2c04ccf7f04"
+  },
+  "models": {
+    "additive": {
+      "path": "clutrr_phase72_additive_rawselected.bin",
+      "sha": "2c43df74a408a107905885639e24c1b82f38dd24a148eb45cf36f6af1dcca580",
+      "module": "clutrr_phase68_additive",
+      "class": "Head",
+      "bytes": 490,
+      "source_paid": [
+        2767.566598932259,
+        2767.5665989327244
+      ]
+    },
+    "global": {
+      "path": "clutrr_phase72_global_rawselected.bin",
+      "sha": "6099e30eae25cf350e17baa1161f27a99a63f8fa2f4d7dc04ab236e14f2830b8",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact",
+      "bytes": 350,
+      "source_paid": [
+        673.0683552990668,
+        673.0683552992996
+      ]
+    },
+    "path": {
+      "path": "clutrr_phase72_path_rawselected.bin",
+      "sha": "91eb2fb3e04bc8472b9092cc105c6370250055a5d6c80af84cca99bb33761328",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact",
+      "bytes": 326,
+      "source_paid": [
+        102.73755898652598,
+        102.73755898699164
+      ]
+    },
+    "sparse": {
+      "path": "clutrr_phase72_sparse_rawselected.bin",
+      "sha": "f04eb10a7a69e2d8617210ca186556ecf8a9158281e6fbd84ef1e5a83b1835c5",
+      "module": "clutrr_phase71_sparse_edges",
+      "class": "SparseEdge",
+      "bytes": 342,
+      "source_paid": [
+        -100.93959442898631,
+        -100.93959442875348
+      ]
+    },
+    "transfer_path": {
+      "path": "clutrr_phase72_transfer_path_rawselected.bin",
+      "sha": "ee6170938354aa4b810d2017a1c114b4295f37b0532e42099d691a9d18aa9133",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact",
+      "bytes": 404,
+      "source_paid": [
+        251.26426020544022,
+        251.26426020567305
+      ]
+    },
+    "transfer_additive": {
+      "path": "clutrr_phase72_transfer_additive_rawselected.bin",
+      "sha": "36c3ccc887c2d19814ba0bb18d086659d6e77581b04567b81601934b20086b29",
+      "module": "clutrr_phase68_additive",
+      "class": "Head",
+      "bytes": 454,
+      "source_paid": [
+        257.3154850790743,
+        257.31548507953994
+      ]
+    },
+    "prior": {
+      "path": "clutrr_phase72_prior_rawselected.bin",
+      "sha": "5127bbc5e66d61d9239a81fbe4c733caebc93c2c7ab4b1c26e1fea2b4ac725a1",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact",
+      "bytes": 216,
+      "source_paid": [
+        -617.9042210322805,
+        -617.9042210318148
+      ]
+    },
+    "pair_stream": {
+      "path": "clutrr_phase72_pair_stream_rawselected.bin",
+      "sha": "6aae4eed97de7aebe005d8769c9a54e403e05788a4fbf72ebd59705f942e1c1c",
+      "module": "clutrr_phase72_pac",
+      "class": "PACHead",
+      "bytes": 279,
+      "source_paid": [
+        -983.8076675303746,
+        -983.8076675301418
+      ]
+    }
+  },
+  "baseline": {
+    "path": "clutrr_phase72_raw_ppm_copy.bin",
+    "sha": "4f987b6fbde167a3eaad98ae9938ab78478182dc6d51271c7dcc1e811e81da2b",
+    "depth": 10,
+    "capacity": 602511312,
+    "K": 48,
+    "a": 31,
+    "b": 1
+  },
+  "source_score_status": "unresolved source candidate tail",
+  "native_seconds": 312.04104117609216,
+  "native_memory": 4054558720,
+  "prompt_seconds": 264.19273072948266,
+  "prompt_budget_scope": "prior actual complete 1146-case aggregate elapsed \u00d7 current requested count/prior count \u00d7 actual depth ratio \u00d7 actual head count/prior5",
+  "source_records": 8016,
+  "reserved_prompt_groups": 1000
+}

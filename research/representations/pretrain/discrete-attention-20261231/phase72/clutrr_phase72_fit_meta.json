@@ -1,0 +1,18 @@
+{
+  "scope": "evaluator-only predetermined unused TRAIN prompt-group holdout; old TEST prompt hashes exclusion only, no labels exposed",
+  "source_csv_sha": "38963d01a20789acdd38bc4a338f59070457928072f018657c9cb59e6d7447de",
+  "records": 8016,
+  "raw_bytes": 1619654,
+  "raw_sha": "79d3fb236d3b2cacfaa751573309309d59aadd76a24c8c153d357dd9504481b3",
+  "train_prompt_groups": 8016,
+  "eligible_unused_prompt_groups": 6446,
+  "reserved_prompt_groups": 1000,
+  "prior_fit_prompt_groups": 2570,
+  "prior_fit_prompt_groups_excluded_old_test": 0,
+  "overlap_old_test_groups": 0,
+  "invalid_framing": 0,
+  "duplicate_raw_records": 58,
+  "holdout_ID_sha": "6dc0da2c4531799508b5db4a526f458430a2a4dd3b39b29cee1903c0f3f956ce",
+  "test_not_materialized": true,
+  "source": "documented official CLUTRR gen_train23_test2to10/train.csv"
+}

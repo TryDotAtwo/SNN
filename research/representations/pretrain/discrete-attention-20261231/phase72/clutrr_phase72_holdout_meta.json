@@ -1,0 +1,7 @@
+{
+  "scope": "new unused official TRAIN holdout; not official TEST; same fixed prompt groups",
+  "prompt_groups": 1000,
+  "records": 1000,
+  "raw_sha": "4b0eef7594130fb94cbdcb54956dea2d7f4ad5228c99c7accded22f7d5368e2b",
+  "raw_bytes": 214950
+}

@@ -1,0 +1,56 @@
+{
+  "scope": "source-only previously learned feature bank, complete 2-state action monoid for offered bank; actual paid complete wrapper, ongoing precision cap; no test",
+  "records": 8016,
+  "groups": 1187,
+  "keys": 6,
+  "paths": 209,
+  "path_tokens": 676,
+  "weight_records": 1308,
+  "action_bank": {
+    "complete": true,
+    "reason": null,
+    "occupancy_classes": 3968,
+    "method": "algebra",
+    "allow_reset": true,
+    "skeletons": 64,
+    "shadow_pruned": 0,
+    "quotient_columns": 192,
+    "local_syndromes": 729,
+    "endpoint_offers": 4096,
+    "peak_syndrome_records": 64,
+    "direct_assignments": 0
+  },
+  "bank_seconds": 12.845387323002797,
+  "trials": [
+    {
+      "bits": 1,
+      "ratio": [
+        -64.0,
+        -64.0
+      ],
+      "candidate_bytes": 349,
+      "action_bytes": 341,
+      "actions": 0,
+      "complete": true,
+      "seconds": 290.120133892,
+      "solved": 3968,
+      "pruned": 0
+    },
+    {
+      "bits": 2,
+      "ratio": [
+        -64.0,
+        -64.0
+      ],
+      "candidate_bytes": 349,
+      "action_bytes": 341,
+      "actions": 0,
+      "complete": false,
+      "seconds": 4.956068958003016,
+      "solved": 0,
+      "pruned": 0
+    }
+  ],
+  "seconds": 312.0454774910031,
+  "positive": false
+}

@@ -1,0 +1,70 @@
+{
+  "scope": "same expanded FIT complete offered <=2-key class if both generation and widths complete; bounded actual streaming; no test",
+  "records": 8016,
+  "data": {
+    "keys": 25829,
+    "paths": 6916,
+    "groups": 6182,
+    "path_tokens": 611650,
+    "weight_records": 6919
+  },
+  "bank_bytes_cap": 67,
+  "cache_bytes_cap": 29480,
+  "compact_key_bytes": 2,
+  "conditional_paid": [
+    43.179759443039075,
+    43.179759443504736
+  ],
+  "source_cp_bytes": 278,
+  "actions": 2,
+  "positive": true,
+  "result": {
+    "complete": false,
+    "full_complete": false,
+    "universal_raw_gain_bits_upper": 36812,
+    "reason": "path/controller deadline",
+    "actual_bytes": 270,
+    "gain_floor": 107,
+    "pending_batch": 0,
+    "generation_work": 40944587,
+    "score_work": 17571594,
+    "peak_generation_named_records": 2127623,
+    "peak_score_named_records": 0,
+    "peak_batch_encoded_payload_bytes": 0,
+    "peak_cache_encoded_payload_bytes": 29480,
+    "seconds": 308.1055332679971,
+    "counts": {
+      "pairs_generated": 641,
+      "action_maps": 5761,
+      "compact_candidates": 4597,
+      "profiles": 4190,
+      "onebit_solves": 4151,
+      "zero": 736,
+      "cache_evictions": 4117,
+      "cache_hits": 407,
+      "accepted": 3,
+      "fee_bound": 428,
+      "exact_ceiling_pruned": 38
+    },
+    "include_singles": true,
+    "pairs_first": true,
+    "scope": "exact paid optimum in completed declared pair menu (plus singles iff include_singles)/spike or full canonical row menu; caps partial universal raw upper; encoded payload plus separate Python/bitset/limb overhead",
+    "join": {
+      "features": 25829,
+      "admitted": 25829,
+      "wild": 25829,
+      "direct_pairs": 333555706,
+      "prefix_work": 667137241,
+      "mode": "direct",
+      "prefix_records": 0
+    },
+    "profile_payload_bytes": 16024,
+    "profile_methods": {
+      "sparse": 4190
+    },
+    "profile_word_ops": 0,
+    "profile_active_scans": 14682626
+  },
+  "seconds": 312.7337515929976,
+  "matched": 8016
+}

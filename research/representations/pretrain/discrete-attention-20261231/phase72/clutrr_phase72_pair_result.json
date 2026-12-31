@@ -1,0 +1,46 @@
+{
+  "scope": "expanded FIT complete offered one/two-key action monoid, exact lowest-width readout; source-only no global optimum",
+  "records": 8016,
+  "data": {
+    "keys": 25829,
+    "paths": 6916,
+    "groups": 6182,
+    "path_tokens": 611650,
+    "weight_records": 6919
+  },
+  "action_bank": {
+    "complete": false,
+    "reason": "named path/controller records",
+    "method": "join",
+    "occupancy_classes": 440,
+    "pairs_generated": 0,
+    "combined_action_maps": 35382,
+    "single_maps": 35381,
+    "zero_credit_maps": 12093,
+    "fee_pruned_maps": 22588,
+    "seconds": 23.10019134000322,
+    "scope": "complete paid optimum value only for <=2 distinct offered lexical keys if complete; excluded maps certified no strict paid gain",
+    "prep_records": 732857,
+    "join": {
+      "features": 25829,
+      "admitted": 25829,
+      "wild": 25829,
+      "direct_pairs": 333555706,
+      "prefix_work": 667137241,
+      "mode": "direct",
+      "prefix_records": 0
+    }
+  },
+  "complete": false,
+  "conditional_paid": [
+    -64.0,
+    -64.0
+  ],
+  "source_cp_bytes": 253,
+  "actions": 0,
+  "timings": {
+    "total": 27.060473281999293,
+    "readout": 228
+  },
+  "positive": false
+}

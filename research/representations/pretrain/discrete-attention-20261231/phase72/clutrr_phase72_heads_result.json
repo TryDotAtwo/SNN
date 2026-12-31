@@ -1,0 +1,175 @@
+{
+  "global": {
+    "scope": "conditional KT ticket code-paid split proposals; full raw exact selection separate",
+    "features": 2470,
+    "checks": 25660,
+    "steps": [
+      {
+        "proposal_paid_gain": 1225.8873971471462,
+        "feature_bytes": 10,
+        "delta_bytes": 40,
+        "left": 6962,
+        "right": 1054
+      },
+      {
+        "proposal_paid_gain": 1396.5859096691756,
+        "feature_bytes": 6,
+        "delta_bytes": 41,
+        "left": 5784,
+        "right": 1178
+      },
+      {
+        "proposal_paid_gain": 708.4011608762212,
+        "feature_bytes": 6,
+        "delta_bytes": 45,
+        "left": 4900,
+        "right": 884
+      },
+      {
+        "proposal_paid_gain": 1258.6944794834544,
+        "feature_bytes": 8,
+        "delta_bytes": 35,
+        "left": 4056,
+        "right": 844
+      },
+      {
+        "proposal_paid_gain": 364.46094028931293,
+        "feature_bytes": 5,
+        "delta_bytes": 33,
+        "left": 3568,
+        "right": 488
+      }
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "bytes": 296,
+        "conditional_nll": 32010.644821109046,
+        "leaves": 1,
+        "matched": 8016,
+        "seconds": 2.075596841998049
+      },
+      {
+        "stage": 1,
+        "bytes": 336,
+        "conditional_nll": 30464.7574239619,
+        "leaves": 2,
+        "matched": 8016,
+        "seconds": 3.3676425559970085
+      },
+      {
+        "stage": 2,
+        "bytes": 378,
+        "conditional_nll": 28740.171514292724,
+        "leaves": 3,
+        "matched": 8016,
+        "seconds": 5.0162077819986735
+      },
+      {
+        "stage": 3,
+        "bytes": 423,
+        "conditional_nll": 27671.770353416505,
+        "leaves": 4,
+        "matched": 8016,
+        "seconds": 6.384973079999327
+      },
+      {
+        "stage": 4,
+        "bytes": 458,
+        "conditional_nll": 26133.07587393305,
+        "leaves": 5,
+        "matched": 8016,
+        "seconds": 7.860844773000281
+      },
+      {
+        "stage": 5,
+        "bytes": 491,
+        "conditional_nll": 25504.614933643737,
+        "leaves": 6,
+        "matched": 8016,
+        "seconds": 9.503594983994844
+      }
+    ],
+    "seconds": 9.530315020994749,
+    "complete": false
+  },
+  "path": {
+    "scope": "conditional KT ticket code-paid split proposals; full raw exact selection separate",
+    "features": 15470,
+    "checks": 64736,
+    "steps": [
+      {
+        "proposal_paid_gain": 903.1069655570154,
+        "feature_bytes": 12,
+        "delta_bytes": 30,
+        "left": 7420,
+        "right": 596
+      },
+      {
+        "proposal_paid_gain": 792.0178230191391,
+        "feature_bytes": 10,
+        "delta_bytes": 26,
+        "left": 6916,
+        "right": 504
+      },
+      {
+        "proposal_paid_gain": 668.1658680101882,
+        "feature_bytes": 7,
+        "delta_bytes": 48,
+        "left": 5992,
+        "right": 924
+      },
+      {
+        "proposal_paid_gain": 548.3516532016654,
+        "feature_bytes": 11,
+        "delta_bytes": 27,
+        "left": 5422,
+        "right": 570
+      }
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "bytes": 296,
+        "conditional_nll": 32010.644821109046,
+        "leaves": 1,
+        "matched": 8016,
+        "seconds": 4.287061988994537
+      },
+      {
+        "stage": 1,
+        "bytes": 326,
+        "conditional_nll": 30867.53785555203,
+        "leaves": 2,
+        "matched": 8016,
+        "seconds": 8.310647141996014
+      },
+      {
+        "stage": 2,
+        "bytes": 352,
+        "conditional_nll": 29867.52003253289,
+        "leaves": 3,
+        "matched": 8016,
+        "seconds": 13.591745710997202
+      },
+      {
+        "stage": 3,
+        "bytes": 401,
+        "conditional_nll": 28815.354164522705,
+        "leaves": 4,
+        "matched": 8016,
+        "seconds": 18.346614942995075
+      },
+      {
+        "stage": 4,
+        "bytes": 428,
+        "conditional_nll": 28051.00251132104,
+        "leaves": 5,
+        "matched": 8016,
+        "seconds": 21.344542210994405
+      }
+    ],
+    "seconds": 21.427305257995613,
+    "complete": false
+  }
+}

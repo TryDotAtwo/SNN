@@ -1,0 +1,889 @@
+{
+  "scope": "expanded FIT shared low-bit exact all-use projection, warm source candidate; baseline placeholder replaced for whole raw score",
+  "records": 8016,
+  "edge_signatures": 4493,
+  "features": 25829,
+  "scale": 3.721597227966655,
+  "warm": {
+    "mode": 1,
+    "paid": [
+      597.1297923938837,
+      597.1297923943494
+    ],
+    "accepted": true,
+    "bytes": 266
+  },
+  "first": [
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 654228,
+      "safe_pruned": 639648,
+      "float_ranked": 14580,
+      "seconds": 3.5860351030059974,
+      "paid_proxy": 2.213775567048458,
+      "bytes": 254,
+      "active_features": 1,
+      "active_weights": 1,
+      "ratio_bits": [
+        8599,
+        8597
+      ],
+      "mode": 0
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 2.919123892999778,
+      "paid_proxy": 56.45728559124353,
+      "bytes": 253,
+      "active_features": 1,
+      "active_weights": 1,
+      "ratio_bits": [
+        16099,
+        16042
+      ],
+      "mode": 1
+    },
+    {
+      "status": "no positive offered proxy",
+      "features": 25829,
+      "offers": 929844,
+      "safe_pruned": 899424,
+      "float_ranked": 30420,
+      "seconds": 4.287963097005559,
+      "mode": 2
+    }
+  ],
+  "updates": [
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.4175982700035092,
+      "paid_proxy": 57.87753255952697,
+      "bytes": 274,
+      "active_features": 2,
+      "active_weights": 5,
+      "ratio_bits": [
+        16480,
+        16422
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.5103932559941313,
+      "paid_proxy": 58.81514109647628,
+      "bytes": 276,
+      "active_features": 2,
+      "active_weights": 6,
+      "ratio_bits": [
+        16450,
+        16392
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 4.133507024002029,
+      "paid_proxy": 68.50368240956601,
+      "bytes": 276,
+      "active_features": 2,
+      "active_weights": 6,
+      "ratio_bits": [
+        15409,
+        15340
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 5.123507885997242,
+      "paid_proxy": 43.861459435406914,
+      "bytes": 286,
+      "active_features": 3,
+      "active_weights": 7,
+      "ratio_bits": [
+        3166,
+        3122
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 5.660432286000287,
+      "paid_proxy": 102.18993849363478,
+      "bytes": 286,
+      "active_features": 3,
+      "active_weights": 7,
+      "ratio_bits": [
+        3557,
+        3455
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.563486875995295,
+      "paid_proxy": 70.83542052057248,
+      "bytes": 286,
+      "active_features": 3,
+      "active_weights": 7,
+      "ratio_bits": [
+        3629,
+        3558
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.794325660004688,
+      "paid_proxy": 34.99719238270358,
+      "bytes": 288,
+      "active_features": 3,
+      "active_weights": 8,
+      "ratio_bits": [
+        15050,
+        15015
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 4.0185773159973905,
+      "paid_proxy": 37.98951429291775,
+      "bytes": 290,
+      "active_features": 3,
+      "active_weights": 9,
+      "ratio_bits": [
+        16746,
+        16708
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.555507529999886,
+      "paid_proxy": 33.95418589239384,
+      "bytes": 290,
+      "active_features": 3,
+      "active_weights": 9,
+      "ratio_bits": [
+        3662,
+        3629
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.676658327996847,
+      "paid_proxy": 31.448653725125777,
+      "bytes": 290,
+      "active_features": 3,
+      "active_weights": 9,
+      "ratio_bits": [
+        15445,
+        15414
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.637203801998112,
+      "paid_proxy": 24.1845028883496,
+      "bytes": 299,
+      "active_features": 4,
+      "active_weights": 10,
+      "ratio_bits": [
+        2550,
+        2526
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.9197504350013332,
+      "paid_proxy": 77.77473005696176,
+      "bytes": 299,
+      "active_features": 4,
+      "active_weights": 10,
+      "ratio_bits": [
+        2749,
+        2672
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.388332245995116,
+      "paid_proxy": 51.61876342447149,
+      "bytes": 299,
+      "active_features": 4,
+      "active_weights": 10,
+      "ratio_bits": [
+        2801,
+        2750
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.6254343620021245,
+      "paid_proxy": 22.32396469902045,
+      "bytes": 301,
+      "active_features": 4,
+      "active_weights": 11,
+      "ratio_bits": [
+        17993,
+        17970
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 3.9555643220010097,
+      "paid_proxy": 21.622928932122658,
+      "bytes": 301,
+      "active_features": 4,
+      "active_weights": 11,
+      "ratio_bits": [
+        2854,
+        2832
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.079007020998688,
+      "paid_proxy": 21.752408566425707,
+      "bytes": 303,
+      "active_features": 4,
+      "active_weights": 12,
+      "ratio_bits": [
+        18013,
+        17992
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.729297785997915,
+      "paid_proxy": 14.084195629135426,
+      "bytes": 305,
+      "active_features": 4,
+      "active_weights": 13,
+      "ratio_bits": [
+        17845,
+        17831
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.454553531999409,
+      "paid_proxy": 14.519090706501961,
+      "bytes": 305,
+      "active_features": 4,
+      "active_weights": 13,
+      "ratio_bits": [
+        16341,
+        16327
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.69496960399556,
+      "paid_proxy": 15.610196477157285,
+      "bytes": 307,
+      "active_features": 4,
+      "active_weights": 14,
+      "ratio_bits": [
+        18953,
+        18938
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.729562508000527,
+      "paid_proxy": 15.740588365076908,
+      "bytes": 307,
+      "active_features": 4,
+      "active_weights": 14,
+      "ratio_bits": [
+        18932,
+        18916
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.778103841999837,
+      "paid_proxy": 13.671526312125792,
+      "bytes": 318,
+      "active_features": 5,
+      "active_weights": 15,
+      "ratio_bits": [
+        16141,
+        16128
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 7.1592610649968265,
+      "paid_proxy": 72.05904829071385,
+      "bytes": 320,
+      "active_features": 5,
+      "active_weights": 16,
+      "ratio_bits": [
+        16466,
+        16394
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 7.05137965400354,
+      "paid_proxy": 78.88117178912684,
+      "bytes": 322,
+      "active_features": 5,
+      "active_weights": 17,
+      "ratio_bits": [
+        16601,
+        16522
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 8.442328824996366,
+      "paid_proxy": 81.66382483844734,
+      "bytes": 324,
+      "active_features": 5,
+      "active_weights": 18,
+      "ratio_bits": [
+        16378,
+        16297
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.298262431999319,
+      "paid_proxy": 65.0688757748777,
+      "bytes": 324,
+      "active_features": 5,
+      "active_weights": 18,
+      "ratio_bits": [
+        9832,
+        9767
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 7.254133063994232,
+      "paid_proxy": 44.84624137938131,
+      "bytes": 324,
+      "active_features": 5,
+      "active_weights": 18,
+      "ratio_bits": [
+        16068,
+        16023
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.879278925000108,
+      "paid_proxy": 34.530470926343796,
+      "bytes": 324,
+      "active_features": 5,
+      "active_weights": 18,
+      "ratio_bits": [
+        16049,
+        16014
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.438363599001605,
+      "paid_proxy": 51.190992479520474,
+      "bytes": 324,
+      "active_features": 5,
+      "active_weights": 18,
+      "ratio_bits": [
+        16344,
+        16293
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.199551880999934,
+      "paid_proxy": 26.086137705325005,
+      "bytes": 324,
+      "active_features": 5,
+      "active_weights": 18,
+      "ratio_bits": [
+        16538,
+        16512
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.690055806000601,
+      "paid_proxy": 13.678400868884907,
+      "bytes": 324,
+      "active_features": 5,
+      "active_weights": 18,
+      "ratio_bits": [
+        18859,
+        18846
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 7.49336087499978,
+      "paid_proxy": 14.062970373878123,
+      "bytes": 324,
+      "active_features": 5,
+      "active_weights": 18,
+      "ratio_bits": [
+        18931,
+        18917
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.587268146999122,
+      "paid_proxy": 11.98062359863286,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16674,
+        16662
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.8953071939977235,
+      "paid_proxy": 27.96124893463799,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16532,
+        16504
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.6574945989996195,
+      "paid_proxy": 27.922504816985853,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16519,
+        16491
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.4251628249985515,
+      "paid_proxy": 27.84503741060559,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16679,
+        16651
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.228735240998503,
+      "paid_proxy": 27.690185814353672,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16572,
+        16545
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.2955050009986735,
+      "paid_proxy": 27.380814698268754,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16401,
+        16374
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.702711133002595,
+      "paid_proxy": 26.76339451587965,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16679,
+        16653
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.962360284996976,
+      "paid_proxy": 25.533793251285225,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16755,
+        16729
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 5.878175093996106,
+      "paid_proxy": 23.095168661376388,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16771,
+        16748
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.003779051003221,
+      "paid_proxy": 18.297409284741974,
+      "bytes": 326,
+      "active_features": 5,
+      "active_weights": 19,
+      "ratio_bits": [
+        16448,
+        16430
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.3392029520036886,
+      "paid_proxy": 10.039587272063315,
+      "bytes": 337,
+      "active_features": 6,
+      "active_weights": 20,
+      "ratio_bits": [
+        8189,
+        8179
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 7.917515802997514,
+      "paid_proxy": 68.11394573855115,
+      "bytes": 339,
+      "active_features": 6,
+      "active_weights": 21,
+      "ratio_bits": [
+        8299,
+        8231
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.890399945994432,
+      "paid_proxy": 59.658969642332224,
+      "bytes": 341,
+      "active_features": 6,
+      "active_weights": 22,
+      "ratio_bits": [
+        8516,
+        8456
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 7.166122802002064,
+      "paid_proxy": 60.9130523053902,
+      "bytes": 341,
+      "active_features": 6,
+      "active_weights": 22,
+      "ratio_bits": [
+        8666,
+        8605
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 7.982266680999601,
+      "paid_proxy": 61.98400561598712,
+      "bytes": 341,
+      "active_features": 6,
+      "active_weights": 22,
+      "ratio_bits": [
+        8502,
+        8440
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.42690946500079,
+      "paid_proxy": 58.54702521018639,
+      "bytes": 341,
+      "active_features": 6,
+      "active_weights": 22,
+      "ratio_bits": [
+        8671,
+        8612
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 6.281371129000036,
+      "paid_proxy": 37.38086451415078,
+      "bytes": 341,
+      "active_features": 6,
+      "active_weights": 22,
+      "ratio_bits": [
+        8556,
+        8518
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 7.141434746001323,
+      "paid_proxy": 19.362106395363313,
+      "bytes": 341,
+      "active_features": 6,
+      "active_weights": 22,
+      "ratio_bits": [
+        8826,
+        8807
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 25829,
+      "offers": 684072,
+      "safe_pruned": 668952,
+      "float_ranked": 15120,
+      "seconds": 7.186682737999945,
+      "paid_proxy": 27.0525285865847,
+      "bytes": 341,
+      "active_features": 6,
+      "active_weights": 22,
+      "ratio_bits": [
+        8946,
+        8919
+      ]
+    },
+    {
+      "status": "exact accepted unit edit",
+      "features": 411,
+      "offers": 14796,
+      "safe_pruned": 2160,
+      "float_ranked": 12636,
+      "seconds": 1.5910024819968385,
+      "paid_proxy": 13.613023597259852,
+      "bytes": 341,
+      "active_features": 6,
+      "active_weights": 22,
+      "ratio_bits": [
+        8808,
+        8795
+      ]
+    }
+  ],
+  "bytes": 341,
+  "matched": 8016,
+  "mode": 1,
+  "features_active": 6,
+  "weights_active": 22,
+  "conditional_paid": [
+    2573.7088335508015,
+    2573.708833551267
+  ],
+  "seconds": 319.77378184699774
+}

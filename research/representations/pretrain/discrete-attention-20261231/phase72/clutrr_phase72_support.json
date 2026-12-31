@@ -1,0 +1,34 @@
+{
+  "records": 8016,
+  "length": {
+    "2": 3627,
+    "1": 542,
+    "0": 1144,
+    "3": 2703
+  },
+  "connected_signatures": 6161,
+  "connected_singletons": 5657,
+  "connected_conflict_cells": 3,
+  "connected_conflict_records": 7,
+  "direct_unique_edges": 335,
+  "direct_conflict_edges": 0,
+  "edge_signatures": 4493,
+  "multi_edge_occurrences": 17441,
+  "known_direct_multi_occurrences": 378,
+  "shared_zone_direction_features": 1149,
+  "source_seconds": 0.7362483990000328,
+  "path_count_dist": {
+    "(2, 1)": 3270,
+    "(1, 1)": 537,
+    "(2, 2)": 317,
+    "(2, 4)": 15,
+    "(2, 3)": 23,
+    "(1, 2)": 5,
+    "(2, 6)": 2,
+    "(3, 1)": 2354,
+    "(3, 2)": 304,
+    "(3, 4)": 17,
+    "(3, 3)": 27,
+    "(3, 6)": 1
+  }
+}

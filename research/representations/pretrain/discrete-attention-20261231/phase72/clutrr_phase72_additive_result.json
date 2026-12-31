@@ -1,0 +1,571 @@
+{
+  "arms": {
+    "matched": {
+      "active_features": 4,
+      "actual_bytes": 322,
+      "conditional_nll_display": [
+        27173.43062799098,
+        27173.43062799191
+      ],
+      "conditional_nll_exact": [
+        "58354497933673/2147483648",
+        "58354497933675/2147483648"
+      ],
+      "gate": [
+        1,
+        16383
+      ],
+      "matched": 8016,
+      "max_relative_weight_span": 127,
+      "nonzero_weights": 72,
+      "nsl": "clutrr_phase72_additive_matched.nsl",
+      "nsl_sha": "3da81283c48e6488b499df511fa3df8acaf74f2a454d97334f5dfa662a47b7ec",
+      "paid_gain_vs_own_base_display": [
+        3886.557189365616,
+        3886.5571893665474
+      ],
+      "paid_gain_vs_own_base_exact": [
+        "16692636022359/4294967296",
+        "16692636022363/4294967296"
+      ],
+      "path": "clutrr_phase72_additive_matched.bin",
+      "seconds": 311.9236694459978,
+      "sha": "ad7c2b1ab6cab8a0c760673c39bbc7672784d2493bd0ae0abc05e49823536b01",
+      "strict_gain_vs_base": 1
+    },
+    "selected": {
+      "active_features": 10,
+      "actual_bytes": 490,
+      "conditional_nll_display": [
+        21228.83758158004,
+        21228.83758158097
+      ],
+      "conditional_nll_exact": [
+        "45588581572491/2147483648",
+        "45588581572493/2147483648"
+      ],
+      "gate": [
+        1,
+        16383
+      ],
+      "matched": 8016,
+      "max_relative_weight_span": 127,
+      "nonzero_weights": 151,
+      "nsl": "clutrr_phase72_additive_selected.nsl",
+      "nsl_sha": "65903f1dc4a45aa1bf016e4dd730bdaa61d41bc5134ececb71df0bba86775dc2",
+      "paid_gain_vs_own_base_display": [
+        8487.15023577679,
+        8487.150235777488
+      ],
+      "paid_gain_vs_own_base_exact": [
+        "9113008174725/1073741824",
+        "36452032698903/4294967296"
+      ],
+      "path": "clutrr_phase72_additive_selected.bin",
+      "seconds": 312.84802761099854,
+      "sha": "35ae27d4d1b235615f66382a68da3d9ca1bebf4fef71f0a46c5b8f505150c180",
+      "strict_gain_vs_base": 1
+    }
+  },
+  "base_bytes": 202,
+  "base_candidates": 12,
+  "base_export_seconds": 0.3505632969972794,
+  "base_nll_display": [
+    32019.98781735706,
+    32019.987817357993
+  ],
+  "base_nll_exact": [
+    "137524800493867/4294967296",
+    "137524800493871/4294967296"
+  ],
+  "deadline_overrun": 0.8135196149087278,
+  "feature": {
+    "distinct_FIT_columns": 22410,
+    "features_raw": 53738,
+    "maximum_row_count_sum": 2024,
+    "nonzeros": 1644949,
+    "seconds": 4.9225882809987525
+  },
+  "gate": [
+    1,
+    16383
+  ],
+  "history": [
+    {
+      "actual_bytes": 233,
+      "affected": 1054,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 11,
+      "fee_bytes": 31,
+      "fp_proposal_paid_bits": 1020.0338465017271,
+      "kind": "row block",
+      "phase": "matched",
+      "seconds": 39.53610910499992,
+      "stage": 1
+    },
+    {
+      "actual_bytes": 260,
+      "affected": 874,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 7,
+      "fee_bytes": 27,
+      "fp_proposal_paid_bits": 1004.6814471266798,
+      "kind": "row block",
+      "phase": "matched",
+      "seconds": 86.42197587199917,
+      "stage": 2
+    },
+    {
+      "actual_bytes": 289,
+      "affected": 852,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 9,
+      "fee_bytes": 29,
+      "fp_proposal_paid_bits": 931.0536103276136,
+      "kind": "row block",
+      "phase": "matched",
+      "seconds": 119.41185903100268,
+      "stage": 3
+    },
+    {
+      "actual_bytes": 322,
+      "affected": 596,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 13,
+      "fee_bytes": 33,
+      "fp_proposal_paid_bits": 864.0705337265717,
+      "kind": "row block",
+      "phase": "matched",
+      "seconds": 152.66924673900212,
+      "stage": 4
+    },
+    {
+      "actual_bytes": 322,
+      "affected": 1054,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 11,
+      "fee_bytes": 0,
+      "fp_proposal_paid_bits": 40.419337845301484,
+      "kind": "row block",
+      "phase": "matched",
+      "seconds": 152.97695996300172,
+      "stage": 5
+    },
+    {
+      "actual_bytes": 322,
+      "affected": 1054,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 11,
+      "fee_bytes": 0,
+      "fp_proposal_paid_bits": 11.184230731366625,
+      "kind": "row block",
+      "phase": "matched",
+      "seconds": 153.26059785899997,
+      "stage": 6
+    },
+    {
+      "actual_bytes": 322,
+      "affected": 1054,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 11,
+      "fee_bytes": 0,
+      "fp_proposal_paid_bits": 10.067691627661077,
+      "kind": "row block",
+      "phase": "matched",
+      "seconds": 153.5489194929978,
+      "stage": 7
+    },
+    {
+      "actual_bytes": 322,
+      "affected": 852,
+      "exact_coordinate": {
+        "domain": [
+          -64,
+          63
+        ],
+        "exact_coordinate": true,
+        "exact_signs": 8,
+        "fee_plateaus": 1,
+        "raw_optimum": 60
+      },
+      "exact_paid_sign": 1,
+      "feature_bytes": 9,
+      "fee_bytes": 0,
+      "fp_proposal_paid_bits": 1.4154328405561927,
+      "kind": "coordinate",
+      "phase": "matched",
+      "seconds": 153.89518584899633,
+      "stage": 8
+    },
+    {
+      "actual_bytes": 322,
+      "affected": 852,
+      "exact_coordinate": {
+        "domain": [
+          -64,
+          63
+        ],
+        "exact_coordinate": true,
+        "exact_signs": 8,
+        "fee_plateaus": 1,
+        "raw_optimum": 61
+      },
+      "exact_paid_sign": 1,
+      "feature_bytes": 9,
+      "fee_bytes": 0,
+      "fp_proposal_paid_bits": 2.6769842127447987,
+      "kind": "coordinate",
+      "phase": "matched",
+      "seconds": 154.23573912800202,
+      "stage": 9
+    },
+    {
+      "actual_bytes": 322,
+      "affected": 852,
+      "exact_coordinate": {
+        "domain": [
+          -64,
+          63
+        ],
+        "exact_coordinate": true,
+        "exact_signs": 8,
+        "fee_plateaus": 1,
+        "raw_optimum": 61
+      },
+      "exact_paid_sign": 1,
+      "feature_bytes": 9,
+      "fee_bytes": 0,
+      "fp_proposal_paid_bits": 0.9540744259470699,
+      "kind": "coordinate",
+      "phase": "matched",
+      "seconds": 154.60309894000238,
+      "stage": 10
+    },
+    {
+      "actual_bytes": 350,
+      "affected": 576,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 8,
+      "fee_bytes": 28,
+      "fp_proposal_paid_bits": 825.0078293748788,
+      "kind": "row block",
+      "phase": "expanded",
+      "seconds": 189.0903482729991,
+      "stage": 11
+    },
+    {
+      "actual_bytes": 377,
+      "affected": 972,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 7,
+      "fee_bytes": 27,
+      "fp_proposal_paid_bits": 819.8036229571098,
+      "kind": "row block",
+      "phase": "expanded",
+      "seconds": 216.19405099900177,
+      "stage": 12
+    },
+    {
+      "actual_bytes": 407,
+      "affected": 570,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 12,
+      "fee_bytes": 30,
+      "fp_proposal_paid_bits": 862.54507617025,
+      "kind": "row block",
+      "phase": "expanded",
+      "seconds": 243.7399203179957,
+      "stage": 13
+    },
+    {
+      "actual_bytes": 436,
+      "affected": 506,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 11,
+      "fee_bytes": 29,
+      "fp_proposal_paid_bits": 770.1240458351178,
+      "kind": "row block",
+      "phase": "expanded",
+      "seconds": 270.98566433799715,
+      "stage": 14
+    },
+    {
+      "actual_bytes": 462,
+      "affected": 930,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 6,
+      "fee_bytes": 26,
+      "fp_proposal_paid_bits": 736.7896246325791,
+      "kind": "row block",
+      "phase": "expanded",
+      "seconds": 297.9549877390018,
+      "stage": 15
+    },
+    {
+      "actual_bytes": 490,
+      "affected": 924,
+      "exact_coordinate": {},
+      "exact_paid_sign": 1,
+      "feature_bytes": 8,
+      "fee_bytes": 28,
+      "fp_proposal_paid_bits": 586.3228474409575,
+      "kind": "row block",
+      "phase": "expanded",
+      "seconds": 311.26683262499864,
+      "stage": 16
+    }
+  ],
+  "matched_cap": 322,
+  "named_product_bits_cap": 27780055040,
+  "offered_scan_complete": false,
+  "output_classes": 18,
+  "peak_KiB": 438332,
+  "reason": "deadline",
+  "records": 8016,
+  "relative_spread": 127,
+  "rounds": [
+    {
+      "accepted": true,
+      "admitted": 8170,
+      "phase": "matched",
+      "proposals": 8073,
+      "refusals": 0,
+      "round": 1,
+      "safe_single_birth_pruned": 14240,
+      "scan_seconds": 33.75073071999941,
+      "scanned": 8170,
+      "seconds": 33.835904546001984,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 8012,
+      "phase": "matched",
+      "proposals": 7960,
+      "refusals": 0,
+      "round": 2,
+      "safe_single_birth_pruned": 14398,
+      "scan_seconds": 46.82143345199438,
+      "scanned": 8012,
+      "seconds": 46.87342368299869,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 7830,
+      "phase": "matched",
+      "proposals": 7823,
+      "refusals": 0,
+      "round": 3,
+      "safe_single_birth_pruned": 14580,
+      "scan_seconds": 32.95695211800194,
+      "scanned": 7830,
+      "seconds": 32.98159689000022,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 7644,
+      "phase": "matched",
+      "proposals": 7632,
+      "refusals": 0,
+      "round": 4,
+      "safe_single_birth_pruned": 14766,
+      "scan_seconds": 33.22641506599757,
+      "scanned": 7644,
+      "seconds": 33.251889984996524,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 4,
+      "phase": "matched",
+      "proposals": 2,
+      "refusals": 0,
+      "round": 5,
+      "safe_single_birth_pruned": 22406,
+      "scan_seconds": 0.2628430289987591,
+      "scanned": 4,
+      "seconds": 0.3020896849993733,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 4,
+      "phase": "matched",
+      "proposals": 2,
+      "refusals": 0,
+      "round": 6,
+      "safe_single_birth_pruned": 22406,
+      "scan_seconds": 0.236707337993721,
+      "scanned": 4,
+      "seconds": 0.2836150559960515,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 4,
+      "phase": "matched",
+      "proposals": 2,
+      "refusals": 0,
+      "round": 7,
+      "safe_single_birth_pruned": 22406,
+      "scan_seconds": 0.24414972500380827,
+      "scanned": 4,
+      "seconds": 0.2883007920027012,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 4,
+      "phase": "matched",
+      "proposals": 1,
+      "refusals": 0,
+      "round": 8,
+      "safe_single_birth_pruned": 22406,
+      "scan_seconds": 0.2491121450002538,
+      "scanned": 4,
+      "seconds": 0.34624287900078343,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 4,
+      "phase": "matched",
+      "proposals": 1,
+      "refusals": 0,
+      "round": 9,
+      "safe_single_birth_pruned": 22406,
+      "scan_seconds": 0.23168992399587296,
+      "scanned": 4,
+      "seconds": 0.34045522999804234,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 4,
+      "phase": "matched",
+      "proposals": 1,
+      "refusals": 0,
+      "round": 10,
+      "safe_single_birth_pruned": 22406,
+      "scan_seconds": 0.25545630999840796,
+      "scanned": 4,
+      "seconds": 0.3672543419961585,
+      "verified": 1
+    },
+    {
+      "accepted": false,
+      "admitted": 4,
+      "phase": "matched",
+      "proposals": 0,
+      "refusals": 0,
+      "round": 11,
+      "safe_single_birth_pruned": 22406,
+      "scan_seconds": 0.6493922169975122,
+      "scanned": 4,
+      "seconds": 0.6493949680007063,
+      "verified": 0
+    },
+    {
+      "accepted": true,
+      "admitted": 7404,
+      "phase": "expanded",
+      "proposals": 7388,
+      "refusals": 0,
+      "round": 12,
+      "safe_single_birth_pruned": 15006,
+      "scan_seconds": 33.81250725899736,
+      "scanned": 7404,
+      "seconds": 33.83645805600099,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 7210,
+      "phase": "expanded",
+      "proposals": 7194,
+      "refusals": 0,
+      "round": 13,
+      "safe_single_birth_pruned": 15200,
+      "scan_seconds": 27.042283442999178,
+      "scanned": 7210,
+      "seconds": 27.09443726099562,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 7126,
+      "phase": "expanded",
+      "proposals": 7121,
+      "refusals": 0,
+      "round": 14,
+      "safe_single_birth_pruned": 15284,
+      "scan_seconds": 27.517115545997513,
+      "scanned": 7126,
+      "seconds": 27.54006508099701,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 6893,
+      "phase": "expanded",
+      "proposals": 6892,
+      "refusals": 0,
+      "round": 15,
+      "safe_single_birth_pruned": 15517,
+      "scan_seconds": 27.21892605299945,
+      "scanned": 6893,
+      "seconds": 27.240430942001694,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 6636,
+      "phase": "expanded",
+      "proposals": 6633,
+      "refusals": 0,
+      "round": 16,
+      "safe_single_birth_pruned": 15774,
+      "scan_seconds": 26.924638632001006,
+      "scanned": 6636,
+      "seconds": 26.96475377400202,
+      "verified": 1
+    },
+    {
+      "accepted": true,
+      "admitted": 6510,
+      "phase": "expanded",
+      "proposals": 1464,
+      "refusals": 0,
+      "round": 17,
+      "safe_single_birth_pruned": 15900,
+      "scan_seconds": 13.266226681000262,
+      "scanned": 1472,
+      "seconds": 13.305932395000127,
+      "verified": 1
+    }
+  ],
+  "scale": 3.721597227966655,
+  "scope": "FIT-only direct sparse additive causal lexical count/presence registers, positive normalized dyadic law; exact conditional all-use accepted edits, full raw native score external; finite one-row proposal, no global optimum",
+  "seconds": 312.8482595539972,
+  "source_scope": "expanded FIT only; prior matched code cap, later actual native base replacement",
+  "source_sha": [
+    "79d3fb236d3b2cacfaa751573309309d59aadd76a24c8c153d357dd9504481b3",
+    "cf5c715343a88861ef3c0fff3e2e1f89e2c31c61506eaaf6073d2c482238e805",
+    "43ff66f6aba496765393a8786a12168d913888713dac3662cf36fc7145702e14"
+  ],
+  "total_seconds": 313.06185735100007
+}
