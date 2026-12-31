@@ -1,0 +1,374 @@
+{
+  "global": {
+    "scope": "conditional KT ticket code-paid split proposals; full raw exact selection separate",
+    "features": 1884,
+    "checks": 27263,
+    "steps": [
+      {
+        "proposal_paid_gain": 941.9614281226889,
+        "feature_bytes": 10,
+        "delta_bytes": 31,
+        "left": 1850,
+        "right": 720
+      },
+      {
+        "proposal_paid_gain": 908.2703592527041,
+        "feature_bytes": 6,
+        "delta_bytes": 23,
+        "left": 1395,
+        "right": 455
+      },
+      {
+        "proposal_paid_gain": 154.291270733948,
+        "feature_bytes": 5,
+        "delta_bytes": 23,
+        "left": 1232,
+        "right": 163
+      },
+      {
+        "proposal_paid_gain": 91.696726621572,
+        "feature_bytes": 6,
+        "delta_bytes": 16,
+        "left": 480,
+        "right": 240
+      },
+      {
+        "proposal_paid_gain": 59.15612697982675,
+        "feature_bytes": 8,
+        "delta_bytes": 32,
+        "left": 1112,
+        "right": 120
+      },
+      {
+        "proposal_paid_gain": 19.379582523596625,
+        "feature_bytes": 6,
+        "delta_bytes": 12,
+        "left": 1058,
+        "right": 54
+      }
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "bytes": 290,
+        "conditional_nll": 10250.273563327199,
+        "leaves": 1,
+        "matched": 2570,
+        "seconds": 0.3652600670029642
+      },
+      {
+        "stage": 1,
+        "bytes": 321,
+        "conditional_nll": 9060.31213520451,
+        "leaves": 2,
+        "matched": 2570,
+        "seconds": 0.8653239880004548
+      },
+      {
+        "stage": 2,
+        "bytes": 344,
+        "conditional_nll": 7968.041775951806,
+        "leaves": 3,
+        "matched": 2570,
+        "seconds": 1.2141614409993053
+      },
+      {
+        "stage": 3,
+        "bytes": 367,
+        "conditional_nll": 7629.750505217858,
+        "leaves": 4,
+        "matched": 2570,
+        "seconds": 1.4479659709977568
+      },
+      {
+        "stage": 4,
+        "bytes": 384,
+        "conditional_nll": 7410.053778596286,
+        "leaves": 5,
+        "matched": 2570,
+        "seconds": 1.6480633840037626
+      },
+      {
+        "stage": 5,
+        "bytes": 416,
+        "conditional_nll": 7094.8976516164585,
+        "leaves": 6,
+        "matched": 2570,
+        "seconds": 1.9356697330003954
+      },
+      {
+        "stage": 6,
+        "bytes": 428,
+        "conditional_nll": 6979.518069092862,
+        "leaves": 7,
+        "matched": 2570,
+        "seconds": 2.197520267996879
+      }
+    ],
+    "seconds": 2.3486253970040707,
+    "complete": true
+  },
+  "bag": {
+    "scope": "conditional KT ticket code-paid split proposals; full raw exact selection separate",
+    "features": 1571,
+    "checks": 18417,
+    "steps": [
+      {
+        "proposal_paid_gain": 217.2014986819762,
+        "feature_bytes": 5,
+        "delta_bytes": 26,
+        "left": 2305,
+        "right": 265
+      },
+      {
+        "proposal_paid_gain": 176.2330943723705,
+        "feature_bytes": 8,
+        "delta_bytes": 27,
+        "left": 2117,
+        "right": 188
+      },
+      {
+        "proposal_paid_gain": 61.72717896144269,
+        "feature_bytes": 12,
+        "delta_bytes": 22,
+        "left": 1996,
+        "right": 121
+      },
+      {
+        "proposal_paid_gain": 49.795227037047425,
+        "feature_bytes": 6,
+        "delta_bytes": 12,
+        "left": 1946,
+        "right": 50
+      },
+      {
+        "proposal_paid_gain": 30.303370276416786,
+        "feature_bytes": 5,
+        "delta_bytes": 11,
+        "left": 1904,
+        "right": 42
+      },
+      {
+        "proposal_paid_gain": 8.272910195729821,
+        "feature_bytes": 12,
+        "delta_bytes": 26,
+        "left": 1778,
+        "right": 126
+      }
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "bytes": 290,
+        "conditional_nll": 10250.273563327199,
+        "leaves": 1,
+        "matched": 2570,
+        "seconds": 0.43026554199605016
+      },
+      {
+        "stage": 1,
+        "bytes": 316,
+        "conditional_nll": 9825.072064645223,
+        "leaves": 2,
+        "matched": 2570,
+        "seconds": 0.7132057880007778
+      },
+      {
+        "stage": 2,
+        "bytes": 343,
+        "conditional_nll": 9432.838970272853,
+        "leaves": 3,
+        "matched": 2570,
+        "seconds": 1.0706609909975668
+      },
+      {
+        "stage": 3,
+        "bytes": 365,
+        "conditional_nll": 9195.111791311409,
+        "leaves": 4,
+        "matched": 2570,
+        "seconds": 1.267408574000001
+      },
+      {
+        "stage": 4,
+        "bytes": 378,
+        "conditional_nll": 9049.316564274362,
+        "leaves": 5,
+        "matched": 2570,
+        "seconds": 1.4849759579956299
+      },
+      {
+        "stage": 5,
+        "bytes": 389,
+        "conditional_nll": 8931.013193997946,
+        "leaves": 6,
+        "matched": 2570,
+        "seconds": 1.6965678470005514
+      },
+      {
+        "stage": 6,
+        "bytes": 415,
+        "conditional_nll": 8714.740283802215,
+        "leaves": 7,
+        "matched": 2570,
+        "seconds": 1.9059952140014502
+      }
+    ],
+    "seconds": 1.9892030240007443,
+    "complete": true
+  },
+  "path": {
+    "scope": "conditional KT ticket code-paid split proposals; full raw exact selection separate",
+    "features": 8470,
+    "checks": 148167,
+    "steps": [
+      {
+        "proposal_paid_gain": 208.4876167195813,
+        "feature_bytes": 12,
+        "delta_bytes": 23,
+        "left": 2384,
+        "right": 186
+      },
+      {
+        "proposal_paid_gain": 146.20159938698458,
+        "feature_bytes": 10,
+        "delta_bytes": 22,
+        "left": 2233,
+        "right": 151
+      },
+      {
+        "proposal_paid_gain": 146.138620982131,
+        "feature_bytes": 7,
+        "delta_bytes": 29,
+        "left": 1958,
+        "right": 275
+      },
+      {
+        "proposal_paid_gain": 87.85044651687468,
+        "feature_bytes": 11,
+        "delta_bytes": 22,
+        "left": 1798,
+        "right": 160
+      },
+      {
+        "proposal_paid_gain": 81.11253901689008,
+        "feature_bytes": 7,
+        "delta_bytes": 25,
+        "left": 1627,
+        "right": 171
+      },
+      {
+        "proposal_paid_gain": 47.56040671113695,
+        "feature_bytes": 10,
+        "delta_bytes": 24,
+        "left": 1516,
+        "right": 111
+      },
+      {
+        "proposal_paid_gain": 25.747888396008193,
+        "feature_bytes": 8,
+        "delta_bytes": 14,
+        "left": 1478,
+        "right": 38
+      },
+      {
+        "proposal_paid_gain": 4.852520826461159,
+        "feature_bytes": 15,
+        "delta_bytes": 25,
+        "left": 1409,
+        "right": 69
+      },
+      {
+        "proposal_paid_gain": 0.7578486975751275,
+        "feature_bytes": 9,
+        "delta_bytes": 14,
+        "left": 1371,
+        "right": 38
+      }
+    ],
+    "stages": [
+      {
+        "stage": 0,
+        "bytes": 290,
+        "conditional_nll": 10250.273563327199,
+        "leaves": 1,
+        "matched": 2570,
+        "seconds": 0.40945118899981026
+      },
+      {
+        "stage": 1,
+        "bytes": 313,
+        "conditional_nll": 9857.785946607617,
+        "leaves": 2,
+        "matched": 2570,
+        "seconds": 0.8382948590005981
+      },
+      {
+        "stage": 2,
+        "bytes": 335,
+        "conditional_nll": 9535.584347220632,
+        "leaves": 3,
+        "matched": 2570,
+        "seconds": 1.230867947000661
+      },
+      {
+        "stage": 3,
+        "bytes": 364,
+        "conditional_nll": 9157.445726238502,
+        "leaves": 4,
+        "matched": 2570,
+        "seconds": 1.6915272740006912
+      },
+      {
+        "stage": 4,
+        "bytes": 387,
+        "conditional_nll": 8893.595279721627,
+        "leaves": 5,
+        "matched": 2570,
+        "seconds": 2.1553385379957035
+      },
+      {
+        "stage": 5,
+        "bytes": 412,
+        "conditional_nll": 8612.482740704738,
+        "leaves": 6,
+        "matched": 2570,
+        "seconds": 2.635733563998656
+      },
+      {
+        "stage": 6,
+        "bytes": 436,
+        "conditional_nll": 8372.9223339936,
+        "leaves": 7,
+        "matched": 2570,
+        "seconds": 3.10953014199913
+      },
+      {
+        "stage": 7,
+        "bytes": 450,
+        "conditional_nll": 8235.174445597591,
+        "leaves": 8,
+        "matched": 2570,
+        "seconds": 3.622193076997064
+      },
+      {
+        "stage": 8,
+        "bytes": 475,
+        "conditional_nll": 8030.32192477113,
+        "leaves": 9,
+        "matched": 2570,
+        "seconds": 4.2469472629964
+      },
+      {
+        "stage": 9,
+        "bytes": 489,
+        "conditional_nll": 7917.564076073556,
+        "leaves": 10,
+        "matched": 2570,
+        "seconds": 4.8187033149952185
+      }
+    ],
+    "seconds": 5.171706629000255,
+    "complete": true
+  }
+}

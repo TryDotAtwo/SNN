@@ -1,0 +1,170 @@
+[
+  {
+    "mode": "global",
+    "stage": 0,
+    "old": 290,
+    "compact": 212,
+    "saved": 78
+  },
+  {
+    "mode": "global",
+    "stage": 1,
+    "old": 321,
+    "compact": 241,
+    "saved": 80
+  },
+  {
+    "mode": "global",
+    "stage": 2,
+    "old": 344,
+    "compact": 264,
+    "saved": 80
+  },
+  {
+    "mode": "global",
+    "stage": 3,
+    "old": 367,
+    "compact": 283,
+    "saved": 84
+  },
+  {
+    "mode": "global",
+    "stage": 4,
+    "old": 384,
+    "compact": 299,
+    "saved": 85
+  },
+  {
+    "mode": "global",
+    "stage": 5,
+    "old": 416,
+    "compact": 321,
+    "saved": 95
+  },
+  {
+    "mode": "global",
+    "stage": 6,
+    "old": 428,
+    "compact": 333,
+    "saved": 95
+  },
+  {
+    "mode": "bag",
+    "stage": 0,
+    "old": 290,
+    "compact": 212,
+    "saved": 78
+  },
+  {
+    "mode": "bag",
+    "stage": 1,
+    "old": 316,
+    "compact": 233,
+    "saved": 83
+  },
+  {
+    "mode": "bag",
+    "stage": 2,
+    "old": 343,
+    "compact": 257,
+    "saved": 86
+  },
+  {
+    "mode": "bag",
+    "stage": 3,
+    "old": 365,
+    "compact": 281,
+    "saved": 84
+  },
+  {
+    "mode": "bag",
+    "stage": 4,
+    "old": 378,
+    "compact": 293,
+    "saved": 85
+  },
+  {
+    "mode": "bag",
+    "stage": 5,
+    "old": 389,
+    "compact": 304,
+    "saved": 85
+  },
+  {
+    "mode": "bag",
+    "stage": 6,
+    "old": 415,
+    "compact": 329,
+    "saved": 86
+  },
+  {
+    "mode": "path",
+    "stage": 0,
+    "old": 290,
+    "compact": 212,
+    "saved": 78
+  },
+  {
+    "mode": "path",
+    "stage": 1,
+    "old": 313,
+    "compact": 235,
+    "saved": 78
+  },
+  {
+    "mode": "path",
+    "stage": 2,
+    "old": 335,
+    "compact": 257,
+    "saved": 78
+  },
+  {
+    "mode": "path",
+    "stage": 3,
+    "old": 364,
+    "compact": 281,
+    "saved": 83
+  },
+  {
+    "mode": "path",
+    "stage": 4,
+    "old": 387,
+    "compact": 303,
+    "saved": 84
+  },
+  {
+    "mode": "path",
+    "stage": 5,
+    "old": 412,
+    "compact": 326,
+    "saved": 86
+  },
+  {
+    "mode": "path",
+    "stage": 6,
+    "old": 436,
+    "compact": 349,
+    "saved": 87
+  },
+  {
+    "mode": "path",
+    "stage": 7,
+    "old": 450,
+    "compact": 363,
+    "saved": 87
+  },
+  {
+    "mode": "path",
+    "stage": 8,
+    "old": 475,
+    "compact": 388,
+    "saved": 87
+  },
+  {
+    "mode": "path",
+    "stage": 9,
+    "old": 489,
+    "compact": 403,
+    "saved": 86
+  }
+]

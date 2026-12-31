@@ -1,0 +1,161 @@
+{
+  "scope": "FIT-only exact selected physical checkpoints; source searches incomplete where noted",
+  "models": {
+    "global": {
+      "path": "clutrr_phase68_global_compact_selected.bin",
+      "sha": "0941a94135167ef18f99d5341d24fe60ad694f775202da7f077e0183e611ac1b",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact"
+    },
+    "additive": {
+      "path": "clutrr_phase68_additive_newselected.bin",
+      "sha": "627a3fb3e69e109f0ee0ef00514913f2bb4391a99317e9d646f5d7a9283b8a11",
+      "module": "clutrr_phase68_additive",
+      "class": "Head"
+    },
+    "path": {
+      "path": "clutrr_phase68_path_refined.bin",
+      "sha": "4babbd44cddc84c657c9bbf1d1a308fc30af24db250a1cd624fb4537b31b68fa",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact"
+    },
+    "bag": {
+      "path": "clutrr_phase68_bag_refined.bin",
+      "sha": "b78e563b5a6879eb22414e5cc8032be504e0c9faccba75d580eef4a1759ed167",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact"
+    },
+    "latent": {
+      "path": "clutrr_phase68_latent_compact_selected.bin",
+      "sha": "89a5e0977a47e9a3252d5fb44f6f11903cbcf93a3bbc8b3653aedaea781080b6",
+      "module": "clutrr_lexical_compact",
+      "class": "CompactLatent"
+    }
+  },
+  "selected": {
+    "global": {
+      "mode": "global",
+      "stage": 5,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 322,
+      "paid_exact": [
+        "5361246841955/4294967296",
+        "1340311710489/1073741824"
+      ],
+      "paid_gain": [
+        1248.2625529996585,
+        1248.2625529998913
+      ],
+      "seconds": 1.455201168,
+      "reused": false,
+      "sha": "0941a94135167ef18f99d5341d24fe60ad694f775202da7f077e0183e611ac1b",
+      "saved": 95,
+      "old_anchor_sha": "cca91c08f01e395e6127f4a7940a754d4cb16d6c3cbac8a4933f63e104d511d5"
+    },
+    "bag": {
+      "mode": "bag",
+      "stage": 4,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 293,
+      "paid_exact": [
+        "804276266431/4294967296",
+        "804276266433/4294967296"
+      ],
+      "paid_gain": [
+        187.26016078866087,
+        187.26016078912653
+      ],
+      "reused": false,
+      "seconds": 1.418878862,
+      "sha": "b78e563b5a6879eb22414e5cc8032be504e0c9faccba75d580eef4a1759ed167"
+    },
+    "path": {
+      "mode": "path",
+      "stage": 7,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 363,
+      "paid_exact": [
+        "62779889545/268435456",
+        "502239116361/2147483648"
+      ],
+      "paid_gain": [
+        233.87331346049905,
+        233.8733134609647
+      ],
+      "reused": false,
+      "seconds": 1.627167222,
+      "sha": "4babbd44cddc84c657c9bbf1d1a308fc30af24db250a1cd624fb4537b31b68fa"
+    },
+    "latent": {
+      "arm": "latent",
+      "id": "8",
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 309,
+      "paid_exact": [
+        "307770281409/4294967296",
+        "153885140705/2147483648"
+      ],
+      "paid_gain": [
+        71.65835271799006,
+        71.65835271822289
+      ],
+      "seconds": 1.435311742,
+      "reused": false,
+      "sha": "89a5e0977a47e9a3252d5fb44f6f11903cbcf93a3bbc8b3653aedaea781080b6",
+      "module": "clutrr_lexical_compact",
+      "class_name": "CompactLatent",
+      "old_sha": "0cf03c9736266f950a5d65dd1e64a5b575cd8ae18c9f438a7ff22e7047c150b9",
+      "saved": 97
+    },
+    "additive": {
+      "arm": "additive",
+      "id": "selected",
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 453,
+      "paid_exact": [
+        "1306458974119/1073741824",
+        "5225835896477/4294967296"
+      ],
+      "paid_gain": [
+        1216.734735406004,
+        1216.7347354062367
+      ],
+      "seconds": 1.27493396,
+      "reused": false,
+      "sha": "627a3fb3e69e109f0ee0ef00514913f2bb4391a99317e9d646f5d7a9283b8a11",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head"
+    }
+  },
+  "baseline": {
+    "path": "clutrr_phase68_raw_ppm_copy.bin",
+    "sha": "43ff66f6aba496765393a8786a12168d913888713dac3662cf36fc7145702e14",
+    "depth": 8,
+    "capacity": 130561224,
+    "K": 56,
+    "a": 31,
+    "b": 1
+  },
+  "baseline_paid_COPY": [
+    45399.45454980666,
+    45399.45454980689
+  ],
+  "baseline_full_seconds": 128.12749484300002,
+  "root_tree_initial": "unresolved resource limit",
+  "root_tree_refinement": "unresolved resource limit"
+}

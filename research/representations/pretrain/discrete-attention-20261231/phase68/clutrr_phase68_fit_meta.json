@@ -1,0 +1,18 @@
+{
+  "scope": "FIT only external CSV story/query/target_text raw serialization, no side graph fields to learner",
+  "raw_bytes": 435204,
+  "raw_sha": "88e6b46a18ba624d3f36f5d131901e3f35f057a93b4d0ca951cc3121981d8dd6",
+  "source_csv_bytes": 6618113,
+  "source_csv_sha": "38963d01a20789acdd38bc4a338f59070457928072f018657c9cb59e6d7447de",
+  "records": 2570,
+  "duplicates_skipped": 23,
+  "story_internal_newlines": 0,
+  "fields": [
+    "story",
+    "query",
+    "target_text"
+  ],
+  "source_url": "https://raw.githubusercontent.com/kliang5/CLUTRR_huggingface_dataset/main/gen_train23_test2to10/train.csv",
+  "license": "official source CC-BY-NC4.0 research only",
+  "split": "gen_train23_test2to10/train"
+}

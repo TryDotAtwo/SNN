@@ -1,0 +1,215 @@
+{
+  "scope": "prospective documented mirror TEST custom raw adapter; all source-qualified distinct arms, no retuning",
+  "test_not_fetched": true,
+  "test_url": "https://raw.githubusercontent.com/kliang5/CLUTRR_huggingface_dataset/e5b496941e91abb7c319d2618a3ce96752bc4ab7/gen_train23_test2to10/test.csv",
+  "test_git_blob": "bcb9cc369417f2a8cec52cc54aacb83ddff67923",
+  "train_git_blob": "70456867b3c34930c0a81da2c652745ec1a480c6",
+  "train_csv_sha": "38963d01a20789acdd38bc4a338f59070457928072f018657c9cb59e6d7447de",
+  "models": {
+    "global": {
+      "path": "clutrr_phase68_global_compact_selected.bin",
+      "sha": "0941a94135167ef18f99d5341d24fe60ad694f775202da7f077e0183e611ac1b",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact"
+    },
+    "additive": {
+      "path": "clutrr_phase68_additive_newselected.bin",
+      "sha": "627a3fb3e69e109f0ee0ef00514913f2bb4391a99317e9d646f5d7a9283b8a11",
+      "module": "clutrr_phase68_additive",
+      "class": "Head"
+    },
+    "path": {
+      "path": "clutrr_phase68_path_refined.bin",
+      "sha": "4babbd44cddc84c657c9bbf1d1a308fc30af24db250a1cd624fb4537b31b68fa",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact"
+    },
+    "bag": {
+      "path": "clutrr_phase68_bag_refined.bin",
+      "sha": "b78e563b5a6879eb22414e5cc8032be504e0c9faccba75d580eef4a1759ed167",
+      "module": "clutrr_phase68_compact",
+      "class": "Compact"
+    },
+    "latent": {
+      "path": "clutrr_phase68_latent_compact_selected.bin",
+      "sha": "89a5e0977a47e9a3252d5fb44f6f11903cbcf93a3bbc8b3653aedaea781080b6",
+      "module": "clutrr_lexical_compact",
+      "class": "CompactLatent"
+    }
+  },
+  "source_selected": {
+    "global": {
+      "mode": "global",
+      "stage": 5,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 322,
+      "paid_exact": [
+        "5361246841955/4294967296",
+        "1340311710489/1073741824"
+      ],
+      "paid_gain": [
+        1248.2625529996585,
+        1248.2625529998913
+      ],
+      "seconds": 1.455201168,
+      "reused": false,
+      "sha": "0941a94135167ef18f99d5341d24fe60ad694f775202da7f077e0183e611ac1b",
+      "saved": 95,
+      "old_anchor_sha": "cca91c08f01e395e6127f4a7940a754d4cb16d6c3cbac8a4933f63e104d511d5"
+    },
+    "bag": {
+      "mode": "bag",
+      "stage": 4,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 293,
+      "paid_exact": [
+        "804276266431/4294967296",
+        "804276266433/4294967296"
+      ],
+      "paid_gain": [
+        187.26016078866087,
+        187.26016078912653
+      ],
+      "reused": false,
+      "seconds": 1.418878862,
+      "sha": "b78e563b5a6879eb22414e5cc8032be504e0c9faccba75d580eef4a1759ed167"
+    },
+    "path": {
+      "mode": "path",
+      "stage": 7,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 363,
+      "paid_exact": [
+        "62779889545/268435456",
+        "502239116361/2147483648"
+      ],
+      "paid_gain": [
+        233.87331346049905,
+        233.8733134609647
+      ],
+      "reused": false,
+      "seconds": 1.627167222,
+      "sha": "4babbd44cddc84c657c9bbf1d1a308fc30af24db250a1cd624fb4537b31b68fa"
+    },
+    "latent": {
+      "arm": "latent",
+      "id": "8",
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 309,
+      "paid_exact": [
+        "307770281409/4294967296",
+        "153885140705/2147483648"
+      ],
+      "paid_gain": [
+        71.65835271799006,
+        71.65835271822289
+      ],
+      "seconds": 1.435311742,
+      "reused": false,
+      "sha": "89a5e0977a47e9a3252d5fb44f6f11903cbcf93a3bbc8b3653aedaea781080b6",
+      "module": "clutrr_lexical_compact",
+      "class_name": "CompactLatent",
+      "old_sha": "0cf03c9736266f950a5d65dd1e64a5b575cd8ae18c9f438a7ff22e7047c150b9",
+      "saved": 97
+    },
+    "additive": {
+      "arm": "additive",
+      "id": "selected",
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 453,
+      "paid_exact": [
+        "1306458974119/1073741824",
+        "5225835896477/4294967296"
+      ],
+      "paid_gain": [
+        1216.734735406004,
+        1216.7347354062367
+      ],
+      "seconds": 1.27493396,
+      "reused": false,
+      "sha": "627a3fb3e69e109f0ee0ef00514913f2bb4391a99317e9d646f5d7a9283b8a11",
+      "module": "clutrr_phase68_additive",
+      "class_name": "Head"
+    }
+  },
+  "baseline": {
+    "path": "clutrr_phase68_raw_ppm_copy.bin",
+    "sha": "43ff66f6aba496765393a8786a12168d913888713dac3662cf36fc7145702e14",
+    "depth": 8,
+    "capacity": 130561224,
+    "K": 56,
+    "a": 31,
+    "b": 1
+  },
+  "source_sha": {
+    "prereg_clutrr_raw_phase68.md": "aa2802b7ebd00674e562cf77f1c4f3b47809bcafd0c88d991455d3509f5d5b02",
+    "prereg_clutrr_phase68_test.md": "b6ddf61e700727511a9b0ea7e4fe020b979951454ba6b5eb9b774399bd9d65aa",
+    "clutrr_phase68_provenance.json": "0e2051dd2fc3521fc01b1be1e378d616b1c4f1ff878f6aebc09b9ff5a4c75f87",
+    "clutrr_dataset_loader.py": "5217064b37bba1d9b588d683a9c0aaf13555884c4f2a1ffd6ee93753bb06794d",
+    "clutrr_train_only.csv": "38963d01a20789acdd38bc4a338f59070457928072f018657c9cb59e6d7447de",
+    "clutrr_phase68_fit.raw": "88e6b46a18ba624d3f36f5d131901e3f35f057a93b4d0ca951cc3121981d8dd6",
+    "clutrr_phase68_fit_meta.json": "a07ac8d6bbad9a8ffc64ab7ebf4253a9ba8eca535923cefac9ba8d4ca060538a",
+    "clutrr_phase68_adapter.py": "dd6f005cfc7237fae439b5b42c9c2b8cbcf5d4be851e81015f8f0e546a77e1aa",
+    "clutrr_phase68_schema.py": "a65ea0d06fa54deed70d09e9de451c71bda6ad27538dacd616e9a4c8175e7ec4",
+    "clutrr_phase68_schema.bin": "cf5c715343a88861ef3c0fff3e2e1f89e2c31c61506eaaf6073d2c482238e805",
+    "clutrr_phase68_schema_result.json": "21eba162270469c93a1c59d21239fe0b766cba9f2b710fb9a49548c7ef94a204",
+    "clutrr_phase68_heads.py": "a91101e1759324cc5f97fe21cc07e3e750a482a3df5dc4c82fe2865d6e63a51e",
+    "clutrr_phase68_heads_result.json": "f73500491f457c7f459162e3da01b1b35131b86e6e5237f16d3865db6eede2e4",
+    "clutrr_phase68_compact.py": "aff83bb77163c2c54df2c20f8f20a4475c517848b3f04d64e80d5edeac27c5a8",
+    "clutrr_phase68_compact_result.json": "240554b82942b4a3f78ed38a7be0f69be9d1c1c4ce9839375c2621bd8b6d207b",
+    "clutrr_phase68_compact_score.json": "36a0e1c22e9422684a0f1abd147ab5a668d7382cb91e059c29664899869e734d",
+    "clutrr_phase68_score.py": "44165b7cf2ce4ae48350f4b6acc006ecc02e34a722db186bf1ba548243f08065",
+    "clutrr_phase68_score_result.json": "6818c4cbeab16fd88ca7d8b6c14bf33d92bed481dd722bce703c971db2fa3a0f",
+    "clutrr_phase68_refine.py": "45ab006ac4983b221d89e5d0c4f97d223fb1e5225c0f48a364caccaf0b0df978",
+    "clutrr_phase68_refine_result.json": "7d510ef97a181268b1c5ee0ced2ba993e90159d56704bcf540c8aa3c0b5d02b3",
+    "raw_semantic_ppm_baseline.py": "09073c628b5bad8bb7f87145a20fa47387df14ba8a1cd5a0b7e8f6a80baf7c48",
+    "clutrr_phase68_raw_ppm_result.json": "60b9b11c39b42e10f20d57d28bcf87feb6f7663a1d17fc53b2b4d4448feb6f49",
+    "clutrr_phase68_raw_ppm_base_selection.json": "9aeef3d3e449b42d02d6a85663f98cdfbe780378c667163853ea9cd85ae0346b",
+    "clutrr_lexical.py": "a37331c4e6d3f47b7a27590b80bb9c67bfdcc678d204708b05c3d04638484d09",
+    "clutrr_phase68_cls1_result.json": "a342e2f3718ad2c4af0e1043b21fe483e0d0c87593ccaa6cf025d205bb934829",
+    "clutrr_phase68_cls1_score_manifest.json": "8c364b8893fd477d541f6ec29b485d1be92315ec232b3b398e10f020185d4163",
+    "clutrr_phase68_cls1_score_result.json": "65682722261f4dd9e1402756f004b0dff26ec7c0a88344c823ff5fb928ac6e5f",
+    "clutrr_lexical_compact.py": "d7d647f30a229c5f08dfbd7f09bebda175f9db1867601d1391bdcf2fa83bdfde",
+    "clutrr_phase68_cls1_compact_score.json": "37584d3fabe23d08e47a6173921536d417d14bf1656c102b3454a064f5680732",
+    "clutrr_phase68_newheads_score.py": "2464edc9e81785200d8912e38d6b684acdf957c2c843b116988e4cce724c7625",
+    "clutrr_phase68_eval.py": "bd905b8970d929d1d225650382fa62046bbfcdc0f4bc7ba6eac9e823a0acd4f1",
+    "clutrr_phase68_freeze.py": "e82a3da8813091a1943cfe9ddb9be38408d863c15fc60dafb7c38290b6e31d78",
+    "semantic_shared_renewal_io.py": "e1dd1546a72e1c29ce269cbd3e0714021319b124f651ab54c36a47911adf402a",
+    "raw_semantic_gate_select_world.py": "b556f134cf8dfeef18535dc4e46f9e31c9be17ea6b612cd1533247c064107775",
+    "raw_semantic_prompt_affine_assay.py": "52dd8f25336a8de66a748c70a2f5664b4e4c6bd99131e81fb298d1491696d075",
+    "semantic_prompt_affine.py": "920cb98d5ba713aa96dbc09c175da1622065f63ac6f812ec282d72bfbd9ddcf2",
+    "semantic_prompt_packet.py": "0c815f1f022610474b80c2d7523e867a134e234a09fa6c348cddfc3f45d5c326",
+    "raw_record_schema.py": "3be54a13cf946e309aa2793a046a20b5482338ba1d5a28c872ab0017cef233fd",
+    "raw_lexical_odds.py": "eec26802d2b60dcb8816e6e4f722f80b7bc68a45a5c998cf03ba65f952b134fb",
+    "raw_semantic_launch_world.py": "cb6690c2971e4bf27fe1821a42743d285176100762d6497dc21df3d7a32c6576",
+    "binary_composition_learning.py": "73035fe3b36aa78a40bf3103c6490c717f6372bfdce6d415afc8046adb8545cc",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "libsemantic_shared_renewal_io.so": "62d509357dd80a012421eb28d806458034f6381ff53f8dc7a35c2fff7cdf8b80",
+    "semantic_prompt_affine": "152f8e11bea8b62b42dcf281782e67ac4654cdaeb108ac60d30d1d9baf465a90",
+    "clutrr_phase68_additive_score_result.json": "5bec106effbc2c3c30a2ad8ad6ac393c1a22b7334d789fc0fe0a40883101cf26",
+    "clutrr_phase68_additive_score_manifest.json": "7197f96b70db49e189981bcae0d8d17a1c755ffd94a434a76b6a0d9cc095eeab",
+    "clutrr_phase68_additive.py": "54ffadb04decf39fa1dbbee4ae8e07df6f698d66a3bc4bcfad8c430cc9d2e96a",
+    "clutrr_phase68_additive_result.json": "fb6a24ab0ca7595f14aef95704e7d640276f5d0e562b631ddbd5699a81bffb45"
+  },
+  "native_seconds": 124.62712840466925,
+  "prompt_seconds": 124.62712840466925,
+  "native_memory": 4175235072,
+  "candidate_prefix_free": true,
+  "zero_additional_activation_guard": true,
+  "resource_scope": "prior measured83.846s scaled by documented test/train record counts and max task depth ratio; no test values"
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "raw source-visible entity query recurrence and exact-pair segmentation proposal, no hidden graph or target labels",
+  "records": 2570,
+  "entity_candidates": 8,
+  "entity_best": {
+    "opener": 91,
+    "closer": 93,
+    "query_covered": 2570,
+    "mentions": 10272,
+    "records_with_mentions": 2570,
+    "wire_bytes": 2
+  },
+  "delimiter_candidates": 35,
+  "delimiter_best": {
+    "delimiters": [
+      33,
+      46,
+      59
+    ],
+    "covered": 2241,
+    "exact_pair_path": 1604,
+    "edges": 5092,
+    "pair_segments": 3673,
+    "multi_segments": 664,
+    "depth": {
+      "2": 1904,
+      "1": 337
+    },
+    "wire_bytes": 4
+  },
+  "schema_bytes": 10,
+  "seconds": 9.379982883001503
+}
