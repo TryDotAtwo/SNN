@@ -1,0 +1,18 @@
+{
+  "scope": "expanded full same public-domain translation, chosen on source coverage before fit/heldout access",
+  "url": "https://ebible.org/Scriptures/spaRV1909_readaloud.zip",
+  "archive_sha": "13125a77180b9991584070da18188401b195a01716c5849f292f9b1a091bd0d3",
+  "archive_bytes": 2007575,
+  "chapter_text_files": 1189,
+  "tokens": 705568,
+  "vocab": 28113,
+  "source_lemma_attested": 318,
+  "source_names": 3347,
+  "source_lemma_sha": "d4b2b0ea0107b0455abe0f92715fa3b95ffdc0ffabf22103c263b4fefdc170e2",
+  "heldout_lemma_sha": "66911d5db55c169869a41227b4fb2544055eeb4a245cb7f31c0e377e04fb3a5f",
+  "gold_sha": "7a165d4b44eb078d23964f3eee3813f5140c5df0ffab0143c806c562e67f8771",
+  "token_sha": "eed6127441a2409acdecd56aaad87167468fdef6e8efa664051f76a5d530734c",
+  "vocab_sha": "57daeb96a0b4a517354d78855fc663f8fca4ba6a797d7048ec7bd2d506e8794f",
+  "protocol_sha": "ab6e24aa1da3a05a126a9194b48fc875d56e40fb478a62c0e0b93c7a6d4138d6",
+  "seconds": 2.3589535169885494
+}

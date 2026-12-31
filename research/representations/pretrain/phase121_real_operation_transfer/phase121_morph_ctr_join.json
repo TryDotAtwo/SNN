@@ -1,0 +1,73 @@
+{
+  "scope": "custom unlabelled raw tokens + supplied source lemma inventory; proper distinct-input prequential lexical mixture, finite concrete operation/rate offers, greedy strict actual source additions, no global optimum/gold/heldout",
+  "status": "finite source pass finished or resource partial",
+  "mode": "ctr",
+  "source_tokens": 705568,
+  "vocab": 28113,
+  "train_lemmas": 3347,
+  "source_sha": "eed6127441a2409acdecd56aaad87167468fdef6e8efa664051f76a5d530734c",
+  "lemma_sha": "d4b2b0ea0107b0455abe0f92715fa3b95ffdc0ffabf22103c263b4fefdc170e2",
+  "cp_bytes": 32,
+  "cp_sha": "394d334d1ba52c9ba86f9a19769384613736a1614d78bb2f50afbf2647e55dfe",
+  "operations": 1,
+  "actual_raw_gain_lo": 521.4236407987773,
+  "actual_raw_gain_hi": 521.4257052494213,
+  "actual_paid_gain_lo": 265.42364079877734,
+  "actual_paid_gain_hi": 265.4257052494213,
+  "accepted": [
+    {
+      "rate": "74/25",
+      "fee_delta_bits": 256,
+      "actual_gain_lo": 521.4236407987773,
+      "actual_gain_hi": 521.4257052494213,
+      "paid_gain_lo": 265.42364079877734,
+      "matches": 365,
+      "preq_first": 541310,
+      "preq_second": 557867,
+      "available": 2
+    }
+  ],
+  "counts": {
+    "candidates": 719456,
+    "proposal_seconds": 68.18692322901916,
+    "surrogate deferred": 719455,
+    "finite_proposed": 1,
+    "accept_seconds": 0.008320185006596148
+  },
+  "generator": {
+    "complete": true,
+    "reason": "exhausted same finite physical one-hole >=2 support candidate set; different enumeration order",
+    "candidates": 719456,
+    "route": "join",
+    "join_plan": {
+      "postings_upper": 3782245,
+      "build_records": 16013711,
+      "sort_group_records": 23280200,
+      "uint32_safe": true
+    },
+    "work": 161304566,
+    "peak_named": 4369030,
+    "stats": {
+      "input_schema_records": 174401,
+      "input_schemas": 12003,
+      "requested_middles": 43006,
+      "schema_middle_refs": 76951,
+      "join_prefix_nodes": 67755,
+      "join_suffix_nodes": 89819,
+      "join_postings": 650574,
+      "join_posting_arrays_bytes": 13011480,
+      "join_prepare_seconds": 3.6739874240010977,
+      "join_sort_seconds": 0.03667834999214392,
+      "join_order_bytes": 5204592,
+      "join_witness_terms": 68671963,
+      "join_eligible_terms": 68671963,
+      "join_contexts": 450602,
+      "join_schema_context_rows": 68263636,
+      "join_peak_context_pairs": 7446,
+      "join_member_exports": 21042100
+    },
+    "seconds": 358.0410161239997
+  },
+  "elapsed_s": 360.38850570100476,
+  "peak_rss_kib": 267476
+}

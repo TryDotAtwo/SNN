@@ -1,0 +1,211 @@
+{
+  "status": "exhausted or generator resource partial",
+  "scope": "fresh candidate roots under actual frozen causal prior; exact source whole normalized score, finite surrogate offers, no gold/heldout, no global optimum",
+  "prior": 2,
+  "family": "ctr",
+  "source_sha": "eed6127441a2409acdecd56aaad87167468fdef6e8efa664051f76a5d530734c",
+  "lemma_sha": "d4b2b0ea0107b0455abe0f92715fa3b95ffdc0ffabf22103c263b4fefdc170e2",
+  "source_tokens": 705568,
+  "lemmas": 3347,
+  "observed_keys": 320,
+  "base_bytes": 32,
+  "cp_bytes": 342,
+  "cp_sha": "f4a13128a386952c032309d9f7ba5354b6277579e3c412614e3d69f75ae76282",
+  "raw_increment_lo": 4718.760272223968,
+  "raw_increment_hi": 4718.874959324021,
+  "paid_increment_lo": 2238.760272223968,
+  "new_roots": 15,
+  "accepted": [
+    {
+      "rate": "5/13938",
+      "raw_gain_lo": 497.6925843642093,
+      "raw_gain_hi": 497.7011295040138,
+      "fee": 176,
+      "paid_gain_lo": 321.6925843642093,
+      "matched": 335,
+      "available_events": 705258
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 175.00935479206964,
+      "raw_gain_hi": 175.0176350614056,
+      "fee": 128,
+      "paid_gain_lo": 47.009354792069644,
+      "matched": 46,
+      "available_events": 705288
+    },
+    {
+      "rate": "4/517093",
+      "raw_gain_lo": 173.6327120005153,
+      "raw_gain_hi": 173.64117468660697,
+      "fee": 160,
+      "paid_gain_lo": 13.632712000515312,
+      "matched": 8,
+      "available_events": 705288
+    },
+    {
+      "rate": "1/14422",
+      "raw_gain_lo": 560.9464999046177,
+      "raw_gain_hi": 560.9547157883644,
+      "fee": 160,
+      "paid_gain_lo": 400.94649990461767,
+      "matched": 108,
+      "available_events": 704909
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 434.1262490125373,
+      "raw_gain_hi": 434.1346618188545,
+      "fee": 168,
+      "paid_gain_lo": 266.1262490125373,
+      "matched": 19,
+      "available_events": 695468
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 261.7431607428007,
+      "raw_gain_hi": 261.75157888326794,
+      "fee": 160,
+      "paid_gain_lo": 101.74316074280068,
+      "matched": 26,
+      "available_events": 700940
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 287.5332418605685,
+      "raw_gain_hi": 287.5415033828467,
+      "fee": 152,
+      "paid_gain_lo": 135.53324186056852,
+      "matched": 44,
+      "available_events": 703367
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 561.4582245470956,
+      "raw_gain_hi": 561.4666766333394,
+      "fee": 160,
+      "paid_gain_lo": 401.4582245470956,
+      "matched": 43,
+      "available_events": 703932
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 204.9937389814295,
+      "raw_gain_hi": 205.00202425848693,
+      "fee": 168,
+      "paid_gain_lo": 36.99373898142949,
+      "matched": 28,
+      "available_events": 704809
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 296.30526607623324,
+      "raw_gain_hi": 296.3137161335908,
+      "fee": 160,
+      "paid_gain_lo": 136.30526607623324,
+      "matched": 25,
+      "available_events": 704449
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 197.61116177216172,
+      "raw_gain_hi": 197.61936382157728,
+      "fee": 152,
+      "paid_gain_lo": 45.61116177216172,
+      "matched": 7,
+      "available_events": 697835
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 288.74350906163454,
+      "raw_gain_hi": 288.7489089537412,
+      "fee": 184,
+      "paid_gain_lo": 104.74350906163454,
+      "matched": 8,
+      "available_events": 446685
+    },
+    {
+      "rate": "1/127",
+      "raw_gain_lo": 206.43318327935413,
+      "raw_gain_hi": 206.43337627407163,
+      "fee": 192,
+      "paid_gain_lo": 14.433183279354125,
+      "matched": 80,
+      "available_events": 15824
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 190.76544378791004,
+      "raw_gain_hi": 190.77376824012026,
+      "fee": 168,
+      "paid_gain_lo": 22.765443787910044,
+      "matched": 20,
+      "available_events": 703612
+    },
+    {
+      "rate": "1/16383",
+      "raw_gain_lo": 184.3950415221043,
+      "raw_gain_hi": 184.40333034982905,
+      "fee": 168,
+      "paid_gain_lo": 16.395041522104293,
+      "matched": 12,
+      "available_events": 695294
+    },
+    {
+      "rate": "1/127",
+      "raw_gain_lo": 197.37090051872656,
+      "raw_gain_hi": 197.37139553390443,
+      "fee": 24,
+      "paid_gain_lo": 173.37090051872656,
+      "matched": 222,
+      "available_events": 40524
+    }
+  ],
+  "counts": {
+    "candidates": 719456,
+    "finite_offered": 16,
+    "exact_no_match": 706998,
+    "grouped_surrogate_deferred": 961,
+    "exact_raw_upper_no_paid": 11481
+  },
+  "generation_seconds": 286.1162577804207,
+  "selection_seconds": 25.775631771874032,
+  "replay_seconds": 0.38601229900086764,
+  "generator": {
+    "complete": true,
+    "reason": "exhausted same finite physical one-hole >=2 support candidate set; different enumeration order",
+    "candidates": 719456,
+    "route": "join",
+    "join_plan": {
+      "postings_upper": 3782245,
+      "build_records": 16013711,
+      "sort_group_records": 23280200,
+      "uint32_safe": true
+    },
+    "work": 161304566,
+    "peak_named": 4369030,
+    "stats": {
+      "input_schema_records": 174401,
+      "input_schemas": 12003,
+      "requested_middles": 43006,
+      "schema_middle_refs": 76951,
+      "join_prefix_nodes": 67755,
+      "join_suffix_nodes": 89819,
+      "join_postings": 650574,
+      "join_posting_arrays_bytes": 13011480,
+      "join_prepare_seconds": 5.940761303994805,
+      "join_sort_seconds": 0.06528127400088124,
+      "join_order_bytes": 5204592,
+      "join_witness_terms": 68671963,
+      "join_eligible_terms": 68671963,
+      "join_contexts": 450602,
+      "join_schema_context_rows": 68263636,
+      "join_peak_context_pairs": 7446,
+      "join_member_exports": 21042100
+    },
+    "seconds": 313.1246803289978
+  },
+  "generator_work": 161304566,
+  "seconds": 316.6357511469978,
+  "rss_kib": 279592
+}
