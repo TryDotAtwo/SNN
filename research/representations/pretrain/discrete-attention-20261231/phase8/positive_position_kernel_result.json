@@ -1,0 +1,115 @@
+{
+  "raw_candidates": 2930,
+  "unique_equivalent_kernels": 1026,
+  "rank_counts": {
+    "1": 5,
+    "2": 1021
+  },
+  "train_bytes": 33321,
+  "other_rows_bytes": 29536,
+  "train_bg_bpb": 2.754994086321426,
+  "best_by_rank": {
+    "1": {
+      "net": 1234.1834896323403,
+      "gain": 1267.4545542992178,
+      "active": true,
+      "wire_hex": "010102010401",
+      "wire_bytes": 6,
+      "rank": 1,
+      "transition": [
+        [
+          4
+        ]
+      ],
+      "readout": [
+        1
+      ],
+      "key_order": 2,
+      "tick": 1
+    },
+    "2": {
+      "net": 1220.0759090855129,
+      "gain": 1275.5276835303084,
+      "active": true,
+      "wire_hex": "01020201030001040001",
+      "wire_bytes": 10,
+      "rank": 2,
+      "transition": [
+        [
+          3,
+          0
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "readout": [
+        0,
+        1
+      ],
+      "key_order": 2,
+      "tick": 1
+    }
+  },
+  "unweighted": {
+    "net": 1234.1834896323403,
+    "gain": 1267.4545542992178,
+    "active": true,
+    "wire_hex": "010102010401",
+    "wire_bytes": 6,
+    "rank": 1,
+    "transition": [
+      [
+        4
+      ]
+    ],
+    "readout": [
+      1
+    ],
+    "key_order": 2,
+    "tick": 1
+  },
+  "previous_used_other_rows": {
+    "rank1": {
+      "2": {
+        "baseline_bpb": 3.2367847660703095,
+        "learned_bpb": 3.050356018243113,
+        "gain_nats": 3816.717559679933
+      },
+      "4": {
+        "baseline_bpb": 3.203919147438377,
+        "learned_bpb": 2.9696074575754414,
+        "gain_nats": 4797.015221960763
+      }
+    },
+    "rank2": {
+      "2": {
+        "baseline_bpb": 3.2367847660703095,
+        "learned_bpb": 3.050029206004355,
+        "gain_nats": 3823.4083196883794
+      },
+      "4": {
+        "baseline_bpb": 3.203919147438377,
+        "learned_bpb": 2.9693070457357202,
+        "gain_nats": 4803.1654920085075
+      }
+    },
+    "unweighted": {
+      "2": {
+        "baseline_bpb": 3.2367847660703095,
+        "learned_bpb": 3.050356018243113,
+        "gain_nats": 3816.717559679933
+      },
+      "4": {
+        "baseline_bpb": 3.203919147438377,
+        "learned_bpb": 2.9696074575754414,
+        "gain_nats": 4797.015221960763
+      }
+    }
+  },
+  "numerical_fallback_instances": 14873629,
+  "fit_s": 48.15225070399174,
+  "total_s": 61.87474849499995,
+  "no_official_final": true
+}

@@ -1,0 +1,12 @@
+{
+  "old_bytes": 9374,
+  "new_bytes": 9018,
+  "saved_bytes": 356,
+  "old_sha": "5759bfbb9c4705eb77b2cbac72d13c7b1134a7e4db4c23e02e2b99228880268c",
+  "new_sha": "77c0d06de8e5f8e157115179c1fa0a3a848ab026946e87fbcb53eb4084444234",
+  "roundtrip_reachable_heads_exact": true,
+  "records": 1585,
+  "dropped_unreachable": 0,
+  "state_code_bits": 9825,
+  "record_payload_bits": 47865
+}

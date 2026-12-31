@@ -1,0 +1,30 @@
+{
+  "prep_s": 0.3146580620086752,
+  "search": {
+    "elapsed": 0.5902358120074496,
+    "plans": 289,
+    "merges": 144,
+    "promotions": 1,
+    "steps": 145,
+    "total_net_gain_nats": 1325257.0514423784,
+    "complete": true,
+    "retained_states": 2,
+    "initial_states": 33076
+  },
+  "checkpoint_bytes": 627,
+  "pure_train_bpb": 4.460576742267818,
+  "WB4_train_bpb": 1.2450157403778084,
+  "best_residual_tick": 0,
+  "residual_train_raw_gain": 0.0,
+  "residual_train_net_gain": -3482.371435133165,
+  "adopted_tick": 0,
+  "previous_used_other_rows": {
+    "pure_bpb": 4.466880684987276,
+    "WB4_bpb": 3.2039191474383393,
+    "unpriced_candidate_residual_bpb": 3.2039191474383393,
+    "actual_selected_bpb": 3.2039191474383393,
+    "missing_transition": 48
+  },
+  "total_s": 1.6784525330003817,
+  "official_test_opened": false
+}
