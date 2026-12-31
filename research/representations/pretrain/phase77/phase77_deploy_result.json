@@ -1,0 +1,116 @@
+{
+  "scope": "actual continuous generated answers, external prompts, no gold repair or reset; new independent numeric sample of same task family; no natural-language/GPU claim",
+  "run": {
+    "scope": "actual continuous free-running source-frozen model; externally provided prompts; no reset/gold/repair; no test-driven tuning",
+    "prompts_sha": "8eb91e9009f7986f009c5bb1f4e7e63fc988cfdf22c6e835ce7efb7833002724",
+    "answers_sha": "067390e3b17e3bdd2ae86399f89f8fbd46b231fea00e3cdc78b767560da4e925",
+    "model_sha": "b561e7bf0f6c4dbdea811f2472580d5a7724dc9090413be8ec598ea8fc4b185a",
+    "offered": 4000,
+    "attempted": 445,
+    "terminated": 444,
+    "generated_bytes": 4382,
+    "external_bytes": 17514,
+    "stream_sha": "8fd8bdf24d7bb44a71b179f23646aa7ec4d69f65b8c9902eb7ec9a2e9b6c3716",
+    "native_runtime": {
+      "bytes": 21896,
+      "queries": 4382,
+      "ambiguous": 0,
+      "peak_pending": 2,
+      "peak_native_bytes": 61,
+      "peak_copy": 37,
+      "S_payload": 34519207,
+      "S_nodes": 712350,
+      "S_ring": 27668,
+      "S_index_queries": 163450,
+      "S_scan_queries": 0,
+      "S_scan_bytes": 0,
+      "S_updates": 831345,
+      "S_drops": 0,
+      "ppm_used": 89932,
+      "ppm_dropped": 0
+    },
+    "online_dispatch_calls": 4004,
+    "online_dispatch_active": 890,
+    "interval_certified_bytes": 4382,
+    "exact_fallback_bytes": 0,
+    "exact_refusals": 0,
+    "stop": "cap",
+    "unattempted": 3555,
+    "preflight_seconds": 1.3750512359983986,
+    "external_observe_seconds": 1.9801037228971836,
+    "generation_seconds": 0.8528866959604784,
+    "exact_fallback_seconds": 0.0,
+    "total_seconds": 4.2177115969971055,
+    "generated_bytes_per_second": 5137.845414583716,
+    "full_output_bytes_per_second": 1038.9516632886455,
+    "horizon": 315023,
+    "preflight_longest_model_cap": 40,
+    "memory_budget": 4147693568,
+    "peak_rss_kib": 96480,
+    "time_budget": 268.4463383838384
+  },
+  "meta": {
+    "scope": "new independent generator sample, external prompts only, separate gold",
+    "records": 4000,
+    "prior_exact_ids": 34541,
+    "prior_canonical_ids": 34541,
+    "prior_raw_records": 57987,
+    "strata": {
+      "arithmetic_test": 1000,
+      "arithmetic_extra": 1000,
+      "composition_test": 1000,
+      "composition_extra": 1000
+    },
+    "attempts": {
+      "arithmetic_test": 1000,
+      "arithmetic_extra": 1000,
+      "composition_test": 1000,
+      "composition_extra": 1000
+    },
+    "prompts_sha": "8eb91e9009f7986f009c5bb1f4e7e63fc988cfdf22c6e835ce7efb7833002724",
+    "gold_sha": "bd367179599c10cd4ff52b0cc9a8e32826e74f1d31e4afbc8da59509855b695b",
+    "canonical_exclusion": "original glyph decoded and whitespace normalized; not algebraic equivalence"
+  },
+  "diagnostics": {
+    "composition_test": {
+      "offered": 1000,
+      "attempted": 110,
+      "terminated": 110,
+      "exact": 109,
+      "wrong_terminated": 1,
+      "failure": 0
+    },
+    "all": {
+      "offered": 4000,
+      "attempted": 445,
+      "terminated": 444,
+      "exact": 438,
+      "wrong_terminated": 6,
+      "failure": 1
+    },
+    "composition_extra": {
+      "offered": 1000,
+      "attempted": 122,
+      "terminated": 122,
+      "exact": 120,
+      "wrong_terminated": 2,
+      "failure": 0
+    },
+    "arithmetic_extra": {
+      "offered": 1000,
+      "attempted": 111,
+      "terminated": 111,
+      "exact": 108,
+      "wrong_terminated": 3,
+      "failure": 0
+    },
+    "arithmetic_test": {
+      "offered": 1000,
+      "attempted": 102,
+      "terminated": 101,
+      "exact": 101,
+      "wrong_terminated": 0,
+      "failure": 1
+    }
+  }
+}

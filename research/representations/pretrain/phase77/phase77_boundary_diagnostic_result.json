@@ -1,0 +1,40 @@
+{
+  "scope": "replay actual committed stream only, after frozen outcome; no generated alternatives, no gold repairs; fraction endpoint display",
+  "exact": 438,
+  "failed": 7,
+  "success_means": {
+    "boundary": [
+      0.933115333999775,
+      0.9331153339997852
+    ],
+    "semantic_pending": [
+      0.0,
+      0.0
+    ],
+    "copy_pending": [
+      0.0668846660002148,
+      0.06688466600022501
+    ]
+  },
+  "failure_means": {
+    "boundary": [
+      0.3457972741284703,
+      0.34579727412847566
+    ],
+    "semantic_pending": [
+      0.0,
+      0.0
+    ],
+    "copy_pending": [
+      0.6542027258715244,
+      0.6542027258715297
+    ]
+  },
+  "failure_boundary_minmax": [
+    0.12302368740954873,
+    0.48588869581676
+  ],
+  "failed_native_gold_modes": 7,
+  "actual_stream_sha": "8fd8bdf24d7bb44a71b179f23646aa7ec4d69f65b8c9902eb7ec9a2e9b6c3716",
+  "seconds": 1.964733934000833
+}
