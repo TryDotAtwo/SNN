@@ -1,0 +1,40 @@
+{
+  "mode": "bounded",
+  "cp_sha": "f718be70bb205b93b8c532c8e94fb7793e502a919e357b68a5577992a10fd95e",
+  "prompt_bytes": 256,
+  "prompt_sha": "ed280701e3e0aad11f4cfa3621b16c7b91f7952634b0601366dbcefcd5ef0486",
+  "output_bytes": 1024,
+  "output_sha": "2777d16d01311d1041e2ec6b87c70362c9a09a0a1d780ba4f5d82ee81eec65f1",
+  "init_sec": 0.18750879099934536,
+  "prefill_sec": 0.5542437570002221,
+  "generate_sec": 5.092667871000231,
+  "complete_sec": 5.834420418999798,
+  "generated_bytes_per_sec": 201.07339138118195,
+  "rss_kib": 46340,
+  "ledger": {
+    "methods": {
+      "bounded": 1008,
+      "exact_small": 16
+    },
+    "states_visited": 223,
+    "base_rows_cached": 223,
+    "source_bytes": 1280,
+    "run_rows": 2204,
+    "mantissa_max": 64,
+    "exponent_bits_max": 8,
+    "max_declared_precision": 64,
+    "operation_ledger": {
+      "observations": 1280,
+      "bitwork": 2372726784,
+      "rational_conversions": 196486,
+      "largest_input_bits": 91,
+      "positive_products": 196486,
+      "native_greedy_calls": 1024,
+      "candidate_cells": 33792,
+      "dense_alphabet_cells": 262144,
+      "positive_additions": 186307,
+      "native_bounded_winner": 1008,
+      "native_exact_small": 16
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "actual_changed_predictive_frame_equal": true,
+  "bytes_checked": 149052,
+  "cert_seconds": 19.974511265998444,
+  "changed_fields": 2635,
+  "changed_sites": [
+    [
+      7,
+      3
+    ]
+  ],
+  "common_base_bytes": 84623,
+  "common_base_sha": "12a7872f09d88ab9637b0a79f22729b85e2f1dbdecdc6ae3480afd6fc8128d1b",
+  "complete_new_float_gain": 8289.155262115995,
+  "complete_old_float_gain": 8250.599233391307,
+  "exact_net_positive": true,
+  "exact_net_ratio_dyadic": [
+    [
+      6943533448521780,
+      -21
+    ],
+    [
+      6943533448538604,
+      -21
+    ]
+  ],
+  "exact_old_interpreter_equal": true,
+  "exact_raw_ratio_dyadic": [
+    [
+      6943533448521780,
+      3
+    ],
+    [
+      6943533448538604,
+      3
+    ]
+  ],
+  "fields": 27989,
+  "fit_bytes": 149052,
+  "fit_docs": 30,
+  "net_log_diagnostic": [
+    21.920496390539807,
+    21.92049639054223
+  ],
+  "new_sha": "83c8b20b5aec81be54c0eca107c5b852731d9f43d6dd823d139a1843885f2f35",
+  "new_wire_bytes": 144,
+  "new_wire_hex": "4f48322c0903636f6d046461746102696404696e666f04706c6179047261646a057374617274037375620776657273696f6e524f320d0200010400ff04020109011d0403020403840701010701e507020300010201ca07030600030201010202260704020704140903010003e20904003b740a01010a010d0a020300010201ff0a040300010401ff0a050309030504d5",
+  "old_wire_bytes": 141,
+  "peak_key_components": [
+    173,
+    262
+  ],
+  "peak_logical_banks": [
+    180,
+    201
+  ],
+  "peak_modal_bins": [
+    17,
+    17
+  ],
+  "peak_repeated_key_payload_bytes": [
+    1101,
+    1778
+  ],
+  "plain_field_calls": [
+    27989,
+    27989,
+    27989
+  ],
+  "raw_log_diagnostic": [
+    38.55602872397849,
+    38.556028723980916
+  ],
+  "replay_verify_seconds": 1.2015197000000626,
+  "same_workload_cpu_seconds": {
+    "generalized_OH1": 0.336794541000927,
+    "generalized_OH2": 0.35287959900051646,
+    "original_OH1": 0.23583211799996207
+  },
+  "scope": "FIT only, fixed writer/value at five existing sites; actual bytes/code exact, CPU Python reference, no transfer/GPU/full matched-quality claim",
+  "site_certificates": [
+    {
+      "new_gain_dyadic": [
+        [
+          4968956727466214,
+          1341
+        ],
+        [
+          4968956727472221,
+          1341
+        ]
+      ],
+      "new_hits": 319,
+      "new_misses": 1787,
+      "old_gain_dyadic": [
+        [
+          6445764777290422,
+          1285
+        ],
+        [
+          6445764777298247,
+          1285
+        ]
+      ],
+      "old_hits": 319,
+      "old_misses": 2044,
+      "ratio_dyadic": [
+        [
+          6943533448521780,
+          3
+        ],
+        [
+          6943533448538604,
+          3
+        ]
+      ],
+      "raw_log_diagnostic": [
+        38.55602872397849,
+        38.556028723980916
+      ],
+      "site": [
+        7,
+        3
+      ]
+    }
+  ]
+}

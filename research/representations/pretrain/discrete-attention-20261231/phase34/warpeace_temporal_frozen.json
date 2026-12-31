@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "file": "warpeace_base_model.bin",
+      "bytes": 7385,
+      "sha": "4d93be6972d838a2b9451527bd2fe7cfebfc190fbfbefecc3362e9b6db35e580"
+    },
+    {
+      "file": "warpeace_experts_direct.bin",
+      "bytes": 31,
+      "sha": "abf755c1e18295ad9ce4f2398529a10c9f476db847dcab6707324fcd53c50711"
+    },
+    {
+      "file": "warpeace_experts_global.bin",
+      "bytes": 38,
+      "sha": "bf48e4ad85e0dc1fa1fddc87b4f85b834fceb54f085e4bf33a5438cbab85007b"
+    },
+    {
+      "file": "warpeace_temporal.bin",
+      "bytes": 40,
+      "sha": "cd6f4c885693ee60c7d6fc4a090c1bbe3a36af325964e8438022d7ed46da97a5"
+    },
+    {
+      "file": "warpeace_temporal_full.bin",
+      "bytes": 7433,
+      "sha": "11e62b7a7aae9e77a377fa88efa2b0e0f1436b1003dd42c0342a7c471a06b492"
+    }
+  ],
+  "scope": "One prospective separate tail [3014656,3080192), no old reserves, no retune"
+}

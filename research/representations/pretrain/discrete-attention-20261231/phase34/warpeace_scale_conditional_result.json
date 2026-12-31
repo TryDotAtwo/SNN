@@ -1,0 +1,211 @@
+{
+  "source": "eb3a5d89b03bae5367114d0527cae1b9544810ea6fcb0d670d87b0815b541c5f",
+  "bytes": 262144,
+  "compiled": {
+    "states": 2965,
+    "events": 262144,
+    "sha": "d19ee67e8f883978f9fc329a7742fbf7e2d93173c5f047adafda950b082695b8",
+    "compiled": {
+      "original_states": 3005,
+      "output_vector_classes": 2374,
+      "quotient_states": 2964,
+      "distinct_quotient_output_vectors": 2374,
+      "refinement_steps": 6,
+      "raw_table_bytes": 2304835,
+      "quotient_payload_bytes": 2129121,
+      "compile_sec": 0.11999586199999612
+    }
+  },
+  "compiled_full": {
+    "states": 3791,
+    "events": 262144,
+    "sha": "9cdaa40e3ceee332b6ecd0f4c5b0b17ad35ea74d5c529de1669a0b7bdb260a02",
+    "compiled": {
+      "original_states": 3833,
+      "output_vector_classes": 3000,
+      "quotient_states": 3790,
+      "distinct_quotient_output_vectors": 3000,
+      "refinement_steps": 6,
+      "raw_table_bytes": 2939911,
+      "quotient_payload_bytes": 2713315,
+      "compile_sec": 0.20646945699991193
+    }
+  },
+  "rows": [
+    {
+      "name": "large_raw_base",
+      "bits": 609707.1148543202,
+      "bpb": 2.325848063866883,
+      "wire": 29560,
+      "priced_bits": 846187.1148543202,
+      "seconds": null,
+      "compiled_bytes": 2129121
+    },
+    {
+      "name": "large_simple",
+      "bits": 573202.689300925,
+      "bpb": 2.186594731525135,
+      "wire": 29576,
+      "priced_bits": 809810.689300925,
+      "seconds": null,
+      "dense_count_bytes": 6096040
+    },
+    {
+      "name": "large_adapt",
+      "bits": 570456.843240879,
+      "bpb": 2.1761201600680504,
+      "wire": 29932,
+      "priced_bits": 809912.843240879,
+      "seconds": null,
+      "dense_count_bytes": 6096040
+    },
+    {
+      "name": "large_full_raw",
+      "bits": 577119.469656206,
+      "bpb": 2.201536062836479,
+      "wire": 37315,
+      "priced_bits": 875639.469656206,
+      "seconds": null,
+      "compiled_bytes": 2713315
+    },
+    {
+      "name": "large_direct_experts",
+      "bits": 568228.1332928251,
+      "bpb": 2.167618306323338,
+      "wire": 29609,
+      "priced_bits": 805100.1332928251,
+      "seconds": 6.984478998998384,
+      "dense_count_bytes": 6096040,
+      "posterior_state_width": "unbounded exact; separate runtime benchmark"
+    },
+    {
+      "name": "large_global_experts",
+      "bits": 567751.2827146392,
+      "bpb": 2.1657992657266205,
+      "wire": 29630,
+      "priced_bits": 804791.2827146392,
+      "seconds": 11.423652471999958,
+      "dense_count_bytes": 6096040,
+      "posterior_state_width": "unbounded exact; separate runtime benchmark"
+    },
+    {
+      "name": "large_program_mix",
+      "bits": 543981.935099243,
+      "bpb": 2.0751264003724783,
+      "wire": 29627,
+      "priced_bits": 780997.935099243,
+      "seconds": 13.900322389999928,
+      "dense_count_bytes": 6096040,
+      "PPM_arena": 8225160,
+      "posterior_state_width": "unbounded exact; memory larger"
+    },
+    {
+      "name": "large_int8_GRU",
+      "bits": 618761.862156831,
+      "bpb": 2.3603891836426962,
+      "wire": 36621,
+      "priced_bits": 911729.862156831,
+      "seconds": 12.84307151700159,
+      "bytes": 262144,
+      "hidden": 60,
+      "rss_kib": 33852,
+      "scope": "continuous one initial zero state; trained DOC256 as declared"
+    },
+    {
+      "name": "PPM_capped",
+      "bits": 593550.683236684,
+      "bpb": 2.264216168352829,
+      "wire": 9,
+      "priced_bits": 593622.683236684,
+      "seconds": 1.2342888380007935,
+      "order": 5,
+      "cap_bytes": 8225160,
+      "used_bytes": 4362804,
+      "dropped": 0,
+      "complete_sec": 1.226334681,
+      "rss_kib": 33852,
+      "normalization_checks": 0
+    },
+    {
+      "name": "PPM_full",
+      "bits": 593550.683236684,
+      "bpb": 2.264216168352829,
+      "wire": 9,
+      "priced_bits": 593622.683236684,
+      "seconds": 1.8895291370008636,
+      "order": 5,
+      "cap_bytes": 201326616,
+      "used_bytes": 4362804,
+      "dropped": 0,
+      "complete_sec": 1.863041132,
+      "rss_kib": 198528,
+      "normalization_checks": 0
+    },
+    {
+      "name": "small_direct_transfer",
+      "bits": 669878.9899934301,
+      "bpb": 2.5553855514275745,
+      "wire": 7424,
+      "priced_bits": 729270.9899934301,
+      "seconds": 7.2381978840003285,
+      "scope": "secondary different training segment, not scaling law"
+    },
+    {
+      "name": "small_full_raw_transfer",
+      "bits": 699551.1597341709,
+      "bpb": 2.6685758962027393,
+      "wire": 9330,
+      "priced_bits": 774191.1597341709,
+      "seconds": null,
+      "scope": "secondary different training segment"
+    }
+  ],
+  "exact_comparisons": {
+    "bas_and_raw": "BASE 609707.11485432\nwarpeace_scale_bayes_simple.bin NLL 573202.689300925 extra_wire 16 exact_vs_incumbent 1 total_wall 1.065082959\nwarpeace_scale_bayes_adapt.bin NLL 570456.843240879 extra_wire 372 exact_vs_incumbent -1 total_wall 2.686893702\nFULL_RAW NLL 577119.469656206 extra_wire 7755 exact_vs_incumbent -1 total_wall 3.991149644\n",
+    "large_direct_experts": {
+      "old_bits": 573202.6893009254,
+      "new_bits": 568228.1332928251,
+      "old_wire": 8,
+      "new_wire": 41,
+      "exact_cmp_new_vs_old": 1,
+      "seconds": 6.965283926,
+      "unique_experts": 8,
+      "cache_hits": 0,
+      "cache_miss": 8
+    },
+    "large_global_experts": {
+      "old_bits": 568228.1332928246,
+      "new_bits": 567751.2827146392,
+      "old_wire": 41,
+      "new_wire": 62,
+      "exact_cmp_new_vs_old": 1,
+      "seconds": 11.38901896,
+      "unique_experts": 10,
+      "cache_hits": 7,
+      "cache_miss": 3
+    },
+    "large_program_mix": {
+      "old_bits": 567751.2827146397,
+      "new_bits": 543981.935099243,
+      "old_wire": 62,
+      "new_wire": 59,
+      "exact_cmp_new_vs_old": 1,
+      "seconds": 13.880157561,
+      "unique_experts": 11,
+      "cache_hits": 0,
+      "cache_miss": 11
+    },
+    "small_direct_transfer": {
+      "old_bits": 672945.072663871,
+      "new_bits": 669878.9899934301,
+      "old_wire": 8,
+      "new_wire": 31,
+      "exact_cmp_new_vs_old": 1,
+      "seconds": 7.222065474,
+      "unique_experts": 6,
+      "cache_hits": 0,
+      "cache_miss": 6
+    }
+  },
+  "total_eval_wall": 63.42032745200049
+}

@@ -1,0 +1,45 @@
+{
+  "models": [
+    {
+      "file": "warpeace_scale_base_model.bin",
+      "bytes": 29560,
+      "sha": "a0a93b1faf099a426b61bad36d9050b3a92dbd97b98813a8550846ba7ca496d5"
+    },
+    {
+      "file": "warpeace_scale_program_mix.bin",
+      "bytes": 59,
+      "sha": "a7355046f68f1cc00e32660cb6e7bef4d4b479f84a4ed006f2b6f9f6cb1f1285"
+    },
+    {
+      "file": "warpeace_scale_program_mix_full.bin",
+      "bytes": 29627,
+      "sha": "31ac096afd7db75a725ba880d88a6824f953b2616de11c7442f39d368f9b1ef0"
+    },
+    {
+      "file": "warpeace_scale_temporal.bin",
+      "bytes": 68,
+      "sha": "966899d73d223f6f5fad1687d7812e8548b90fe7859753df9343204005caf3ce"
+    },
+    {
+      "file": "warpeace_scale_temporal_full.bin",
+      "bytes": 29636,
+      "sha": "b1cebca5772fed33a0b95e8217e7152e0d38168a002c99823362c654a1857d61"
+    },
+    {
+      "file": "warpeace_scale_program_mix_q8.bin",
+      "bytes": 61,
+      "sha": "925d92af3ff3521d23b8ff99bb7651edfc2290d7d3814d104d5d04c249821ca2"
+    },
+    {
+      "file": "warpeace_scale_program_mix_q8_full.bin",
+      "bytes": 29629,
+      "sha": "9ce11771a6fafcb5fdc5808fab44b1eb975abb360b011ecf6fe6cf842d4f3d7a"
+    },
+    {
+      "file": "warpeace_scale_ppm_capped.bin",
+      "bytes": 9,
+      "sha": "b28dcd795ed824bbdb3b1af845d9ba14b921de8d2e74a9fbc1e8359da8972b02"
+    }
+  ],
+  "scope": "One final untouched raw tail [3080192,3339794), temporal and rounded, no previous panel reuse, no retune"
+}

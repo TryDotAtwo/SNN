@@ -1,0 +1,57 @@
+{
+  "counts": {
+    "exact_offline_online_interval_cells": 13140,
+    "exact_tied_band_edits": 350,
+    "exact_tied_window_edits": 70,
+    "histogram_rank_queries": 0,
+    "multi_independent": 1905,
+    "multi_shared": 5,
+    "posting_copies": 1067
+  },
+  "hull": {
+    "auto_hull_rows": 1500,
+    "exact_sparse_hull_extrema": 2224,
+    "wide_trace": {
+      "direct_rank_cells": 1124251,
+      "ledger": {
+        "hull_cross_tests": 6961,
+        "hull_leaf_points": 3004,
+        "hull_nodes_queried": 13777,
+        "hull_rows": 1500,
+        "hull_vertices_built": 8003,
+        "prefix_hulls_built": 2,
+        "retained_hull_vertices": 11007,
+        "scan_rank_cells": 7536,
+        "tangent_comparisons": 22214
+      },
+      "rows": 1500,
+      "scope": "manufactured wide interval, subset exact direct checks",
+      "seconds": 0.25327128500066465
+    }
+  },
+  "likelihood": {
+    "exact_global_finite_optima": 70,
+    "exact_rank_jump_sweep_optima": 45,
+    "honest_budget_cutoffs": 70,
+    "rectangle_factor_enclosures": 12040,
+    "strictly_tighter_objectives": 30,
+    "tight_factor_enclosures": 7211
+  },
+  "nonunimodal": {
+    "exact_scores": [
+      "1/32",
+      "9/512",
+      "5/192",
+      "25/1024",
+      "7/256"
+    ],
+    "strict_valley_W": 1,
+    "witness": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  }
+}

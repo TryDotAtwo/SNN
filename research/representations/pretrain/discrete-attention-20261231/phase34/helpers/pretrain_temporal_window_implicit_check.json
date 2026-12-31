@@ -1,0 +1,36 @@
+{
+  "billion_window_domain": {
+    "complete": true,
+    "logical_W_count": 1000000001,
+    "objective": {
+      "candidate_scores": 4,
+      "evaluated_factor_cells": 32,
+      "extrema": [
+        {
+          "scan_rank_cells": 513,
+          "scan_rows": 87
+        }
+      ],
+      "rectangle_factor_cells": 456,
+      "tight_factor_cells": 232,
+      "tight_projected_work": 745,
+      "traces": [
+        {
+          "cached_count_vectors": 0,
+          "pointer_moves": 2265,
+          "target_counts": 2336
+        }
+      ]
+    },
+    "price_min_queries": 60,
+    "price_queries": 65,
+    "pruned_rectangle": 28,
+    "queued": 0,
+    "rectangle_nodes": 57,
+    "split_nodes": 29,
+    "tight_nodes": 29
+  },
+  "implicit_sparse_feasible_optima": 50,
+  "winner": 0,
+  "generator_api_pass": true
+}

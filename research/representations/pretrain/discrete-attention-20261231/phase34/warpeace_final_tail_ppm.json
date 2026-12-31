@@ -1,0 +1,12 @@
+{
+  "order": 5,
+  "cap_bytes": 8225160,
+  "used_bytes": 3944808,
+  "dropped": 0,
+  "bytes": 259602,
+  "bits": 567805.659382067,
+  "bpb": 2.18721604372103,
+  "complete_sec": 1.358050057,
+  "rss_kib": 9984,
+  "normalization_checks": 0
+}

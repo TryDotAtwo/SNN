@@ -1,0 +1,19 @@
+{
+  "scope": "previously scored original FIT docs only, frozen JCG1",
+  "docs": 513,
+  "bytes": 262025,
+  "model_sha256": "d81624827683e702d5a8ab12eafc008a9441529f01248e3287fde46463568490",
+  "exact_bits": 649484.539169495,
+  "rounded_bits": 648991.361026897,
+  "display_regret_bound_bits": 93.25376719609002,
+  "largest_prefix_excess_display": 0.2850044095755493,
+  "violations": 0,
+  "ledger": {
+    "max_support": 3,
+    "implicit": 252188,
+    "rounded": 9837,
+    "max_posterior_bytes": 3
+  },
+  "elapsed": 121.0936696860008,
+  "provider_state_excluded_from_posterior_bytes": true
+}

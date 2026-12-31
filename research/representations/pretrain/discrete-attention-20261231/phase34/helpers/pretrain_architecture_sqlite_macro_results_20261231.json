@@ -1,0 +1,243 @@
+{
+  "status": "root-directed early close; no reserve; no further candidate search",
+  "output": [
+    {
+      "kind": "SOURCE",
+      "group": "base",
+      "path": "src/test_init.c",
+      "bytes": 8602,
+      "sha256": "3d0731a7b74f28b511d4736233e4e37ac3e385add76f13b22848bcef44aa5a94",
+      "git_blob": "400ab9a2bf20b77d00b96bbfc6bab37064b4fbe9"
+    },
+    {
+      "kind": "SOURCE",
+      "group": "base",
+      "path": "src/test_devsym.c",
+      "bytes": 15390,
+      "sha256": "746a762f8f23904f2e77d1f399b2bcd3dcc784c5af6145d3d841ef253c78e608",
+      "git_blob": "86b78f15a133a07879a3b7d5d6444b1cae36879f"
+    },
+    {
+      "kind": "SOURCE",
+      "group": "fit",
+      "path": "src/test_config.c",
+      "bytes": 27627,
+      "sha256": "34dfaabbb0322e299a5a54cbdccc522a70f2b971bf682907ef2fe68f87148f7b",
+      "git_blob": "76904e5bf21afb9f97db2ba2f081fbaa350b226e"
+    },
+    {
+      "kind": "BASE",
+      "page_bytes": 1024,
+      "base_pages": 25,
+      "fit_pages": 27,
+      "fit_bytes": 27627,
+      "cp_bytes": 2105338,
+      "cp_hash": "f797e3f1c03c2e4984374f32916586cdd3dbaa5d8d4b39f72b5d996e34f8826b",
+      "gate": 222,
+      "nats": 33191.03361519619,
+      "wall": 27.165815536998707
+    },
+    {
+      "kind": "DIRECT",
+      "q": [
+        226,
+        4,
+        9,
+        8,
+        4,
+        5
+      ],
+      "relative_nats": 792.6487128246181,
+      "nats": 32398.38490237157,
+      "steps": 12,
+      "fit_sec": 11.05176080000092,
+      "wire": 9,
+      "cp_b64": "U0RDMQQJCAQF",
+      "wall": 47.43821937299799
+    },
+    {
+      "kind": "PROPOSALS",
+      "raw_candidates": 748,
+      "proposal_counts": {
+        "proposal_occurrences": 1166,
+        "distinct": 907
+      },
+      "best_heuristic": -168.89113983048398,
+      "seconds": 0.6961513370006287,
+      "wall": 48.134644384997955
+    },
+    {
+      "kind": "CANDIDATE",
+      "rank": 1,
+      "pattern_ir_bytes": 31,
+      "cue_bytes": 1,
+      "atoms": 6,
+      "num_variables": 2,
+      "ref_slots": 3,
+      "proposal_nats": 3.0093609483824557,
+      "witnesses": 2,
+      "arms": [
+        {
+          "mode": "tied",
+          "state": "OK",
+          "relative_nats": 822.3066255668182,
+          "increment": 29.657912742200097,
+          "gate": 1,
+          "source_tickets": [
+            251,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "posterior_meta": [
+            77.64728193361888,
+            1.67985380399332,
+            1.67985380399332,
+            1257.628943714541
+          ],
+          "expected_launches": 2.8993675543319593,
+          "steps": 5,
+          "wire": 31,
+          "net": -142.24258803666635,
+          "cp_b64": "TUFDMQEBIAYAAAECYmwAAQEBIAAAAQJibAEBAQEBAQ==",
+          "work": 50636,
+          "launches": 2170,
+          "seconds": 2.561150825000368
+        },
+        {
+          "mode": "untied",
+          "state": "OK",
+          "relative_nats": 821.1168553467694,
+          "increment": 28.46814252215131,
+          "gate": 1,
+          "source_tickets": [
+            251,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "posterior_meta": [
+            0,
+            0.9985006103990255,
+            0.9985006103990255,
+            1345.1861060186611
+          ],
+          "expected_launches": 2.218245563651782,
+          "steps": 5,
+          "wire": 28,
+          "net": -126.79682592327643,
+          "cp_b64": "TUFDMQABIAYAAQJibAABASAAAQJibAEBAQEBAQ==",
+          "work": 83941,
+          "launches": 2170,
+          "seconds": 8.29613463699934
+        },
+        {
+          "mode": "direct",
+          "state": "OK",
+          "relative_nats": 814.1806560644036,
+          "increment": 21.531943239785505,
+          "gate": 128,
+          "source_tickets": [
+            43,
+            43,
+            43,
+            43,
+            42,
+            42
+          ],
+          "posterior_meta": [
+            0,
+            45.37273884985284,
+            570.8802356318505,
+            6379.210552302039
+          ],
+          "expected_launches": 574.6626852509775,
+          "steps": 1,
+          "wire": 14,
+          "net": -56.100540982928365,
+          "cp_b64": "TURSMQABIACAKysrKio=",
+          "work": 1144236,
+          "launches": 2170,
+          "seconds": 38.54394226900331
+        }
+      ],
+      "paid_relational_advantage": -142.24258803666635,
+      "wall": 97.53600209499928
+    },
+    {
+      "kind": "CANDIDATE_UNKNOWN",
+      "rank": 2,
+      "arms": [
+        {
+          "mode": "tied",
+          "state": "OK",
+          "relative_nats": 816.2363342411444,
+          "increment": 23.587621416526304,
+          "gate": 1,
+          "source_tickets": [
+            235,
+            1,
+            7,
+            5,
+            4,
+            4
+          ],
+          "posterior_meta": [
+            0.48682511013418434,
+            0.10647594590796734,
+            0.10647594590796734,
+            1043.146178441967
+          ],
+          "expected_launches": 1.3555113039097493,
+          "steps": 5,
+          "wire": 29,
+          "net": -137.22252447338101,
+          "cp_b64": "TUFDMQEBIAYAAAEBcgABAQEgAAABAXIBAQcFBAQ=",
+          "work": 1525793,
+          "launches": 2170,
+          "seconds": 11.427125615002296
+        },
+        {
+          "mode": "untied",
+          "state": "UNKNOWN_PREP_BUDGET",
+          "work": 7203422,
+          "seconds": 11.053113681002287
+        },
+        {
+          "mode": "direct",
+          "state": "OK",
+          "relative_nats": 814.1806560644036,
+          "increment": 21.531943239785505,
+          "gate": 128,
+          "source_tickets": [
+            43,
+            43,
+            43,
+            43,
+            42,
+            42
+          ],
+          "posterior_meta": [
+            0,
+            45.37273884985284,
+            570.8802356318505,
+            6379.210552302039
+          ],
+          "expected_launches": 574.6626852509775,
+          "steps": 1,
+          "wire": 14,
+          "net": -56.100540982928365,
+          "cp_b64": "TURSMQABIACAKysrKio=",
+          "work": 1144236,
+          "launches": 2170,
+          "seconds": 35.813652196000476
+        }
+      ],
+      "wall": 155.83019531599712
+    }
+  ]
+}

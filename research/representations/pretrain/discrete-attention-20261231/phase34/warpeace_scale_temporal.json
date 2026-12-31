@@ -1,0 +1,37 @@
+{
+  "old_bits": 2031106.096035085,
+  "old_wire": 59,
+  "tried": 120,
+  "seconds": 29.813935128000594,
+  "scope": "one temporal support birth over exact frozen AEX/PPM prior, all dyadic W and active direct \u03b1, log-domain rank, no reserve",
+  "proposal_gain": 5592.819293929962,
+  "raw_gain": 5664.819293929962,
+  "a": 2,
+  "W": 8192,
+  "tickets": [
+    31,
+    10,
+    30,
+    29,
+    13,
+    1,
+    12,
+    8,
+    105,
+    17
+  ],
+  "wire": 68,
+  "cert": {
+    "old_bits": 2031106.096035084,
+    "new_bits": 2025441.276741152,
+    "old_wire": 59,
+    "new_wire": 68,
+    "exact_cmp_new_vs_old": 1,
+    "seconds": 36.302812824,
+    "unique_experts": 10,
+    "cache_hits": 9,
+    "cache_miss": 1
+  },
+  "accepted": true,
+  "total_seconds": 66.18948064100186
+}

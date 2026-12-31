@@ -1,0 +1,53 @@
+{
+  "finite_cases": 18,
+  "moment_checks": 72,
+  "output_checks": 18,
+  "fixed_checks": 54,
+  "enumeration_enclosures": 36,
+  "wire_roundtrips": 18,
+  "tied_source_reuse_controls": 5,
+  "infinite_analytic_moments": 8,
+  "infinite_readout_controls": 3,
+  "infinite_enumeration_progress": [
+    [
+      2,
+      0.1875,
+      1
+    ],
+    [
+      4,
+      0.05859375,
+      0.5555555555555556
+    ],
+    [
+      8,
+      0.0038909912109375,
+      0.05948215535339398
+    ],
+    [
+      16,
+      0.000015258556231856346,
+      0.0002440922060012178
+    ],
+    [
+      32,
+      2.3283064359965952e-10,
+      3.7252902871862115e-9
+    ]
+  ],
+  "normalizer": "1/6",
+  "prefix_probability": "3/8",
+  "wire_bytes": 40,
+  "symmetric_control": {
+    "labeled_states": 27,
+    "occupancy_states": 10,
+    "occupancy_seconds": 0.0013940860008005984,
+    "labeled_seconds": 0.004492416999710258,
+    "exact": "5242668337891226353/39348576383283893952"
+  },
+  "fallback_status": "bounded",
+  "fallback_normalizer": [
+    "1209093/2097152",
+    "1470717/2097152"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "finite_cases": 12,
+  "exact_prefix_laws": 216,
+  "exact_identity_masses": 216,
+  "conditional_commits": 36,
+  "infinite_whole_observer_comparisons": 8,
+  "exact_reused_powers": 3,
+  "resumable_draw": true,
+  "prefix_reuse_control": {
+    "prefixes": 7,
+    "powers": 3,
+    "power_states": 19,
+    "prefix_steps": 18,
+    "firstbind_prepare_s": 0.005065420999017078,
+    "firstbind_read_s": 0.008501281001372263,
+    "whole_observer_all_s": 0.1691898700009915
+  }
+}

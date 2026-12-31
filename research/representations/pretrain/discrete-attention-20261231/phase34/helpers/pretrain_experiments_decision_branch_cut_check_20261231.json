@@ -1,0 +1,1 @@
+{"random": 128, "level_cuts": 99, "separating": 69, "affine_separating": 45, "normalized_localized": 30, "pointreject": 30, "feasible_cut_checks": 452, "bigm_checks": 12248, "no_good_partition": 30, "dual_checks": 3, "zero_cut": 1}

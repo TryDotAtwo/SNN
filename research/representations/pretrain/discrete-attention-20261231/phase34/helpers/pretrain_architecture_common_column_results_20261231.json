@@ -1,0 +1,110 @@
+{
+  "core": {
+    "bounds": [
+      [
+        "-2",
+        "13/2"
+      ],
+      [
+        "-2",
+        "13/2"
+      ],
+      [
+        "-14/11",
+        "91/22"
+      ],
+      [
+        "-53/56",
+        "33/28"
+      ],
+      [
+        "-545/672",
+        "55/168"
+      ],
+      [
+        "-1963/2688",
+        "-191/1344"
+      ],
+      [
+        "-2419/3584",
+        "-337/896"
+      ]
+    ],
+    "exact_checks": 90,
+    "infinite_reward": "-79/126",
+    "infinite_seconds": 0.004858754997258075,
+    "infinite_stats": {
+      "peak_records": 12,
+      "source_moments": [
+        [
+          {
+            "arcs": 8,
+            "degree": [
+              0,
+              1
+            ],
+            "max_scc": 2,
+            "max_visit_bits": 4,
+            "occupancy_edge_cache": 4,
+            "states": 7
+          },
+          {
+            "arcs": 2,
+            "degree": [
+              1,
+              0
+            ],
+            "max_scc": 1,
+            "max_visit_bits": 2,
+            "occupancy_edge_cache": 4,
+            "states": 3
+          },
+          {
+            "arcs": 2,
+            "degree": [
+              1,
+              1
+            ],
+            "max_scc": 1,
+            "max_visit_bits": 4,
+            "occupancy_edge_cache": 4,
+            "states": 3
+          }
+        ]
+      ],
+      "work": 107
+    }
+  },
+  "archive_factor": {
+    "archive_partition": "42",
+    "archive_source_states": 6,
+    "checks": 17,
+    "mixed_factor_partition": "5346",
+    "mixed_factor_source_states": 84,
+    "new_output_mass_abab": "32/2673"
+  },
+  "wmp": {
+    "actual_full_signed_reward": "4115953752693516670487390688001661/7707732083725507309349602804432896",
+    "adapter_prep_seconds": 1.6613636530018994,
+    "checks": 29,
+    "composed_interval": [
+      "12459/35984",
+      "14177/17992"
+    ],
+    "composed_known_mass": "32805/35984",
+    "composed_native_component_index": 0,
+    "composed_native_component_recipe": [
+      1,
+      3,
+      0
+    ],
+    "composed_reward": "3019/4498",
+    "full_source_arcs": 65802,
+    "full_source_states": 268,
+    "native_output_values": 8,
+    "scope": "constructed inputs, actual frozen CP provider only; no model refit or heldout quality",
+    "weight_bytes": 8783,
+    "weight_sha256": "352624aee9a499ec6fb6e4811619cbe62b770f7b51308dbaeb2923d385a12e93",
+    "wmp_native_components": 12
+  }
+}

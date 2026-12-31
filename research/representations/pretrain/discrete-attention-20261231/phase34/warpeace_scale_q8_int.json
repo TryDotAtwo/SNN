@@ -1,0 +1,1 @@
+{"mode":"generate","init_sec":0.023763129,"prefill_sec":0.004552353,"run_sec":0.036377538,"complete_sec":0.06504073,"bytes_per_sec":28149.2386867962,"bytes":1024,"raw_bits":0,"bpb":0,"regret_bound_bpb":0.0458036896131248,"posterior_bytes":26685,"expert_count":9,"rss_kib":18708,"candidate_cells":33792,"count_bytes":6098088,"ppm_capacity_bytes":8225160,"ppm_used_bytes":35496}

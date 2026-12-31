@@ -1,0 +1,1 @@
+{"init_sec":0.034764398,"prefill_sec":0.004137822,"gen_sec":0.106467185,"complete_sec":0.145798112,"bytes_per_sec":9617.98698819735,"generated_bytes":1024,"rss_kib":19220,"candidate_cells":33792,"posterior_max_bits":7773,"posterior_total_bits":1143165,"touched_states":210,"count_bytes":6098088,"ppm_capacity_bytes":8225160,"ppm_used_bytes":35496}

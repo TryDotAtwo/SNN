@@ -1,0 +1,3 @@
+{"bytes": 29609, "sha": "0f1e09eb2a894108057cc16b3ba6945a34c8e5965b21db13180e87c55b88e701", "states": 2965, "experts": 7, "checks": 256, "posterior_max_bits": 176}
+{"bytes": 29630, "sha": "f718be70bb205b93b8c532c8e94fb7793e502a919e357b68a5577992a10fd95e", "states": 2965, "experts": 10, "checks": 256, "posterior_max_bits": 428}
+{"bytes": 29627, "sha": "31ac096afd7db75a725ba880d88a6824f953b2616de11c7442f39d368f9b1ef0", "states": 2965, "experts": 9, "checks": 256, "posterior_max_bits": 406, "ppm_slots": {"8": 2871}}

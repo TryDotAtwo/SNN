@@ -1,0 +1,23 @@
+{
+  "cp_sha": "31ac096afd7db75a725ba880d88a6824f953b2616de11c7442f39d368f9b1ef0",
+  "prompt_sha": "ed280701e3e0aad11f4cfa3621b16c7b91f7952634b0601366dbcefcd5ef0486",
+  "prompt_bytes": 256,
+  "output_bytes": 1024,
+  "output_sha": "6f777c9a60f95ae124fb2b203a11f14c03b1c1f7c2af4e793ae12c7dea07e681",
+  "init_sec": 0.1372098880001431,
+  "prefill_sec": 0.05899858600059815,
+  "generate_sec": 0.941002458001094,
+  "complete_sec": 1.1372109320018353,
+  "generated_bytes_per_sec": 1088.2011957494901,
+  "rss_kib": 41540,
+  "ledger": {
+    "ppm_scalar_factors": 256,
+    "ppm_state_updates": 1280,
+    "ppm_sparse_laws": 1024,
+    "ppm_exception_cells": 32768,
+    "sparse_candidate_cells": 34816,
+    "sparse_omitted_laws": 0,
+    "cached_sparse_factors": 1024
+  },
+  "maxbits": 7773
+}

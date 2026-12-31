@@ -1,0 +1,36 @@
+{
+  "probes": [
+    [
+      "./expert_mixture_cert_shared",
+      25.268532731999585,
+      {
+        "old_bits": 2227054.092536336,
+        "new_bits": 2221023.325089418,
+        "old_wire": 8,
+        "new_wire": 364,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 25.151650786,
+        "unique_experts": 2,
+        "cache_hits": 0,
+        "cache_miss": 2
+      }
+    ],
+    [
+      "./expert_mixture_cert_scale",
+      8.75815731700095,
+      {
+        "old_bits": 2227054.092536336,
+        "new_bits": 2221023.325089418,
+        "old_wire": 8,
+        "new_wire": 364,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 8.73770783,
+        "unique_experts": 2,
+        "cache_hits": 0,
+        "cache_miss": 2
+      }
+    ]
+  ],
+  "selected": "./expert_mixture_cert_scale",
+  "scope": "one necessary actual direct prior comparison; cold elapsed proxy; common denominator cache reused subsequently"
+}

@@ -1,0 +1,1 @@
+{"random":120,"exact_rollout_constraints":8555,"target_prefix_positions":1962,"unique_cuts":3572,"constrained_searches":36,"over_half_controls":0,"map_greedy_distinction":2,"proper_nonterminating_greedy_controls":6,"wall":3.801292422000188,"explicit_over_half_and_EOS_tie_controls":3}

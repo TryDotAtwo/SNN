@@ -1,0 +1,211 @@
+{
+  "annotations": {
+    "annotation_objects": 11276,
+    "annotation_source_sha": "ceb244393916dc035a2f71a784c634d6a5fd4595b63e05d3b2fa58883af4f5cd",
+    "panel_annotations": 1424
+  },
+  "arms": [
+    {
+      "arm": "old",
+      "counts": {
+        "all_correct": 158,
+        "all_n": 864,
+        "altered_correct": 116,
+        "altered_n": 648,
+        "changed_correct": 39,
+        "changed_n": 312,
+        "groups_all_correct": 33,
+        "groups_n": 216,
+        "original_correct": 42,
+        "original_n": 216,
+        "unchanged_correct": 77,
+        "unchanged_n": 336
+      },
+      "marginal_nll_nats": {
+        "all": 3065.028259429686,
+        "altered": 2307.747557834785,
+        "changed": 1251.8483380416192,
+        "original": 757.280701594901,
+        "unchanged": 1055.8992197931657
+      },
+      "sha256": "3f4391e0dce9058f1b29f26d20b63aa7c1e15a2485468ab6b300ada4fec29a44",
+      "shared_latent_joint_nll_nats": 2240.641233684521,
+      "wire_bytes": 8783
+    },
+    {
+      "arm": "decision",
+      "counts": {
+        "all_correct": 177,
+        "all_n": 864,
+        "altered_correct": 130,
+        "altered_n": 648,
+        "changed_correct": 38,
+        "changed_n": 312,
+        "groups_all_correct": 39,
+        "groups_n": 216,
+        "original_correct": 47,
+        "original_n": 216,
+        "unchanged_correct": 92,
+        "unchanged_n": 336
+      },
+      "marginal_nll_nats": {
+        "all": 3087.6832993772427,
+        "altered": 2323.3695952557414,
+        "changed": 1259.0851867822962,
+        "original": 764.3137041215011,
+        "unchanged": 1064.2844084734452
+      },
+      "sha256": "352624aee9a499ec6fb6e4811619cbe62b770f7b51308dbaeb2923d385a12e93",
+      "shared_latent_joint_nll_nats": 2262.298786418667,
+      "wire_bytes": 8783
+    }
+  ],
+  "data": {
+    "archive_compressed_bytes": 16910221,
+    "archive_members": 4284,
+    "archive_sha": "567c92c8c1af4de4bb7eb12f35205f6be9e6b0b94586a848558547d51e842fe5",
+    "fit_group_sha": "025554db1144a16629660f17154405e66ff25b23aa34416bd1361978be15bc20",
+    "fit_groups": 851,
+    "invariant_groups": 1073,
+    "prior_fit_groups": 1073,
+    "quarantined_groups": 0,
+    "reserve_group_sha": "7ff38c4997a8d643d72ac52d7c7b92ab99bca5494a892bca203ac825a67c146c",
+    "reserve_groups": 222,
+    "reserve_paths": 222,
+    "reserve_queries": 1775
+  },
+  "eligible": {
+    "all_worlds": 864,
+    "answer_changes": 312,
+    "distinct_world_input": 864,
+    "eligible_questions": 216,
+    "questions_any_change": 119,
+    "worlds_altered": 648,
+    "worlds_original": 216
+  },
+  "eligible_content_groups": 37,
+  "eligible_id_digest": "c5c9151ff4bb77f332d3ac23f57556da8360c2f07835d328732dba90c09cfe50",
+  "exact_marginal_likelihood_new_vs_old": {
+    "denominator_bits": 74596,
+    "numerator_bits": 74563,
+    "sign": -1
+  },
+  "exact_shared_latent_joint_new_vs_old": {
+    "denominator_bits": 69089,
+    "numerator_bits": 69057,
+    "sign": -1
+  },
+  "excluded": {
+    "factual_raw_mismatch": 24,
+    "intervention_nonscalar": 18,
+    "multitarget_factual": 10,
+    "no_squall_annotation": 66,
+    "table_excluded": 1441
+  },
+  "freeze": {
+    "archive_sha256": "567c92c8c1af4de4bb7eb12f35205f6be9e6b0b94586a848558547d51e842fe5",
+    "arms": [
+      {
+        "bytes": 8783,
+        "sha256": "3f4391e0dce9058f1b29f26d20b63aa7c1e15a2485468ab6b300ada4fec29a44",
+        "tickets": [
+          21,
+          83,
+          35,
+          52,
+          10,
+          2,
+          7,
+          15,
+          14,
+          7,
+          2,
+          4,
+          4
+        ]
+      },
+      {
+        "bytes": 8783,
+        "sha256": "352624aee9a499ec6fb6e4811619cbe62b770f7b51308dbaeb2923d385a12e93",
+        "tickets": [
+          21,
+          116,
+          35,
+          19,
+          10,
+          2,
+          7,
+          15,
+          14,
+          7,
+          2,
+          4,
+          4
+        ]
+      }
+    ],
+    "base_evaluator_sha256": "7bbe2616ddb8094a1ae47a583b3f0c9bec9b75ddae24ead0b86497df68fd11d9",
+    "compiler_sha256": "369001012de423d56a10f50e9c63984a4b585159698e3ebba3c2ef8e2ef24697",
+    "evaluator_sha256": "0884ec32cea3986febe08f754cdfb34d06d5dda01fdda41057320ee70f9eca91",
+    "parser_blobs": {
+      "compiled_parser.js": "3ad263c446866b02f2617792bf5a2768fb8ad452",
+      "lexer.js": "8e111e610a1f058999d0932935c3bc610b57a35e",
+      "nodes.js": "be464b9d08fdcff3d103a896281607e8d7d0b4e8",
+      "parser.js": "ec02cf224fe3b27ffeeea788786e810cd5071f62",
+      "sql_parser.js": "e44ee0b43b9f9c9f01e6fa814ba830a18eaa0c0d"
+    },
+    "source_pin": "ee6dda91eacafd5ee800eb3fdc5d3a6575dc47e7"
+  },
+  "materialization_sec": 22.415048697999737,
+  "neutral_world_stream_sha256": "6b6bec8a270953f89649a825b1e9a3a337638901735422ffba1e506a11565b7a",
+  "pair_map_and_nll_sec": 1.9122745219774515,
+  "paired": {
+    "all": {
+      "both_correct": 154,
+      "both_wrong": 683,
+      "new_only": 23,
+      "old_only": 4
+    },
+    "altered": {
+      "both_correct": 113,
+      "both_wrong": 515,
+      "new_only": 17,
+      "old_only": 3
+    },
+    "changed": {
+      "both_correct": 38,
+      "both_wrong": 273,
+      "old_only": 1
+    },
+    "original": {
+      "both_correct": 41,
+      "both_wrong": 168,
+      "new_only": 6,
+      "old_only": 1
+    },
+    "unchanged": {
+      "both_correct": 75,
+      "both_wrong": 242,
+      "new_only": 17,
+      "old_only": 2
+    }
+  },
+  "paired_groups": {
+    "both_correct": 33,
+    "both_wrong": 177,
+    "new_only": 6
+  },
+  "peak_rss_kib": 183196,
+  "scope": "one reserved original content-group split from official TRAIN, strict evaluator-only scalar SQL-derived labels, independent q/T free complete MAP, no target models/features, no official unseen/test, no raw reserve persisted; shared-latent joint diagnostic not deployed independent law",
+  "structural_tables": {
+    "OK": 43,
+    "base_cell_alignment": 85,
+    "list_or_multiple_table": 69,
+    "nonordinary_or_id_alignment": 16,
+    "row_alignment": 6,
+    "unknown_column_bundle": 3
+  },
+  "total_sec": 26.59195440700023,
+  "world_component_calls_shared": 864,
+  "world_component_sec": 2.053405428030601
+}

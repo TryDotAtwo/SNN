@@ -1,0 +1,9 @@
+{
+  "arithmetic": 6000,
+  "generic_key_cases": 100,
+  "subset_controls": 1767,
+  "partial_bound_controls": 500,
+  "exact_closure_controls": 100,
+  "gate_optima_certified": 100,
+  "score_rank_certified": 300
+}

@@ -1,0 +1,100 @@
+{
+  "models": [
+    {
+      "file": "warpeace_scale_base_model.bin",
+      "bytes": 29560,
+      "sha": "a0a93b1faf099a426b61bad36d9050b3a92dbd97b98813a8550846ba7ca496d5"
+    },
+    {
+      "file": "warpeace_scale_combined_model.bin",
+      "bytes": 37315,
+      "sha": "0878876742f016e6a4373ac15fa216e8ac5004e8746accf391b8a659c2cb0a66"
+    },
+    {
+      "file": "warpeace_scale_gru.bin",
+      "bytes": 36621,
+      "sha": "c8534eb24f06d8dd61b6d55631ffd5767c6992c21f66326238bd5d592425cd63"
+    },
+    {
+      "file": "warpeace_scale_bayes_simple.bin",
+      "bytes": 8,
+      "sha": "609b8518c1e65535d314a3ae2b591352840f51302b75fb1cacb55b9c8c95e3b3"
+    },
+    {
+      "file": "warpeace_scale_bayes_adapt.bin",
+      "bytes": 364,
+      "sha": "b9b71725802dc729e58604107e5cbbc82264dfb276f9dab6d0a9179782acb71a"
+    },
+    {
+      "file": "warpeace_scale_experts_direct.bin",
+      "bytes": 41,
+      "sha": "9d2a04e4d69e32cb14b47dd6e99b67d2221d14109946b7f15d7cd22abfb698b2"
+    },
+    {
+      "file": "warpeace_scale_experts_global.bin",
+      "bytes": 62,
+      "sha": "d63387338d0d737177ad2f19e022685601cfbdd9b53527ddf989c760915a60cd"
+    },
+    {
+      "file": "warpeace_scale_ppm_capped.bin",
+      "bytes": 9,
+      "sha": "b28dcd795ed824bbdb3b1af845d9ba14b921de8d2e74a9fbc1e8359da8972b02"
+    },
+    {
+      "file": "warpeace_scale_ppm_full.bin",
+      "bytes": 9,
+      "sha": "22d54f1c135a9ba9b59c13fd28070f5180a50d49e8f929073a1b60e30e8ccccf"
+    },
+    {
+      "file": "warpeace_scale_program_mix.bin",
+      "bytes": 59,
+      "sha": "a7355046f68f1cc00e32660cb6e7bef4d4b479f84a4ed006f2b6f9f6cb1f1285"
+    },
+    {
+      "file": "warpeace_base_model.bin",
+      "bytes": 7385,
+      "sha": "4d93be6972d838a2b9451527bd2fe7cfebfc190fbfbefecc3362e9b6db35e580"
+    },
+    {
+      "file": "warpeace_bayes_simple.bin",
+      "bytes": 8,
+      "sha": "c14ea225eec1c9c469bf7f9dc355f99c5022f1761ebd6f74cee4fd09b7078f20"
+    },
+    {
+      "file": "warpeace_experts_direct.bin",
+      "bytes": 31,
+      "sha": "abf755c1e18295ad9ce4f2398529a10c9f476db847dcab6707324fcd53c50711"
+    },
+    {
+      "file": "warpeace_combined_model.bin",
+      "bytes": 9330,
+      "sha": "a8b3582d208579ae17325616d289237654a3e2c7163d6442ac17b50149f7e2eb"
+    },
+    {
+      "file": "warpeace_scale_bayes_simple_full.bin",
+      "bytes": 29576,
+      "sha": "96c37d2077e309f264dfac2aa06228e7918a2e0d2a01ac3c8cf283d556a8d19f"
+    },
+    {
+      "file": "warpeace_scale_bayes_adapt_full.bin",
+      "bytes": 29932,
+      "sha": "02c095e089297afdc70879e065c09c34c380edd581d2e5099902e1e0112988c7"
+    },
+    {
+      "file": "warpeace_scale_experts_direct_full.bin",
+      "bytes": 29609,
+      "sha": "0f1e09eb2a894108057cc16b3ba6945a34c8e5965b21db13180e87c55b88e701"
+    },
+    {
+      "file": "warpeace_scale_experts_global_full.bin",
+      "bytes": 29630,
+      "sha": "f718be70bb205b93b8c532c8e94fb7793e502a919e357b68a5577992a10fd95e"
+    },
+    {
+      "file": "warpeace_scale_program_mix_full.bin",
+      "bytes": 29627,
+      "sha": "31ac096afd7db75a725ba880d88a6824f953b2616de11c7442f39d368f9b1ef0"
+    }
+  ],
+  "scope": "One prospective continuous 262144B PG2600 [2752512,3014656); no post-score training; all prior smaller CPs secondary only"
+}

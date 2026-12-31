@@ -1,0 +1,1 @@
+{"trials": 144, "decisions": 4701, "stats": {"matrix_cells": 23380, "matrix_component_cells": 8536, "certified_win": 263, "certified_loss": 1323, "ambiguous_candidates": 1548, "min_scale_bits": 1, "exact_contenders": 10097, "bigint_full_rows": 144}}

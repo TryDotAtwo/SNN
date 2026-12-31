@@ -1,0 +1,223 @@
+{
+  "PPM_order": 5,
+  "PPM_arena": 8225160,
+  "ppm_used": 8225160,
+  "ppm_dropped": 4204,
+  "old_wire": 62,
+  "proposal_wire": 59,
+  "raw_gain": 181763.71327264025,
+  "priced_gain": 181787.71327264025,
+  "tickets": [
+    0,
+    31,
+    10,
+    30,
+    29,
+    30,
+    1,
+    12,
+    8,
+    0,
+    105
+  ],
+  "experts": [
+    [
+      5,
+      0,
+      null
+    ],
+    [
+      2,
+      0,
+      null
+    ],
+    [
+      8,
+      0,
+      null
+    ],
+    [
+      -1,
+      0,
+      null
+    ],
+    [
+      6,
+      0,
+      null
+    ],
+    [
+      4,
+      0,
+      null
+    ],
+    [
+      10,
+      0,
+      null
+    ],
+    [
+      4,
+      1,
+      -18
+    ],
+    [
+      -1,
+      1,
+      -19
+    ],
+    [
+      6,
+      1,
+      -17
+    ],
+    [
+      5,
+      2,
+      685430
+    ]
+  ],
+  "proposal_wall": 28.5588509650006,
+  "rank_trail": [
+    {
+      "transfer": [
+        1,
+        10,
+        53
+      ],
+      "priced_bits": 2032415.114793833
+    },
+    {
+      "transfer": [
+        7,
+        10,
+        40
+      ],
+      "priced_bits": 2031882.4900910265
+    },
+    {
+      "transfer": [
+        4,
+        1,
+        23
+      ],
+      "priced_bits": 2031727.3272277396
+    },
+    {
+      "transfer": [
+        9,
+        10,
+        9
+      ],
+      "priced_bits": 2031686.2522058552
+    },
+    {
+      "transfer": [
+        0,
+        4,
+        11
+      ],
+      "priced_bits": 2031640.255818325
+    },
+    {
+      "transfer": [
+        8,
+        7,
+        8
+      ],
+      "priced_bits": 2031615.006658814
+    },
+    {
+      "transfer": [
+        9,
+        1,
+        8
+      ],
+      "priced_bits": 2031600.6194896316
+    },
+    {
+      "transfer": [
+        5,
+        7,
+        5
+      ],
+      "priced_bits": 2031590.0607174477
+    },
+    {
+      "transfer": [
+        2,
+        4,
+        3
+      ],
+      "priced_bits": 2031584.4340982856
+    },
+    {
+      "transfer": [
+        5,
+        10,
+        4
+      ],
+      "priced_bits": 2031581.0547382536
+    },
+    {
+      "transfer": [
+        6,
+        3,
+        1
+      ],
+      "priced_bits": 2031579.460754815
+    },
+    {
+      "transfer": [
+        5,
+        4,
+        2
+      ],
+      "priced_bits": 2031578.6630295084
+    },
+    {
+      "transfer": [
+        7,
+        3,
+        1
+      ],
+      "priced_bits": 2031578.173986363
+    },
+    {
+      "transfer": [
+        10,
+        3,
+        1
+      ],
+      "priced_bits": 2031578.096035085
+    }
+  ],
+  "rank": "active-ticket log-domain logsumexp",
+  "cert": {
+    "old_bits": 2212869.809307725,
+    "new_bits": 2031106.096035086,
+    "old_wire": 62,
+    "new_wire": 59,
+    "exact_cmp_new_vs_old": 1,
+    "seconds": 54.39895026,
+    "unique_experts": 11,
+    "cache_hits": 11,
+    "cache_miss": 0
+  },
+  "accepted": true,
+  "seconds": 83.04554458100029,
+  "rank_selected": "v2",
+  "exact_selection": {
+    "old_bits": 2031057.071625707,
+    "new_bits": 2031106.096035086,
+    "old_wire": 71,
+    "new_wire": 59,
+    "exact_cmp_new_vs_old": 1,
+    "seconds": 55.792346575,
+    "unique_experts": 11,
+    "cache_hits": 11,
+    "cache_miss": 0
+  },
+  "raw_gain_exact": 181763.71327263908,
+  "priced_gain_exact": 181787.71327263908
+}
