@@ -1,0 +1,22 @@
+{
+  "scope": "new independent generator sample, external prompts only, separate gold",
+  "records": 4000,
+  "prior_exact_ids": 38541,
+  "prior_canonical_ids": 38541,
+  "prior_raw_records": 57987,
+  "strata": {
+    "arithmetic_test": 1000,
+    "arithmetic_extra": 1000,
+    "composition_test": 1000,
+    "composition_extra": 1000
+  },
+  "attempts": {
+    "arithmetic_test": 1000,
+    "arithmetic_extra": 1000,
+    "composition_test": 1000,
+    "composition_extra": 1000
+  },
+  "prompts_sha": "457a34ebee0effb3a03efccbb18eae56c63b6a13a44ad3d2edd12511fe45f57d",
+  "gold_sha": "4b38bde63739524ba2f25f440c2f9cfdc6a01d52e42d9151263fe2346ff47182",
+  "canonical_exclusion": "original glyph decoded and whitespace normalized; not algebraic equivalence"
+}
