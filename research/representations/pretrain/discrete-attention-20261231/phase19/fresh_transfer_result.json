@@ -1,0 +1,181 @@
+{
+  "freeze": {
+    "sources": {
+      "gutenberg": {
+        "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+        "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+        "bytes": 448885
+      },
+      "retrosheet": {
+        "year": 2024,
+        "url": "https://www.retrosheet.org/events/2024eve.zip",
+        "zip_sha": "37eadc356b4f3c494685a2b8fa380c5c06728740031a3c36783698902521581b",
+        "zip_bytes": 2675982,
+        "files": 30,
+        "season_games": 2429,
+        "selected_games": 30,
+        "selected_bytes": 164669,
+        "skipped_other_preamble_byte_count": 0
+      }
+    },
+    "arms": [
+      {
+        "name": "EM_off.bin",
+        "sha": "32789a7f10aeac71fca51bf4a6da0d636c7c597b9827539082ba0c08c41932cf",
+        "bytes": 892940,
+        "kind": "off"
+      },
+      {
+        "name": "EM_initial.bin",
+        "sha": "abb5b96ebca9ab1e9230779d6bb80b8256be70769d7693c69f22ea08086a7614",
+        "bytes": 894435,
+        "kind": "common"
+      },
+      {
+        "name": "RENEWAL_0.bin",
+        "sha": "dadf76064ebe9d8d7a65a6bd96c92f87a3050961dd41969b1f020e03c7969c38",
+        "bytes": 894435,
+        "kind": "renewal"
+      },
+      {
+        "name": "shared_template_initial.bin",
+        "sha": "e7277a0f3be16f9e0ee3477ced3648584dd93ff9001469e2715ec0952528398c",
+        "bytes": 854809,
+        "kind": "common"
+      },
+      {
+        "name": "shared_template_candidate.bin",
+        "sha": "3e6a4f07796252a5384c28b0f19d76a5690a33f85801173f2b71327bb680b436",
+        "bytes": 453742,
+        "kind": "template"
+      },
+      {
+        "name": "EM_trained.bin",
+        "sha": "38bf9ae39b7e7f089bb94397970ed143bc89c8a874eb26042999e1409476904c",
+        "bytes": 852516,
+        "kind": "common"
+      }
+    ],
+    "docs": {
+      "0": 110,
+      "1": 30
+    }
+  },
+  "results": [
+    {
+      "name": "EM_off.bin",
+      "sha": "32789a7f10aeac71fca51bf4a6da0d636c7c597b9827539082ba0c08c41932cf",
+      "bytes": 892940,
+      "kind": "off",
+      "exact_code_bytes": 719028,
+      "nll": 1125146.5817168579,
+      "bpb": 2.6456406342654106,
+      "native_gain": 0.0,
+      "by_nll": {
+        "0": 881078.8113707883,
+        "1": 244067.77034606977
+      },
+      "by_bpb": {
+        "0": 2.8317453953617937,
+        "1": 2.138322100207697
+      },
+      "priced_nats": 5112284.429266108
+    },
+    {
+      "name": "EM_initial.bin",
+      "sha": "abb5b96ebca9ab1e9230779d6bb80b8256be70769d7693c69f22ea08086a7614",
+      "bytes": 894435,
+      "kind": "common",
+      "exact_code_bytes": 720523,
+      "nll": 1098761.8031826327,
+      "bpb": 2.5836001469631023,
+      "native_gain": 26384.778534225403,
+      "by_nll": {
+        "0": 881078.8113707883,
+        "1": 217682.9918118443
+      },
+      "by_bpb": {
+        "0": 2.8317453953617937,
+        "1": 1.9071602595073789
+      },
+      "priced_nats": 5094189.69101138
+    },
+    {
+      "name": "RENEWAL_0.bin",
+      "sha": "dadf76064ebe9d8d7a65a6bd96c92f87a3050961dd41969b1f020e03c7969c38",
+      "bytes": 894435,
+      "kind": "renewal",
+      "exact_code_bytes": 720523,
+      "nll": 1098761.8031826327,
+      "bpb": 2.5836001469631023,
+      "native_gain": 26384.778534225385,
+      "by_nll": {
+        "0": 881078.8113707883,
+        "1": 217682.99181184435
+      },
+      "by_bpb": {
+        "0": 2.8317453953617937,
+        "1": 1.9071602595073793
+      },
+      "priced_nats": 5094189.69101138
+    },
+    {
+      "name": "shared_template_initial.bin",
+      "sha": "e7277a0f3be16f9e0ee3477ced3648584dd93ff9001469e2715ec0952528398c",
+      "bytes": 854809,
+      "kind": "common",
+      "exact_code_bytes": 679422,
+      "nll": 1209581.0384739386,
+      "bpb": 2.844177636784494,
+      "native_gain": 33122.479624226966,
+      "by_nll": {
+        "0": 956212.8560563397,
+        "1": 253368.18241759887
+      },
+      "by_bpb": {
+        "0": 3.0732226415824844,
+        "1": 2.2198047009025386
+      },
+      "priced_nats": 4977096.588157132
+    },
+    {
+      "name": "shared_template_candidate.bin",
+      "sha": "3e6a4f07796252a5384c28b0f19d76a5690a33f85801173f2b71327bb680b436",
+      "bytes": 453742,
+      "kind": "template",
+      "exact_code_bytes": 453742,
+      "nll": 1216420.314974141,
+      "bpb": 2.860259335037803,
+      "native_gain": 31167.7198000235,
+      "by_nll": {
+        "0": 964775.0334347306,
+        "1": 251645.2815394103
+      },
+      "by_bpb": {
+        "0": 3.100741072456798,
+        "1": 2.2047100531369854
+      },
+      "priced_nats": 3732500.2189871864
+    },
+    {
+      "name": "EM_trained.bin",
+      "sha": "38bf9ae39b7e7f089bb94397970ed143bc89c8a874eb26042999e1409476904c",
+      "bytes": 852516,
+      "kind": "common",
+      "exact_code_bytes": 677331,
+      "nll": 1218030.034656524,
+      "bpb": 2.8640443883550257,
+      "native_gain": 33357.289038179195,
+      "by_nll": {
+        "0": 963040.9709744994,
+        "1": 254989.0636820244
+      },
+      "by_bpb": {
+        "0": 3.095167878182168,
+        "1": 2.2340055362878055
+      },
+      "priced_nats": 4973950.61830331
+    }
+  ],
+  "seconds": 31.223423786999774
+}

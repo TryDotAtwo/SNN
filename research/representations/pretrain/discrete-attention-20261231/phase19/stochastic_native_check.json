@@ -1,0 +1,1 @@
+{"scope":"Nine natural nested FIT observed-byte scores reference vs sparse event DAG, no external/conditional DEV","max_abs_error_nats":2.1827872842550278e-11,"arms":["F only","F + object","A + object + F"],"bytes":[282,4336,4096]}

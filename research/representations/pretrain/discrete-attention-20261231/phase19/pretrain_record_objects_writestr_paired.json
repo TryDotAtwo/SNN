@@ -1,0 +1,36 @@
+{
+  "winner": {
+    "net": 964.2761388848384,
+    "prior_wire": "4642310106223137386f77",
+    "flip": null,
+    "raw_gain": 1025.2730907741136,
+    "guard_wire": "",
+    "paired_change": false,
+    "best_nonempty_gain": 14.366947734669733,
+    "best_nonempty_net": -24.449294376687202,
+    "best_nonempty_bytes": 7
+  },
+  "fixed_A": {
+    "net": 964.2761388848384,
+    "prior_wire": "4642310106223137386f77",
+    "flip": null,
+    "raw_gain": 1025.2730907741136,
+    "guard_wire": "",
+    "paired_change": false,
+    "best_nonempty_gain": 14.366947734669733,
+    "best_nonempty_net": -24.449294376687202,
+    "best_nonempty_bytes": 7
+  },
+  "best_no_writer": [
+    964.2761388848384,
+    11,
+    -1
+  ],
+  "n_mask": 255,
+  "n_substring_classes": 77820,
+  "cartesian_choices": 19844355,
+  "index_seconds": 1.0977957519999109,
+  "paired_seconds": 0.7549283950002064,
+  "peak_kib": 155904,
+  "random_brute_checked_sam_classes": 1343
+}

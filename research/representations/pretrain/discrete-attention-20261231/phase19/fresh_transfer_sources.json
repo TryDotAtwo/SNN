@@ -1,0 +1,18 @@
+{
+  "gutenberg": {
+    "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+    "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+    "bytes": 448885
+  },
+  "retrosheet": {
+    "year": 2024,
+    "url": "https://www.retrosheet.org/events/2024eve.zip",
+    "zip_sha": "37eadc356b4f3c494685a2b8fa380c5c06728740031a3c36783698902521581b",
+    "zip_bytes": 2675982,
+    "files": 30,
+    "season_games": 2429,
+    "selected_games": 30,
+    "selected_bytes": 164669,
+    "skipped_other_preamble_byte_count": 0
+  }
+}

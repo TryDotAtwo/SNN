@@ -1,0 +1,62 @@
+{
+  "sources": {
+    "gutenberg": {
+      "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+      "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+      "bytes": 448885
+    },
+    "retrosheet": {
+      "year": 2024,
+      "url": "https://www.retrosheet.org/events/2024eve.zip",
+      "zip_sha": "37eadc356b4f3c494685a2b8fa380c5c06728740031a3c36783698902521581b",
+      "zip_bytes": 2675982,
+      "files": 30,
+      "season_games": 2429,
+      "selected_games": 30,
+      "selected_bytes": 164669,
+      "skipped_other_preamble_byte_count": 0
+    }
+  },
+  "arms": [
+    {
+      "name": "EM_off.bin",
+      "sha": "32789a7f10aeac71fca51bf4a6da0d636c7c597b9827539082ba0c08c41932cf",
+      "bytes": 892940,
+      "kind": "off"
+    },
+    {
+      "name": "EM_initial.bin",
+      "sha": "abb5b96ebca9ab1e9230779d6bb80b8256be70769d7693c69f22ea08086a7614",
+      "bytes": 894435,
+      "kind": "common"
+    },
+    {
+      "name": "RENEWAL_0.bin",
+      "sha": "dadf76064ebe9d8d7a65a6bd96c92f87a3050961dd41969b1f020e03c7969c38",
+      "bytes": 894435,
+      "kind": "renewal"
+    },
+    {
+      "name": "shared_template_initial.bin",
+      "sha": "e7277a0f3be16f9e0ee3477ced3648584dd93ff9001469e2715ec0952528398c",
+      "bytes": 854809,
+      "kind": "common"
+    },
+    {
+      "name": "shared_template_candidate.bin",
+      "sha": "3e6a4f07796252a5384c28b0f19d76a5690a33f85801173f2b71327bb680b436",
+      "bytes": 453742,
+      "kind": "template"
+    },
+    {
+      "name": "EM_trained.bin",
+      "sha": "38bf9ae39b7e7f089bb94397970ed143bc89c8a874eb26042999e1409476904c",
+      "bytes": 852516,
+      "kind": "common"
+    }
+  ],
+  "docs": {
+    "0": 110,
+    "1": 30
+  }
+}
