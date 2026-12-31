@@ -1,0 +1,18 @@
+{
+  "expressions": 2512,
+  "configs": 150,
+  "all_exact_checks": 376800,
+  "scopes": 11,
+  "operator_sequence_shapes": 47,
+  "scope_compile_s": 0.004776538999976765,
+  "postfix_compile_s": 0.01724484799979109,
+  "direct_global_s": 1.8552692999924147,
+  "restricted_direct_eval_s": 0.09445241099956547,
+  "postfix_eval_s": 0.23878226699707739,
+  "restricted_folds": 8752,
+  "native_postfix_evals": 5185,
+  "scope_group_total": 70,
+  "structural_local_groups": 250,
+  "structural_plan_groups": 178,
+  "rss_kib": 125660
+}

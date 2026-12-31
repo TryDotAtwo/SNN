@@ -1,0 +1,9 @@
+{
+  "first_11_train_docs": 11,
+  "bytes": 6114,
+  "reference_stream_doc_logp_abs": 2.2737367544323206e-12,
+  "full_distribution_normalization_abs": 9.880984919163893e-15,
+  "vector_vs_scalar_logp_abs": 8.881784197001252e-16,
+  "wire_sha": "0e87a53d81fa0b104450fe1d98db00f7cce9d920474b82a66e1b82f926b47cfb",
+  "seconds": 2.710034003000146
+}

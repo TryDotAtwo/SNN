@@ -1,0 +1,30 @@
+{
+  "events": 3339,
+  "unique_exprs": 2664,
+  "base_contexts": 489,
+  "base_vectors_s": 3.735108631999992,
+  "full_semantic_s": 1.0901493439982914,
+  "full_greedy_s": 3.9645098209989555,
+  "full_tuple_products": 33765,
+  "full_max_support": 2551,
+  "interval_s": 0.249020670981281,
+  "interval_split_ops": 16088,
+  "certificate_s": 2.601594881978599,
+  "fallback_semantic_s": 0.5532074430029752,
+  "fallback_greedy_s": 1.0135708640054872,
+  "fallback_exact_exprs": 754,
+  "fully_skipped_exprs": 1910,
+  "fallback_tuple_products": 24707,
+  "certified_events": 2300,
+  "reasons": {
+    "base-agrees": 669,
+    "singleton-valid": 1631,
+    "fallback": 1039
+  },
+  "all_exact_greedy_equal": true,
+  "full_total_including_base_s": 8.78976779699724,
+  "selector_total_including_base_s": 8.152502491968335,
+  "scope": "Fresh potential multi-op source events, not actual active schedule or full persistent inference; unselected all-tree diagnostic.",
+  "wall_s": 18.884387068999786,
+  "rss_kib": 140828
+}

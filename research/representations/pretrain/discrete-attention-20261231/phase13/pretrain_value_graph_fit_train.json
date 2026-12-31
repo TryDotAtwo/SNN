@@ -1,0 +1,120 @@
+{
+  "base_nll": 4359127.743039652,
+  "raw_bytes": 3910891,
+  "docs": 7473,
+  "rows": 209111,
+  "fit_pins": [
+    "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "c4ba8535702c331ab7dbe202fe61b33a09fd5db6df72a1def867461e6d55573c",
+    "3d394007e7eb936612f29f12d1a24373f6523c152aba11d97b905ee4ec322b4f",
+    "3cc2d9aed70f5527b7c910cd0bc477804adf0eb2fbaf513d067c80ef2090ff2a"
+  ],
+  "raw_type_count": 45,
+  "raw": {
+    "nodes": 117446,
+    "rows_at_nodes": 1381669,
+    "max_gap": 619,
+    "gain": 43043.7858089636,
+    "net": 41280.4193816191,
+    "wire_bytes": 318,
+    "rows": 209111,
+    "ever_matched_actions": 537
+  },
+  "verified": {
+    "nodes": 117446,
+    "rows_at_nodes": 1381669,
+    "max_gap": 619,
+    "gain": 43043.7858089636,
+    "net": 41280.4193816191,
+    "wire_bytes": 318,
+    "rows": 209111,
+    "ever_matched_actions": 620
+  },
+  "reader_wire_sha": [
+    "0e87a53d81fa0b104450fe1d98db00f7cce9d920474b82a66e1b82f926b47cfb",
+    "0e87a53d81fa0b104450fe1d98db00f7cce9d920474b82a66e1b82f926b47cfb"
+  ],
+  "incremental_raw_nats": 0,
+  "incremental_net_nats": 0,
+  "metrics": {
+    "all": [
+      209111,
+      43043.78580896441,
+      43043.78580896441,
+      116636,
+      116636,
+      67390,
+      67390,
+      0,
+      0
+    ],
+    "closed": [
+      201638,
+      41159.1998711779,
+      41159.1998711779,
+      109186,
+      109186,
+      60467,
+      60467,
+      0,
+      0
+    ],
+    "interior": [
+      201638,
+      41159.1998711779,
+      41159.1998711779,
+      109186,
+      109186,
+      60467,
+      60467,
+      0,
+      0
+    ],
+    "right_censored": [
+      7473,
+      1884.5859377864238,
+      1884.5859377864238,
+      7450,
+      7450,
+      6923,
+      6923,
+      0,
+      0
+    ],
+    "last_raw_digit_run": [
+      7473,
+      1884.5859377864238,
+      1884.5859377864238,
+      7450,
+      7450,
+      6923,
+      6923,
+      0,
+      0
+    ]
+  },
+  "metric_columns": [
+    "occurrences",
+    "rawgraph_extra_logp",
+    "jointgraph_extra_logp",
+    "rawgraph_nonempty",
+    "jointgraph_nonempty",
+    "rawgraph_source_match",
+    "jointgraph_source_match",
+    "jointgraph_only_match",
+    "rawgraph_only_match"
+  ],
+  "doc_wins_losses_ties": [
+    0,
+    0,
+    7473
+  ],
+  "sem_record_ages": {},
+  "times_s": {
+    "collection": 55.1526058620002,
+    "raw": 19.033595921000142,
+    "union": 19.14060599300001,
+    "all": 95.24018419599997
+  },
+  "maxRSS_KiB": 295768
+}

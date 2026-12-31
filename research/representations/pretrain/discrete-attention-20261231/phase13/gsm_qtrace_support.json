@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "docs": 7473,
+    "has_trace": 7115,
+    "events": 21519,
+    "final_matches_trace": 6500,
+    "final_candidates": 6678,
+    "all_operands_have_refs": 2275,
+    "unique_nonliteral_refs": 1548,
+    "shape_groups": 2707,
+    "shape_repeated_groups": 714,
+    "shape_repeated_candidates": 4685,
+    "exact_question_shape_repeated_groups": 1,
+    "exact_question_shape_repeated_candidates": 2
+  },
+  "seconds": 47.42713886499996,
+  "core_boundary_hex": [
+    "3d",
+    "3e"
+  ]
+}

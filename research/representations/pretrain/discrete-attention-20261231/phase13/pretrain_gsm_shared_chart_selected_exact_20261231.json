@@ -1,0 +1,21 @@
+{
+  "wire_sha256": "29b65dda6cd8a7b1a1939ab89a07b8b32ea620d6cfe8a56d175b18ce3dfd82ac",
+  "wire_bytes": 54,
+  "old_active": 85217,
+  "old_hits": 65077,
+  "new_active": 85553,
+  "new_hits": 67906,
+  "common_cancelled": 82375,
+  "old_only": 2842,
+  "new_only": 3178,
+  "delta_nat": 16342.653786139563,
+  "net_nat": 16043.214204137666,
+  "strict_exact_pays_wire": true,
+  "ratio_bits": [
+    522343,
+    498765
+  ],
+  "ratio_sha256": "a0a66d9410eded554f2a98d2e2915d35c95a76cf0ea11fe3788fc20b9cc1225a",
+  "exact_base_ranges": 2833,
+  "wall_s": 5.891037284000049
+}
