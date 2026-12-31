@@ -1,0 +1,17 @@
+{
+  "source": "https://raw.githubusercontent.com/google-deepmind/AQuA/master/test.json",
+  "models": {
+    "/tmp/asta_jointcg.b4c1uA/joint.bin": "d81624827683e702d5a8ab12eafc008a9441529f01248e3287fde46463568490",
+    "/tmp/asta_jointcg.b4c1uA/base.bin": "9e84e9aa4fa8296995cd138a7a093115c341960454aaf8cadffe367362051d8e",
+    "warpeace_scale_program_mix_q8_support_candidate.bin": "641e50278699b1f7cad1ea9e5676fcd867ce3b4ff554109d1d9b06511b14eb0d",
+    "JQP1_rounded_outer.bin": "527bb85794c6c6ebe2a2951060cc778eb58e337c17d0517d77f4134ed3292171",
+    "JQP1_exact_outer.bin": "77f9066e3a7dbaf575fa81909e52872f2c3a5089a13d8cbe312d2e6d7d0d5e0a"
+  },
+  "old_rounded_wrapper_sha": "8656ca45f0dba8cbf0c7cb7de8834012a6d29c9d9e81923cf917bbcf8e139764",
+  "assets": {
+    "jqp_joint_memory.py": "b8d2c3947d46bfc95cbbb72d370c7fc743e106b9cd49ab54d696539d0801f2ae",
+    "jqp_deploy.py": "d34fe40c61bb397d353669f0ed79f454f52186de0649e6478f53fdb8d801be5c",
+    "/workspace/scratch/d8164a286e1c/jqp_cross_format_eval.py": "b0b5da0b50d8e80ac042ac3a742c6572a3e1f34482175d35ce4f0c75c8a9dce8"
+  },
+  "scope": "entire official untokenized test; no new fitting"
+}

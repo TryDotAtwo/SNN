@@ -1,0 +1,18 @@
+{
+  "actual_wire_extra": 77,
+  "codec_mode": 4,
+  "wire_sha": "dad443a809294b69b46039b7b6b884365b8e7a756941e5412ea42feb4cab87b4",
+  "extension_hex": "0434011b0ed1e15fd44e1931779f7e1ca240d6b166dc67287046e6ebc71e2208251b6efb64cba06631abfef2cc9e7467a96d61fdf5d717a2a32dddbdefbdfe799e6fdbe4c9",
+  "banks": 2817,
+  "base_dense_bank_payload": 6122725,
+  "new_dense_bank_mapping_payload": 5823035,
+  "saved_dense_bank_mapping_payload": 299690,
+  "base_nonzero_count_cells": 23076,
+  "new_nonzero_count_cells": 22447,
+  "base_post_tickets": 26685,
+  "new_post_tickets": 25353,
+  "actual_net_display_bits": -76.36487771056795,
+  "net_lower_bits": -188.6513671875,
+  "net_upper_bits": 35.959228515625,
+  "scope": "rejected pure MDL arm; raw+memory tradeoff, exact codec roundtrip; no additional raw score/holdout"
+}

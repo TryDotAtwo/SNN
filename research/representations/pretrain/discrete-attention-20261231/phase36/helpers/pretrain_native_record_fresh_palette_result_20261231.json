@@ -1,0 +1,965 @@
+{
+  "load_seconds": 0.519304003999423,
+  "p": 53,
+  "base_bytes": 84623,
+  "prepare": {
+    "fields": 27989,
+    "censored": 0,
+    "peak_bank": 201,
+    "peak_stored_role_names": 405,
+    "peak_stored_role_payload": 3011,
+    "peak_key_payload": 1778,
+    "wb_probability_records": 41655,
+    "wb_word_records": 66332,
+    "dyadic_input_cache_records": 21537,
+    "prepare_seconds": 14.152943632998358
+  },
+  "restore_seconds": 0.12615181200089864,
+  "palette_plan": {
+    "admitted": 35,
+    "name_set_terms": 290801,
+    "candidate_events": 44982,
+    "safe_code_pruned": 72,
+    "seconds": 1.076412006001192
+  },
+  "palette_fit": {
+    "gate_fits": 35,
+    "uncertified_gates": 0,
+    "product_checks": 79,
+    "seconds": 2.7907055290015705,
+    "wb_set_cache_records": 1129,
+    "wb_word_cache_records": 67284,
+    "wb_probability_records": 42610
+  },
+  "combine": {
+    "base_conditioned_new_unresolved": 0,
+    "lex_unconditioned_new_unresolved": 0,
+    "lex_unconditioned_new_palette_rows": 5,
+    "direct_combined_new_unresolved": 3,
+    "direct_combined_new_palette_rows": 5,
+    "fresh_all_new_unresolved": 3,
+    "fresh_all_new_palette_rows": 4
+  },
+  "arms": {
+    "base_conditioned": {
+      "wire_bytes": 168,
+      "sha": "de72f2548715ac5d31721c6ad3a43d6321d49466eed893f5afb113d97db262df",
+      "wire_hex": "52463190014f48322c0903636f6d046461746102696404696e666f04706c6179047261646a057374617274037375620776657273696f6e524f320d0200010400ff04020109011d0403020403840701010701e507020300010201ca07030600030201010202260704020704140903010003e20904003b740a01010a010d0a020300010201ff0a040300010401ff0a050309030504d50306010001ff00070101010d0007020002ff00",
+      "raw": [
+        [
+          6345079379688647,
+          941
+        ],
+        [
+          6345079379699039,
+          941
+        ]
+      ],
+      "net": [
+        [
+          6345079379688647,
+          749
+        ],
+        [
+          6345079379699039,
+          749
+        ]
+      ],
+      "raw_log_diagnostic": [
+        688.6379529134965,
+        688.6379529134982
+      ],
+      "net_log_diagnostic": [
+        555.553694245987,
+        555.5536942459887
+      ],
+      "selected": [
+        {
+          "key": [
+            6,
+            1,
+            0
+          ],
+          "scope": 1,
+          "gate": 255,
+          "name": "incumbent_conditioned",
+          "wire_bytes": 6,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {},
+          "source_bytes": 0,
+          "raw_log_diagnostic": [
+            473.3914851884953,
+            473.39148518849635
+          ],
+          "net_log_diagnostic": [
+            440.120420521618,
+            440.120420521619
+          ]
+        },
+        {
+          "key": [
+            7,
+            2,
+            0
+          ],
+          "scope": 2,
+          "gate": 255,
+          "name": "incumbent_conditioned",
+          "wire_bytes": 6,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {},
+          "source_bytes": 0,
+          "raw_log_diagnostic": [
+            142.2340009226144,
+            142.2340009226147
+          ],
+          "net_log_diagnostic": [
+            108.96293625573702,
+            108.96293625573733
+          ]
+        },
+        {
+          "key": [
+            7,
+            1,
+            1
+          ],
+          "scope": 1,
+          "gate": 13,
+          "name": "incumbent_conditioned",
+          "wire_bytes": 6,
+          "gate_certified": true,
+          "product_checks": 3,
+          "meta": {},
+          "source_bytes": 0,
+          "raw_log_diagnostic": [
+            73.0124668023868,
+            73.0124668023871
+          ],
+          "net_log_diagnostic": [
+            39.74140213550942,
+            39.74140213550972
+          ]
+        }
+      ]
+    },
+    "lex_unconditioned": {
+      "wire_bytes": 329,
+      "sha": "2f456f6896ef7a88f3841dbf4194d3d7509789f5c66bddf8efdae232820e493e",
+      "wire_hex": "52463190014f48322c0903636f6d046461746102696404696e666f04706c6179047261646a057374617274037375620776657273696f6e524f320d0200010400ff04020109011d0403020403840701010701e507020300010201ca07030600030201010202260704020704140903010003e20904003b740a01010a010d0a020300010201ff0a040300010401ff0a050309030504d50604030100ff2a0203000a3001860131012832011433010d34010935010836010337010238010139010100010d0201010007010000ff040301013107020000ff040301013007040100ff26030c02303002303102303202313002313102313202323002323102323202333002333102333209040100ff16030a013001310132013301340135013601370138013909050000ff21030a02310d0331300d02320d02330d02340d02350d02360d02370d02380d02390d",
+      "raw": [
+        [
+          6915293135448322,
+          3029
+        ],
+        [
+          6915293135505283,
+          3029
+        ]
+      ],
+      "net": [
+        [
+          6915293135448322,
+          1549
+        ],
+        [
+          6915293135505283,
+          1549
+        ]
+      ],
+      "raw_log_diagnostic": [
+        2136.0153216664467,
+        2136.015321666455
+      ],
+      "net_log_diagnostic": [
+        1110.1574944377276,
+        1110.1574944377357
+      ],
+      "selected": [
+        {
+          "key": [
+            9,
+            4,
+            1
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 28,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 10
+          },
+          "source_bytes": 22,
+          "raw_log_diagnostic": [
+            229.63656144261276,
+            229.63656144261375
+          ],
+          "net_log_diagnostic": [
+            74.37159299718502,
+            74.37159299718601
+          ]
+        },
+        {
+          "key": [
+            9,
+            5,
+            0
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 39,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 10
+          },
+          "source_bytes": 33,
+          "raw_log_diagnostic": [
+            359.3392147425535,
+            359.3392147425546
+          ],
+          "net_log_diagnostic": [
+            143.07729440785056,
+            143.07729440785164
+          ]
+        },
+        {
+          "key": [
+            7,
+            1,
+            0
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 10,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 1
+          },
+          "source_bytes": 4,
+          "raw_log_diagnostic": [
+            67.15098135279298,
+            67.15098135279301
+          ],
+          "net_log_diagnostic": [
+            11.699206907997354,
+            11.69920690799739
+          ]
+        },
+        {
+          "key": [
+            7,
+            2,
+            0
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 10,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 1
+          },
+          "source_bytes": 4,
+          "raw_log_diagnostic": [
+            187.9500166692585,
+            187.95001666925882
+          ],
+          "net_log_diagnostic": [
+            132.4982422244629,
+            132.4982422244632
+          ]
+        },
+        {
+          "key": [
+            7,
+            4,
+            1
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 44,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 12
+          },
+          "source_bytes": 38,
+          "raw_log_diagnostic": [
+            946.9935184991656,
+            946.9935184991712
+          ],
+          "net_log_diagnostic": [
+            703.0057109420649,
+            703.0057109420704
+          ]
+        },
+        {
+          "key": [
+            4,
+            3,
+            1
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "position",
+          "wire_bytes": 48,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "unique_normalizers": 1,
+            "unique_events": 10,
+            "forbidden_observed": 0,
+            "lexical_word_records": 10,
+            "zero_normalizers": 0,
+            "states": 3,
+            "source_records": 12,
+            "source_payload": 0
+          },
+          "source_bytes": 42,
+          "raw_log_diagnostic": [
+            344.94502896006327,
+            344.94502896006355
+          ],
+          "net_log_diagnostic": [
+            78.7765116250443,
+            78.77651162504458
+          ]
+        }
+      ]
+    },
+    "direct_combined": {
+      "wire_bytes": 341,
+      "sha": "3d13c054667a16b5694d78fd90f08eca980d849ccf22ca364376eb6f19dce0aa",
+      "wire_hex": "52463190014f48322c0903636f6d046461746102696404696e666f04706c6179047261646a057374617274037375620776657273696f6e524f320d0200010400ff04020109011d0403020403840701010701e507020300010201ca07030600030201010202260704020704140903010003e20904003b740a01010a010d0a020300010201ff0a040300010401ff0a050309030504d50804030100ff2a0203000a3001860131012832011433010d34010935010836010337010238010139010100010d0201010006010001ff0007010000ff0403010131070101010d0007020000ff040301013007040100ff26030c02303002303102303202313002313102313202323002323102323202333002333102333209040101ff16030a013001310132013301340135013601370138013909050000ff21030a02310d0331300d02320d02330d02340d02350d02360d02370d02380d02390d",
+      "raw": [
+        [
+          4690493233896270,
+          3975
+        ],
+        [
+          4690493233938851,
+          3975
+        ]
+      ],
+      "net": [
+        [
+          4690493233896270,
+          2399
+        ],
+        [
+          4690493233938851,
+          2399
+        ]
+      ],
+      "raw_log_diagnostic": [
+        2791.344356864764,
+        2791.344356864773
+      ],
+      "net_log_diagnostic": [
+        1698.94440030229,
+        1698.944400302299
+      ],
+      "selected": [
+        {
+          "key": [
+            6,
+            1,
+            0
+          ],
+          "scope": 1,
+          "gate": 255,
+          "name": "incumbent_conditioned",
+          "wire_bytes": 6,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {},
+          "source_bytes": 0,
+          "raw_log_diagnostic": [
+            473.3914851884953,
+            473.39148518849635
+          ],
+          "net_log_diagnostic": [
+            440.120420521618,
+            440.120420521619
+          ]
+        },
+        {
+          "key": [
+            9,
+            4,
+            1
+          ],
+          "scope": 1,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 28,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 10
+          },
+          "source_bytes": 22,
+          "raw_log_diagnostic": [
+            338.5616446500478,
+            338.5616446500483
+          ],
+          "net_log_diagnostic": [
+            183.29667620462004,
+            183.29667620462055
+          ]
+        },
+        {
+          "key": [
+            9,
+            5,
+            0
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 39,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 10
+          },
+          "source_bytes": 33,
+          "raw_log_diagnostic": [
+            359.3392147425535,
+            359.3392147425546
+          ],
+          "net_log_diagnostic": [
+            143.07729440785056,
+            143.07729440785164
+          ]
+        },
+        {
+          "key": [
+            7,
+            1,
+            0
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 10,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 1
+          },
+          "source_bytes": 4,
+          "raw_log_diagnostic": [
+            67.15098135279298,
+            67.15098135279301
+          ],
+          "net_log_diagnostic": [
+            11.699206907997354,
+            11.69920690799739
+          ]
+        },
+        {
+          "key": [
+            7,
+            2,
+            0
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 10,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 1
+          },
+          "source_bytes": 4,
+          "raw_log_diagnostic": [
+            187.9500166692585,
+            187.95001666925882
+          ],
+          "net_log_diagnostic": [
+            132.4982422244629,
+            132.4982422244632
+          ]
+        },
+        {
+          "key": [
+            7,
+            1,
+            1
+          ],
+          "scope": 1,
+          "gate": 13,
+          "name": "incumbent_conditioned",
+          "wire_bytes": 6,
+          "gate_certified": true,
+          "product_checks": 3,
+          "meta": {},
+          "source_bytes": 0,
+          "raw_log_diagnostic": [
+            73.0124668023868,
+            73.0124668023871
+          ],
+          "net_log_diagnostic": [
+            39.74140213550942,
+            39.74140213550972
+          ]
+        },
+        {
+          "key": [
+            7,
+            4,
+            1
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 44,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 12
+          },
+          "source_bytes": 38,
+          "raw_log_diagnostic": [
+            946.9935184991656,
+            946.9935184991712
+          ],
+          "net_log_diagnostic": [
+            703.0057109420649,
+            703.0057109420704
+          ]
+        },
+        {
+          "key": [
+            4,
+            3,
+            1
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "position",
+          "wire_bytes": 48,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "unique_normalizers": 1,
+            "unique_events": 10,
+            "forbidden_observed": 0,
+            "lexical_word_records": 10,
+            "zero_normalizers": 0,
+            "states": 3,
+            "source_records": 12,
+            "source_payload": 0
+          },
+          "source_bytes": 42,
+          "raw_log_diagnostic": [
+            344.94502896006327,
+            344.94502896006355
+          ],
+          "net_log_diagnostic": [
+            78.7765116250443,
+            78.77651162504458
+          ]
+        }
+      ]
+    },
+    "fresh_all": {
+      "wire_bytes": 351,
+      "sha": "96c7333e4d6ef912d8ba249e5a0cb748f6e3457742ca9eed37728fe7f1ed5b16",
+      "wire_hex": "52463190014f48322c0903636f6d046461746102696404696e666f04706c6179047261646a057374617274037375620776657273696f6e524f320d0200010400ff04020109011d0403020403840701010701e507020300010201ca07030600030201010202260704020704140903010003e20904003b740a01010a010d0a020300010201ff0a040300010401ff0a050309030504d50804030100ff2a0203000a3001860131012832011433010d34010935010836010337010238010139010100010d0201010006010001ff0007010000ff0403010131070101010d0007020000ff040301013007040100ff26030c02303002303102303202313002313102313202323002323102323202333002333102333209040101ff20010a01303b01313d01323c01333c01343c01353c01363c01373c01383c01393c09050000ff21030a02310d0331300d02320d02330d02340d02350d02360d02370d02380d02390d",
+      "raw": [
+        [
+          5036871208274663,
+          4231
+        ],
+        [
+          5036871208320014,
+          4231
+        ]
+      ],
+      "net": [
+        [
+          5036871208274663,
+          2575
+        ],
+        [
+          5036871208320014,
+          2575
+        ]
+      ],
+      "raw_log_diagnostic": [
+        2968.8612824413426,
+        2968.8612824413512
+      ],
+      "net_log_diagnostic": [
+        1821.0095514340728,
+        1821.009551434082
+      ],
+      "selected": [
+        {
+          "key": [
+            6,
+            1,
+            0
+          ],
+          "scope": 1,
+          "gate": 255,
+          "name": "incumbent_conditioned",
+          "wire_bytes": 6,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {},
+          "source_bytes": 0,
+          "raw_log_diagnostic": [
+            473.3914851884953,
+            473.39148518849635
+          ],
+          "net_log_diagnostic": [
+            440.120420521618,
+            440.120420521619
+          ]
+        },
+        {
+          "key": [
+            9,
+            4,
+            1
+          ],
+          "scope": 1,
+          "gate": 255,
+          "name": "full_table+ticket",
+          "wire_bytes": 38,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "unique_normalizers": 11,
+            "unique_events": 10,
+            "forbidden_observed": 0,
+            "lexical_word_records": 10,
+            "zero_normalizers": 1,
+            "states": 1,
+            "source_records": 10,
+            "source_payload": 10
+          },
+          "edit": [
+            0,
+            "30",
+            "31"
+          ],
+          "source_bytes": 32,
+          "raw_log_diagnostic": [
+            516.0785702266263,
+            516.0785702266268
+          ],
+          "net_log_diagnostic": [
+            305.361827336403,
+            305.3618273364034
+          ]
+        },
+        {
+          "key": [
+            9,
+            5,
+            0
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 39,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 10
+          },
+          "source_bytes": 33,
+          "raw_log_diagnostic": [
+            359.3392147425535,
+            359.3392147425546
+          ],
+          "net_log_diagnostic": [
+            143.07729440785056,
+            143.07729440785164
+          ]
+        },
+        {
+          "key": [
+            7,
+            1,
+            0
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 10,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 1
+          },
+          "source_bytes": 4,
+          "raw_log_diagnostic": [
+            67.15098135279298,
+            67.15098135279301
+          ],
+          "net_log_diagnostic": [
+            11.699206907997354,
+            11.69920690799739
+          ]
+        },
+        {
+          "key": [
+            7,
+            2,
+            0
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 10,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 1
+          },
+          "source_bytes": 4,
+          "raw_log_diagnostic": [
+            187.9500166692585,
+            187.95001666925882
+          ],
+          "net_log_diagnostic": [
+            132.4982422244629,
+            132.4982422244632
+          ]
+        },
+        {
+          "key": [
+            7,
+            1,
+            1
+          ],
+          "scope": 1,
+          "gate": 13,
+          "name": "incumbent_conditioned",
+          "wire_bytes": 6,
+          "gate_certified": true,
+          "product_checks": 3,
+          "meta": {},
+          "source_bytes": 0,
+          "raw_log_diagnostic": [
+            73.0124668023868,
+            73.0124668023871
+          ],
+          "net_log_diagnostic": [
+            39.74140213550942,
+            39.74140213550972
+          ]
+        },
+        {
+          "key": [
+            7,
+            4,
+            1
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "dynamic_palette",
+          "wire_bytes": 44,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "palette_names": 12
+          },
+          "source_bytes": 38,
+          "raw_log_diagnostic": [
+            946.9935184991656,
+            946.9935184991712
+          ],
+          "net_log_diagnostic": [
+            703.0057109420649,
+            703.0057109420704
+          ]
+        },
+        {
+          "key": [
+            4,
+            3,
+            1
+          ],
+          "scope": 0,
+          "gate": 255,
+          "name": "position",
+          "wire_bytes": 48,
+          "gate_certified": true,
+          "product_checks": 2,
+          "meta": {
+            "unique_normalizers": 1,
+            "unique_events": 10,
+            "forbidden_observed": 0,
+            "lexical_word_records": 10,
+            "zero_normalizers": 0,
+            "states": 3,
+            "source_records": 12,
+            "source_payload": 0
+          },
+          "source_bytes": 42,
+          "raw_log_diagnostic": [
+            344.94502896006327,
+            344.94502896006355
+          ],
+          "net_log_diagnostic": [
+            78.7765116250443,
+            78.77651162504458
+          ]
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "raw": [
+      [
+        4836176104586334,
+        204
+      ],
+      [
+        4836176104673783,
+        204
+      ]
+    ],
+    "net": [
+      [
+        4836176104586334,
+        124
+      ],
+      [
+        4836176104673783,
+        124
+      ]
+    ],
+    "raw_log_diagnostic": [
+      177.51692557656946,
+      177.51692557658754
+    ],
+    "net_log_diagnostic": [
+      122.06515113177386,
+      122.06515113179195
+    ],
+    "strictly_better": true
+  },
+  "exact_byte_paths_fresh": {
+    "complete_next_law_calls": 14,
+    "source_types": {
+      "incumbent": {
+        "field_offset": 51,
+        "word_bytes": 8,
+        "observed_prior_names": 1,
+        "positive_path": true
+      },
+      "palette_unconditioned": {
+        "field_offset": 687,
+        "word_bytes": 2,
+        "observed_prior_names": 0,
+        "positive_path": true
+      },
+      "static": {
+        "field_offset": 722,
+        "word_bytes": 1,
+        "observed_prior_names": 1,
+        "positive_path": true
+      }
+    },
+    "seconds": 0.7930814140017901
+  },
+  "exact_byte_paths_direct_palette": {
+    "complete_next_law_calls": 4,
+    "source_types": {
+      "palette_unconditioned": {
+        "field_offset": 685,
+        "word_bytes": 1,
+        "observed_prior_names": 0,
+        "positive_path": true
+      },
+      "palette_conditional": {
+        "field_offset": 722,
+        "word_bytes": 1,
+        "observed_prior_names": 1,
+        "positive_path": true
+      }
+    },
+    "seconds": 0.3777813589986181
+  },
+  "replay_fresh": {
+    "fields": 27989,
+    "raw": [
+      [
+        5036871208248915,
+        4231
+      ],
+      [
+        5036871208344289,
+        4231
+      ]
+    ],
+    "raw_log_diagnostic": [
+      2968.861282441337,
+      2968.8612824413563
+    ],
+    "exact_enclosures_overlap": true,
+    "whole_field_cold_shared_cache_seconds": 3.778848318997916,
+    "enddoc_peak_logical": {
+      "bank": 201,
+      "stored_role_names": 405,
+      "stored_role_payload": 3011,
+      "key_payload": 1778,
+      "source_query_cache_records": 15,
+      "source_query_cache_key_payload": 20
+    },
+    "wb_probability_records": 22546,
+    "wb_word_records": 7726,
+    "wb_set_records": 38,
+    "dyadic_input_cache_records": 7964
+  },
+  "replay_direct": {
+    "fields": 27989,
+    "raw": [
+      [
+        4690493233871003,
+        3975
+      ],
+      [
+        4690493233962846,
+        3975
+      ]
+    ],
+    "raw_log_diagnostic": [
+      2791.3443568647585,
+      2791.344356864778
+    ],
+    "exact_enclosures_overlap": true,
+    "whole_field_cold_shared_cache_seconds": 4.299024793999706,
+    "enddoc_peak_logical": {
+      "bank": 201,
+      "stored_role_names": 405,
+      "stored_role_payload": 3011,
+      "key_payload": 1778,
+      "source_query_cache_records": 5,
+      "source_query_cache_key_payload": 10
+    },
+    "wb_probability_records": 22546,
+    "wb_word_records": 7726,
+    "wb_set_records": 48,
+    "dyadic_input_cache_records": 7955
+  },
+  "peak_process_kib": 121052
+}

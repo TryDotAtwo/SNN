@@ -1,0 +1,59 @@
+[
+  {
+    "counts": {
+      "full_replays": 2750,
+      "codec_roundtrip": 2750,
+      "memory_frontier_points": 120,
+      "cap_optima": 193,
+      "arbitrary_edits": 480,
+      "restricted_optima": 48,
+      "prefix_candidates": 1168,
+      "prefix_dense_steps": 12774,
+      "prefix_shared_steps": 6101
+    },
+    "trap": {
+      "pair_priced_ratios": [
+        5.682496570107183e-17,
+        5.682496570107183e-17,
+        5.682496570107183e-17
+      ],
+      "whole_priced_ratio": 93.109881781245
+    },
+    "status": "PASS"
+  },
+  {
+    "cp_sha": "86161c2fe660cdd1e6ca03178004a593fcb3c9ab1c381cc65d5be0cf25147f3c",
+    "events": 26,
+    "records": [
+      {
+        "banks": 2965,
+        "wire": 29629,
+        "runtime_banks": 2965,
+        "mapping_width": 0,
+        "sha": "86161c2fe660cdd1e6ca03178004a593fcb3c9ab1c381cc65d5be0cf25147f3c"
+      },
+      {
+        "banks": 2375,
+        "wire": 29640,
+        "runtime_banks": 2375,
+        "mapping_width": 0,
+        "sha": "59e8173e20e8b3d9f2587c78d13c083a3fd6b2671f7bc137c05fc074efce5c47"
+      },
+      {
+        "banks": 1,
+        "wire": 29640,
+        "runtime_banks": 1,
+        "mapping_width": 0,
+        "sha": "d9ac9d05fe72cf7a44c546ce3e797bb04ee810809a076a4a1da3e255bf29ec7d"
+      },
+      {
+        "banks": 2964,
+        "wire": 29644,
+        "runtime_banks": 2964,
+        "mapping_width": 2,
+        "sha": "a7443cd51508f6da1a4538008583f18b7de9ab57d8015f68a7da79779de57796"
+      }
+    ],
+    "status": "PASS"
+  }
+]

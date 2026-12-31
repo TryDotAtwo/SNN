@@ -1,0 +1,186 @@
+[
+  {
+    "counts": {
+      "codec": 1388,
+      "points": 49092,
+      "horizon_certificates": 1368,
+      "subset_ids": 4094,
+      "composition_ids": 4095,
+      "arena_compact": 2000,
+      "arena_slab": 2000,
+      "planner_optima": 100,
+      "planner_unresolved": 18,
+      "cow": 3000,
+      "store_compact": 500,
+      "recompressed_compact": 10,
+      "store_slab": 500,
+      "recompressed_slab": 13
+    },
+    "status": "PASS"
+  },
+  {
+    "cp_sha": "86161c2fe660cdd1e6ca03178004a593fcb3c9ab1c381cc65d5be0cf25147f3c",
+    "raw_bytes": 102,
+    "generated": 16,
+    "horizon": 118,
+    "record_payload_bound": 1888,
+    "generated_sha": "ab31958bad6dbfff9ad6fc2f07cdf9bf1cacf8c3228f81f73d0d6b40b2e8f484",
+    "exact_checks": 118,
+    "combined_validation_seconds": 3.2491767829997116,
+    "layouts": {
+      "compact": {
+        "kind": "compact",
+        "total_local_cap": 7820,
+        "store": {
+          "arena": {
+            "capacity": 1888,
+            "used": 298,
+            "directory_bytes": 5932,
+            "allocated_packed_bytes": 7820,
+            "stats": {
+              "directory_writes": 85381,
+              "transactions": 118,
+              "bytes_moved": 3738,
+              "replacement_bytes": 1509,
+              "peak_used": 298,
+              "max_logical_relocation_scratch": 11881
+            }
+          },
+          "codec": {
+            "proposal_size_checks": 944,
+            "chosen_('rank', 'rank')": 118,
+            "generated_payload_bytes": 1509
+          }
+        },
+        "work": {
+          "ppm_full_sparse_calls": 20,
+          "scalar_ppm_calls": 98,
+          "point_calls": 98,
+          "greedy_candidate_cells": 320
+        },
+        "raw_steps": 118
+      },
+      "slab": {
+        "kind": "slab",
+        "total_local_cap": 19678,
+        "store": {
+          "arena": {
+            "capacity": 1888,
+            "used": 298,
+            "reserved": 341,
+            "directory_bytes": 17790,
+            "allocated_packed_bytes": 19678,
+            "stats": {
+              "max_logical_scratch": 271,
+              "directory_writes": 118,
+              "gap_allocations": 53,
+              "replacement_bytes": 1509,
+              "in_place": 65
+            }
+          },
+          "codec": {
+            "proposal_size_checks": 944,
+            "chosen_('rank', 'rank')": 118,
+            "generated_payload_bytes": 1509
+          }
+        },
+        "work": {
+          "ppm_full_sparse_calls": 20,
+          "scalar_ppm_calls": 98,
+          "point_calls": 98,
+          "greedy_candidate_cells": 320
+        },
+        "raw_steps": 118
+      }
+    },
+    "abk_control": {
+      "wire_sha": "dad443a809294b69b46039b7b6b884365b8e7a756941e5412ea42feb4cab87b4",
+      "bytes": 26,
+      "ledger": {
+        "kind": "compact",
+        "total_local_cap": 6052,
+        "store": {
+          "arena": {
+            "capacity": 416,
+            "used": 210,
+            "directory_bytes": 5636,
+            "allocated_packed_bytes": 6052,
+            "stats": {
+              "directory_writes": 52988,
+              "transactions": 26,
+              "bytes_moved": 2018,
+              "replacement_bytes": 325,
+              "peak_used": 210,
+              "max_logical_relocation_scratch": 11288
+            }
+          },
+          "codec": {
+            "proposal_size_checks": 208,
+            "chosen_('rank', 'rank')": 26,
+            "generated_payload_bytes": 325
+          }
+        },
+        "work": {
+          "scalar_ppm_calls": 26,
+          "point_calls": 26
+        },
+        "raw_steps": 26
+      }
+    },
+    "scope": "manufactured source-only, no FIT/DEV/raw data loader",
+    "status": "PASS"
+  },
+  {
+    "counts": {
+      "sparse_relocations": 2000,
+      "directory_cap": 2400
+    },
+    "status": "PASS"
+  },
+  {
+    "cp_sha": "86161c2fe660cdd1e6ca03178004a593fcb3c9ab1c381cc65d5be0cf25147f3c",
+    "raw_bytes": 102,
+    "generated": 16,
+    "horizon": 118,
+    "allocated_local_cap": 2497,
+    "generated_sha": "ab31958bad6dbfff9ad6fc2f07cdf9bf1cacf8c3228f81f73d0d6b40b2e8f484",
+    "ledger": {
+      "kind": "sparse",
+      "total_local_cap": 2497,
+      "store": {
+        "arena": {
+          "capacity": 1888,
+          "used": 298,
+          "active": 24,
+          "active_capacity": 118,
+          "bitmap_bytes": 371,
+          "directory_bytes": 238,
+          "allocated_packed_bytes": 2497,
+          "stats": {
+            "directory_writes": 178,
+            "bitmap_byte_writes": 24,
+            "transactions": 118,
+            "bytes_moved": 3738,
+            "replacement_bytes": 1509,
+            "peak_active": 24,
+            "peak_used": 298,
+            "max_logical_scratch": 676
+          }
+        },
+        "codec": {
+          "proposal_size_checks": 944,
+          "chosen_('rank', 'rank')": 118,
+          "generated_payload_bytes": 1509
+        }
+      },
+      "work": {
+        "scalar_ppm_calls": 102,
+        "point_calls": 102,
+        "ppm_full_sparse_calls": 16,
+        "greedy_candidate_cells": 320
+      },
+      "raw_steps": 118
+    },
+    "status": "PASS"
+  }
+]

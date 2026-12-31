@@ -1,0 +1,70 @@
+{
+  "scope": "Measured resource Pareto anchors only; full evaluated block score table not retained, numeric complete-menu cap frontier cannot be reconstructed without forbidden repeated fit. All other resources unchanged; 64-bit counters, 9 byte tickets, dense compiled map if nonstructural. No timing/GPU claim.",
+  "arms": [
+    {
+      "name": "global",
+      "banks": 1,
+      "map_bytes": 0,
+      "local_payload": 2065,
+      "raw_gain_bits": -134785.413557301,
+      "wire_extra": 11,
+      "charged_loss_bits": 134873.413557301,
+      "charged_loss_interval": [
+        133296.01025390625,
+        136450.98876953125
+      ]
+    },
+    {
+      "name": "base_class",
+      "banks": 2375,
+      "map_bytes": 0,
+      "local_payload": 4904375,
+      "raw_gain_bits": -5389.5431165344,
+      "wire_extra": 11,
+      "charged_loss_bits": 5477.5431165344,
+      "charged_loss_interval": [
+        4908.814453125,
+        6046.3017578125
+      ]
+    },
+    {
+      "name": "class_refined",
+      "banks": 2424,
+      "map_bytes": 5930,
+      "local_payload": 5011490,
+      "raw_gain_bits": -2796.86929253652,
+      "wire_extra": 223,
+      "charged_loss_bits": 4580.869292536519,
+      "charged_loss_interval": [
+        4104.53662109375,
+        5057.278076171875
+      ]
+    },
+    {
+      "name": "bell_mode4",
+      "banks": 2817,
+      "map_bytes": 5930,
+      "local_payload": 5823035,
+      "raw_gain_bits": 539.635122289432,
+      "wire_extra": 77,
+      "charged_loss_bits": 76.36487771056795,
+      "charged_loss_interval": [
+        -35.959228515625,
+        188.6513671875
+      ]
+    },
+    {
+      "name": "identity",
+      "banks": 2965,
+      "map_bytes": 0,
+      "local_payload": 6122725,
+      "raw_gain_bits": 0,
+      "wire_extra": 0,
+      "charged_loss_bits": 0,
+      "charged_loss_interval": [
+        0,
+        0
+      ]
+    }
+  ]
+}

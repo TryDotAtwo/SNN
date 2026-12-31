@@ -1,0 +1,29 @@
+{
+  "greedy": {
+    "bytes": 1024,
+    "distinct": 13,
+    "top_share": 0.212890625,
+    "entropy_bpb": 3.2090213466345254,
+    "longest_constant_run": 1,
+    "whole_period": 1024,
+    "largest_periodic_suffix": [
+      1017,
+      14
+    ],
+    "utf8_valid": true
+  },
+  "ancestral_sample": {
+    "bytes": 1024,
+    "distinct": 52,
+    "top_share": 0.1142578125,
+    "entropy_bpb": 4.696037616490006,
+    "longest_constant_run": 2,
+    "whole_period": 1023,
+    "largest_periodic_suffix": [
+      0,
+      0
+    ],
+    "utf8_valid": false
+  },
+  "scope": "same frozen APQ and fixed FIT prompt; one reproducible trajectory per mode; entropy not language quality"
+}

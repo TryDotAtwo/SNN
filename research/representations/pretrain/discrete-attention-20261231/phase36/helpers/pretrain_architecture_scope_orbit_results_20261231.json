@@ -1,0 +1,45 @@
+{
+  "checks": 974,
+  "prep": 0.00017811400175560266,
+  "results": [
+    {
+      "mode": "concrete",
+      "states": 4047,
+      "edges": 5496,
+      "seconds": 0.06129163300283835,
+      "reward": "-5/6",
+      "output": {
+        "5": "11/12",
+        "6": "1/12"
+      }
+    },
+    {
+      "mode": "orbit",
+      "states": 22,
+      "edges": 21,
+      "seconds": 0.00048802200035424903,
+      "reward": "-5/6",
+      "output": {
+        "5": "11/12",
+        "6": "1/12"
+      }
+    },
+    {
+      "mode": "orbit",
+      "states": 22,
+      "edges": 21,
+      "seconds": 0.00031225599741446786,
+      "reward": "-5/6",
+      "output": {
+        "5": "11/12",
+        "6": "1/12"
+      }
+    }
+  ],
+  "loop_control": {
+    "concrete_states": 13,
+    "orbit_states": 10,
+    "reward": "0"
+  },
+  "fixture": "12 distinct synthetic one-byte names two identical exact uniform types; three simultaneously distinct-capable bindings and one alias; finite declared observer; no corpus/GPU; timings local Python CPU and profile construction charged."
+}

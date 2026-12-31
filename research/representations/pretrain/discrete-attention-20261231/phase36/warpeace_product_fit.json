@@ -1,0 +1,88 @@
+{
+  "scope": "already-used small PG2600 memory FIT; exact matched additive/product; finite structural seeds and one key-edit pass, no global optimum",
+  "K": 756,
+  "T": 262144,
+  "cap": 1937,
+  "incumbent_bytes": 219,
+  "seed_count": 71,
+  "seed_evaluated": {
+    "additive": 71,
+    "product": 71
+  },
+  "exponent_ranges": {
+    "additive": [
+      -45,
+      2
+    ],
+    "product": [
+      -36,
+      2
+    ]
+  },
+  "arms": {
+    "additive": {
+      "ranked_paid_gain": 176.84160687255928,
+      "ranked_raw_gain": 1016.8416068725593,
+      "wire": 324,
+      "new_exponent": -6,
+      "key_count": 2,
+      "query_count": 158,
+      "key_toggle_evaluated": 722,
+      "intersection_key_count": 0,
+      "intersection_query_count": 92,
+      "cert": {
+        "old_bits": 660506.4673870648,
+        "new_bits": 659489.6257801923,
+        "changed_events": 67894,
+        "old_wire": 219,
+        "new_wire": 324,
+        "exact_cmp_new_vs_old": 1,
+        "old_direct": false,
+        "new_direct": false,
+        "old_terms": 1,
+        "new_terms": 2,
+        "seconds": 0.55083088
+      },
+      "sha": "e34279c8792e3fc7a08fa856d2f68ae3234146c9c7bcffc1d43e03a7b156df3b"
+    },
+    "product": {
+      "ranked_paid_gain": 176.84160687255928,
+      "ranked_raw_gain": 1016.8416068725593,
+      "wire": 324,
+      "new_exponent": -6,
+      "key_count": 2,
+      "query_count": 158,
+      "key_toggle_evaluated": 722,
+      "intersection_key_count": 0,
+      "intersection_query_count": 92,
+      "cert": {
+        "old_bits": 660506.4673870648,
+        "new_bits": 659489.6257801923,
+        "changed_events": 67894,
+        "old_wire": 219,
+        "new_wire": 324,
+        "exact_cmp_new_vs_old": 1,
+        "old_direct": false,
+        "new_direct": false,
+        "old_terms": 1,
+        "new_terms": 2,
+        "seconds": 0.473506289
+      },
+      "sha": "5a1027eda604f996b2f4201ac4b93935e9b920f84d7f549e2d204c84cd469b39"
+    }
+  },
+  "product_vs_additive": {
+    "old_bits": 659489.6257801923,
+    "new_bits": 659489.6257801923,
+    "changed_events": 0,
+    "old_wire": 324,
+    "new_wire": 324,
+    "exact_cmp_new_vs_old": 0,
+    "old_direct": false,
+    "new_direct": false,
+    "old_terms": 2,
+    "new_terms": 2,
+    "seconds": 0.401569111
+  },
+  "complete_sec": 67.4196792090006
+}

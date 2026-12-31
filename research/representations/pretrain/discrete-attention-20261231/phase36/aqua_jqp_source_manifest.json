@@ -1,0 +1,8 @@
+{
+  "source_sha256": "de41581881ef95c5588c44ddc701c77fd480839241dd422a0d181262af24520c",
+  "source_bytes": 130192,
+  "documents": 254,
+  "body_bytes": 109393,
+  "doc_sha256": "7cae34b6a8d85cc6149c1588a274ed4132a075a123e81013f41c7176d89c58ec",
+  "serialization": "question LF options one per LF rationale LF correct; no marker injection"
+}

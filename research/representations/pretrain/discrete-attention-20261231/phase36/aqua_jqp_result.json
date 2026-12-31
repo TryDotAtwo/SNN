@@ -1,0 +1,108 @@
+{
+  "scope": "entire AQuA-RAT official untokenized test; frozen raw teacher likelihood; not Q-only",
+  "docs": 254,
+  "bytes": 109393,
+  "names": [
+    "JCG exact",
+    "JCG rounded additive",
+    "JQP exact outer",
+    "JQP rounded additive",
+    "APQ standalone",
+    "strong raw CGM"
+  ],
+  "bits": [
+    418723.30413680006,
+    418717.4517337398,
+    333365.1323506767,
+    333363.3507806106,
+    333346.7107106827,
+    421882.069818188
+  ],
+  "bpb": [
+    3.8276974224749303,
+    3.8276439235941955,
+    3.0474082651602634,
+    3.0473919791998627,
+    3.047239866451077,
+    3.856572813783222
+  ],
+  "wire_bytes": [
+    9330,
+    9335,
+    9389,
+    9389,
+    7452,
+    9329
+  ],
+  "complete_bits": [
+    493363.30413680006,
+    493397.4517337398,
+    408477.1323506767,
+    408475.3507806106,
+    392962.7107106827,
+    496514.069818188
+  ],
+  "native_launch_sites": 11,
+  "native_offers": 11,
+  "native_changed_probability_events": 28,
+  "outer_max_support": 2,
+  "outer_rounds": [
+    0,
+    17,
+    0,
+    17
+  ],
+  "outer_fallbacks": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "outer_regret_display_bits": [
+    0.0,
+    0.09599157339941472,
+    0.0,
+    0.09599157339941472
+  ],
+  "inner_peak_touched_ticket_bytes": 2448,
+  "inner_full_ticket_bytes": 5792,
+  "ppm_peak_used_bytes": 109872,
+  "ppm_cap_bytes": 8225160,
+  "inner_peak_sparse_count_entries": 628,
+  "precertificate_sec": 25.803658215001633,
+  "exact_paid": {
+    "JQPexact_vs_APQ": {
+      "events": 28,
+      "raw_gain_sign": -1,
+      "paid_gain_sign": -1,
+      "wire_gain_bytes": -1937,
+      "product_numerator_bits": 5904,
+      "product_denominator_bits": 21418
+    },
+    "JQProunded_vs_APQ": {
+      "events": 28,
+      "raw_gain_sign": -1,
+      "paid_gain_sign": -1,
+      "wire_gain_bytes": -1937,
+      "product_numerator_bits": 2714,
+      "product_denominator_bits": 18227
+    },
+    "JQProunded_vs_JCGrounded": {
+      "events": 109393,
+      "raw_gain_sign": 1,
+      "paid_gain_sign": 1,
+      "wire_gain_bytes": -54,
+      "product_numerator_bits": 10672321,
+      "product_denominator_bits": 10587399
+    },
+    "JQProunded_vs_strong_raw": {
+      "events": 109393,
+      "raw_gain_sign": 1,
+      "paid_gain_sign": 1,
+      "wire_gain_bytes": -60,
+      "product_numerator_bits": 10687293,
+      "product_denominator_bits": 10599254
+    }
+  },
+  "complete_sec": 34.19438914100101
+}

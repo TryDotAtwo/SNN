@@ -1,0 +1,55 @@
+[
+  {
+    "counts": {
+      "component_extrema": 1000,
+      "log_intervals": 400,
+      "exact_prefix": 1002,
+      "pooled_steps": 2647
+    },
+    "status": "PASS"
+  },
+  {
+    "scope": "frozen actual CP/ABK, source-only shortest raw automaton walks through two pooled states; no corpus/fit",
+    "cp_sha": "86161c2fe660cdd1e6ca03178004a593fcb3c9ab1c381cc65d5be0cf25147f3c",
+    "abk_sha": "dad443a809294b69b46039b7b6b884365b8e7a756941e5412ea42feb4cab87b4",
+    "q_pair": [
+      48,
+      87
+    ],
+    "raw_hex": "504100504121",
+    "bytes": 6,
+    "genuinely_pooled_events": 4,
+    "actual_loss_display_bits": -1.807424760296373,
+    "retained_totals": {
+      "counter_bytes": 2965,
+      "index_bytes": 0,
+      "rows": 2965,
+      "horizon": 6
+    },
+    "tight": {
+      "scale": 256,
+      "lower": -2454,
+      "upper": -15,
+      "events": 6,
+      "equality_events": 2,
+      "log_terms": 3,
+      "log_stat": {
+        "calls": 8,
+        "max_input_bits": 171
+      }
+    },
+    "no_totals": {
+      "scale": 256,
+      "lower": -5984,
+      "upper": 620,
+      "events": 6,
+      "equality_events": 2,
+      "log_terms": 3,
+      "log_stat": {
+        "calls": 8,
+        "max_input_bits": 171
+      }
+    },
+    "status": "PASS"
+  }
+]

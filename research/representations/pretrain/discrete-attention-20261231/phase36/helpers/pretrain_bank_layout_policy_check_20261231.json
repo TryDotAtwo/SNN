@@ -1,0 +1,48 @@
+[
+  {
+    "counts": {
+      "component_extrema": 1000,
+      "log_intervals": 400,
+      "exact_prefix": 1002,
+      "pooled_steps": 2647
+    },
+    "status": "PASS"
+  },
+  {
+    "worst_next_controls": 100,
+    "enumerated_cells": 24930,
+    "payload_3": {
+      "identity": {
+        "records": 92304,
+        "local_totals_tickets": 35580,
+        "offsets": 8898,
+        "map": 0,
+        "total": 136782
+      },
+      "pooled": {
+        "records": 89788,
+        "local_totals_tickets": 33804,
+        "offsets": 8454,
+        "map": 5930,
+        "total": 137976
+      }
+    },
+    "payload_4": {
+      "identity": {
+        "records": 115380,
+        "local_totals_tickets": 38545,
+        "offsets": 8898,
+        "map": 0,
+        "total": 162823
+      },
+      "pooled": {
+        "records": 112235,
+        "local_totals_tickets": 36621,
+        "offsets": 8454,
+        "map": 5930,
+        "total": 163240
+      }
+    },
+    "status": "PASS"
+  }
+]

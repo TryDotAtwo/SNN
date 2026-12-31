@@ -1,0 +1,36 @@
+{
+  "bench": {
+    "allocations": 2048,
+    "direct_active_probability_terms": 915712,
+    "edit": {
+      "affected_allocations": 1024,
+      "affected_types": 1,
+      "affected_word_pairs": 2047,
+      "delta_interval_updates": 0,
+      "delta_types": 0,
+      "new_interval_updates": 2046,
+      "new_range_types": 1,
+      "product_route": "ratio",
+      "route": "range"
+    },
+    "edit_seconds": 0.036990257001889404,
+    "initial_score_seconds": 0.08894481700190227,
+    "plan": {
+      "allocations": 2048,
+      "interval_scanned_events": 1,
+      "lifetime_intervals": 2047,
+      "type_checks": 4093,
+      "typed_intervals": 4093,
+      "typed_word_pairs": 4095,
+      "word_prefix_edges": 4159
+    },
+    "prep_seconds": 0.013397384998825146,
+    "ratio_bits": [
+      9863,
+      10152
+    ],
+    "retained_window": 512,
+    "strong_cached_direct_seconds": 0.746623882001586
+  },
+  "checks": 731
+}
