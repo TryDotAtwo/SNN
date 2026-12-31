@@ -1,0 +1,12 @@
+{
+  "exact_value_identites": 4900,
+  "context_A_kept": [
+    0,
+    3
+  ],
+  "context_B_kept": [
+    1,
+    2
+  ],
+  "optimal_expected_value_both": 107
+}

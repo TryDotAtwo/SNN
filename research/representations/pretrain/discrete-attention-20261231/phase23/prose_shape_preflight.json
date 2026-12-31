@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "all": 6344,
+    "explicit": 3390,
+    "explicit_correct_shape": 3315,
+    "supported_explicit": 1630,
+    "no_explicit": 2954,
+    "supported_no_explicit": 994
+  },
+  "shapes": 51,
+  "no_explicit_shapes": 41,
+  "explicit_shapes": 34,
+  "fit_docs": 2024,
+  "seconds": 0.7967763270007708,
+  "scope": "new nested prior FIT only, input-visible skeleton grammar; no conditional score"
+}

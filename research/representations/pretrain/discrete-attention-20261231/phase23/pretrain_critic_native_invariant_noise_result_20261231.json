@@ -1,0 +1,409 @@
+{
+  "scope": "saved raw FIT counts only; arbitrary F(x)+g(y) exact on retained observations; no semantic labels or model fit",
+  "providers": {
+    "first": {
+      "total_nonterminal": 6843,
+      "output_alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "other_keys": 226,
+      "nonconstant_min_discard": 13,
+      "fraction": 0.0018997515709484145,
+      "witness_partition": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "root_to_each": [
+        {
+          "sink": 1,
+          "cut": 67,
+          "part": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 39
+        },
+        {
+          "sink": 2,
+          "cut": 43,
+          "part": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 25
+        },
+        {
+          "sink": 3,
+          "cut": 33,
+          "part": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 18
+        },
+        {
+          "sink": 4,
+          "cut": 28,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 15
+        },
+        {
+          "sink": 5,
+          "cut": 34,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 15
+        },
+        {
+          "sink": 6,
+          "cut": 22,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 12
+        },
+        {
+          "sink": 7,
+          "cut": 27,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 10
+        },
+        {
+          "sink": 8,
+          "cut": 13,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "augmentations": 8
+        },
+        {
+          "sink": 9,
+          "cut": 15,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "augmentations": 10
+        },
+        {
+          "sink": 10,
+          "cut": 47,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "augmentations": 23
+        }
+      ],
+      "injective_min_discard": 266,
+      "injective_fraction": 0.038871839836329095,
+      "exhaustive_validation_partitions": 1023
+    },
+    "second": {
+      "total_nonterminal": 4777,
+      "output_alphabet": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "other_keys": 214,
+      "nonconstant_min_discard": 38,
+      "fraction": 0.007954783336822273,
+      "witness_partition": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10
+      ],
+      "root_to_each": [
+        {
+          "sink": 1,
+          "cut": 121,
+          "part": [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 89
+        },
+        {
+          "sink": 2,
+          "cut": 126,
+          "part": [
+            0
+          ],
+          "augmentations": 93
+        },
+        {
+          "sink": 3,
+          "cut": 55,
+          "part": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 43
+        },
+        {
+          "sink": 4,
+          "cut": 65,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 49
+        },
+        {
+          "sink": 5,
+          "cut": 70,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 55
+        },
+        {
+          "sink": 6,
+          "cut": 39,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 32
+        },
+        {
+          "sink": 7,
+          "cut": 40,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ],
+          "augmentations": 32
+        },
+        {
+          "sink": 8,
+          "cut": 38,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "augmentations": 31
+        },
+        {
+          "sink": 9,
+          "cut": 39,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ],
+          "augmentations": 36
+        },
+        {
+          "sink": 10,
+          "cut": 48,
+          "part": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "augmentations": 30
+        }
+      ],
+      "injective_min_discard": 427,
+      "injective_fraction": 0.08938664433745028,
+      "exhaustive_validation_partitions": 1023
+    }
+  },
+  "seconds": 0.7631489720006357
+}

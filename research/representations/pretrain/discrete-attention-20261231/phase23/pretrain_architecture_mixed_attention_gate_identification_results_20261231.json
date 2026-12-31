@@ -1,0 +1,69 @@
+{
+  "equal_world_dual_certificate": {
+    "two_world_total_utility_vs_119_certified_lower": "0.2711153782810971813440",
+    "two_world_total_utility_vs_121_certified_lower": "0.2184372730807520793834",
+    "lower_nats_for_any_no_read_policy": "291.3874917177671719696845"
+  },
+  "equal_weight_dual_minimax_lower_bound_nats": 291.3874917177668,
+  "equal_weight_dual_gate": 120,
+  "original_source_sha": "0fedf987874b026163ad156cb35c8b721ed03b3653402542e717c50cf8c4c1b0",
+  "altered_old_prefixes_sha": "6e8b18c5423b5a13877af1c4a583627e31925d021ecbbd80730f5a0225f42b1a",
+  "pages": 12,
+  "prefixes_changed": 12,
+  "retained_old_raw_suffix": [
+    1,
+    1,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    2,
+    3
+  ],
+  "positive_scores_and_same_current_FWA_verified": true,
+  "gate_tickets": [
+    174,
+    79
+  ],
+  "nats_over_known_OFF_by_world": [
+    8658.937762996258,
+    4568.478422761534
+  ],
+  "adjacent_gap_intervals": [
+    {
+      "173": [
+        "0.17697999008839470841420",
+        "0.17697999008839471822660"
+      ],
+      "175": [
+        "0.06254102640791066040080",
+        "0.06254102640791067021320"
+      ]
+    },
+    {
+      "78": [
+        "0.01187624382848072215990",
+        "0.01187624382848073197230"
+      ],
+      "80": [
+        "0.32028083294477624507470",
+        "0.32028083294477625488710"
+      ]
+    }
+  ],
+  "wrong_world_regret": [
+    1026.3395214413204,
+    1294.9365949139456
+  ],
+  "best_deterministic_minimax_gate": 123,
+  "best_deterministic_minimax_nats": 293.29363030809964,
+  "best_randomized_expected_minimax_nats": 292.40455927290816,
+  "best_randomized_mean_ticket": 122.9291936368052,
+  "observed_suffix_positions": 24576,
+  "mode": "offline witness pair only; no fit on altered text, no EVAL, no read of raw alternate at deployment; one shared gate only; alternative not asserted typical",
+  "wall_seconds_including_certificate": 28.434394682999482
+}

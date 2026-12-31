@@ -1,0 +1,48 @@
+{
+  "arms": [
+    {
+      "mode": -1,
+      "gate": 239,
+      "gain": 69870.09990158302,
+      "wire": 548,
+      "net": 66831.34266200822,
+      "sha": "4933ec0c4cd32e25bf3eebfcdbe7ec164fc5c32ccc6010a37424af3ab7bd6ff9"
+    },
+    {
+      "mode": 0,
+      "gate": 239,
+      "gain": 69870.09990158302,
+      "wire": 548,
+      "net": 66831.34266200822,
+      "sha": "314c1d41ebdfbcce58c1c70ba6b850f21a86e0514edee239d3434f241cae37ac"
+    },
+    {
+      "mode": 1,
+      "gate": 239,
+      "gain": 78153.47395833113,
+      "wire": 1529,
+      "net": 69674.89764572188,
+      "sha": "eb6c89b523a213e794a88ce60b8d99afccf72f0677ba59408d1bfdf21b5842cc"
+    },
+    {
+      "mode": 2,
+      "gate": 239,
+      "gain": 69870.09990158302,
+      "wire": 548,
+      "net": 66831.34266200822,
+      "sha": "5a8c743d0afc13285e284e0189361e22aee3971d44cc108b87bc9a3a4d58c93c"
+    }
+  ],
+  "winner": {
+    "mode": 1,
+    "gate": 239,
+    "gain": 78153.47395833113,
+    "wire": 1529,
+    "net": 69674.89764572188,
+    "sha": "eb6c89b523a213e794a88ce60b8d99afccf72f0677ba59408d1bfdf21b5842cc"
+  },
+  "fit_docs": 3165,
+  "fit_bytes": 1650531,
+  "fit_base": 1915311.5147431556,
+  "shapes": 57
+}

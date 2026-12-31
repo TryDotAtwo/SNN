@@ -1,0 +1,66 @@
+{
+  "cp": "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+  "root_source": {
+    "bound": "3d",
+    "left": "3c",
+    "marker": 62
+  },
+  "docs_fit": 3896,
+  "fit_digest_len8le": "5a983f7fcecf77cf5d37b004a83db2503c3a9c0bfc0e390d6c2915b8ca84de53",
+  "arity": {
+    "2": 10512,
+    "3": 1334,
+    "4": 167,
+    "5": 39,
+    "6": 11,
+    "7": 2,
+    "9": 1,
+    "12": 1
+  },
+  "counts": {
+    "complete_result_fields": 12026,
+    "invocations": 12067,
+    "operand_slots": 25990,
+    "slot_no_prior_calc": 17204,
+    "slot_one_prior_calc_result_but_multiple_numeric_occurrences": 8415,
+    "invocation_any_calc_candidate": 6565,
+    "unique_completed_calc_sources": 12026,
+    "invocation_repeated_operand_value": 531,
+    "repeat_slots_one_prior_calc_result_but_multiple_numeric_occurrences": 275,
+    "repeat_invocation_one_prior_calc_result_but_multiple_numeric_occurrences": 135,
+    "repeat_slots_no_prior_calc": 697,
+    "repeat_invocation_no_prior_calc": 332,
+    "slot_multiple_prior_calc_results": 283,
+    "repeat_slots_multiple_prior_calc_results": 134,
+    "repeat_invocation_multiple_prior_calc_results": 66,
+    "slot_unique_prior_numeric_occurrence_is_calc_result": 88,
+    "invocation_any_unique_calc_occurrence": 77,
+    "invocation_repeated_raw_subexpression_candidate": 7
+  },
+  "repeated_value_groups": {
+    "one_prior_calc_result_but_multiple_numeric_occurrences": 136,
+    "no_prior_calc": 339,
+    "multiple_prior_calc_results": 66
+  },
+  "doc_counts": {
+    "any_calc_candidate": 3435,
+    "candidate_cross_invocation": 713,
+    "repeat_one_prior_calc_result_but_multiple_numeric_occurrences": 126,
+    "repeated_operand_value": 462,
+    "repeat_no_prior_calc": 307,
+    "repeat_multiple_prior_calc_results": 64,
+    "any_unique_calc_occurrence": 56,
+    "repeated_raw_subexpression_candidate": 7
+  },
+  "completed_source_use_counts": {
+    "calc_sources_with_candidate_use": 7813,
+    "calc_sources_candidate_in_multiple_later_invocations": 900,
+    "calc_sources_candidate_in_multiple_later_slots": 1100,
+    "calc_sources_with_unique_occurrence_use": 88
+  },
+  "repeated_raw_subexpression_group_arities": {
+    "2": 7
+  },
+  "wall_s": 1.5645999280004617,
+  "scope": "Root invocation nested FIT only. Exact raw spelling and causal completed calculator field provenance candidates, no known arithmetic, no answer validation. Unique earlier raw occurrence identifies source only conditionally on the history-pointer arm (could be fresh literal in broader raw model). Ambiguous equals do not prove alias. All matched calculator result values are already observed raw bytes when later invoked; not evidence of unobserved shared stochastic intermediate. Repeated raw substrings are candidate common subexpressions only."
+}

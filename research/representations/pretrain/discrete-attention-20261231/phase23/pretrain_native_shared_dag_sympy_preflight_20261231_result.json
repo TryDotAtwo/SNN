@@ -1,0 +1,50 @@
+{
+  "source": {
+    "path": "critic_traces.dIJH4S/sympy_docstrings_train.json",
+    "digest": "ebc2e21a3d9f2abe08ea22b908facd7e386de6d905ec59073f31564a5dacfa5a",
+    "docs": 2022,
+    "bytes": 2153985
+  },
+  "cp": [
+    "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+    "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4"
+  ],
+  "counts": {
+    "examples": 14976,
+    "strict_observed_expressions": 5988,
+    "simple_assignments": 3750,
+    "hidden_nontrivial_binding_versions": 3451,
+    "observed_expression_uses_bound_name": 3215,
+    "strict_numeric_output_expressions": 589,
+    "repeated_load_groups_before_direct_echo": 313,
+    "observed_expression_repeated_hidden_binding": 290
+  },
+  "document_support": {
+    "repeated_hidden_binding": 184
+  },
+  "binding_expression_types": {
+    "Call": 3000,
+    "BinOp": 420,
+    "Attribute": 17,
+    "Subscript": 11,
+    "UnaryOp": 2,
+    "Compare": 1
+  },
+  "repeated_binding_types": {
+    "Call": 289,
+    "BinOp": 17,
+    "UnaryOp": 1,
+    "Attribute": 2,
+    "Subscript": 4
+  },
+  "binding_use_counts": {
+    "binding_versions_with_observed_use": 2289,
+    "binding_versions_multiple_observed_expressions": 895,
+    "binding_versions_multiple_observed_loads": 978,
+    "hidden_bindings_used_before_direct_echo": 2289,
+    "hidden_bindings_multiple_observed_expressions_before_echo": 668,
+    "hidden_bindings_multiple_observed_loads_before_echo": 751
+  },
+  "wall_s": 1.6727552270003798,
+  "scope": "External AST/doctest structural preflight on exact pinned public SymPy TRAIN (not diagnostic/SEALED). No code execution, arithmetic verification, model likelihood or fitting. General binding counts are lexical same version before direct echo, not semantic identity (mutation/reflection/other observations possible); strict numeric subset raw literal spellings and frozen operator token support only."
+}

@@ -1,0 +1,129 @@
+{
+  "freeze": {
+    "arms": [
+      {
+        "mode": -1,
+        "gate": 239,
+        "gain": 69870.09990158302,
+        "wire": 548,
+        "net": 66831.34266200822,
+        "sha": "4933ec0c4cd32e25bf3eebfcdbe7ec164fc5c32ccc6010a37424af3ab7bd6ff9",
+        "conditional_gain": 20517.258078143554,
+        "conditional_bpb": 1.9960011234690112,
+        "conditional_net": 17478.500838568754,
+        "counts": {
+          "all": 2235,
+          "target_supported": 925,
+          "offered": 2235,
+          "shape_exact": 774,
+          "expr_exact": 747,
+          "learned_offered": 0,
+          "joint_exact": 0,
+          "supported_shape_exact": 0,
+          "supported_expr_exact": 0,
+          "supported_joint_exact": 0
+        }
+      },
+      {
+        "mode": 0,
+        "gate": 239,
+        "gain": 69870.09990158302,
+        "wire": 548,
+        "net": 66831.34266200822,
+        "sha": "314c1d41ebdfbcce58c1c70ba6b850f21a86e0514edee239d3434f241cae37ac",
+        "conditional_gain": 20517.258078143554,
+        "conditional_bpb": 1.9960011234690112,
+        "conditional_net": 17478.500838568754,
+        "counts": {
+          "all": 2235,
+          "target_supported": 925,
+          "offered": 2235,
+          "shape_exact": 774,
+          "expr_exact": 747,
+          "learned_offered": 0,
+          "joint_exact": 0,
+          "supported_shape_exact": 0,
+          "supported_expr_exact": 0,
+          "supported_joint_exact": 0
+        }
+      },
+      {
+        "mode": 1,
+        "gate": 239,
+        "gain": 78153.47395833113,
+        "wire": 1529,
+        "net": 69674.89764572188,
+        "sha": "eb6c89b523a213e794a88ce60b8d99afccf72f0677ba59408d1bfdf21b5842cc",
+        "conditional_gain": 22400.38997262228,
+        "conditional_bpb": 1.988917270701985,
+        "conditional_net": 13921.81366001303,
+        "counts": {
+          "all": 2235,
+          "target_supported": 925,
+          "offered": 2235,
+          "shape_exact": 1548,
+          "expr_exact": 1506,
+          "learned_offered": 599,
+          "joint_exact": 463,
+          "supported_shape_exact": 501,
+          "supported_expr_exact": 497,
+          "supported_joint_exact": 463
+        }
+      },
+      {
+        "mode": 2,
+        "gate": 239,
+        "gain": 69870.09990158302,
+        "wire": 548,
+        "net": 66831.34266200822,
+        "sha": "5a8c743d0afc13285e284e0189361e22aee3971d44cc108b87bc9a3a4d58c93c",
+        "conditional_gain": 20517.258078143554,
+        "conditional_bpb": 1.9960011234690112,
+        "conditional_net": 17478.500838568754,
+        "counts": {
+          "all": 2235,
+          "target_supported": 925,
+          "offered": 2235,
+          "shape_exact": 774,
+          "expr_exact": 747,
+          "learned_offered": 0,
+          "joint_exact": 0,
+          "supported_shape_exact": 0,
+          "supported_expr_exact": 0,
+          "supported_joint_exact": 0
+        }
+      }
+    ],
+    "winner": {
+      "mode": 1,
+      "gate": 239,
+      "gain": 78153.47395833113,
+      "wire": 1529,
+      "net": 69674.89764572188,
+      "sha": "eb6c89b523a213e794a88ce60b8d99afccf72f0677ba59408d1bfdf21b5842cc",
+      "conditional_gain": 22400.38997262228,
+      "conditional_bpb": 1.988917270701985,
+      "conditional_net": 13921.81366001303,
+      "counts": {
+        "all": 2235,
+        "target_supported": 925,
+        "offered": 2235,
+        "shape_exact": 1548,
+        "expr_exact": 1506,
+        "learned_offered": 599,
+        "joint_exact": 463,
+        "supported_shape_exact": 501,
+        "supported_expr_exact": 497,
+        "supported_joint_exact": 463
+      }
+    },
+    "fit_docs": 3165,
+    "fit_bytes": 1650531,
+    "fit_base": 1915311.5147431556,
+    "shapes": 57
+  },
+  "conditional_docs": 731,
+  "conditional_bytes": 383518,
+  "base_bpb": 2.073181715988728,
+  "seconds": 41.11006567300137
+}

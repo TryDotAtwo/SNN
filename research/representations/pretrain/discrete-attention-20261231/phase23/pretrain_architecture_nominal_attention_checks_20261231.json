@@ -1,0 +1,58 @@
+{
+  "exact_law_checks": [
+    {
+      "n": 1,
+      "beta": "5",
+      "key_slots": 0,
+      "value_slots": 1,
+      "switch": "0",
+      "compiled_states": 1
+    },
+    {
+      "n": 5,
+      "beta": "1",
+      "key_slots": 0,
+      "value_slots": 1,
+      "switch": "0",
+      "compiled_states": 5
+    },
+    {
+      "n": 5,
+      "beta": "3/2",
+      "key_slots": 1,
+      "value_slots": 2,
+      "switch": "4/11",
+      "compiled_states": 20
+    },
+    {
+      "n": 5,
+      "beta": "2",
+      "key_slots": 1,
+      "value_slots": 2,
+      "switch": "2/3",
+      "compiled_states": 20
+    },
+    {
+      "n": 5,
+      "beta": "6",
+      "key_slots": 2,
+      "value_slots": 3,
+      "switch": "1",
+      "compiled_states": 30
+    },
+    {
+      "n": 5,
+      "beta": "31",
+      "key_slots": 4,
+      "value_slots": 5,
+      "switch": "6/7",
+      "compiled_states": 5
+    }
+  ],
+  "generic_price_check": {
+    "maps": 76,
+    "score": 20
+  },
+  "occupancy_n5_m3_r2": "12/25",
+  "uses_corpus": false
+}

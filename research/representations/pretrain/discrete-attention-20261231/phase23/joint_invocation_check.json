@@ -1,0 +1,23 @@
+[
+  {
+    "source": "first",
+    "bytes": 125,
+    "score_error": 0.0,
+    "scalar_error": 1.1102230246251565e-16,
+    "norm_error": 1.5543122344752192e-15
+  },
+  {
+    "source": "second",
+    "bytes": 158,
+    "score_error": 0.0,
+    "scalar_error": 1.1102230246251565e-16,
+    "norm_error": 6.661338147750939e-16
+  },
+  {
+    "source": "composition",
+    "bytes": 273,
+    "score_error": 0.0,
+    "scalar_error": 0.0,
+    "norm_error": 2.220446049250313e-15
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "wire": "invocation_literal.bin",
+    "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "off": true,
+    "fabricated_prefix_scores": 0
+  },
+  {
+    "wire": "invocation_adjacent.bin",
+    "sha": "23ea89c516a2ecf7f0211b729ddbb728f828065fa82ab593a7d9f6085ac1cff9",
+    "fabricated_prefix_scores": 22,
+    "positive": 10,
+    "strictly_fractional": 8
+  },
+  {
+    "wire": "invocation_copy_chronological.bin",
+    "sha": "33a66607bc072d008d2e24afb2fcf94823c1fc52a7168f88236443c6063973e9",
+    "fabricated_prefix_scores": 22,
+    "positive": 10,
+    "strictly_fractional": 8
+  },
+  {
+    "wire": "invocation_copy_reverse.bin",
+    "sha": "cb1c236d0e33036857353f5b3dbf2434f2cc547e55ef977ebe9f2715abb1ee26",
+    "fabricated_prefix_scores": 22,
+    "positive": 8,
+    "strictly_fractional": 1
+  },
+  {
+    "wire": "invocation_shape2_1.bin",
+    "sha": "eb6c89b523a213e794a88ce60b8d99afccf72f0677ba59408d1bfdf21b5842cc",
+    "fabricated_prefix_scores": 22,
+    "positive": 10,
+    "strictly_fractional": 8
+  },
+  {
+    "wire": "invocation_shape2_2.bin",
+    "sha": "5a8c743d0afc13285e284e0189361e22aee3971d44cc108b87bc9a3a4d58c93c",
+    "fabricated_prefix_scores": 22,
+    "positive": 10,
+    "strictly_fractional": 8
+  }
+]

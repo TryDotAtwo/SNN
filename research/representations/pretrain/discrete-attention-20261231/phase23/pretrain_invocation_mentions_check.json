@@ -1,0 +1,17 @@
+{
+  "index": {
+    "regex_selects": 1152,
+    "old_cut_checks": 1278,
+    "stream_byte_observations": 1641,
+    "index_bytes": 15,
+    "prefix_mass_checks": 696,
+    "typed_alias_marginal_checks": 252,
+    "newest_H": 5
+  },
+  "integer": {
+    "component_and_posterior_stats_exact": 252,
+    "old_rank": 200,
+    "positive_tail_denominator_bits": 1601,
+    "binary64_tail": 0
+  }
+}

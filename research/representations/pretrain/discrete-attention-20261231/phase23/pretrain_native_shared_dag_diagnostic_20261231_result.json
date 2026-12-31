@@ -1,0 +1,206 @@
+{
+  "cp": [
+    "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+    "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4"
+  ],
+  "full": {
+    "variables": 5,
+    "source_variables": 2,
+    "operation_variables": 3,
+    "untrimmed_states": 18,
+    "graph": {
+      "states": 18,
+      "edges": 246
+    },
+    "max_column_live_symbols": 2,
+    "peak_column_partial_records": 144,
+    "column_local_choice_expansions": 2395,
+    "annotation_records_before_trim": 2101,
+    "local_option_cache": 621,
+    "completion": {
+      "sccs": 17,
+      "max_scc": 2
+    },
+    "inputs": [
+      {
+        "prior": {
+          "states": 2,
+          "edges": 1
+        },
+        "completion": {
+          "sccs": 2,
+          "max_scc": 1
+        },
+        "observation": {
+          "states": 1,
+          "edges": 11
+        }
+      },
+      {
+        "prior": {
+          "states": 2,
+          "edges": 1
+        },
+        "completion": {
+          "sccs": 2,
+          "max_scc": 1
+        },
+        "observation": {
+          "states": 1,
+          "edges": 11
+        }
+      },
+      {
+        "observation": {
+          "states": 1,
+          "edges": 11
+        }
+      },
+      {
+        "observation": {
+          "states": 2,
+          "edges": 12
+        }
+      },
+      {
+        "observation": {
+          "states": 2,
+          "edges": 1
+        }
+      }
+    ],
+    "build_s": 0.04837758199937525,
+    "evidence": "372456534284399997706973421694764025803573705266439174134285820465285/415344824583557954399162620471427103170281156627127479343122246069649408"
+  },
+  "full_target": {
+    "epsilon": {
+      "epsilon_edges": 28,
+      "sccs": 18,
+      "cyclic_sccs": 1,
+      "max_scc": 1,
+      "rhs_map_updates": 56,
+      "peak_local_rhs_records": 32,
+      "pretrim": {
+        "states": 18,
+        "edges": 246
+      }
+    },
+    "completion": {
+      "sccs": 11,
+      "max_scc": 2
+    }
+  },
+  "full_count_visits": {
+    "sccs": 17,
+    "max_scc": 2
+  },
+  "full_post_s": 0.02318857199861668,
+  "full_evidence_float": 0.0008967405207416282,
+  "full_tied_expected_eos": {
+    "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f": 2,
+    "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4": 1
+  },
+  "cut": {
+    "variables": 5,
+    "source_variables": 2,
+    "operation_variables": 3,
+    "untrimmed_states": 14,
+    "graph": {
+      "states": 14,
+      "edges": 52
+    },
+    "max_column_live_symbols": 2,
+    "peak_column_partial_records": 132,
+    "column_local_choice_expansions": 513,
+    "annotation_records_before_trim": 495,
+    "local_option_cache": 192,
+    "completion": {
+      "sccs": 14,
+      "max_scc": 1
+    },
+    "inputs": [
+      {
+        "prior": {
+          "states": 2,
+          "edges": 1
+        },
+        "completion": {
+          "sccs": 2,
+          "max_scc": 1
+        },
+        "observation": {
+          "states": 1,
+          "edges": 11
+        }
+      },
+      {
+        "prior": {
+          "states": 2,
+          "edges": 1
+        },
+        "completion": {
+          "sccs": 2,
+          "max_scc": 1
+        },
+        "observation": {
+          "states": 1,
+          "edges": 11
+        }
+      },
+      {
+        "observation": {
+          "states": 2,
+          "edges": 11
+        }
+      },
+      {
+        "observation": {
+          "states": 2,
+          "edges": 12
+        }
+      },
+      {
+        "observation": {
+          "states": 2,
+          "edges": 1
+        }
+      }
+    ],
+    "build_s": 0.014911339001628221,
+    "evidence": "842489509167985722762341591856469706865/1001958851996421062574444300398718544248832"
+  },
+  "cut_target": {
+    "epsilon": {
+      "epsilon_edges": 21,
+      "sccs": 14,
+      "cyclic_sccs": 1,
+      "max_scc": 1,
+      "rhs_map_updates": 42,
+      "peak_local_rhs_records": 31,
+      "pretrim": {
+        "states": 14,
+        "edges": 52
+      }
+    },
+    "completion": {
+      "sccs": 8,
+      "max_scc": 1
+    }
+  },
+  "cut_count_visits": {
+    "sccs": 14,
+    "max_scc": 1
+  },
+  "cut_evidence_float": 0.0008408424233084125,
+  "explicit_shared_assignments": 12,
+  "retained_prior_mass": "6013237188039/6181548457984",
+  "retained_prior_mass_float": 0.9727719889136174,
+  "target_joint_all_match": true,
+  "tied_cell_all_match": true,
+  "direct_s": 0.20742294000046968,
+  "wrong_independent_clone_evidence_float": 0.0015055269734252003,
+  "shared_evidence_differs": true,
+  "incompatible_prepad_rejected": true,
+  "wall_s": 2.4346139859990217,
+  "scope": "Actual frozen native channels, shared latent X sampled once, same-ref equal lengths allow Q15 prepad. No corpus, known arithmetic, quality or throughput claim. Explicit cutoff retains mass."
+}
