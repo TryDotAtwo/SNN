@@ -1,0 +1,14 @@
+{
+  "candidate_pairs": 54057,
+  "max_priced_upper": 268.8532303832964,
+  "witness_metadata": [
+    "3c",
+    4,
+    335.3953597170512,
+    66.54212933375474
+  ],
+  "unknown_literal_upper": 32.63922895146254,
+  "selected_native_net": 83800.413526163,
+  "seconds": 15.71356882300097,
+  "scope": "all repeated trigger suffixes, all actual first-bound literal strings regardless learned shape, compatible censored tails, no conditional re-eval; upper not actual best fit"
+}

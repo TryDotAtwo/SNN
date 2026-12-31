@@ -1,0 +1,146 @@
+{
+  "False": {
+    "counts": {
+      "queries": 24576,
+      "FWA_synchronized": 24558,
+      "flat": 94,
+      "chronology_given_only_margins": 24576,
+      "structural_including_current_FWA": 24559
+    },
+    "pages": [
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 3
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      }
+    ],
+    "earliest_nonflat_witness": {
+      "page": 0,
+      "preserved_suffix_length": 1,
+      "queried_weight_function_is_nonconstant": true,
+      "original_score": 1507791,
+      "target_count": 509,
+      "minimum_weight": 1,
+      "minimum_score": 509,
+      "components_joined": 0,
+      "old_word_changed": true,
+      "word_hash": "81c6bae372f9312cab07d4204e26a78cb893cfd4bd227be8ada205795f44bdf9"
+    },
+    "rollout_hash": null
+  },
+  "True": {
+    "counts": {
+      "queries": 24576,
+      "FWA_synchronized": 24556,
+      "flat": 1102,
+      "chronology_given_only_margins": 24576,
+      "structural_including_current_FWA": 24558
+    },
+    "pages": [
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 3
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 1
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      },
+      {
+        "old_bytes": 2048,
+        "first_sync_after": 2
+      }
+    ],
+    "earliest_nonflat_witness": {
+      "page": 0,
+      "preserved_suffix_length": 1,
+      "queried_weight_function_is_nonconstant": true,
+      "original_score": 1507791,
+      "target_count": 509,
+      "minimum_weight": 1,
+      "minimum_score": 509,
+      "components_joined": 0,
+      "old_word_changed": true,
+      "word_hash": "81c6bae372f9312cab07d4204e26a78cb893cfd4bd227be8ada205795f44bdf9"
+    },
+    "rollout_hash": "05a4b601edf1e2b28bf0e36dc445a173382ad8f847bfc1ad40d384a4c69f3d82"
+  }
+}

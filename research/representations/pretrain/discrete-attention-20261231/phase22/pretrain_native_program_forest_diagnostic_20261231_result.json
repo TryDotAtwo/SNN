@@ -1,0 +1,137 @@
+{
+  "cp": [
+    "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+    "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4"
+  ],
+  "templates": 5,
+  "expanded_topologies": 6,
+  "evidence": "95239896218920537618948425935597032264987850592389767/42256888448663180002105324762651078445030859057483743232",
+  "evidence_float": 0.0022538312619639535,
+  "exact_option_counts_match": true,
+  "exact_all_tied_cell_counts_match": true,
+  "templates_report": [
+    {
+      "name": "A",
+      "prior_expected_calls": "3/4",
+      "posterior_occurrence_float": 0.012461982828297823,
+      "posterior_option_counts": [
+        0.012461982828297823
+      ],
+      "inside": {
+        "states": 2,
+        "edges": 1
+      },
+      "outside": {
+        "states": 141,
+        "edges": 1947
+      }
+    },
+    {
+      "name": "B",
+      "prior_expected_calls": "3/4",
+      "posterior_occurrence_float": 0.012461982828297823,
+      "posterior_option_counts": [
+        0.012461982828297823
+      ],
+      "inside": {
+        "states": 2,
+        "edges": 1
+      },
+      "outside": {
+        "states": 80,
+        "edges": 1397
+      }
+    },
+    {
+      "name": "K",
+      "prior_expected_calls": "1/2",
+      "posterior_occurrence_float": 0.441104834339844,
+      "posterior_option_counts": [
+        0.441104834339844
+      ],
+      "inside": {
+        "states": 2,
+        "edges": 1
+      },
+      "outside": {
+        "states": 14,
+        "edges": 205
+      }
+    },
+    {
+      "name": "H",
+      "prior_expected_calls": "3/2",
+      "posterior_occurrence_float": 1.558895165660156,
+      "posterior_option_counts": [
+        1.5464331828318583,
+        0.012461982828297823
+      ],
+      "inside": {
+        "states": 7,
+        "edges": 37
+      },
+      "outside": {
+        "states": 46,
+        "edges": 650
+      }
+    },
+    {
+      "name": "root",
+      "prior_expected_calls": "1",
+      "posterior_occurrence_float": 1,
+      "posterior_option_counts": [
+        0.5588951656601561,
+        0.441104834339844
+      ],
+      "inside": {
+        "states": 25,
+        "edges": 16
+      },
+      "outside": {
+        "states": 1,
+        "edges": 11
+      }
+    }
+  ],
+  "tied_cell_groups": [
+    {
+      "key": "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+      "positive_events": 56,
+      "expected_eos_float": 0.4535668171681418
+    },
+    {
+      "key": "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4",
+      "positive_events": 397,
+      "expected_eos_float": 0.5588951656601561
+    }
+  ],
+  "inside_s": 1.119722785999329,
+  "outside_options_s": 1.4343928870002856,
+  "cell_stats_s": 0.3822904839998955,
+  "expanded_direct_s": 1.1489303520002068,
+  "joint_edit": {
+    "choice_tickets_before": "0202",
+    "choice_tickets_after": "0301",
+    "noise_before": 246,
+    "noise_after": 247,
+    "code_delta_bits": 0,
+    "exact_ratio": "2511433909364827321708200430023195083692969137869459741851828605/1366675431561400568249739781392491234257973640259522124377863424",
+    "ratio_float": 1.837622782532618,
+    "rational_lower_float": 1.4538741056504707,
+    "certified_improvement": true,
+    "jensen_interval_float": [
+      0.5553761538023857,
+      0.5846054522769604
+    ],
+    "log_terms": 1,
+    "replay": {
+      "recomputed_templates": 2,
+      "reused_templates": 3,
+      "wall_s": 0.30353263200049696
+    },
+    "expanded_topologies": 6,
+    "exact_replay_matches_full_expansion": true
+  },
+  "wall_s": 4.824105779999627,
+  "scope": "Structural finite latent-topology control of actual frozen channels, explicit independent template calls, no corpus fit, no arithmetic quality/throughput claim. Ticket bytes price unchanged only for these fixed-grid edited fields; grammar wire/prior not invented as global model."
+}

@@ -1,0 +1,282 @@
+{
+  "cp_sha": "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+  "fit_support": 218,
+  "zero_support": 24,
+  "shortest_finite_mode_witness": {
+    "a": "0",
+    "b": "60",
+    "total_digits": 3,
+    "states_explored": 11,
+    "first_unseen_time": 1,
+    "cell": [
+      0,
+      138
+    ],
+    "old_code": 12,
+    "new_code": 1,
+    "old_mode": "0",
+    "alternate_mode": "10",
+    "alternate_sha": "f7ee8bd6257226848c1317ee78016f8f0ee331dfa04f6395c545452961ed0e66",
+    "wire_bytes": 226
+  },
+  "shortest_law_witness": [
+    "0",
+    "60",
+    3,
+    11
+  ],
+  "rows": [
+    {
+      "n": 1,
+      "m": 1,
+      "all_pairs": 100,
+      "mode_categories": {
+        "(True, False)": 100
+      },
+      "law_categories": {
+        "(False, False)": 100
+      },
+      "finite_mode_ambiguity": 0,
+      "law_ambiguity": 0
+    },
+    {
+      "n": 2,
+      "m": 2,
+      "all_pairs": 8100,
+      "mode_categories": {
+        "(True, False)": 7502,
+        "(True, True)": 598
+      },
+      "law_categories": {
+        "(False, False)": 7502,
+        "(False, True)": 598
+      },
+      "finite_mode_ambiguity": 0.07382716049382716,
+      "law_ambiguity": 0.07382716049382716
+    },
+    {
+      "n": 3,
+      "m": 3,
+      "all_pairs": 810000,
+      "mode_categories": {
+        "(True, False)": 688974,
+        "(True, True)": 121026
+      },
+      "law_categories": {
+        "(False, False)": 685984,
+        "(False, True)": 124016
+      },
+      "finite_mode_ambiguity": 0.1494148148148148,
+      "law_ambiguity": 0.15310617283950617
+    },
+    {
+      "n": 4,
+      "m": 4,
+      "all_pairs": 81000000,
+      "mode_categories": {
+        "(True, False)": 63485316,
+        "(True, True)": 17514684
+      },
+      "law_categories": {
+        "(False, False)": 62748028,
+        "(False, True)": 18251972
+      },
+      "finite_mode_ambiguity": 0.21623066666666665,
+      "law_ambiguity": 0.225332987654321
+    },
+    {
+      "n": 5,
+      "m": 5,
+      "all_pairs": 8100000000,
+      "mode_categories": {
+        "(True, False)": 5866364844,
+        "(True, True)": 2233635156
+      },
+      "law_categories": {
+        "(False, False)": 5739606876,
+        "(False, True)": 2360393124
+      },
+      "finite_mode_ambiguity": 0.2757574266666667,
+      "law_ambiguity": 0.29140655851851854
+    },
+    {
+      "n": 6,
+      "m": 6,
+      "all_pairs": 810000000000,
+      "mode_categories": {
+        "(True, False)": 543699039096,
+        "(True, True)": 266300960904
+      },
+      "law_categories": {
+        "(False, False)": 525006066292,
+        "(False, True)": 284993933708
+      },
+      "finite_mode_ambiguity": 0.3287666184,
+      "law_ambiguity": 0.35184436260246915
+    },
+    {
+      "n": 7,
+      "m": 7,
+      "all_pairs": 81000000000000,
+      "mode_categories": {
+        "(True, False)": 50546183463864,
+        "(True, True)": 30453816536136
+      },
+      "law_categories": {
+        "(False, False)": 48022691053964,
+        "(False, True)": 32977308946036
+      },
+      "finite_mode_ambiguity": 0.375973043656,
+      "law_ambiguity": 0.40712727093871603
+    },
+    {
+      "n": 8,
+      "m": 8,
+      "all_pairs": 8100000000000000,
+      "mode_categories": {
+        "(True, False)": 4714103978557776,
+        "(True, True)": 3385896021442224
+      },
+      "law_categories": {
+        "(False, False)": 4392670874784788,
+        "(False, True)": 3707329125215212
+      },
+      "finite_mode_ambiguity": 0.41801185449904,
+      "law_ambiguity": 0.4576949537302731
+    },
+    {
+      "n": 2,
+      "m": 1,
+      "all_pairs": 900,
+      "mode_categories": {
+        "(True, False)": 900
+      },
+      "law_categories": {
+        "(False, False)": 900
+      },
+      "finite_mode_ambiguity": 0,
+      "law_ambiguity": 0
+    },
+    {
+      "n": 1,
+      "m": 2,
+      "all_pairs": 900,
+      "mode_categories": {
+        "(True, False)": 754,
+        "(True, True)": 146
+      },
+      "law_categories": {
+        "(False, False)": 754,
+        "(False, True)": 146
+      },
+      "finite_mode_ambiguity": 0.1622222222222222,
+      "law_ambiguity": 0.1622222222222222
+    },
+    {
+      "n": 4,
+      "m": 1,
+      "all_pairs": 90000,
+      "mode_categories": {
+        "(True, False)": 85860,
+        "(True, True)": 4140
+      },
+      "law_categories": {
+        "(False, False)": 85860,
+        "(False, True)": 4140
+      },
+      "finite_mode_ambiguity": 0.046,
+      "law_ambiguity": 0.046
+    },
+    {
+      "n": 1,
+      "m": 4,
+      "all_pairs": 90000,
+      "mode_categories": {
+        "(True, False)": 59902,
+        "(True, True)": 30098
+      },
+      "law_categories": {
+        "(False, False)": 58176,
+        "(False, True)": 31824
+      },
+      "finite_mode_ambiguity": 0.33442222222222223,
+      "law_ambiguity": 0.3536
+    },
+    {
+      "n": 8,
+      "m": 1,
+      "all_pairs": 900000000,
+      "mode_categories": {
+        "(True, False)": 858600000,
+        "(True, True)": 41400000
+      },
+      "law_categories": {
+        "(False, False)": 858600000,
+        "(False, True)": 41400000
+      },
+      "finite_mode_ambiguity": 0.046,
+      "law_ambiguity": 0.046
+    },
+    {
+      "n": 1,
+      "m": 8,
+      "all_pairs": 900000000,
+      "mode_categories": {
+        "(True, False)": 474374752,
+        "(True, True)": 425625248
+      },
+      "law_categories": {
+        "(False, False)": 381692736,
+        "(False, True)": 518307264
+      },
+      "finite_mode_ambiguity": 0.47291694222222225,
+      "law_ambiguity": 0.57589696
+    },
+    {
+      "n": 8,
+      "m": 4,
+      "all_pairs": 810000000000,
+      "mode_categories": {
+        "(True, False)": 599244026400,
+        "(True, True)": 210755973600
+      },
+      "law_categories": {
+        "(False, False)": 588009598200,
+        "(False, True)": 221990401800
+      },
+      "finite_mode_ambiguity": 0.26019256,
+      "law_ambiguity": 0.27406222444444445
+    },
+    {
+      "n": 4,
+      "m": 8,
+      "all_pairs": 810000000000,
+      "mode_categories": {
+        "(True, False)": 412225204752,
+        "(True, True)": 397774795248
+      },
+      "law_categories": {
+        "(False, False)": 360967328208,
+        "(False, True)": 449032671792
+      },
+      "finite_mode_ambiguity": 0.4910799941333333,
+      "law_ambiguity": 0.5543613232
+    }
+  ],
+  "scope": "same-wire zero-FIT-observed-likelihood perturbation of one unobserved cell emission, fixed all transitions and grammar; no semantic truth or data retune",
+  "replay_wall_seconds": 0.249533666,
+  "safe_path_contraction": {
+    "matrix": [
+      [
+        54,
+        46
+      ],
+      [
+        46,
+        35
+      ]
+    ],
+    "block": 2,
+    "kappa": "4563/5000"
+  }
+}

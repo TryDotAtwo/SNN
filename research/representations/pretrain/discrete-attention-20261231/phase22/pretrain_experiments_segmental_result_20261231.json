@@ -1,0 +1,744 @@
+{
+  "source": {
+    "name": "Gutenberg1260",
+    "url": "https://www.gutenberg.org/cache/epub/1260/pg1260.txt",
+    "bytes": 1084803,
+    "sha256": "13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631",
+    "train": [
+      0,
+      262144
+    ],
+    "train_sha256": "291ece0c6054e6e4250c5a4cdee028b909fd1fcf2e8c957b6b9f071ff7f94847",
+    "dev": [
+      327680,
+      393216
+    ],
+    "dev_sha256": "1b3dd1317d283f90d40579316a82934bb59ab8d3b725ba4eb40194ceaff373ab",
+    "reset_bytes": 256,
+    "cp_cap": 9330,
+    "fit_budget_s": 90
+  },
+  "init": {
+    "kind": "initial",
+    "wire": 9319,
+    "states": 17,
+    "lexemes": 293,
+    "ranked": 9330,
+    "repeated_prefixes": 248764,
+    "stack_peak": 145,
+    "base_sec": 0.08244325200030289,
+    "proposal_sec": 1.0127513699999326,
+    "layout_sizes": [
+      [
+        2,
+        771
+      ],
+      [
+        3,
+        698
+      ],
+      [
+        4,
+        640
+      ],
+      [
+        5,
+        587
+      ],
+      [
+        6,
+        542
+      ],
+      [
+        7,
+        503
+      ],
+      [
+        8,
+        470
+      ],
+      [
+        9,
+        440
+      ],
+      [
+        10,
+        414
+      ],
+      [
+        11,
+        390
+      ],
+      [
+        12,
+        369
+      ],
+      [
+        13,
+        351
+      ],
+      [
+        14,
+        334
+      ],
+      [
+        15,
+        319
+      ],
+      [
+        16,
+        306
+      ],
+      [
+        17,
+        293
+      ],
+      [
+        18,
+        281
+      ],
+      [
+        19,
+        270
+      ],
+      [
+        20,
+        260
+      ],
+      [
+        21,
+        250
+      ],
+      [
+        22,
+        241
+      ],
+      [
+        23,
+        233
+      ],
+      [
+        24,
+        226
+      ],
+      [
+        25,
+        218
+      ],
+      [
+        26,
+        212
+      ],
+      [
+        27,
+        206
+      ],
+      [
+        28,
+        200
+      ],
+      [
+        29,
+        194
+      ],
+      [
+        30,
+        188
+      ],
+      [
+        31,
+        183
+      ],
+      [
+        32,
+        178
+      ],
+      [
+        33,
+        174
+      ],
+      [
+        34,
+        170
+      ],
+      [
+        35,
+        166
+      ],
+      [
+        36,
+        162
+      ],
+      [
+        37,
+        158
+      ],
+      [
+        38,
+        155
+      ],
+      [
+        39,
+        151
+      ],
+      [
+        40,
+        148
+      ],
+      [
+        41,
+        145
+      ],
+      [
+        42,
+        142
+      ],
+      [
+        43,
+        139
+      ],
+      [
+        44,
+        136
+      ],
+      [
+        45,
+        133
+      ],
+      [
+        46,
+        131
+      ],
+      [
+        47,
+        128
+      ],
+      [
+        48,
+        126
+      ],
+      [
+        49,
+        124
+      ],
+      [
+        50,
+        121
+      ],
+      [
+        51,
+        119
+      ],
+      [
+        52,
+        117
+      ],
+      [
+        53,
+        115
+      ],
+      [
+        54,
+        113
+      ],
+      [
+        55,
+        111
+      ],
+      [
+        56,
+        110
+      ],
+      [
+        57,
+        108
+      ],
+      [
+        58,
+        106
+      ],
+      [
+        59,
+        105
+      ],
+      [
+        60,
+        103
+      ],
+      [
+        61,
+        101
+      ],
+      [
+        62,
+        100
+      ],
+      [
+        63,
+        98
+      ],
+      [
+        64,
+        97
+      ],
+      [
+        65,
+        96
+      ],
+      [
+        66,
+        94
+      ],
+      [
+        67,
+        93
+      ],
+      [
+        68,
+        92
+      ],
+      [
+        69,
+        91
+      ],
+      [
+        70,
+        89
+      ],
+      [
+        71,
+        88
+      ],
+      [
+        72,
+        87
+      ],
+      [
+        73,
+        86
+      ],
+      [
+        74,
+        85
+      ],
+      [
+        75,
+        84
+      ],
+      [
+        76,
+        83
+      ],
+      [
+        77,
+        82
+      ],
+      [
+        78,
+        81
+      ],
+      [
+        79,
+        80
+      ],
+      [
+        80,
+        79
+      ],
+      [
+        81,
+        78
+      ],
+      [
+        82,
+        77
+      ],
+      [
+        83,
+        76
+      ],
+      [
+        84,
+        75
+      ],
+      [
+        85,
+        74
+      ],
+      [
+        86,
+        74
+      ],
+      [
+        87,
+        73
+      ],
+      [
+        88,
+        72
+      ],
+      [
+        89,
+        71
+      ],
+      [
+        90,
+        70
+      ],
+      [
+        91,
+        70
+      ],
+      [
+        92,
+        69
+      ],
+      [
+        93,
+        68
+      ],
+      [
+        94,
+        68
+      ],
+      [
+        95,
+        67
+      ],
+      [
+        96,
+        66
+      ],
+      [
+        97,
+        65
+      ],
+      [
+        98,
+        65
+      ],
+      [
+        99,
+        64
+      ]
+    ],
+    "stats": {
+      "complete_lexeme_paths": 284441,
+      "censored_lexeme_paths": 24907,
+      "edges": 571492,
+      "trie_nodes": 358
+    },
+    "bits": 897783.2572640709,
+    "wall": 5.40377247700053,
+    "sha256": "35025e3a6d4b2cfe402bc023749e23ac3c4ff815796aa5fea283c27d8b2720ac"
+  },
+  "train": {
+    "type": "FIT",
+    "wire": 8464,
+    "states": 17,
+    "lexemes": 261,
+    "lexeme_lengths": {
+      "2": 83,
+      "3": 84,
+      "4": 49,
+      "5": 23,
+      "6": 11,
+      "7": 5,
+      "8": 4,
+      "11": 2
+    },
+    "base_wire": 2321,
+    "parameters": 9449,
+    "initial_wire": 9319,
+    "initial_bits": 897783.2572640709,
+    "train_bits": 867690.3532624176,
+    "train_bpb": 3.3099760179993347,
+    "mdlloss": 935402.3532624176,
+    "accepted": 64,
+    "attempted": 95,
+    "structural_accepts": 32,
+    "stop": "wall",
+    "roundoff_M": 56045104,
+    "loss_error_bound_bits": 1.2152844702795207e-11,
+    "wall": 90.69697398700009,
+    "peak_rss_kb": 123048,
+    "lattice": {
+      "complete_lexeme_paths": 274208,
+      "censored_lexeme_paths": 23884,
+      "edges": 560236,
+      "trie_nodes": 339
+    },
+    "cmp": {
+      "compare_bitinterval": 3,
+      "compare_ns": 2629331873,
+      "compare_decimalinterval": 116,
+      "compare_bigint_max_bits": 64103,
+      "compare_bigint": 7
+    },
+    "rows": {
+      "ticket_scale_min": 45,
+      "ticket_scale_max": 71,
+      "row_cmp_interval": 431101,
+      "row_candidates": 4834652,
+      "row_interval_excluded": 4329651,
+      "rows": 18400,
+      "rows_changed": 5061,
+      "row_cmp_power": 73900,
+      "rows_tie_keep": 13339
+    },
+    "sha256": "919d340873d7a5d51f6f480e3ed3dd6f728ea826c772621069fe4d06fd6f7010"
+  },
+  "controls": {
+    "gru": {
+      "type": "FIT",
+      "alphabet": [
+        10,
+        13,
+        32,
+        33,
+        35,
+        38,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        93,
+        95,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        128,
+        148,
+        152,
+        153,
+        156,
+        157,
+        160,
+        163,
+        168,
+        169,
+        170,
+        171,
+        175,
+        180,
+        194,
+        195,
+        226
+      ],
+      "hidden": 19,
+      "parameters": 8820,
+      "wire": 8970,
+      "cap": 9330,
+      "best_train_nll_bits": 822186.7452980761,
+      "best_train_bpb": 3.136393529121689,
+      "updates": 1749,
+      "epochs": 27,
+      "gradient_bytes": 7163904,
+      "time": 90.46479194600033,
+      "peak_rss_kb": 34656,
+      "sha256": "f736abb83ed6d20aa55f174d92c8ffd1e36726408e29d945771807c0d524e693"
+    },
+    "context": [
+      "TREECAP bytes=9328 nll=721959.61041337438 calls=54 sec=79.115875183 unresolved dual interval=9.4421188729199219,9.4421188729199237",
+      "CONTEXT_TOTAL_WALL 79.2211750839997"
+    ],
+    "ppm": [
+      "PPMFIT contexts=98447 bytes=1754943 nll=431925.8292027479 sec=0.70421839600000002",
+      "PPM_TOTAL_WALL 0.7709869250002157"
+    ],
+    "compile_log": [
+      "COMPILE segmental 1.1264856569996482"
+    ],
+    "selfcheck": {
+      "type": "CONTROL",
+      "exact_prefix_law": true,
+      "all_byte_normalization": 512,
+      "exact_marginal_in_native_certificate": true,
+      "expected_counts_error": 0,
+      "censored_paths": 4,
+      "complete_lexeme_paths": 1
+    },
+    "base_train": "BASEFIT 2321 910381.67615314876 0.00053820699999999996"
+  },
+  "dev": {
+    "init": {
+      "type": "EVAL",
+      "wire": 9319,
+      "bits": 226908.256866842,
+      "bpb": 3.4623452280707094,
+      "lattice": {
+        "complete_lexeme_paths": 69575,
+        "censored_lexeme_paths": 6236,
+        "edges": 141347,
+        "trie_nodes": 358
+      },
+      "roundoff_M": 14140076,
+      "loss_error_bound_bits": 3.0661402236620283e-12,
+      "sec": 0.460333470000478,
+      "rss_kb": 30860,
+      "sha256": "35025e3a6d4b2cfe402bc023749e23ac3c4ff815796aa5fea283c27d8b2720ac"
+    },
+    "final": {
+      "type": "EVAL",
+      "wire": 8464,
+      "bits": 219294.9378810988,
+      "bpb": 3.3461751996017273,
+      "lattice": {
+        "complete_lexeme_paths": 67187,
+        "censored_lexeme_paths": 5965,
+        "edges": 138688,
+        "trie_nodes": 339
+      },
+      "roundoff_M": 13874176,
+      "loss_error_bound_bits": 3.008482352129249e-12,
+      "sec": 0.13131412900020223,
+      "rss_kb": 30868,
+      "sha256": "919d340873d7a5d51f6f480e3ed3dd6f728ea826c772621069fe4d06fd6f7010"
+    },
+    "gru": {
+      "type": "EVAL",
+      "size": 65536,
+      "wire": 8970,
+      "nll_bits": 206896.75983777156,
+      "bpb": 3.156994016079278,
+      "sec": 0.09561825299988413,
+      "rss": 23376,
+      "sha256": "f736abb83ed6d20aa55f174d92c8ffd1e36726408e29d945771807c0d524e693"
+    },
+    "base_bpb": 3.4880888512058226,
+    "base_bits": 228595.3909526248,
+    "base_sec": 0.003966556,
+    "tree_bpb": 2.8126831965944663,
+    "tree_bits": 184332.00597201494,
+    "tree_sec": 0.059977615,
+    "ppm_bpb": 2.285905816879132,
+    "ppm_bits": 149809.1236149908,
+    "ppm_sec": 0.199479925
+  },
+  "decoder": {
+    "type": "DECODER",
+    "raw_prefix_bytes": 2,
+    "all256_normalized": 2,
+    "exact_likelihood_in_native_certificate": true,
+    "likelihood_numerator_bits": 573,
+    "likelihood_denominator_bits": 584,
+    "pending_latent_choices": 11,
+    "lexemes_born": 0,
+    "lexemes_removed": 32,
+    "common_lexemes": 261,
+    "common_gauge_canonical_ticket_changes": [
+      2140,
+      2075,
+      165,
+      10
+    ],
+    "distinct_reset_rows": 244,
+    "distinct_mode_rows": 57,
+    "actual_score": 11.025502832410957,
+    "sec": 0.06475892599974031,
+    "sha256": "919d340873d7a5d51f6f480e3ed3dd6f728ea826c772621069fe4d06fd6f7010"
+  },
+  "time_sums": {
+    "fb_sec": 20.082663197997135,
+    "mstep_sec": 16.772426332001487,
+    "score_sec": 31.098966616996222,
+    "structure_prepare_sec": 12.400575036995178,
+    "em_accept": 32,
+    "drop_accept": 32,
+    "birth_reject": 31
+  },
+  "checkpoints": [
+    {
+      "name": "init.bin",
+      "bytes": 9319,
+      "sha256": "35025e3a6d4b2cfe402bc023749e23ac3c4ff815796aa5fea283c27d8b2720ac"
+    },
+    {
+      "name": "seg.bin",
+      "bytes": 8464,
+      "sha256": "919d340873d7a5d51f6f480e3ed3dd6f728ea826c772621069fe4d06fd6f7010"
+    },
+    {
+      "name": "gru.bin",
+      "bytes": 8970,
+      "sha256": "f736abb83ed6d20aa55f174d92c8ffd1e36726408e29d945771807c0d524e693"
+    },
+    {
+      "name": "base.bin",
+      "bytes": 2321,
+      "sha256": "84839d534ba3dda6771da31fb3c45c7813fbe1b03ceb914ece4518f9c53a29ad"
+    },
+    {
+      "name": "tree-cap.bin",
+      "bytes": 9328,
+      "sha256": "4e1c486d5b3f5f665df848d66fb500d31243e83d5fd15f342b0d09aba374a382"
+    }
+  ],
+  "source_hashes": "0eea67d99b9aaf2cebb50759510360f8da1c1c8c2f8e06d07a681bdd1ba21f86  segmental.py\ne71322a8583af2a5164e06fb0c09b562f09c5fec38562a956da8fc7135d1a1e5  segmental.cpp\nae06f35beb8d3553606e02aee03b39f3a6fc3656d1e155e74e552e7009398aa3  segment_check.py\na8f75ff4c3834223a74e57b78ae9a6f854322adfde48f40ffbaad22d0e44f2eb  segment_decode.py\n13414dee2951c3ee731d76d2ffd822016b2479c892162760c5d0eb2aa5fa7631  original.txt\n291ece0c6054e6e4250c5a4cdee028b909fd1fcf2e8c957b6b9f071ff7f94847  train.bin\n"
+}

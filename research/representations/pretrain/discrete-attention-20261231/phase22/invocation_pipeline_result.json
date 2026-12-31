@@ -1,0 +1,45 @@
+{
+  "counts": {
+    "all": 2942,
+    "pred_expr_offered": 2942,
+    "pred_expr_exact": 933,
+    "learned_result_offered": 0,
+    "learned_result_exact": 0,
+    "joint_exact": 0,
+    "known_offered": 2942,
+    "known_result_exact": 949,
+    "known_joint_exact": 907,
+    "target_supported": 1269,
+    "supported_marker_missing": 0,
+    "supported_expr_exact": 0,
+    "supported_learned_offered": 0,
+    "supported_result_exact": 0,
+    "supported_joint_exact": 0,
+    "supported_known_joint": 0
+  },
+  "by": {
+    "plus": {
+      "count": 768,
+      "expr_exact": 0,
+      "joint": 0
+    },
+    "second": {
+      "count": 501,
+      "expr_exact": 0,
+      "joint": 0
+    }
+  },
+  "winner": {
+    "arm": "copy_chronological",
+    "net": 83800.413526163,
+    "gain": 86999.9809116277,
+    "gate": 239,
+    "trigger_hex": "3c3c",
+    "wire": 577,
+    "sha": "33a66607bc072d008d2e24afb2fcf94823c1fc52a7168f88236443c6063973e9",
+    "overlap": false,
+    "activations": 12374
+  },
+  "seconds": 2.1074613199998566,
+  "scope": "new conditional prose and observed trigger; Viterbi expression and learned modal execution, raw observed results not semantic oracle; no Q-only/full LM greedy"
+}

@@ -1,0 +1,11 @@
+{
+  "raw_prefixes": 38874,
+  "positive_native_offer_prefixes": 335,
+  "reverse_queries": 2942,
+  "reverse_run_bytes_inspected": 228209,
+  "max_reverse_run_bytes": 192,
+  "total_full_tables_keys": 2105,
+  "index_hits": 125,
+  "index_refresh": 9614,
+  "packed_backward_bytes_two_arms": 450462
+}

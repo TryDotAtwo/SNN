@@ -1,0 +1,340 @@
+{
+  "operations": {
+    "minus": {
+      "bytes": 225,
+      "fixture_comparisons": 65,
+      "mode_leak": {
+        "kappa": "4053/5000",
+        "kappa_float": 0.8106,
+        "r": 2,
+        "states": 8,
+        "upper": "kappa^floor((min(n,m)-1)/r); factor <=2 for same-width subtraction"
+      },
+      "orientation": 15,
+      "rows": [
+        {
+          "admissible_pairs": 55,
+          "m": 1,
+          "mode_correct": 50,
+          "mode_fraction": 0.9090909090909091,
+          "n": 1,
+          "stochastic_mean": 0.775532482048278,
+          "stochastic_success_sum": "135529988910271/3177406070784"
+        },
+        {
+          "admissible_pairs": 4095,
+          "m": 2,
+          "mode_correct": 3415,
+          "mode_fraction": 0.833943833943834,
+          "n": 2,
+          "stochastic_mean": 0.6322487556941512,
+          "stochastic_success_sum": "6171696124020564623/2383760643325952"
+        },
+        {
+          "admissible_pairs": 405450,
+          "m": 3,
+          "mode_correct": 226857,
+          "mode_fraction": 0.5595190529041806,
+          "n": 3,
+          "stochastic_mean": 0.3884353561979067,
+          "stochastic_success_sum": "66250667516852122660001437975/420662889110625734098944"
+        },
+        {
+          "admissible_pairs": 40504500,
+          "m": 4,
+          "mode_correct": 15645309,
+          "mode_fraction": 0.3862610080361441,
+          "n": 4,
+          "stochastic_mean": 0.24621575067727655,
+          "stochastic_success_sum": "2492690813969806302714686568567861679/249947792800195156183974150144"
+        },
+        {
+          "admissible_pairs": 4050045000,
+          "m": 5,
+          "mode_correct": 1065783306,
+          "mode_fraction": 0.2631534479246527,
+          "n": 5,
+          "stochastic_mean": 0.15392036128106912,
+          "stochastic_success_sum": "277742019661101532829943922105619117797962119/445538939204546271362307073907884032"
+        },
+        {
+          "admissible_pairs": 405000450000,
+          "m": 6,
+          "mode_correct": 72777807843,
+          "mode_fraction": 0.17969809130582448,
+          "n": 6,
+          "stochastic_mean": 0.09645255050418322,
+          "stochastic_success_sum": "31023532618339344823529608018190554945121269438719643/794185634222401455998910503838872707792896"
+        },
+        {
+          "admissible_pairs": 40500004500000,
+          "m": 7,
+          "mode_correct": 4966463976690,
+          "mode_fraction": 0.12262872653977112,
+          "n": 7,
+          "stochastic_mean": 0.06039961634247652,
+          "stochastic_success_sum": "1154320435395684078669335038556354096387896987973122160568799/471886043399729607519608647528966030025551773696"
+        },
+        {
+          "admissible_pairs": 4050000045000000,
+          "m": 8,
+          "mode_correct": 338967358510767,
+          "mode_fraction": 0.083695643146781,
+          "n": 8,
+          "stochastic_mean": 0.037828328204176566,
+          "stochastic_success_sum": "128868172469417501287964355002168932795522322554218950966582237643445/841150085169233217832712963262512759569386752062783488"
+        },
+        {
+          "admissible_pairs": 900,
+          "m": 1,
+          "mode_correct": 801,
+          "mode_fraction": 0.89,
+          "n": 2,
+          "stochastic_mean": 0.6859753521818632,
+          "stochastic_success_sum": "8094245181772784467/13110683538292736"
+        },
+        {
+          "admissible_pairs": 90000,
+          "m": 1,
+          "mode_correct": 62505,
+          "mode_fraction": 0.6945,
+          "n": 4,
+          "stochastic_mean": 0.4361097388185048,
+          "stochastic_success_sum": "8720373330908389095426440986678991/222175815822395694385754800128"
+        },
+        {
+          "admissible_pairs": 900000000,
+          "m": 1,
+          "mode_correct": 409900473,
+          "mode_fraction": 0.45544497,
+          "n": 8,
+          "stochastic_mean": 0.19116625782725044,
+          "stochastic_success_sum": "1157756501180702231632673788367918037907696057721984259397042573/6729200681353865742661703706100102076555094016502267904"
+        },
+        {
+          "admissible_pairs": 810000,
+          "m": 2,
+          "mode_correct": 412155,
+          "mode_fraction": 0.5088333333333334,
+          "n": 4,
+          "stochastic_mean": 0.32404278873029346,
+          "stochastic_success_sum": "1574519079622200331683540787628285021/5998747027204683748415379603456"
+        },
+        {
+          "admissible_pairs": 810000000000,
+          "m": 4,
+          "mode_correct": 156013671159,
+          "mode_fraction": 0.19260947056666666,
+          "n": 8,
+          "stochastic_mean": 0.0844410767288294,
+          "stochastic_success_sum": "153419656785631073470608752757834749913314303930198787439826931943/2243066893784621914220567902033367358851698005500755968"
+        }
+      ],
+      "shortest_total_digit_witness": {
+        "a": 1,
+        "b": 1,
+        "mode": "",
+        "reference": "0"
+      },
+      "stochastic_leak": {
+        "kappa": "3189169/3565056",
+        "kappa_float": 0.8945635075578056,
+        "r": 1,
+        "states": 12,
+        "upper": "kappa^floor((min(n,m)-1)/r); factor <=2 for same-width subtraction"
+      },
+      "wire_sha": "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4",
+      "matrices": "pretrain_critic_native_conformance_minus_matrices_20261231.json"
+    },
+    "plus": {
+      "bytes": 226,
+      "fixture_comparisons": 113,
+      "mode_leak": {
+        "kappa": "439/500",
+        "kappa_float": 0.878,
+        "r": 2,
+        "states": 11,
+        "upper": "kappa^floor((min(n,m)-1)/r); factor <=2 for same-width subtraction"
+      },
+      "orientation": 7,
+      "rows": [
+        {
+          "admissible_pairs": 100,
+          "m": 1,
+          "mode_correct": 99,
+          "mode_fraction": 0.99,
+          "n": 1,
+          "stochastic_mean": 0.9130917102878987,
+          "stochastic_success_sum": "1403331640038595332357/15369010847728795648"
+        },
+        {
+          "admissible_pairs": 8100,
+          "m": 2,
+          "mode_correct": 6751,
+          "mode_fraction": 0.8334567901234567,
+          "n": 2,
+          "stochastic_mean": 0.7412224644137787,
+          "stochastic_success_sum": "1792330843774989246554756145/298527666706284126666752"
+        },
+        {
+          "admissible_pairs": 810000,
+          "m": 3,
+          "mode_correct": 569448,
+          "mode_fraction": 0.7030222222222222,
+          "n": 3,
+          "stochastic_mean": 0.6047460722536135,
+          "stochastic_success_sum": "23268654696483103495110202030200339015/47502142653258652683263925026816"
+        },
+        {
+          "admissible_pairs": 81000000,
+          "m": 4,
+          "mode_correct": 48034474,
+          "mode_fraction": 0.5930181975308642,
+          "n": 4,
+          "stochastic_mean": 0.49341505491822923,
+          "stochastic_success_sum": "4720187537211425860000029789669552039952673595/118103247218802696924123965404271869952"
+        },
+        {
+          "admissible_pairs": 8100000000,
+          "m": 5,
+          "mode_correct": 4051834110,
+          "mode_fraction": 0.5002264333333334,
+          "n": 5,
+          "stochastic_mean": 0.4025792407927058,
+          "stochastic_success_sum": "957517837242255835863848166907787855909316143288321265/293636796669187018886935539713609830649298944"
+        },
+        {
+          "admissible_pairs": 810000000000,
+          "m": 6,
+          "mode_correct": 341782861896,
+          "mode_fraction": 0.4219541504888889,
+          "n": 6,
+          "stochastic_mean": 0.3284659572641923,
+          "stochastic_success_sum": "194238135593874685515505902484692538161071814350761925171440455/730060945728292947822058998194836140868093784096768"
+        },
+        {
+          "admissible_pairs": 81000000000000,
+          "m": 7,
+          "mode_correct": 28830283139264,
+          "mode_fraction": 0.35592942147239504,
+          "n": 7,
+          "stochastic_mean": 0.26799664289075725,
+          "stochastic_success_sum": "39402350362085449748714230013355588816015946925393735395174881590002425/1815130087657774363967446269559871641628397268773839568896"
+        },
+        {
+          "admissible_pairs": 8100000000000000,
+          "m": 8,
+          "mode_correct": 2431910193771236,
+          "mode_fraction": 0.30023582639151064,
+          "n": 8,
+          "stochastic_mean": 0.2186594957960017,
+          "stochastic_success_sum": "7992998951145671771898977839399527246161366809005631503396467318075832330576855/4512907113301069983450070571511161186174718534228871652638195712"
+        },
+        {
+          "admissible_pairs": 900,
+          "m": 1,
+          "mode_correct": 846,
+          "mode_fraction": 0.94,
+          "n": 2,
+          "stochastic_mean": 0.8486180669290616,
+          "stochastic_success_sum": "29184303910478979762328633191/38211541338404368213344256"
+        },
+        {
+          "admissible_pairs": 90000,
+          "m": 1,
+          "mode_correct": 81000,
+          "mode_fraction": 0.9,
+          "n": 4,
+          "stochastic_mean": 0.7585078684122546,
+          "stochastic_success_sum": "16124803614089921791122253631354781446453775/236206494437605393848247930808543739904"
+        },
+        {
+          "admissible_pairs": 900000000,
+          "m": 1,
+          "mode_correct": 810000000,
+          "mode_fraction": 0.9,
+          "n": 8,
+          "stochastic_mean": 0.6541378659318502,
+          "stochastic_success_sum": "5313714170838171081901118007330544000956002342793509768673671963721609375/9025814226602139966900141143022322372349437068457743305276391424"
+        },
+        {
+          "admissible_pairs": 810000,
+          "m": 2,
+          "mode_correct": 605142,
+          "mode_fraction": 0.7470888888888889,
+          "n": 4,
+          "stochastic_mean": 0.6323554831112623,
+          "stochastic_success_sum": "236302426254548482287778261470360422745081/461340809448448034859859239860436992"
+        },
+        {
+          "admissible_pairs": 810000000000,
+          "m": 4,
+          "mode_correct": 430619450400,
+          "mode_fraction": 0.5316289511111111,
+          "n": 8,
+          "stochastic_mean": 0.39096402167889177,
+          "stochastic_success_sum": "714575647364183084313711435028405985398077225088812700321854097187999393925/2256453556650534991725035285755580593087359267114435826319097856"
+        },
+        {
+          "admissible_pairs": 900,
+          "m": 2,
+          "mode_correct": 703,
+          "mode_fraction": 0.7811111111111111,
+          "n": 1,
+          "stochastic_mean": 0.71001384963,
+          "stochastic_success_sum": "190762900073271343658581659/298527666706284126666752"
+        },
+        {
+          "admissible_pairs": 810000,
+          "m": 4,
+          "mode_correct": 421824,
+          "mode_fraction": 0.5207703703703703,
+          "n": 2,
+          "stochastic_mean": 0.45336973429815686,
+          "stochastic_success_sum": "43370994627183871351687725163119985328741301/118103247218802696924123965404271869952"
+        },
+        {
+          "admissible_pairs": 810000000000,
+          "m": 8,
+          "mode_correct": 192073169920,
+          "mode_fraction": 0.23712737027160494,
+          "n": 4,
+          "stochastic_mean": 0.1895595726527795,
+          "stochastic_success_sum": "43307902655838879205332485321899266002192277526839596312348302094114757615/282056694581316873965629410719447574135919908389304478289887232"
+        }
+      ],
+      "shortest_total_digit_witness": {
+        "a": 5,
+        "b": 1,
+        "mode": "16",
+        "reference": "6"
+      },
+      "stochastic_leak": {
+        "kappa": "4797607/4972544",
+        "kappa_float": 0.9648194163792215,
+        "r": 1,
+        "states": 12,
+        "upper": "kappa^floor((min(n,m)-1)/r); factor <=2 for same-width subtraction"
+      },
+      "wire_sha": "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+      "matrices": "pretrain_critic_native_conformance_plus_matrices_20261231.json"
+    }
+  },
+  "scope": "evaluator-only mathematical canonical integer domain, no corpus or training; equal counting not a world prior; native oriented cell-mode, not raw LM greedy",
+  "seconds": 0.18608312000014848,
+  "independent_n2": {
+    "cases": {
+      "plus": {
+        "pairs": 8100,
+        "mode_correct": 6751,
+        "exact_weighted_sum_equal": true
+      },
+      "minus": {
+        "pairs": 4095,
+        "mode_correct": 3415,
+        "exact_weighted_sum_equal": true
+      }
+    },
+    "seconds": 4.280536049000148
+  }
+}

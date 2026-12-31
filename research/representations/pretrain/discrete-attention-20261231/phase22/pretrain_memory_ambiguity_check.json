@@ -1,0 +1,8 @@
+{
+  "enumerated_families": 6192,
+  "causal_raw_prefixes": 12338,
+  "true_nonempty_donors": 113,
+  "actual_exact_silences": 11374,
+  "checked_complete_run_bounds": 6080,
+  "max_remaining": 2
+}

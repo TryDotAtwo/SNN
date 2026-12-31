@@ -1,0 +1,82 @@
+{
+  "arms": [
+    {
+      "gain": 21122.278631332065,
+      "activations": 3032.0,
+      "complete_parse": 2939.0,
+      "nonzero": 2876.0,
+      "offered_expr": 2942.0,
+      "viterbi_exact": 49.0,
+      "arm": "independent",
+      "wire": 577,
+      "bpb": 1.990019463474309,
+      "net": 17922.71124586736
+    },
+    {
+      "gain": 22586.01116324062,
+      "activations": 3032.0,
+      "complete_parse": 2939.0,
+      "nonzero": 2876.0,
+      "offered_expr": 2942.0,
+      "viterbi_exact": 927.0,
+      "arm": "adjacent",
+      "wire": 577,
+      "bpb": 1.9858600786703453,
+      "net": 19386.443777775912
+    },
+    {
+      "gain": 22586.01116324062,
+      "activations": 3032.0,
+      "complete_parse": 2939.0,
+      "nonzero": 2876.0,
+      "offered_expr": 2942.0,
+      "viterbi_exact": 927.0,
+      "arm": "root_shape_adjacent",
+      "wire": 577,
+      "bpb": 1.9858600786703453,
+      "net": 19386.443777775912
+    },
+    {
+      "gain": 17177.693992580702,
+      "activations": 3032.0,
+      "complete_parse": 2939.0,
+      "nonzero": 2876.0,
+      "offered_expr": 2942.0,
+      "viterbi_exact": 49.0,
+      "arm": "uniform",
+      "wire": 577,
+      "bpb": 2.0012285095580067,
+      "net": 13978.126607115995
+    },
+    {
+      "gain": 25596.220357113492,
+      "activations": 3032.0,
+      "complete_parse": 2939.0,
+      "nonzero": 2784.0,
+      "offered_expr": 2942.0,
+      "viterbi_exact": 933.0,
+      "arm": "copy_chronological",
+      "wire": 577,
+      "bpb": 1.9773061809432648,
+      "net": 22396.652971648786
+    },
+    {
+      "gain": 428.71206372109344,
+      "activations": 3032.0,
+      "complete_parse": 2939.0,
+      "nonzero": 129.0,
+      "offered_expr": 2942.0,
+      "viterbi_exact": 73.0,
+      "arm": "copy_reverse",
+      "wire": 577,
+      "bpb": 2.04882290224799,
+      "net": -2770.8553217436142
+    }
+  ],
+  "base_bpb": 2.050041142878874,
+  "docs": 965,
+  "bytes": 507700,
+  "expression_starts": 2942,
+  "seconds": 14.965232553000533,
+  "scope": "new nested prior FIT conditional raw split; Viterbi derivation not full-lm greedy or Q-only"
+}
