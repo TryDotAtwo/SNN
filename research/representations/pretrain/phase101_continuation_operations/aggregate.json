@@ -1,0 +1,345 @@
+{
+  "scope": "Frozen prospective comparison plus aggregate source-only evidence; no raw or trained TinyStories weights or dictionary",
+  "source": {
+    "bytes": 5464305,
+    "docs": 6533,
+    "sha": "a1ffdd70f3efe4fa0c354111eff8667a724749f4cf03f0b80e756a7110c3e489"
+  },
+  "validation": {
+    "bytes": 248839,
+    "docs": 328,
+    "raw_sha": "0086d4b5d1aad9ca4eb8e7bb345af58d1b47db2bf2ca52d0abcb98e83fb8c872",
+    "start": 260443,
+    "retrieved_prefix_bytes": 517334,
+    "freeze_sha": "981f1be90a4962cffc322b6afc2b911938f7cb3241ff81829785811eb0e7d390"
+  },
+  "frozen_models": {
+    "FNG2": {
+      "path": "phase96_smoothed_selected.bin",
+      "selection": "frozen before first official validation, source count/code calibration only",
+      "bytes": 108344,
+      "sha": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970"
+    },
+    "NCL1": {
+      "path": "phase100_lift_birth_l2.bin",
+      "selection": "source-only exact paid gain vs FNG2 whole code fee, bank from source FNG contexts",
+      "bytes": 108360,
+      "sha": "f3c4cd7945e7816878fcccaa23c1ba59cb9a380aeca6f24c758096bb78e964d7"
+    },
+    "NCL2": {
+      "path": "phase100_effective_birth_1.bin",
+      "selection": "source-only exact paid gain vs FNG2 whole code fee, direct effective boost independent shadow duration",
+      "bytes": 108363,
+      "sha": "ab412f438d8f9845f996539cb769521181c5a209ad01bd10c9f904d53b0d61c6"
+    },
+    "MKN1": {
+      "path": "phase99_mkn_true_selected.bin",
+      "selection": "genuine selected-context continuation-count MKN, earlier complete source stories and frozen tail raw loss, actual full refit <=FNG cap",
+      "bytes": 104174,
+      "sha": "e67a84372284e19adac6704d2195c1975cf28116077b0372a822faf951cbcbe7"
+    },
+    "WB1": {
+      "path": "phase99_mkn_selected.bin",
+      "selection": "strongest source-tail candidate across dual/compact/raw and MKN/ABS/WB actual cap, all-raw WB selected",
+      "bytes": 106171,
+      "sha": "0d9c420fdb25d7c242d01e5f9fec944cabe270f5fb823be5666295ba9d8a2efb"
+    },
+    "Transformer1": {
+      "path": "phase96_transformer_selected.bin",
+      "selection": "one complete source pass actual fp16 checkpoint frozen before earlier official validation",
+      "bytes": 99724,
+      "sha": "a1566ed296764a2ee5b0c2e52090f35c97bc2571b4716ac0b3bdc56a2e299d4e"
+    },
+    "Transformer2": {
+      "path": "phase99_transformer_2pass.bin",
+      "selection": "second complete source pass actual fp16 checkpoint, no official validation tuning",
+      "bytes": 99724,
+      "sha": "85c63af5591135c54d38b4c84cc92571ccdd048d424fab98a595ed95cdd1d8da"
+    }
+  },
+  "validation_models": {
+    "FNG2": {
+      "raw_NLL": [
+        368993.978263855,
+        368994.92750930786
+      ],
+      "bpb": [
+        1.4828623256959519,
+        1.4828661403932175
+      ],
+      "paid_bpb": [
+        4.966046231755693,
+        4.966050046452959
+      ],
+      "code_bytes": 108344,
+      "score_s": 0.943505016999552
+    },
+    "NCL1": {
+      "raw_NLL": [
+        368677.1343040319,
+        368678.0835494848
+      ],
+      "bpb": [
+        1.4815890367025744,
+        1.48159285139984
+      ],
+      "paid_bpb": [
+        4.965287331584004,
+        4.965291146281269
+      ],
+      "code_bytes": 108360,
+      "score_s": 0.9810109929967439
+    },
+    "NCL2": {
+      "raw_NLL": [
+        368606.0867032981,
+        368607.03594875097
+      ],
+      "bpb": [
+        1.4813035203617524,
+        1.481307335059018
+      ],
+      "paid_bpb": [
+        4.965098263147248,
+        4.965102077844514
+      ],
+      "code_bytes": 108363,
+      "score_s": 1.031855778011959
+    },
+    "MKN1": {
+      "raw_NLL": [
+        403913.21319413185,
+        403913.3051264286
+      ],
+      "bpb": [
+        1.6231909515555514,
+        1.6231913210004405
+      ],
+      "paid_bpb": [
+        4.972312270962879,
+        4.972312640407768
+      ],
+      "code_bytes": 104174,
+      "score_s": 1.1400416700053029
+    },
+    "WB1": {
+      "raw_NLL": [
+        381665.15379309654,
+        381665.27244877815
+      ],
+      "bpb": [
+        1.533783505773197,
+        1.5337839826103552
+      ],
+      "paid_bpb": [
+        4.947106979987448,
+        4.9471074568246065
+      ],
+      "code_bytes": 106171,
+      "score_s": 0.8818410900130402
+    },
+    "Transformer1": {
+      "raw_NLL": 766067.3945215129,
+      "bpb": 3.078566440636367,
+      "paid_bpb": 6.284623369011743,
+      "code_bytes": 99724,
+      "score_s": 7.273665932996664
+    },
+    "Transformer2": {
+      "raw_NLL": 627580.8378739714,
+      "bpb": 2.522035685218038,
+      "paid_bpb": 5.728092613593414,
+      "code_bytes": 99724,
+      "score_s": 4.019722746001207
+    }
+  },
+  "fit": {
+    "negative_global_phrase": {
+      "evaluated": 35,
+      "unresolved": 5,
+      "best_raw_gain": [
+        638.6896228281339,
+        638.6896228281374
+      ],
+      "best_paid_gain": [
+        -1713.310377171866,
+        -1713.3103771718625
+      ],
+      "elapsed_s": 62.6754039189982
+    },
+    "neutral_exposure": {
+      "stats": {
+        "words": 11222,
+        "events": 5464305,
+        "docs": 6533,
+        "complete": 13938846,
+        "strict": 265868,
+        "flow_edges": 14845,
+        "flow_terms": 1582322,
+        "max_frontier": 14766,
+        "named": 121321124,
+        "seconds": 2.250105281
+      },
+      "elapsed_s": 2.837184145988431,
+      "peak_rss_kib": 158704
+    },
+    "NCL1": {
+      "physical_bytes": 108360,
+      "sha": "f3c4cd7945e7816878fcccaa23c1ba59cb9a380aeca6f24c758096bb78e964d7",
+      "raw_gain_bits": [
+        8277.203575881733,
+        8277.203575881735
+      ],
+      "paid_gain_bits": [
+        8149.203575881733,
+        8149.203575881734
+      ],
+      "native_seconds": 3.732410956,
+      "named_payload_bytes": 108369964
+    },
+    "NCL2": [
+      {
+        "physical_bytes": 108360,
+        "sha": "177608e76af57e7efe781ca36c1d90896ae96f0de86359a55336025b7d882804",
+        "raw_gain_bits": [
+          10285.644532610027,
+          10285.64453261003
+        ],
+        "paid_gain_bits": [
+          10157.644532610027,
+          10157.64453261003
+        ],
+        "native_seconds": 1.984109428,
+        "named_payload_bytes": 108369956
+      },
+      {
+        "physical_bytes": 108363,
+        "sha": "ab412f438d8f9845f996539cb769521181c5a209ad01bd10c9f904d53b0d61c6",
+        "raw_gain_bits": [
+          10313.005731146666,
+          10313.005731146668
+        ],
+        "paid_gain_bits": [
+          10161.005731146666,
+          10161.005731146668
+        ],
+        "native_seconds": 1.737412942,
+        "named_payload_bytes": 108370148
+      }
+    ],
+    "postfreeze_Q_candidate_not_tested": {
+      "physical_bytes": 108360,
+      "sha": "c45558084c4570d907893183b34d0fca3e78ef201da53963986a0f1540f8929d",
+      "raw_gain_bits": [
+        13980.50787814604,
+        13980.507878146042
+      ],
+      "paid_gain_bits": [
+        13852.50787814604,
+        13852.507878146042
+      ],
+      "native_seconds": 6.221801536,
+      "named_payload_bytes": 108369964
+    },
+    "posterior": {
+      "stats": {
+        "words": 1,
+        "states": 14853,
+        "lengths": 2,
+        "docs": 6533,
+        "events": 5464305,
+        "complete": 10925895,
+        "strict": 13066,
+        "prob_terms": 29532,
+        "named": 109452392,
+        "seconds": 8.620822927
+      },
+      "elapsed_s": 9.320371686000726,
+      "ledger_sha256": {
+        "_state_ids.u32": "dd5eb8bf4ea15edb41f9bbe9e7bf1299a8c640f9843d80d9a1653fabc7089e96",
+        "_launch.r32": "ecf970a67029b5a40fb87c369a65e3d22b4dcf80e2c6d5bb6e8ef12b54948a31",
+        "_probs.r32": "70a4815813058c31ba8a8b89bb248aec00a45f1b10daa3be1a4a57ce8df3f8e4"
+      }
+    },
+    "classical": {
+      "selected_WB": {
+        "mode": 2,
+        "method": 2,
+        "width": 6,
+        "code_bytes": 105995,
+        "raw": [
+          411434.2721464634,
+          411434.3907892704
+        ],
+        "paid": [
+          1259394.2721464634,
+          1259394.3907892704
+        ],
+        "paid_ticks": [
+          5282282433241,
+          5282282930865
+        ],
+        "raw_ticks": [
+          1725680413401,
+          1725680911025
+        ],
+        "ticks": 22,
+        "score_seconds": 0.13318497499858495
+      },
+      "physical_bytes": 106171,
+      "source_bpb": [
+        1.5477996053169711,
+        1.5477996202181323
+      ],
+      "timings": {
+        "counts": 1.6492811670032097,
+        "calibration_all": 46.164199831997394,
+        "calibration_code": 29.518539799042628,
+        "calibration_score": 13.846496850936092,
+        "full_refit": 0.5778543109918246,
+        "full_score": 0.19209105600020848,
+        "existing_fng_comparison": 0.9654965029913001,
+        "total": 49.9040598670108
+      },
+      "true_MKN_selected": {
+        "mode": 0,
+        "method": 0,
+        "width": 4,
+        "code_bytes": 103946,
+        "raw": [
+          425318.18535995483,
+          425318.2775609493
+        ],
+        "paid": [
+          1256886.1853599548,
+          1256886.2775609493
+        ],
+        "paid_ticks": [
+          5271762754800,
+          5271763141519
+        ],
+        "raw_ticks": [
+          1783913766128,
+          1783914152847
+        ],
+        "ticks": 22,
+        "score_seconds": 0.20204073899367359
+      },
+      "true_MKN_physical_bytes": 104174,
+      "true_MKN_source_bpb": [
+        1.6461360031332075,
+        1.6461360147349493
+      ],
+      "true_MKN_refit_s": 2.923897915999987
+    },
+    "transformer_second_pass": {
+      "additional_targets": 5464305,
+      "total_successful_targets": 10928610,
+      "additional_train_s": 304.11054921799223,
+      "additional_all_in_s": 308.0184708549932,
+      "first_successful_all_in_s": 289.0452010070003,
+      "first_failed_work_separate": "slow initial B1 selector, at least45347 targets/66.878s; variance and measured source pilot corrected before any validation",
+      "model_bytes": 99724
+    }
+  }
+}

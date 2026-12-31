@@ -1,0 +1,39 @@
+# Frozen contextual continuation operations and matched-size language controls
+
+This is a source-only development and prospective second validation of the byte-level model in phase96. It is **not** a trained foundation model or a claim of 70B Transformer equivalence. The learned operation bank currently contains only literal byte strings; it does not yet demonstrate reasoning or learned semantic memory. The source is the same official TinyStories training prefix (5,464,305 bytes, 6,533 complete documents, histories reset); no raw TinyStories corpus, learned spelling dictionary, or trained TinyStories checkpoint is published here.
+
+## General law
+
+Let the frozen strictly positive causal base byte law at full predictive state (s) be (B_s), with deterministic state transition after every observed byte. At an operation boundary, choose a shadow length (l) with proper distribution (pi_l) and emit (l) base bytes, or generate a deterministic offered word (w) with unnormalized mass (eta_w B_s(w)). Divide by (Z_s=1+sum_weta_w B_s(w)). The shadow-length probability is (pi_l/Z_s). At zero boosts the marginal byte law is exactly the original base law for any causal finite nonempty duration law. In NCL1, (eta_w=pi_{|w|}u_w/v); NCL2 represents (eta_w=u_w/v) independently and permits a boosted length with zero shadow duration mass. Both are proper.
+
+For fixed observed bytes, cancel the common base likelihood. The relative renewal chart uses positive shadow arc (pi_l), a matched complete word arc (eta_w), and a strict censored word arc (eta_w) times the probability of its unobserved suffix from the final causal state. Each visited onset divides by the same (Z_s). Shadow strict arcs sum the unobserved duration mass. Directed integer-mantissa/exponent interval operations bound the full relative likelihood and actual physical code fee. The full predictive automaton node is necessary for hypothetical continuations: caching only its currently emitted row is insufficient.
+
+At singleton shadow neutrality, the derivative for new word (w) is C−E, where C counts all observed complete matches plus exact strictly compatible future continuation probabilities, and E sums (B_s(w)) at all observed onsets. The same full-state histogram propagates through the offered word trie, summing mass whenever deterministic transitions merge. For a common boost on same-length words of length (l), singleton-shadow path subsets at nonoverlapping residues give the certified aggregate natural-log lower bound ((C/l)\log(1+\tau)-\tau E); code fee is charged once. It is sufficient, not necessary or globally optimal. No invented rate is required: its continuous optimum is (C/(lE)-1) when positive, then actual integer/code offers and exact whole-source replay decide.
+
+NCL1 neutral long-duration birth uses a separate positive Jensen bound based on true duration boundary probabilities and directed source match/expectation; the code selects a source candidate and verifies its full exact marginal including censoring. General nonneutral all-use posterior enumerates each shadow duration and each matched/strict boosted component, and aggregates launch counts by complete predictive state; the affine effective parameterization separates shadow length shape and boost odds in the complete-data objective. Data are used for proposing and selecting integer code, not for changing the final validation model.
+
+## Independent verification and practical limitations
+
+Native complete/strict NCL1/NCL2 relative scores checked against independent rational path sums on constructed small inputs; the neutral exposure and all-use posterior have independent rational controls. Full source fit and physical code fee are measured. The source selected-context count dictionary is reused as the offered operation bank; this is not a claim that the finite offered bank is universally optimal. The source model size is similar to the small byte Transformer and classical controls, but computation and model structure differ.
+
+The classical baseline uses actual physical MKN1 code with source-selected contexts, exact raw and distinct-preceding continuation count collection, selected-nearest-suffix interpolation, source-tail selection under physical cap and full refit. The raw-constrained calibration also includes all-raw Witten–Bell and absolute-discount controls. The selected overall all-raw Witten–Bell and separately selected genuine continuation-count MKN are both compared. Source context structure was selected on all training bytes; the source tail calibration is therefore not independent validation. The new official validation uses a disjoint slice beyond the entire previously retrieved prefix; all checkpoints and executables are frozen before retrieving it. No raw or trained TinyStories CP is included.
+
+## Actual second prospective validation, frozen 2026-12-31
+
+Official revision f54c09fd23315a6f9c86f9dc80f725de7d8f9c64. Skipped all 260,380 previously retrieved bytes, first complete new body starts at byte 260,443. Same 248,839 raw bytes from 328 complete stories for every model; all hashes fixed before retrieval. The prior official validation was not used for model selection.
+
+| Actual decoded model | Physical bytes | Raw bits/byte | Full code + data bits/byte | Score seconds |
+|---|---:|---:|---:|---:|
+| Frozen FNG2 | 108344 | 1.482862–1.482866 | 4.966046–4.966050 | 0.944 |
+| NCL1 (one boost) | 108360 | 1.481589–1.481593 | 4.965287–4.965291 | 0.981 |
+| NCL2 (two boosts) | 108363 | 1.481304–1.481307 | 4.965098–4.965102 | 1.032 |
+| Genuine selected-continuation MKN | 104174 | 1.623191 | 4.972312 | 1.140 |
+| Selected all-raw Witten–Bell | 106171 | 1.533784 | **4.947107** | 0.882 |
+| Small byte Transformer, actual one-pass fp16 | 99724 | 3.078566 | 6.284623 | 7.274 |
+| Same Transformer after second full pass | 99724 | 2.522036 | 5.728093 | 4.020 |
+
+NCL2 raw negative log loss is 41.26% lower than this two-pass small Transformer; not a compute-normalized large-model comparison. The NCL2 improvement relative to FNG2 is only about 387–389 raw bits (0.105% lower raw loss), but remains positive after paying the actual 19-byte incremental code: at least 234.94 bits by independent raw interval subtraction. Whole-code-paid Witten–Bell wins on this small validation slice; raw-loss superiority is not whole-workload superiority. All model families are frozen; no validation selection or refit. No claim of calibrated statistical significance or absence of natural train duplicates.
+
+FIT-source operation comparison: rejected global first-byte phrase replacement best paid −1713.310 bits (35/40 evaluated); contextual continuation NCL1 one macro paid +8149.204, NCL2 two macro paid +10161.006. One separately generated after-freeze, true nonneutral effective all-use Q proposal reached +13852.508 paid bits on FIT, **not included in this validation**; reserve it for another disjoint panel. Full source exposure processed 13,938,846/265,868 complete/strict occurrences across all 11,222 offered context IDs in 2.84 seconds all-in; only 1,582,322 merged flow terms for causal expected count. 756 exact score controls, 217 exposure controls, 124 independent posterior controls. Actual physical code +19 bytes; exact source score and all-use posterior costs reported in aggregate.
+
+Same source dictionary construction plus calibration consumed about 62.5 s before extension. Classical menu added 49.9 s and true MKN refit 2.9 s. The two successful Transformer passes processed 10,928,610 targets, with additional training 304.11 s for the second; first pilot and failed work reported separately in aggregate. NCL training cost includes source-negative earlier phrase search, all proposed code, exact whole-source scores and all-use posterior, not just final decoder runtime; see aggregate and source runners. CPU score times are actual runs on the same cloud host, not GPU or generation throughput. No paid compute.

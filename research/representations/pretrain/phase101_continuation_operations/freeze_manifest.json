@@ -1,0 +1,76 @@
+{
+  "scope": "Prospective disjoint official validation. No validation result informs any frozen model. Entire existing prior retrieved prefix skipped, start after first delimiter wholly at/after skipped offset, complete new bodies only, original bytes, reset history. Identical new raw bytes and source set, actual physical code and training cost not strictly equal. Report all models, no claim global architecture optimum or 70B scale. Dataset corpus/model checkpoints not published; code and aggregates only.",
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "skip_retrieved_prefix_bytes": 260380,
+  "limit": 248996,
+  "source_sha": "a1ffdd70f3efe4fa0c354111eff8667a724749f4cf03f0b80e756a7110c3e489",
+  "source_bytes": 5464305,
+  "models": {
+    "FNG2": {
+      "path": "phase96_smoothed_selected.bin",
+      "selection": "frozen before first official validation, source count/code calibration only",
+      "bytes": 108344,
+      "sha": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970"
+    },
+    "NCL1": {
+      "path": "phase100_lift_birth_l2.bin",
+      "selection": "source-only exact paid gain vs FNG2 whole code fee, bank from source FNG contexts",
+      "bytes": 108360,
+      "sha": "f3c4cd7945e7816878fcccaa23c1ba59cb9a380aeca6f24c758096bb78e964d7"
+    },
+    "NCL2": {
+      "path": "phase100_effective_birth_1.bin",
+      "selection": "source-only exact paid gain vs FNG2 whole code fee, direct effective boost independent shadow duration",
+      "bytes": 108363,
+      "sha": "ab412f438d8f9845f996539cb769521181c5a209ad01bd10c9f904d53b0d61c6"
+    },
+    "MKN1": {
+      "path": "phase99_mkn_true_selected.bin",
+      "selection": "genuine selected-context continuation-count MKN, earlier complete source stories and frozen tail raw loss, actual full refit <=FNG cap",
+      "bytes": 104174,
+      "sha": "e67a84372284e19adac6704d2195c1975cf28116077b0372a822faf951cbcbe7"
+    },
+    "WB1": {
+      "path": "phase99_mkn_selected.bin",
+      "selection": "strongest source-tail candidate across dual/compact/raw and MKN/ABS/WB actual cap, all-raw WB selected",
+      "bytes": 106171,
+      "sha": "0d9c420fdb25d7c242d01e5f9fec944cabe270f5fb823be5666295ba9d8a2efb"
+    },
+    "Transformer1": {
+      "path": "phase96_transformer_selected.bin",
+      "selection": "one complete source pass actual fp16 checkpoint frozen before earlier official validation",
+      "bytes": 99724,
+      "sha": "a1566ed296764a2ee5b0c2e52090f35c97bc2571b4716ac0b3bdc56a2e299d4e"
+    },
+    "Transformer2": {
+      "path": "phase99_transformer_2pass.bin",
+      "selection": "second complete source pass actual fp16 checkpoint, no official validation tuning",
+      "bytes": 99724,
+      "sha": "85c63af5591135c54d38b4c84cc92571ccdd048d424fab98a595ed95cdd1d8da"
+    }
+  },
+  "files": {
+    "phase96_smoothed_selected.bin": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970",
+    "phase100_lift_birth_l2.bin": "f3c4cd7945e7816878fcccaa23c1ba59cb9a380aeca6f24c758096bb78e964d7",
+    "phase100_effective_birth_1.bin": "ab412f438d8f9845f996539cb769521181c5a209ad01bd10c9f904d53b0d61c6",
+    "phase99_mkn_true_selected.bin": "e67a84372284e19adac6704d2195c1975cf28116077b0372a822faf951cbcbe7",
+    "phase99_mkn_selected.bin": "0d9c420fdb25d7c242d01e5f9fec944cabe270f5fb823be5666295ba9d8a2efb",
+    "phase96_transformer_selected.bin": "a1566ed296764a2ee5b0c2e52090f35c97bc2571b4716ac0b3bdc56a2e299d4e",
+    "phase99_transformer_2pass.bin": "85c63af5591135c54d38b4c84cc92571ccdd048d424fab98a595ed95cdd1d8da",
+    "phase101_tinystories_next_fetch.py": "281e7b22393a9c4239618ca00ed75984e24405cdcc8eea0aad91b269c75ef071",
+    "phase101_validate_models.py": "899f1f3e8095e8f4a4e976038eb20cc20bb624ad41ea275e845ace7a4d0a6a5c",
+    "phase101_freeze.py": "035a906e4a058fc7315d4e70c10afe9d29e15e47744551b88bfce8c5180e0d39",
+    "phase96_tiny_transformer.py": "87d1703bad55aa11269f72f08cc14967eb8e5c2a33164b385d3ef1bf2ffc582f",
+    "phase96_tinystories_fetch.py": "3f14cd62ef69663a24240535e9bab6882be68cb04e37605657cb4caa49bcc112",
+    "phase100_neutral_lift.py": "990cdcd3023a4ca5c31dcfc4cff4401d0ef901478240039c54b4836bf81a6c7d",
+    "phase100_neutral_lift_native.cpp": "0b1573427f5a90df148f3153875ee6e34e84aaf65f4a604f888dd2478cdca02c",
+    "libneutral_lift_native.so": "eab6530f2d842dc291a1017bf6966ec6824de71223abed246b917d4a36fefe93",
+    "frozen_context_native.py": "c19dbb51e3118ab94c79286208ee7c90ef01f352ed89576c859f89c03015e176",
+    "frozen_context_native.cpp": "383bf0442637ec88eedbf4f096dd96efbae07c9603ef9b728fbb8558922ea901",
+    "libfrozen_context_native.so": "c20fabfa5145c034a5fccbd8b082190152701acbfedc95ff6cf933372eb902a5",
+    "mkn_native.cpp": "21db1d150755557c9f64cd5ed9cbb03e3d8d9c49d1418e878823d457249120bf",
+    "mkn_native.py": "e52c7a0c7f4b1566695e2db946467b5e2f550d74e7772778090bd33d613a9754",
+    "libmkn_native.so": "981118b532494bf16a9ff5408f251640cc0735cad7926feb030ee02eb12304f2"
+  },
+  "frozen_unix": 1798745393.6660519
+}
