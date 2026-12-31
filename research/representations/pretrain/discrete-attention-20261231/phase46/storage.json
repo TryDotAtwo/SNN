@@ -1,0 +1,107 @@
+{
+  "copy_only.ngp": {
+    "cases": {
+      "raw": {
+        "bytes": 2015,
+        "encode_s": 0,
+        "decode_s": 0
+      },
+      "zlib": {
+        "bytes": 951,
+        "encode_s": 0.00027826700170408003,
+        "decode_s": 2.5737001124070957e-05
+      },
+      "lzma": {
+        "bytes": 668,
+        "encode_s": 0.020009676001791377,
+        "decode_s": 0.0001036770008795429
+      }
+    },
+    "selected": "lzma",
+    "packed_with_codec_byte": 669
+  },
+  "nominal.ngp": {
+    "cases": {
+      "raw": {
+        "bytes": 2824904,
+        "encode_s": 0,
+        "decode_s": 0
+      },
+      "zlib": {
+        "bytes": 607908,
+        "encode_s": 0.16191051699934178,
+        "decode_s": 0.013098047998937545
+      },
+      "lzma": {
+        "bytes": 489144,
+        "encode_s": 1.9183820059988648,
+        "decode_s": 0.03435817799982033
+      }
+    },
+    "selected": "lzma",
+    "packed_with_codec_byte": 489145
+  },
+  "orbit.ngp": {
+    "cases": {
+      "raw": {
+        "bytes": 3519893,
+        "encode_s": 0,
+        "decode_s": 0
+      },
+      "zlib": {
+        "bytes": 733118,
+        "encode_s": 0.19009419000212802,
+        "decode_s": 0.014330188001622446
+      },
+      "lzma": {
+        "bytes": 583392,
+        "encode_s": 2.2068888130015694,
+        "decode_s": 0.030636975996458204
+      }
+    },
+    "selected": "lzma",
+    "packed_with_codec_byte": 583393
+  },
+  "orbit_copy.ngp": {
+    "cases": {
+      "raw": {
+        "bytes": 3519893,
+        "encode_s": 0,
+        "decode_s": 0
+      },
+      "zlib": {
+        "bytes": 733118,
+        "encode_s": 0.24200317500071833,
+        "decode_s": 0.014078111998969689
+      },
+      "lzma": {
+        "bytes": 583296,
+        "encode_s": 4.78117973299959,
+        "decode_s": 0.09151429200210259
+      }
+    },
+    "selected": "lzma",
+    "packed_with_codec_byte": 583297
+  },
+  "raw.ngp": {
+    "cases": {
+      "raw": {
+        "bytes": 3670384,
+        "encode_s": 0,
+        "decode_s": 0
+      },
+      "zlib": {
+        "bytes": 2158600,
+        "encode_s": 0.6179768239999248,
+        "decode_s": 0.07014669099953608
+      },
+      "lzma": {
+        "bytes": 1824292,
+        "encode_s": 2.591063507999934,
+        "decode_s": 0.22052957499909098
+      }
+    },
+    "selected": "lzma",
+    "packed_with_codec_byte": 1824293
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "status": "checkpoint_exact",
+  "baseline_orbit_wire": 3519893,
+  "wire": 2824904,
+  "raw_pairs": 81010,
+  "orbit_pairs": 63495,
+  "mobile": 520,
+  "literals": 47369,
+  "rules": 12,
+  "source_rows_visited": 63495,
+  "source_menu_complete": true,
+  "source_groups": 13926,
+  "trials": 78,
+  "unresolved": 0,
+  "solver_calls": 84,
+  "witness_rows": 84,
+  "rounds": [
+    {
+      "wire": 3388360,
+      "literals": 60856,
+      "rules": 1,
+      "arity": 2,
+      "witnesses": 1,
+      "full_group": 2639
+    },
+    {
+      "wire": 3259388,
+      "literals": 58258,
+      "rules": 2,
+      "arity": 2,
+      "witnesses": 1,
+      "full_group": 2598
+    },
+    {
+      "wire": 3150005,
+      "literals": 55513,
+      "rules": 3,
+      "arity": 2,
+      "witnesses": 1,
+      "full_group": 2745
+    },
+    {
+      "wire": 3047231,
+      "literals": 52882,
+      "rules": 4,
+      "arity": 2,
+      "witnesses": 1,
+      "full_group": 2631
+    },
+    {
+      "wire": 3005363,
+      "literals": 52039,
+      "rules": 5,
+      "arity": 1,
+      "witnesses": 1,
+      "full_group": 843
+    },
+    {
+      "wire": 2972853,
+      "literals": 51191,
+      "rules": 6,
+      "arity": 1,
+      "witnesses": 2,
+      "full_group": 848
+    },
+    {
+      "wire": 2941863,
+      "literals": 50331,
+      "rules": 7,
+      "arity": 1,
+      "witnesses": 2,
+      "full_group": 860
+    },
+    {
+      "wire": 2912116,
+      "literals": 49504,
+      "rules": 8,
+      "arity": 1,
+      "witnesses": 1,
+      "full_group": 827
+    },
+    {
+      "wire": 2882408,
+      "literals": 48684,
+      "rules": 9,
+      "arity": 1,
+      "witnesses": 1,
+      "full_group": 820
+    },
+    {
+      "wire": 2852897,
+      "literals": 47869,
+      "rules": 10,
+      "arity": 1,
+      "witnesses": 3,
+      "full_group": 815
+    },
+    {
+      "wire": 2838760,
+      "literals": 47557,
+      "rules": 11,
+      "arity": 3,
+      "witnesses": 1,
+      "full_group": 312
+    },
+    {
+      "wire": 2824904,
+      "literals": 47369,
+      "rules": 12,
+      "arity": 2,
+      "witnesses": 1,
+      "full_group": 188
+    }
+  ],
+  "source_menu_seconds": 10.8120421800013,
+  "seconds": 164.37316221199944,
+  "peak_rss_kib": 314808,
+  "checkpoint_file": "checkpoint-7b41586bf4e399d9937b7bbd51e896896ce665311c0e5fd30227d9273b419dcb.ngp",
+  "checkpoint_sha256": "7b41586bf4e399d9937b7bbd51e896896ce665311c0e5fd30227d9273b419dcb",
+  "finalization": "verification-only after user/runtime interruption; no further fit, no heldout accessed",
+  "raw_rows": 81010,
+  "all_unique_raw_exact": 81010,
+  "all_canonical_exact": 63495,
+  "final_verification_seconds": 20.135214777998044,
+  "peak_final_rss_kib": 456652,
+  "train_src_sha256": "db9225a725e907b786df5a51c2f966b82ac92d1c2983fd82bb07b1a693dd6e63",
+  "train_tgt_sha256": "604b73127083b9dc6f6331be6722423d2344eac36278e48d658618f0e78a8da9",
+  "model_sha256": "7b41586bf4e399d9937b7bbd51e896896ce665311c0e5fd30227d9273b419dcb",
+  "baseline_sha256": {
+    "raw": "6f785baf8fb964fda05663025b4d7f8b00181d42caeceeaf1d944b3c7e5e4a5f",
+    "orbit": "2106fa9db569ad35925a369b16c80a0b794ec836a1936044230c9b356eed5c28",
+    "orbit_copy": "9468a84a8e5c72b00facf70ba8a4ac564a9942c328b5ccaead9cb60cfe4f4bd1",
+    "copy_only": "6e24e8b06e8dd5cf3a36130ccb7548df9e0b92194d06070ff1e180f3f024721e"
+  }
+}

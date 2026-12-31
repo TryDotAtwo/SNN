@@ -1,0 +1,88 @@
+{
+  "raw": {
+    "none": 11333,
+    "semantic_comparison_seconds": 0.06836916799875326,
+    "emitted_token_length_sum": 0,
+    "max_emitted_length": 0,
+    "full_rows": 11333
+  },
+  "orbit": {
+    "none": 11333,
+    "semantic_comparison_seconds": 0.13809662700077752,
+    "emitted_token_length_sum": 0,
+    "max_emitted_length": 0,
+    "full_rows": 11333
+  },
+  "orbit_copy": {
+    "none": 11333,
+    "semantic_comparison_seconds": 0.14769644700209028,
+    "emitted_token_length_sum": 0,
+    "max_emitted_length": 0,
+    "full_rows": 11333
+  },
+  "copy_only": {
+    "none": 11333,
+    "semantic_comparison_seconds": 0.1393335989996558,
+    "emitted_token_length_sum": 0,
+    "max_emitted_length": 0,
+    "full_rows": 11333
+  },
+  "raw_mobile_copy": {
+    "wrong": 11333,
+    "semantic_comparison_seconds": 0.029005350999796065,
+    "emitted_token_length_sum": 199638,
+    "max_emitted_length": 49,
+    "full_rows": 11333
+  },
+  "lazy_prep_sec": 1.1676998838083819e-05,
+  "nominal": {
+    "exact": 11333,
+    "semantic_comparison_seconds": 26.02154757199969,
+    "emitted_token_length_sum": 174595,
+    "max_emitted_length": 736,
+    "full_rows": 11333
+  },
+  "orbit_nearest": {
+    "wrong": 10367,
+    "none": 734,
+    "exact": 232,
+    "seconds_including_prep": 58.162914947999525,
+    "full_rows": 11333
+  },
+  "nominal_then_orbit_nearest": {
+    "exact": 11333,
+    "combined_scan_seconds": 84.18446251999922,
+    "full_rows": 11333,
+    "storage_bytes": 6344797
+  },
+  "nearest_prep_seconds": 0.3596212299999024,
+  "nearest_backend": "native",
+  "nearest_native_ledger": {
+    "keys": 63495,
+    "tokens": 1183525,
+    "alphabet": 47,
+    "nodes": 721475,
+    "native_payload": 43121956,
+    "seconds": 0.35528787699877284,
+    "compile_seconds": 0.0,
+    "calls": 11333,
+    "exact_hits": 0,
+    "visited": 437415484,
+    "generated": 727374133,
+    "pruned": 290483965,
+    "work": 764328672,
+    "stack_peak": 69
+  },
+  "canonical_orbit_overlap_rows": 0,
+  "canonical_orbit_unique_known_inputs": 11333,
+  "canonical_orbit_overlap_unique": 0,
+  "rows": 11333,
+  "unique_raw_input": 11333,
+  "train_overlap": 0,
+  "oov_input_rows": 0,
+  "oov_output_rows": 0,
+  "test_src_sha256": "ba03bc5c468e955d537c06ca02c900c431a16f37b8b3f02e5eaa8a93434a3f73",
+  "test_tgt_sha256": "55704b1e887ffeffb104fc1ba4bc44dd6b0e95e34a355bd07d86881fd226a254",
+  "rss_kib": 695988,
+  "timing_scope": "semantic comparison; lazy nominal output length from model, exact symbol iteration for equal-length candidate, wrong length need not materialize; not full output token throughput"
+}
