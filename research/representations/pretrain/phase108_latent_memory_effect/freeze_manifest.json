@@ -1,0 +1,98 @@
+{
+  "scope": "Fourth prospective complete-story official validation beyond all previously retrieved prefix bytes; frozen actual source-selected latent memory and matched public control; no previous validation labels for calibration; raw loss and physical code paid separately, no reasoning/70B claim; no CP/raw publication",
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "skip_retrieved_prefix_bytes": 774042,
+  "limit": 248996,
+  "source_sha": "a1ffdd70f3efe4fa0c354111eff8667a724749f4cf03f0b80e756a7110c3e489",
+  "source_bytes": 5464305,
+  "models": {
+    "FNG2": {
+      "path": "phase96_smoothed_selected.bin",
+      "selection": "original source frozen context law",
+      "bytes": 108344,
+      "sha": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970"
+    },
+    "NCL2": {
+      "path": "phase100_effective_em_offer.bin",
+      "selection": "source-only actual paid Q refinement; excluded from earlier phase101 freeze",
+      "bytes": 108360,
+      "sha": "c45558084c4570d907893183b34d0fca3e78ef201da53963986a0f1540f8929d"
+    },
+    "DPR1": {
+      "path": "training_phase102_key0_em_proposal.bin",
+      "selection": "source-only actual paid causal prior-observed provider and true posterior Q",
+      "bytes": 108356,
+      "sha": "058491966ca06fa6c505be79d9d0e0926d4da3f9cda83378fe3b352ff4a92876"
+    },
+    "DPC1": {
+      "path": "phase103_root_joint_em.bin",
+      "selection": "source-only proper joint static Q and dynamic provider all-source actual paid score",
+      "bytes": 108372,
+      "sha": "4cab681bffe02418f5ac52d3ea8ff333fd3aaa3a249a944a9c52be94c12bd211"
+    },
+    "MKN1": {
+      "path": "phase99_mkn_true_selected.bin",
+      "selection": "same previously frozen genuine selected-cont MKN",
+      "bytes": 104174,
+      "sha": "e67a84372284e19adac6704d2195c1975cf28116077b0372a822faf951cbcbe7"
+    },
+    "WB1": {
+      "path": "phase99_mkn_selected.bin",
+      "selection": "same previously frozen strongest actual WB under code cap",
+      "bytes": 106171,
+      "sha": "0d9c420fdb25d7c242d01e5f9fec944cabe270f5fb823be5666295ba9d8a2efb"
+    },
+    "Transformer2": {
+      "path": "phase99_transformer_2pass.bin",
+      "selection": "same actual two-pass source fp16 model",
+      "bytes": 99724,
+      "sha": "85c63af5591135c54d38b4c84cc92571ccdd048d424fab98a595ed95cdd1d8da"
+    },
+    "KMR1": {
+      "path": "phase106_root_keyed_reader.bin",
+      "selection": "actual FIT-only latent typed slot read, emitted projection, one exact finite paid source candidate",
+      "bytes": 108366,
+      "sha": "6d36c9afb0919358e66820854c63f60882f6039a31cc87700e0c50c3fc95e56e"
+    },
+    "PMR1": {
+      "path": "phase107_root_public_reader.bin",
+      "selection": "matched deterministic public history store, same key, reader ratio and code size, actual FIT score; not globally optimized control",
+      "bytes": 108366,
+      "sha": "b037fe53a8b45d2f362403ea44d03c04f929e0c6793ebb59d3f064a46aa66d22"
+    }
+  },
+  "files": {
+    "phase96_smoothed_selected.bin": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970",
+    "phase100_effective_em_offer.bin": "c45558084c4570d907893183b34d0fca3e78ef201da53963986a0f1540f8929d",
+    "training_phase102_key0_em_proposal.bin": "058491966ca06fa6c505be79d9d0e0926d4da3f9cda83378fe3b352ff4a92876",
+    "phase103_root_joint_em.bin": "4cab681bffe02418f5ac52d3ea8ff333fd3aaa3a249a944a9c52be94c12bd211",
+    "phase99_mkn_true_selected.bin": "e67a84372284e19adac6704d2195c1975cf28116077b0372a822faf951cbcbe7",
+    "phase99_mkn_selected.bin": "0d9c420fdb25d7c242d01e5f9fec944cabe270f5fb823be5666295ba9d8a2efb",
+    "phase99_transformer_2pass.bin": "85c63af5591135c54d38b4c84cc92571ccdd048d424fab98a595ed95cdd1d8da",
+    "phase106_root_keyed_reader.bin": "6d36c9afb0919358e66820854c63f60882f6039a31cc87700e0c50c3fc95e56e",
+    "phase107_root_public_reader.bin": "b037fe53a8b45d2f362403ea44d03c04f929e0c6793ebb59d3f064a46aa66d22",
+    "phase108_freeze.py": "025014ea33438ca595715f73751447629e49d547515c60fed542517660c9e5f9",
+    "phase108_tinystories_next_fetch.py": "946308776e3bbc7dd68ea1049d60c7a661193da8e7fe637c415f9bee9aeab080",
+    "phase108_validate_models.py": "eec747f6c76200a0919d44bfaf15e267bd544171ea9588bd3442d3cf03ba3ab4",
+    "phase96_tinystories_fetch.py": "3f14cd62ef69663a24240535e9bab6882be68cb04e37605657cb4caa49bcc112",
+    "phase96_tiny_transformer.py": "87d1703bad55aa11269f72f08cc14967eb8e5c2a33164b385d3ef1bf2ffc582f",
+    "phase100_neutral_lift.py": "990cdcd3023a4ca5c31dcfc4cff4401d0ef901478240039c54b4836bf81a6c7d",
+    "libneutral_lift_native.so": "eab6530f2d842dc291a1017bf6966ec6824de71223abed246b917d4a36fefe93",
+    "phase102_causal_provider.py": "8b22680d1e2eb42cfcfb3618f729472606ed597b3d44ad6a940f94c45c575dc9",
+    "libdynamic_provider.so": "cfcfc0217602253536db544cc9a482821fb564a8837c8a2a1a6849cdc52a346a",
+    "phase103_joint_provider.py": "528e5c15a9ef61c20eed4e4f4a53cf9744b452020b5d848a7ba4de7603bdaffc",
+    "libjoint_provider.so": "ed007f2aaa38177d94e8dddd7b78985a38af33151a1e413f2dba12f4123e1859",
+    "phase105_slot_memory.cpp": "3c243674ebc36cfb6688be15fb7dc9e578c466c216be772da4f2f5e3189aacf2",
+    "phase106_keyed_score.cpp": "69e9f64c528487ab44437dd95f3a59d7e2c0e3e40e2c5ac5d59041405d73519c",
+    "phase106_keyed_score.py": "0bfb3735a8f8e08bea0553aab83f2342cf4f2cd696a74f719dd85fbb83b6ceac",
+    "libkeyed_score.so": "ef4e3c3cb0d39600349d62c54aa60ce598801858063f32a9e9951ce646bc7b7f",
+    "phase107_public_store.cpp": "6e49b69228bd8ac242118d92f384052878a2ce81a00832d3f5bad30efaed91de",
+    "phase107_public_store.py": "19f7ed45aecbc14f1a8636d0b097dc4d05836a301ea643a4e1e231f76ec5ee8f",
+    "libpublic_store.so": "cedc8135266f212ca61584574535ce6c54d2751bd680bf7f7d4336c0187271c9",
+    "mkn_native.py": "e52c7a0c7f4b1566695e2db946467b5e2f550d74e7772778090bd33d613a9754",
+    "libmkn_native.so": "981118b532494bf16a9ff5408f251640cc0735cad7926feb030ee02eb12304f2",
+    "frozen_context_native.py": "c19dbb51e3118ab94c79286208ee7c90ef01f352ed89576c859f89c03015e176",
+    "libfrozen_context_native.so": "c20fabfa5145c034a5fccbd8b082190152701acbfedc95ff6cf933372eb902a5"
+  },
+  "frozen_unix": 1798746976.0787895
+}
