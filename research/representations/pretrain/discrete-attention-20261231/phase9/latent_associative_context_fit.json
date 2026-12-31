@@ -1,0 +1,223 @@
+{
+  "budget": 39,
+  "winner_order": 3,
+  "rows": 5,
+  "wire_bytes": 39,
+  "wire_hex": "4358310305456c6c01695f4c69730161436c657202695a6d0b6e6c6501796874616e0264026c68",
+  "wire_sha256": "065c3dfa6046f74591467f594317ece2e002f2df651fbb7908cfacb48ce96e28",
+  "raw_gain_nat": 1018.4023100438608,
+  "net_nat": 802.1403897091568,
+  "exact_positive": true,
+  "direct_pair": {
+    "better": 147,
+    "tied": 188,
+    "worse": 0,
+    "modified_positions": 473
+  },
+  "orders": [
+    {
+      "order": 3,
+      "contexts": 3363,
+      "positive_rows": 124,
+      "best_net_nat": 802.1403897091568,
+      "best_wire_bytes": 39
+    },
+    {
+      "order": 4,
+      "contexts": 8406,
+      "positive_rows": 127,
+      "best_net_nat": 789.4479766778204,
+      "best_wire_bytes": 37
+    },
+    {
+      "order": 5,
+      "contexts": 14407,
+      "positive_rows": 74,
+      "best_net_nat": 656.6459248744231,
+      "best_wire_bytes": 39
+    },
+    {
+      "order": 6,
+      "contexts": 19894,
+      "positive_rows": 43,
+      "best_net_nat": 317.0499375790305,
+      "best_wire_bytes": 34
+    },
+    {
+      "order": 7,
+      "contexts": 25024,
+      "positive_rows": 17,
+      "best_net_nat": 136.96345577867396,
+      "best_wire_bytes": 37
+    },
+    {
+      "order": 8,
+      "contexts": 29502,
+      "positive_rows": 4,
+      "best_net_nat": 20.601671393460492,
+      "best_wire_bytes": 38
+    },
+    {
+      "order": 9,
+      "contexts": 33345,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 10,
+      "contexts": 36688,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 11,
+      "contexts": 39581,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 12,
+      "contexts": 42057,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 13,
+      "contexts": 44102,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 14,
+      "contexts": 45881,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 15,
+      "contexts": 47422,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 16,
+      "contexts": 48749,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 17,
+      "contexts": 49875,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 18,
+      "contexts": 50873,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 19,
+      "contexts": 51711,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 20,
+      "contexts": 52423,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 21,
+      "contexts": 53013,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 22,
+      "contexts": 53498,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 23,
+      "contexts": 53911,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 24,
+      "contexts": 54258,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 25,
+      "contexts": 54548,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 26,
+      "contexts": 54814,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 27,
+      "contexts": 55056,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 28,
+      "contexts": 55274,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 29,
+      "contexts": 55470,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 30,
+      "contexts": 55648,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    },
+    {
+      "order": 31,
+      "contexts": 55812,
+      "positive_rows": 0,
+      "best_net_nat": 0,
+      "best_wire_bytes": 0
+    }
+  ],
+  "seconds": 32.46896820400002
+}

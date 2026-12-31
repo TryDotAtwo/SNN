@@ -1,0 +1,119 @@
+{
+  "scope": "Exact full unmarked CLUTRR TRAIN, typed k=1 hard-cue role/hazard group only",
+  "docs": 335,
+  "raw_bytes": 62082,
+  "role_mode": 2,
+  "operation_k": 1,
+  "hazard_mode": 2,
+  "rows": [
+    {
+      "h_ticks": 1,
+      "g_ticks": 1,
+      "log_gain": 249.61570808395845,
+      "net_nat": 33.35378774925266,
+      "positive_exact": true
+    },
+    {
+      "h_ticks": 1,
+      "g_ticks": 2,
+      "log_gain": 19.24507251536852,
+      "net_nat": -197.01684781933363,
+      "positive_exact": false
+    },
+    {
+      "h_ticks": 1,
+      "g_ticks": 3,
+      "log_gain": -328.8889814972463,
+      "net_nat": -545.1509018319484,
+      "positive_exact": false
+    },
+    {
+      "h_ticks": 2,
+      "g_ticks": 1,
+      "log_gain": 246.2905325925276,
+      "net_nat": 30.028612257825444,
+      "positive_exact": true
+    },
+    {
+      "h_ticks": 2,
+      "g_ticks": 2,
+      "log_gain": 4.393277995226526,
+      "net_nat": -211.86864233947563,
+      "positive_exact": false
+    },
+    {
+      "h_ticks": 2,
+      "g_ticks": 3,
+      "log_gain": -286.4311571553262,
+      "net_nat": -502.6930774900284,
+      "positive_exact": false
+    },
+    {
+      "h_ticks": 3,
+      "g_ticks": 1,
+      "log_gain": 268.9761544778994,
+      "net_nat": 52.71423414319361,
+      "positive_exact": true
+    },
+    {
+      "h_ticks": 3,
+      "g_ticks": 2,
+      "log_gain": 128.6729970195447,
+      "net_nat": -87.58892331516108,
+      "positive_exact": false
+    },
+    {
+      "h_ticks": 3,
+      "g_ticks": 3,
+      "log_gain": -18.51819534657625,
+      "net_nat": -234.78011568128204,
+      "positive_exact": false
+    }
+  ],
+  "winner": {
+    "h_ticks": 3,
+    "g_ticks": 1,
+    "wire_bytes": 39,
+    "wire_hex": "4c523103090a200102020301030002277300012c00012e000e41434445474a4b4c4d5052535456",
+    "log_gain_nat": 268.9761544778994,
+    "net_nat": 52.71423414319361,
+    "positive_exact": true
+  },
+  "exact_fraction_group": {
+    "elapsed_cpu_wall_s": 264.76767746500263,
+    "compiler_s": 9.072977203861228,
+    "scalar_tests_updates": 29170544,
+    "peak_pending_entries": 27136,
+    "process_peak_rss_kib": 121832
+  },
+  "integer_control": {
+    "first_support_doc_index": 7,
+    "exact_rate_checks": 36,
+    "mode0": {
+      "fraction_s": 0.24694579299830366,
+      "integer_s": 0.09488237999903504,
+      "scale_bits": 454,
+      "copy_covered_bytes": 11
+    },
+    "mode1": {
+      "fraction_s": 0.0008173550013452768,
+      "integer_s": 0.0009336180082755163,
+      "scale_bits": 15,
+      "copy_covered_bytes": 0
+    },
+    "mode2": {
+      "fraction_s": 0.082834525994258,
+      "integer_s": 0.06509892000758555,
+      "scale_bits": 448,
+      "copy_covered_bytes": 11
+    }
+  },
+  "screen": {
+    "all_candidates": 960,
+    "pruned_exact_upper": 859,
+    "remaining": 101,
+    "pure_suffix_all_pruned": true
+  },
+  "flat_group_status": "Unresolved; executor transport reset before result collection; local cache vanished.",
+  "limitations": "Logs are floating diagnostic from exact Fraction scores; strict comparisons are exact. No global best or heldout claim."
+}

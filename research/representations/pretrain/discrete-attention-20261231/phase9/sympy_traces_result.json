@@ -1,0 +1,59 @@
+{
+  "source": {
+    "repo": "https://github.com/sympy/sympy",
+    "tag": "sympy-1.14.0",
+    "commit": "16fa855354eb7bcabd3fe10993841e03b1382692",
+    "archive": "https://codeload.github.com/sympy/sympy/tar.gz/16fa855354eb7bcabd3fe10993841e03b1382692",
+    "archive_sha256": "8b71feeebef29d749b993777ef893315239c3101c1ce31b349c1922895d55380",
+    "license": "BSD-3, separate third-party notices in pinned LICENSE (BSD/MIT); no raw corpus redistribution"
+  },
+  "primary_py": {
+    "files": 646,
+    "docs": 3587,
+    "duplicates": 5,
+    "train": {
+      "docs": 2022,
+      "bytes": 2153985,
+      "examples": 14975,
+      "has_output": 6213,
+      "strict_output": 6057,
+      "expression": 5983,
+      "operating_expr": 4900,
+      "nested_expr": 2589,
+      "digest": "ebc2e21a3d9f2abe08ea22b908facd7e386de6d905ec59073f31564a5dacfa5a"
+    },
+    "diag": {
+      "docs": 1565,
+      "bytes": 1363999,
+      "examples": 10159,
+      "has_output": 4450,
+      "strict_output": 4336,
+      "expression": 4275,
+      "operating_expr": 3845,
+      "nested_expr": 2116,
+      "digest": "a5b301cca5d54351238500e79d55b23bc27a6952836f6664ae0e8a8394701b5a"
+    },
+    "train_operator_types": 1998,
+    "train_atomic_operator_types": 1070,
+    "train_nested_pair_types": 2226,
+    "diag_cascade": {
+      "strict": 4336,
+      "exact_source_seen": 211,
+      "exact_target_seen": 1508,
+      "raw_target_inside_prefix": 494,
+      "nested": 2116,
+      "all_ops_seen": 544,
+      "all_ops_seen_atomically_depth1": 146,
+      "novel_nested_pair": 75,
+      "also_novel_source_shape": 75,
+      "also_novel_target": 51,
+      "also_no_exact_raw_target_in_prefix": 46,
+      "all_single_LF": 46,
+      "also_target_absent_any_train_raw_and_prefix": 33,
+      "finest_docs": 20,
+      "finest_ops": 29
+    },
+    "sealed_parsed": false
+  },
+  "frontier_and_rst": "{\n  \"kind\": \"py\",\n  \"frontier\": {\n    \"65536/65536\": {\n      \"train_docs\": 72,\n      \"train_bytes\": 65505,\n      \"diag_docs\": 57,\n      \"diag_bytes\": 65444,\n      \"atomic_types\": 48,\n      \"nested_types\": 107,\n      \"counts\": {\n        \"strict\": 193,\n        \"nested\": 98,\n        \"all_ops_atomic_seen\": 2,\n        \"new_nested_pair\": 2,\n        \"new_source_shape\": 2,\n        \"novel_exact_output_and_raw_prefix\": 1,\n        \"single_lf_line\": 1,\n        \"single_lf_no_literal_anywhere\": 1\n      },\n      \"strict_single_noliteral_docs\": 1,\n      \"strict_single_noliteral_operator_types\": 2,\n      \"train_digest\": \"6348ff99a5085af10ec8110c1c293e72a98baf45d8c85ba9151b2f23e4e4ebde\",\n      \"diag_digest\": \"3bf5d0ec081809cf595738c31c487fd9cb4fea38d5ecb8c42b6b4c7d9cb7ddc6\"\n    },\n    \"262144/65536\": {\n      \"train_docs\": 241,\n      \"train_bytes\": 262120,\n      \"diag_docs\": 57,\n      \"diag_bytes\": 65444,\n      \"atomic_types\": 152,\n      \"nested_types\": 358,\n      \"counts\": {\n        \"strict\": 193,\n        \"nested\": 98,\n        \"all_ops_atomic_seen\": 3,\n        \"new_nested_pair\": 3,\n        \"new_source_shape\": 3,\n        \"novel_exact_output_and_raw_prefix\": 2,\n        \"single_lf_line\": 2,\n        \"single_lf_no_literal_anywhere\": 2\n      },\n      \"strict_single_noliteral_docs\": 2,\n      \"strict_single_noliteral_operator_types\": 3,\n      \"train_digest\": \"7d3dc173e43a1a9ad257d95155886a62f017d0a3ff5a2e4633d0c43feaa5934c\",\n      \"diag_digest\": \"3bf5d0ec081809cf595738c31c487fd9cb4fea38d5ecb8c42b6b4c7d9cb7ddc6\"\n    },\n    \"262144/262144\": {\n      \"train_docs\": 241,\n      \"train_bytes\": 262120,\n      \"diag_docs\": 273,\n      \"diag_bytes\": 262020,\n      \"atomic_types\": 152,\n      \"nested_types\": 358,\n      \"counts\": {\n        \"strict\": 791,\n        \"nested\": 401,\n        \"all_ops_atomic_seen\": 8,\n        \"new_nested_pair\": 7,\n        \"new_source_shape\": 7,\n        \"novel_exact_output_and_raw_prefix\": 4,\n        \"single_lf_line\": 4,\n        \"single_lf_no_literal_anywhere\": 2\n      },\n      \"strict_single_noliteral_docs\": 2,\n      \"strict_single_noliteral_operator_types\": 3,\n      \"train_digest\": \"7d3dc173e43a1a9ad257d95155886a62f017d0a3ff5a2e4633d0c43feaa5934c\",\n      \"diag_digest\": \"ed0590a733953dbb8f4d1aa2c4381132d913ca3a18b37b0fc8f41fe7abeae78b\"\n    },\n    \"full/full\": {\n      \"train_docs\": 2022,\n      \"train_bytes\": 2153985,\n      \"diag_docs\": 1565,\n      \"diag_bytes\": 1363999,\n      \"atomic_types\": 1070,\n      \"nested_types\": 2226,\n      \"counts\": {\n        \"strict\": 4336,\n        \"nested\": 2116,\n        \"all_ops_atomic_seen\": 146,\n        \"new_nested_pair\": 75,\n        \"new_source_shape\": 75,\n        \"novel_exact_output_and_raw_prefix\": 46,\n        \"single_lf_line\": 46,\n        \"single_lf_no_literal_anywhere\": 33\n      },\n      \"strict_single_noliteral_docs\": 20,\n      \"strict_single_noliteral_operator_types\": 29,\n      \"train_digest\": \"ebc2e21a3d9f2abe08ea22b908facd7e386de6d905ec59073f31564a5dacfa5a\",\n      \"diag_digest\": \"a5b301cca5d54351238500e79d55b23bc27a6952836f6664ae0e8a8394701b5a\"\n    }\n  },\n  \"wall_s\": 10.02175133999998\n}\n{\n  \"kind\": \"rst\",\n  \"archive_sha\": \"8b71feeebef29d749b993777ef893315239c3101c1ce31b349c1922895d55380\",\n  \"source_revision\": \"16fa855354eb7bcabd3fe10993841e03b1382692\",\n  \"split\": \"sha256(repo_relative_file)[0]>>6: 0 diag, 1 sealed, 2/3 train\",\n  \"file_stats\": {\n    \"files\": 238,\n    \"docs\": 82\n  },\n  \"sides\": {\n    \"train\": {\n      \"docs\": 50,\n      \"bytes\": 795259,\n      \"examples\": 3185,\n      \"has_output\": 1464,\n      \"strict_output\": 1376,\n      \"expression\": 1353,\n      \"operating_expr\": 1002,\n      \"nested_expr\": 494,\n      \"docs_digest\": \"f7b05179692afba12dec997c22a9ae28fa3652683e4b522cfa9e9afb21b1cb33\"\n    },\n    \"diag\": {\n      \"docs\": 32,\n      \"bytes\": 393836,\n      \"examples\": 1398,\n      \"has_output\": 534,\n      \"strict_output\": 481,\n      \"expression\": 465,\n      \"operating_expr\": 382,\n      \"nested_expr\": 201,\n      \"docs_digest\": \"1aaede9dd4e8ef17abb6470b66ba5893d9542aeb89a64087eaf39273867eaaa6\"\n    }\n  },\n  \"train_operator_types\": 375,\n  \"train_atomic_operator_types\": 201,\n  \"train_nested_pair_types\": 446,\n  \"diagnostic_cascade\": {\n    \"strict\": 481,\n    \"source_seen\": 53,\n    \"want_seen\": 102,\n    \"want_raw_in_prefix\": 115,\n    \"nested_expr\": 201,\n    \"all_ops_seen\": 95,\n    \"all_ops_atomic_seen\": 37,\n    \"novel_nested_pair\": 11,\n    \"novel_shape_and_source\": 11,\n    \"also_novel_target\": 8,\n    \"also_no_literal_prefix_target\": 7\n  },\n  \"strict_ood_docs\": 4,\n  \"strict_ood_ops\": 13,\n  \"strict_ood_novel_pairs\": 7,\n  \"max_ood_operator_frequency\": 4,\n  \"sealed_parsed\": false\n}\n"
+}

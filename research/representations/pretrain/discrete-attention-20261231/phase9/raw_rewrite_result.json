@@ -1,0 +1,66 @@
+{
+  "train_bytes": 2153985,
+  "documents": 2022,
+  "rows": 70238,
+  "unique_input": 33797,
+  "generated_alignments": 144328,
+  "unique_open_rules": 143722,
+  "variable_supported": 458,
+  "literal_candidates": 47563,
+  "positive_generated_rules": 191,
+  "selection": {
+    "joint": {
+      "raw_gain": 122808.17138475968,
+      "net": 71903.44244443736,
+      "count": 123,
+      "active_sources": 331,
+      "code_bytes": 9057,
+      "modes": {
+        "open": 60,
+        "literal": 63
+      },
+      "matches": 6990,
+      "misses": 17756,
+      "actual_total_bytes": 9185,
+      "actual_net": 71875.71655721491,
+      "adopted": true
+    },
+    "open": {
+      "raw_gain": 75055.51798973703,
+      "net": 56152.0080815062,
+      "count": 61,
+      "active_sources": 329,
+      "code_bytes": 3348,
+      "modes": {
+        "open": 61
+      },
+      "matches": 4803,
+      "misses": 1274,
+      "actual_total_bytes": 3414,
+      "actual_net": 56124.2821942838,
+      "adopted": true
+    },
+    "literal": {
+      "raw_gain": 106158.0577229389,
+      "net": 58308.72155452486,
+      "count": 105,
+      "active_sources": 105,
+      "code_bytes": 8524,
+      "modes": {
+        "literal": 105
+      },
+      "matches": 6653,
+      "misses": 17230,
+      "actual_total_bytes": 8634,
+      "actual_net": 58280.99566730236,
+      "adopted": true
+    }
+  },
+  "timing": {
+    "prep": 5.555816854999989,
+    "proposal": 4.969876970999962,
+    "exact_score": 43.39221642200005,
+    "total": 53.919142736000026
+  },
+  "official_test": false
+}

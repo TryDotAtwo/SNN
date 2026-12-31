@@ -1,0 +1,30 @@
+{
+  "data": {
+    "pinned_csv_sha256": "433834e398432566ada893abf3345c1d330a9ad354372d8abced31deeec2c8a8",
+    "raw_train_digest": "53a559fba4dba2482b949af3152d293b38fe14cf3d88c4b101fd7ed79e2d0463",
+    "unmarked_digest": "aa2a6d2f56373789d21650ee9d94609d77292867839090af72cdbd42db7b96ab",
+    "docs": 335,
+    "raw_bytes": 65436,
+    "unmarked_bytes": 62082
+  },
+  "package_raw_bytes": 11478,
+  "baseline_raw_bytes": 11439,
+  "package_gzip_bytes": 8445,
+  "baseline_gzip_bytes": 8409,
+  "package_sha256": "db4b41c8528ec05496596f3db176daabff87f2ae4e40c67bd76d17d59a81e101",
+  "module_hex": "4c523103090a200102020301030002277300012c00012e000e41434445474a4b4c4d5052535456",
+  "gain_nat": 268.9761544778994,
+  "net_nat": 52.71423414319361,
+  "exact_positive": true,
+  "ratio_bits": [
+    37779,
+    37391
+  ],
+  "ratio_sha256": "03c3383c883342837c0e653487555805c9897575f532f3cd73bf2a61a03d108b",
+  "ledger": 5895088,
+  "peak_pending": 27136,
+  "max_scale_bits": 2065,
+  "compiler_s": 5.639434731999955,
+  "wall_s": 44.09584540200001,
+  "rss_kib": 85296
+}

@@ -1,0 +1,36 @@
+{
+  "data": {
+    "split": "pinned public TRAIN next contiguous chunk after fit335",
+    "raw_docs": 341,
+    "raw_bytes": 65342,
+    "unmarked_bytes": 61884,
+    "raw_digest": "55f5bda0aaa8fbf93eb2b48be55845e58eb5a5891a6ae4ff6a1efb632ee9008f",
+    "unmarked_digest": "02d573377fb145492834d1e023a7dc44104d763e974fecb309d5cfcb530fe609",
+    "exact_unmarked_doc_content_overlap_with_fit": 0,
+    "pinned_csv_sha256": "433834e398432566ada893abf3345c1d330a9ad354372d8abced31deeec2c8a8"
+  },
+  "frozen_checkpoint_sha256": "db4b41c8528ec05496596f3db176daabff87f2ae4e40c67bd76d17d59a81e101",
+  "module_raw_bytes": 39,
+  "base_bpb": 2.3377771264397382,
+  "model_bpb": 2.3351528640988897,
+  "raw_gain_nat": 112.56699863680115,
+  "exact_positive_vs_base": true,
+  "net_if_charge_once_here_nat": -103.69492169790101,
+  "exact_positive_if_charge_once": false,
+  "paired_docs": {
+    "better": 94,
+    "tied": 0,
+    "worse": 247
+  },
+  "ratio_bits": [
+    33096,
+    32934
+  ],
+  "ratio_sha256": "4cb3cc581538d591deb04b966c22bfa0aa4894d833cdc031b44a3fcd0dae8698",
+  "ledger": 3682034,
+  "peak_pending": 43776,
+  "max_scale_bits": 1275,
+  "compiler_s": 6.021646697000278,
+  "wall_s": 30.618503947000022,
+  "rss_kib": 98636
+}

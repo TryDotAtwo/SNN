@@ -1,0 +1,23 @@
+{
+  "global": {
+    "bpb": {
+      "native": 2.668007882474169,
+      "fixed": 2.293888638488664,
+      "spike": 2.2146413727462524,
+      "slab": 2.2122375265924057,
+      "hindsight": 2.1999155954911536
+    },
+    "weighted_hindsight_alpha": 0.049746273951763564,
+    "documents": 144,
+    "raw_bytes": 59904,
+    "max_doc": 416,
+    "n_scopes": 144,
+    "rows": 12489984,
+    "peak_posterior_coeffs": 417,
+    "max_native_regret_nats": 0,
+    "max_noharm_excess_nats": -116.69473616025624,
+    "max_general_bound_excess_nats": -2.4676651151818474,
+    "wall_for_guard_controls_s": 1.6732086840000022
+  },
+  "profile_wall_s": 1.6539531150000073
+}

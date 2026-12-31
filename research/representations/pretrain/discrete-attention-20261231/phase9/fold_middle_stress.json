@@ -1,0 +1,23 @@
+{
+  "checkpoint_sha": "011501819c7c46f47a2ad4927d78bff9cd6d1895c2297dc1a90d49330b7ce7a0",
+  "raw_digest": "b45d01beb8d2b4b9865b11097dba03d918fe4de9c945d93d923a503083d0b194",
+  "results": {
+    "3": {
+      "correct": 18,
+      "total": 18,
+      "all_orbits_correct": 3,
+      "orbits": 3,
+      "distinct_targets_per_orbit": 3
+    },
+    "4": {
+      "correct": 72,
+      "total": 72,
+      "all_orbits_correct": 3,
+      "orbits": 3,
+      "distinct_targets_per_orbit": 4
+    }
+  },
+  "greedy_cap": 11,
+  "no_refit": true,
+  "final_opened": false
+}

@@ -1,0 +1,21 @@
+{
+  "joint": {
+    "bytes": 9185,
+    "rules": 123,
+    "sha256": "ebb6ae01746c96053224255f8853182f5995fc18252c6c3eccddee7536afafcf",
+    "replayed_gain": 122808.17138476159
+  },
+  "open": {
+    "bytes": 3414,
+    "rules": 61,
+    "sha256": "f3363f2591875ffd187a4d8077f2dd72129aac777b41e56945eac716be0a2aa6",
+    "replayed_gain": 75055.51798973855
+  },
+  "literal": {
+    "bytes": 8634,
+    "rules": 105,
+    "sha256": "4991fe9162b1ee279e26aca9fd2a79e78cd0172d91bfe308df7fa76a09760999",
+    "replayed_gain": 106158.05772294026
+  },
+  "norm_err": 2.220446049250313e-16
+}

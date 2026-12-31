@@ -1,0 +1,86 @@
+{
+  "2": {
+    "global": {
+      "bpb": {
+        "native": 3.0942492009229547,
+        "fixed": 3.0585137832667564,
+        "spike": 3.0449763565400905,
+        "slab": 3.056645811880145,
+        "hindsight": 3.0273769156589148
+      },
+      "weighted_hindsight_alpha": 0.0243404318889652,
+      "documents": 114,
+      "raw_bytes": 19560,
+      "max_doc": 653,
+      "n_scopes": 114,
+      "rows": 2920737,
+      "peak_posterior_coeffs": 654,
+      "max_native_regret_nats": 0.6888829458528676,
+      "max_noharm_excess_nats": -0.004264234707077708,
+      "max_general_bound_excess_nats": -1.2916630204333384,
+      "wall_for_guard_controls_s": 0.3732623799999999
+    },
+    "active_only_scope": {
+      "bpb": {
+        "native": 3.0942492009229547,
+        "fixed": 3.0585137832667564,
+        "spike": 3.047992219184497,
+        "slab": 3.069398461882808,
+        "hindsight": 3.0228109651106077
+      },
+      "weighted_hindsight_alpha": 0.0254594575242036,
+      "documents": 114,
+      "raw_bytes": 19560,
+      "max_doc": 653,
+      "n_scopes": 225,
+      "rows": 2031136,
+      "peak_posterior_coeffs": 655,
+      "max_native_regret_nats": 1.3601123001255928,
+      "max_noharm_excess_nats": -0.01374259665914035,
+      "max_general_bound_excess_nats": -2.5446488913120984,
+      "wall_for_guard_controls_s": 0.4053342809999947
+    }
+  },
+  "4": {
+    "global": {
+      "bpb": {
+        "native": 2.8195573279130026,
+        "fixed": 2.740588184733103,
+        "spike": 2.694203156749035,
+        "slab": 2.6960582327382623,
+        "hindsight": 2.6706885536824405
+      },
+      "weighted_hindsight_alpha": 0.04749812764649087,
+      "documents": 114,
+      "raw_bytes": 19560,
+      "max_doc": 653,
+      "n_scopes": 114,
+      "rows": 2920737,
+      "peak_posterior_coeffs": 654,
+      "max_native_regret_nats": 0.6846536634536164,
+      "max_noharm_excess_nats": -0.00849351710632884,
+      "max_general_bound_excess_nats": -1.00011584528743,
+      "wall_for_guard_controls_s": 0.3739528229999962
+    },
+    "active_only_scope": {
+      "bpb": {
+        "native": 2.8195573279130026,
+        "fixed": 2.740588184733103,
+        "spike": 2.6974166346833472,
+        "slab": 2.7049770426051167,
+        "hindsight": 2.6638141814837017
+      },
+      "weighted_hindsight_alpha": 0.04906410644018155,
+      "documents": 114,
+      "raw_bytes": 19560,
+      "max_doc": 653,
+      "n_scopes": 225,
+      "rows": 2031136,
+      "peak_posterior_coeffs": 655,
+      "max_native_regret_nats": 1.3351120061284973,
+      "max_noharm_excess_nats": -0.013373795008900902,
+      "max_general_bound_excess_nats": -2.452168314267551,
+      "wall_for_guard_controls_s": 0.3904296340000002
+    }
+  }
+}
