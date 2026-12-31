@@ -1,0 +1,153 @@
+{
+  "scope": "FIT-only exact grammar with adaptive raw emissions, original COPY comparator; row proposals from typed triples, full paid raw replay",
+  "prep": [
+    {
+      "C": 1,
+      "K": 2,
+      "kind": "rowless",
+      "compiler": {
+        "route": "complete compiled type phrase table",
+        "bytes": 10404,
+        "memo_cells": 5
+      },
+      "seconds": 0.002732809000008274
+    },
+    {
+      "C": 1,
+      "K": 3,
+      "kind": "rowless",
+      "compiler": {
+        "route": "complete compiled type phrase table",
+        "bytes": 10468,
+        "memo_cells": 9
+      },
+      "seconds": 0.0015723479955340736
+    },
+    {
+      "C": 2,
+      "K": 2,
+      "kind": "rowless",
+      "compiler": {
+        "route": "complete compiled type phrase table",
+        "bytes": 10660,
+        "memo_cells": 10
+      },
+      "seconds": 0.002015759004279971
+    },
+    {
+      "C": 2,
+      "K": 3,
+      "kind": "rowless",
+      "compiler": {
+        "route": "complete compiled type phrase table",
+        "bytes": 11172,
+        "memo_cells": 25
+      },
+      "seconds": 0.0027121480015921406
+    },
+    {
+      "C": 2,
+      "kind": "all single dyadic row proposal",
+      "completed": 8,
+      "possible": 8,
+      "surrogate_gain": 69.54787690070953,
+      "seconds": 0.026102882002305705
+    },
+    {
+      "C": 2,
+      "K": 3,
+      "kind": "row",
+      "compiler": {
+        "route": "complete compiled type phrase table",
+        "bytes": 11172,
+        "memo_cells": 25
+      },
+      "seconds": 0.002610980998724699
+    },
+    {
+      "C": 4,
+      "K": 2,
+      "kind": "rowless",
+      "compiler": {
+        "route": "complete compiled type phrase table",
+        "bytes": 11556,
+        "memo_cells": 26
+      },
+      "seconds": 0.004732262998004444
+    },
+    {
+      "C": 4,
+      "K": 3,
+      "kind": "rowless",
+      "compiler": {
+        "route": "complete compiled type phrase table",
+        "bytes": 15652,
+        "memo_cells": 111
+      },
+      "seconds": 0.010057964995212387
+    },
+    {
+      "C": 4,
+      "kind": "all single dyadic row proposal",
+      "completed": 64,
+      "possible": 64,
+      "surrogate_gain": 19403.40024158894,
+      "seconds": 0.8043679800030077
+    },
+    {
+      "C": 4,
+      "K": 3,
+      "kind": "row",
+      "compiler": {
+        "route": "complete compiled type phrase table",
+        "bytes": 15652,
+        "memo_cells": 111
+      },
+      "seconds": 0.012348452997684944
+    }
+  ],
+  "generated": 152,
+  "start_hash": "53ebfcbc85db1181bc5f15edfb00682148080ec846714f28e66431bda55f6b46",
+  "copy_checkpoint_sha": "9aedf8121ba58cfc37427fbb819cd3fdca7fc18d72f93ed0b88e9553ac6fbb6a",
+  "base": {
+    "depth": 5,
+    "capacity": 83576472,
+    "bytes": 9,
+    "raw_NLL": [
+      "4025685117426767/4294967296",
+      "251605319839173/268435456"
+    ],
+    "paid_NLL": [
+      "4025994355072079/4294967296",
+      "251624647192005/268435456"
+    ],
+    "paid_display": [
+      937374.8570382779,
+      937374.8570382781
+    ],
+    "wall": 2.7591038870014017,
+    "state": {
+      "kind": "ppm_state",
+      "depth": 5,
+      "capacity_bytes": 83576472,
+      "used_bytes": 5155188,
+      "dropped": 0
+    }
+  },
+  "copy": {
+    "K": 26,
+    "a": 63,
+    "b": 1,
+    "bytes": 17,
+    "paid_gain": [
+      "2245182489149/134217728",
+      "71845839652769/4294967296"
+    ],
+    "paid_display": [
+      16727.913090206683,
+      16727.913090206916
+    ],
+    "wall": 0.437134
+  },
+  "preparation_seconds": 1.042766220998601
+}

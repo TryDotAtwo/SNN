@@ -1,0 +1,41 @@
+{
+  "scope": "prospective final single official rule12 TEST, no post-test adaptation",
+  "archive_md5": "6aeda25d56251328dcdca0b23b4abe0a",
+  "train_member_sha": "dc67629ed60e0b2348663edc4315f4fef85ab358acee60dcba271797e25be913",
+  "test_member": "comp_r10_n100_ov/train/rule_12/test.jsonl",
+  "models": {
+    "weighted": {
+      "path": "graphlog_rule12_wca_weighted.bin",
+      "sha": "a2db0500eab783e2239763bcda7649ca32610743066f914317e92e5d6e6664bd",
+      "bytes": 533
+    },
+    "unweighted": {
+      "path": "graphlog_rule12_wca_unweighted.bin",
+      "sha": "0d9a82065df54ba8627f07863f441dd4cd1d2521a573be8bf27fb01900b33d53",
+      "bytes": 515
+    },
+    "bag": {
+      "path": "graphlog_rule12_raw_model_bag.bin",
+      "sha": "8a02fd6944b3680431d781d8bb7c004d4761f74b945697cce5ce85bd1d455259",
+      "bytes": 1335
+    },
+    "lookup": {
+      "path": "graphlog_rule12_raw_model_lookup.bin",
+      "sha": "60b99d9692460f6c8c62a0d3a5a02c903111e10af49efa1135fecba7ff29bced",
+      "bytes": 424
+    }
+  },
+  "source_hashes": {
+    "weighted_graph_eval_frozen.py": "37cebe6dec2001dac849c179c875dc279ccbf1de901e12b0620e57dc41fcdd10",
+    "weighted_raw_graph.py": "6f3c6d9b34bee937258d48ede2852ed9b790d41d953d42952fdd39e13378696a",
+    "weighted_composition_chart.py": "971e32a6441f79ad8ee82e1faf61455d8071c0b2a885c167ecad9dce5aaed292",
+    "raw_graph_role_deploy.py": "7876a79f27f2dd220984bc466e6c033cf18a9a86d572faf5047a4931cd1fd42e",
+    "raw_graph_role_fit.py": "cfb0d92c1f74cd6aacff0fa743c32474e96c2f3043ad14748cda4eda5534504e",
+    "raw_record_schema.py": "3be54a13cf946e309aa2793a046a20b5482338ba1d5a28c872ab0017cef233fd",
+    "graphlog_raw_eval_frozen.py": "5eb64313ee794a9497e823d17fcb7fd61e33ad3d0ad299504794c631834379c7",
+    "binary_composition_learning.py": "73035fe3b36aa78a40bf3103c6490c717f6372bfdce6d415afc8046adb8545cc",
+    "integer_composition_chart.py": "81b8912bb9b273a6acf8c6505b1628215b6f10a28ed888e3af58664adaf795b0",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "raw_graph_controls.py": "8945b4d8b13f185a0d3b50d816515d5a1c9eb971503b80ddfdd55c299c5602a8"
+  }
+}
