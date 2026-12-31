@@ -1,0 +1,39 @@
+{
+  "fit_sha256": "342101e20ec452f5ec8d403c8dac274a682a169aba266ec4c7bd9c16fbc13a35",
+  "base_sha256": "a273f6a7559182dca7d792e5f86ce60a053cc3da0fd664387d2c6b124de05e25",
+  "events": 11062392,
+  "context_capacity": 23414,
+  "cap": 299,
+  "activation_fraction_bits": 13,
+  "head_bytes": 0,
+  "gate": [
+    0,
+    0
+  ],
+  "shape": {
+    "method": "sparse neutral score DP",
+    "query_nonzero": 31,
+    "key_nonzero": 60,
+    "entry_bytes": 282,
+    "conservative_overhead": 16
+  },
+  "refinement_steps": 2,
+  "refinement_stop": "stable",
+  "proposal_seconds": 1.4137475179959438,
+  "prepare_seconds": 4.398016459999781,
+  "paid_lower_bits": "0",
+  "paid_upper_bits": "0",
+  "selector": {
+    "status": "optimal certified",
+    "global_upper": "0",
+    "derivative_calls": 1,
+    "trials": [],
+    "seconds": 0.08883697199780727
+  },
+  "total_seconds": 4.487495209999906,
+  "peak_rss_kib": 340776,
+  "ledger_sha256": "5b11bcafd78bd8ad6bc2a084a65666104ba7a80f41317a3f6d008b2a221ccc7d",
+  "scope": "FIT only, same frozen CTP1, prereg base-residual architecture pivot, ATB retained; no heldout",
+  "remaining_cap_after_ATB_seconds": 248.79821245799394,
+  "total_seconds_with_control": 4.492722071998287
+}

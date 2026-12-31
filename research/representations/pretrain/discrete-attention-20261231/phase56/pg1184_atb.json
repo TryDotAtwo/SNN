@@ -1,0 +1,41 @@
+{
+  "fit_sha256": "342101e20ec452f5ec8d403c8dac274a682a169aba266ec4c7bd9c16fbc13a35",
+  "base_sha256": "a273f6a7559182dca7d792e5f86ce60a053cc3da0fd664387d2c6b124de05e25",
+  "events": 11062392,
+  "context_capacity": 23414,
+  "cap": 299,
+  "preflight_seconds": 0.3074935729964636,
+  "optimistic_slope_upper": "265756528382479779669677/72057594037927936",
+  "proposal_seconds": 0.6183766219983227,
+  "prepare_seconds": 1.12807791299565,
+  "shape": {
+    "method": "sparse neutral score DP",
+    "query_nonzero": 49,
+    "key_nonzero": 44,
+    "entry_bytes": 283,
+    "conservative_overhead": 16,
+    "refinement_steps": 1,
+    "refinement_stop": "stable",
+    "measured_gate_reserve_seconds": 3.4197135390204494
+  },
+  "head_bytes": 0,
+  "gate": [
+    0,
+    0
+  ],
+  "paid_lower_bits": "0",
+  "paid_upper_bits": "0",
+  "selector": {
+    "status": "optimal OFF",
+    "global_upper": "0",
+    "derivative_calls": 1,
+    "trials": [],
+    "seconds": 0.10299805699469289
+  },
+  "total_seconds": 1.2313015510007972,
+  "peak_rss_kib": 340844,
+  "ledger_sha256": "5b11bcafd78bd8ad6bc2a084a65666104ba7a80f41317a3f6d008b2a221ccc7d",
+  "shared_cap_bytes": 299,
+  "table_capacity_bytes": 3569930424,
+  "scope": "FIT only, frozen CTP1, actual paid bound, no heldout"
+}

@@ -1,0 +1,25 @@
+{
+ "checks": 97,
+ "wall": 0.3336819230025867,
+ "cp": "4c524d3102616203020201020102030201040403030522042917",
+ "wire": 26,
+ "raw_aaa_complete": "307105954313/42949672960000",
+ "raw_aaa_prefix": "253009303/4194304000",
+ "raw_aaa_states": 32,
+ "raw_aaa_edges": 195,
+ "tagged_states": 52,
+ "tagged_edges": 219,
+ "complete_quotient_states": 15,
+ "complete_quotient_edges": 185,
+ "posterior_read_count": "65924451000/307105954313",
+ "posterior_birth_count": "321311327171/307105954313",
+ "lineage_read_cells": 3,
+ "lineage_birth_cells": 12,
+ "length3_quotient": "265382922093/5368709120000",
+ "persistent_ratio_bound": [
+  "25514396525973945577053/26883613280954391548803",
+  "420975652554879603159/401247959417229724609"
+ ],
+ "persistent_ratio_actual": "27131887098744390776253/26883613280954391548803",
+ "control_only": true
+}

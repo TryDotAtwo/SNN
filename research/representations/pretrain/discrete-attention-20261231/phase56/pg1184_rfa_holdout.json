@@ -1,0 +1,58 @@
+{
+  "static": {
+    "full_bytes": 65165,
+    "module_bytes": 30,
+    "raw_gain_ticks": [
+      3573946943819,
+      3618342999257
+    ],
+    "paid_gain_ticks": [
+      -549221660341,
+      -504825604903
+    ],
+    "tick_bits": 34,
+    "raw_gain_interval_bits": [
+      208.0310918285395,
+      210.6152823693701
+    ],
+    "paid_gain_interval_bits": [
+      -31.968908171460498,
+      -29.384717630629893
+    ],
+    "seconds": 0.8862623169989092,
+    "sha256": "accb6923b3afb7b9ee8a48af023a408862918b9262eae93880c923dba7e50636",
+    "states": 2
+  },
+  "recurrent": {
+    "full_bytes": 65173,
+    "module_bytes": 38,
+    "raw_gain_ticks": [
+      52885088584999,
+      52943184528394
+    ],
+    "paid_gain_ticks": [
+      47662408353063,
+      47720504296458
+    ],
+    "tick_bits": 34,
+    "raw_gain_interval_bits": [
+      3078.3173037343076,
+      3081.698932707892
+    ],
+    "paid_gain_interval_bits": [
+      2774.3173037343076,
+      2777.698932707892
+    ],
+    "seconds": 1.1601010259983013,
+    "sha256": "2a2a68fa34318ea3f75f27ef093f08f3a92f7727dc5140786397afbdb100ac42",
+    "states": 2
+  },
+  "scope": "single frozen external-length heldout, no fit; same primary CTP ledger",
+  "input_sha256": "810b9d4c88e6af964e8e40344319f248a7ae3ebf5e2e4a9a55aaa7544aa1a244",
+  "input_bytes": 1382799,
+  "ledger_sha256": "bc86e035f0a5ec6d85512707ab0302e7013f785e0348d1ecdebb685a096d7b41",
+  "table_h": 10,
+  "score_precision": 34,
+  "total_seconds": 2.8040356310011703,
+  "peak_RSS_KiB": 242460
+}

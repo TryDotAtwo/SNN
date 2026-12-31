@@ -1,0 +1,58 @@
+{
+  "source_sha256": "99245b8f3f6b637a3670d37305bb1ba52003f05797b6638571562999fd623f9c",
+  "fit_sha256": "342101e20ec452f5ec8d403c8dac274a682a169aba266ec4c7bd9c16fbc13a35",
+  "fit_bytes": 1382799,
+  "heldout_start_body_offset": 1382799,
+  "heldout_bytes": 1382799,
+  "primary": "recurrent RFA1 fixed by certified paid FIT gain vs base+static before heldout",
+  "head_cap_bytes": 299,
+  "models": [
+    {
+      "name": "base",
+      "path": "pg1184_ctp.bin",
+      "bytes": 65135,
+      "sha256": "a273f6a7559182dca7d792e5f86ce60a053cc3da0fd664387d2c6b124de05e25"
+    },
+    {
+      "name": "expanded",
+      "path": "pg1184_ctp_expand299_final.bin",
+      "bytes": 65434,
+      "sha256": "306fcbf12bf7cb7fcdbef4205892ad7d9205fbfcd94ac29ead081d606cc6483a"
+    },
+    {
+      "name": "static",
+      "path": "pg1184_rfa.static.bin",
+      "bytes": 65165,
+      "sha256": "accb6923b3afb7b9ee8a48af023a408862918b9262eae93880c923dba7e50636"
+    },
+    {
+      "name": "recurrent",
+      "path": "pg1184_rfa.recurrent.bin",
+      "bytes": 65173,
+      "sha256": "2a2a68fa34318ea3f75f27ef093f08f3a92f7727dc5140786397afbdb100ac42"
+    }
+  ],
+  "negative_arms": {
+    "ATB1": "OFF exact offered-provider gate",
+    "ATC1": "OFF exact paid gate",
+    "HCI2": "all441 admitted menu pruned",
+    "latent_object": "no full fit feasible"
+  },
+  "evaluation": "single fresh BOS continuous external length MSB bit panel, frozen models, no tuning or selection after heldout",
+  "evaluator_sha256": {
+    "materialize_pg1184_heldout.py": "b4cdb1a85751029d10e619a92a1e58bbd70a62318f95b2dd68e3a8729b646098",
+    "ctw_eval_frozen.py": "55612f9f96364843ba169bee05e5b8a5c7d6fc2791f6c4c28fa3c25134ca1110",
+    "pg1184_rfa_eval_frozen.py": "fedf0d3cae017e2f45e5f70a572ef5e568524cc86c082aa57202b6c956f63171",
+    "residual_raw.py": "eb3b7ebdc1c32c7bb2f77dee40a83833a58c6dd3f31de238a8aca5dda54908a4",
+    "residual_raw_native.cpp": "f51c7a9a4fefc3441e01525e17b65a01d69f2ec5ca31165798151808e8597581",
+    "libresidual_raw.so": "e0ed054715c089ad25dafd2298f06d27e7c265cc4915b7eb62a257b6edc03ad1"
+  },
+  "primary_FIT_paid_gain_interval_bits": [
+    2761.7214715060545,
+    2765.0652547218488
+  ],
+  "static_FIT_paid_gain_interval_bits": [
+    143.86139688955154,
+    146.44337960437406
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "base_bytes": 65135,
+  "base_ledger_bytes": 132748704,
+  "base_paid_optimum_context_reinvestment_fit_bound": "Any reachable same-menu CTP1 +E code raw gain<=8E (global exact base paid optimum); actual expanded freeze still required before any prospective score.",
+  "base_sha256": "a273f6a7559182dca7d792e5f86ce60a053cc3da0fd664387d2c6b124de05e25",
+  "baseline_time_bound": 288.9708002709958,
+  "common_head": {
+    "hex": "524641310100000002ca2f312a2b65672f30",
+    "lower_bits": 52.52634537097765,
+    "states": 1,
+    "upper_bits": 55.06027273653308,
+    "wire_bytes": 18
+  },
+  "common_head_seconds": 6.588511741007096,
+  "equal_marginal_arm_seconds_cap": 115.90925507649808,
+  "extension_cap_bytes": 299,
+  "fit_sha256": "342101e20ec452f5ec8d403c8dac274a682a169aba266ec4c7bd9c16fbc13a35",
+  "logical_memory_cap": 3894542336,
+  "paired_paid_gain_over_static_bits_interval": [
+    2615.2780919016805,
+    2621.203857832297
+  ],
+  "peak_RSS_KiB": 542516,
+  "preparation_seconds": 1.060014640002919,
+  "qualifies_for_separate_frozen_panel": true,
+  "raw_bytes": 1382799,
+  "recurrent": {
+    "fit": {
+      "checked": 17,
+      "complete_offered_scan": false,
+      "edits": [],
+      "growth": [],
+      "offered": 18,
+      "seconds": 108.90628236500197,
+      "updates": [
+        [
+          "joint seed",
+          {
+            "hex": "52464131020000020a039c000277200f5e6f4950514a17163d43029d0b0f6d671f205d5f7c7f",
+            "lower_bits": 2742.225433382555,
+            "states": 2,
+            "upper_bits": 2745.5702731727506,
+            "wire_bytes": 38
+          }
+        ],
+        [
+          "joint seed",
+          {
+            "hex": "52464131020000020d039c0002770f075e6f4950514a17165159029d5d7f6d671f205d5f7c7f",
+            "lower_bits": 2761.7214715060545,
+            "states": 2,
+            "upper_bits": 2765.0652547218488,
+            "wire_bytes": 38
+          }
+        ]
+      ]
+    },
+    "full_bytes": 65173,
+    "full_checkpoint": "pg1184_rfa.recurrent.bin",
+    "module_bytes": 38,
+    "sha256": "2a2a68fa34318ea3f75f27ef093f08f3a92f7727dc5140786397afbdb100ac42",
+    "summary": {
+      "hex": "52464131020000020d039c0002770f075e6f4950514a17165159029d5d7f6d671f205d5f7c7f",
+      "lower_bits": 2761.7214715060545,
+      "states": 2,
+      "upper_bits": 2765.0652547218488,
+      "wire_bytes": 38
+    }
+  },
+  "remaining_logical_fit_payload": 3758733057,
+  "scope": "same official PG1184 FIT only; frozen CTP1 exact observed ledger, one continuous document; no reserve read",
+  "seed": {
+    "admitted_records": 46665,
+    "field_updates": 4513452672,
+    "intervals": 141045396,
+    "logical_bytes": 367003448,
+    "merges": 141045498,
+    "offers_done": 51918,
+    "records": 46665,
+    "required_records": 51918,
+    "scratch_bytes": 11345272,
+    "seconds": 10.537428326002555,
+    "status": "complete"
+  },
+  "seed_offer_counts": {
+    "recurrent": {
+      "nondegenerate": 41412,
+      "upper_can_beat_shared_head": 41412
+    },
+    "static": {
+      "nondegenerate": 5253,
+      "upper_can_beat_shared_head": 5253
+    }
+  },
+  "static": {
+    "fit": {
+      "checked": 17,
+      "complete_offered_scan": false,
+      "edits": [],
+      "growth": [],
+      "offered": 18,
+      "seconds": 123.63194322300114,
+      "updates": [
+        [
+          "joint seed",
+          {
+            "hex": "52464131020100024a015f0102ca464953556d6f5d5f02520b0401020d28",
+            "lower_bits": 135.50730533199385,
+            "states": 2,
+            "upper_bits": 138.08715974184452,
+            "wire_bytes": 30
+          }
+        ],
+        [
+          "joint seed",
+          {
+            "hex": "52464131020100024c015f0102ca46497c7f6d6f5d5f02520b0437670613",
+            "lower_bits": 143.86139688955154,
+            "states": 2,
+            "upper_bits": 146.44337960437406,
+            "wire_bytes": 30
+          }
+        ]
+      ]
+    },
+    "full_bytes": 65165,
+    "full_checkpoint": "pg1184_rfa.static.bin",
+    "module_bytes": 30,
+    "sha256": "accb6923b3afb7b9ee8a48af023a408862918b9262eae93880c923dba7e50636",
+    "summary": {
+      "hex": "52464131020100024c015f0102ca46497c7f6d6f5d5f02520b0437670613",
+      "lower_bits": 143.86139688955154,
+      "states": 2,
+      "upper_bits": 146.44337960437406,
+      "wire_bytes": 30
+    }
+  },
+  "status": "FIT paid recurrent qualified",
+  "table": {
+    "all_gain_width_upper_bits": 5.280110891908407,
+    "h": 10,
+    "r": 34,
+    "table_bytes": 16400,
+    "u": 38
+  },
+  "total_seconds": 250.7514776790049,
+  "total_seconds_cap": 250.03,
+  "whole_cap_bytes": 65434,
+  "exact_gain_ticks_recovered_from_binary_grid_display": {
+    "Q": 17179869184,
+    "common": [
+      902395742187,
+      945928282849
+    ],
+    "static": [
+      2471519979190,
+      2515878104466
+    ],
+    "recurrent": [
+      47446013603118,
+      47503459361345
+    ]
+  },
+  "provenance": {
+    "ledger_sha256": "5b11bcafd78bd8ad6bc2a084a65666104ba7a80f41317a3f6d008b2a221ccc7d",
+    "ledger_file_bytes": 132748752,
+    "context_capacity": 23414,
+    "frame": "one continuous FIT [0,1382799], MSB-first external length"
+  }
+}

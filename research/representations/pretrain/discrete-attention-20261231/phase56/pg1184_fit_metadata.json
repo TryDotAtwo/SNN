@@ -1,0 +1,12 @@
+{
+  "url": "https://www.gutenberg.org/cache/epub/1184/pg1184.txt",
+  "source_bytes": 2785469,
+  "source_sha256": "99245b8f3f6b637a3670d37305bb1ba52003f05797b6638571562999fd623f9c",
+  "body_start": 958,
+  "body_end": 2766557,
+  "body_bytes": 2765599,
+  "midpoint": 1382799,
+  "fit_bytes": 1382799,
+  "fit_sha256": "342101e20ec452f5ec8d403c8dac274a682a169aba266ec4c7bd9c16fbc13a35",
+  "scope": "FIT only written; heldout bytes discarded, no scoring"
+}

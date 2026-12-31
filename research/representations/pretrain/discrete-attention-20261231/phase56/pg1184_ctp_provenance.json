@@ -1,0 +1,10 @@
+{
+  "fit_sha256": "342101e20ec452f5ec8d403c8dac274a682a169aba266ec4c7bd9c16fbc13a35",
+  "checkpoint_sha256": "a273f6a7559182dca7d792e5f86ce60a053cc3da0fd664387d2c6b124de05e25",
+  "events_sha256": "5b11bcafd78bd8ad6bc2a084a65666104ba7a80f41317a3f6d008b2a221ccc7d",
+  "events_bytes": 132748752,
+  "raw_bits": 11062392,
+  "context_capacity": 23414,
+  "frame": "MSB-first continuous external length, FIT only",
+  "scope": "final CTP1 exact ledger, no heldout"
+}
