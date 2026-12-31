@@ -1,0 +1,49 @@
+{
+  "controls": 240,
+  "benchmark": {
+    "rows": 12,
+    "distinct_types": 3,
+    "observed_events": 24,
+    "multiplicity_seconds": 0.11461388200041256,
+    "labelled_seconds": 1.9498100239979976,
+    "actual_multiplicity_stats": {
+      "states": 115,
+      "edges": 1970,
+      "cluster_integrals": 124,
+      "cluster_total_degree": 1500,
+      "cluster_cache_hits": 1846,
+      "state_cache_hits": 1896
+    },
+    "labelled_DP_states": 2048,
+    "labelled_block_edges": 90621,
+    "multiplicity_initial_states_bound": 125,
+    "labelled_states_bound": 4096,
+    "bounded_stats": {
+      "states": 10,
+      "edges": 100,
+      "cluster_integrals": 89,
+      "cluster_total_degree": 650,
+      "states_deferred": 84,
+      "cluster_degree_deferred": 11,
+      "edges_deferred": 3
+    },
+    "bound_lower_positive": true,
+    "bound_contains_exact": true,
+    "full_active_wire_bytes": 121,
+    "one_active_eleven_closed_wire_bytes": 49,
+    "exact_same_cluster": 0.486747367185991,
+    "exact_different_cluster": 0.32383535224040516,
+    "prior_same_cluster": 0.4,
+    "all_exact": true,
+    "peak_RSS_KiB": 13440,
+    "source": "constructed only"
+  },
+  "association_counterexample": {
+    "first": "(3,1),(1,2)",
+    "second": "(3,2),(1,1)",
+    "both_all_shared_monic_integral": "27/560",
+    "first_fresh_probability": "14153/27600",
+    "second_fresh_probability": "454/885",
+    "same_per_symbol_offset_multiset": true
+  }
+}

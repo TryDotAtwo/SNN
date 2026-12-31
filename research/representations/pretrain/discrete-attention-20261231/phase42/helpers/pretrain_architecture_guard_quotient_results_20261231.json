@@ -1,0 +1,53 @@
+{
+  "controls": 4965,
+  "threshold_blocks": 4,
+  "threshold_seconds": 0.0092646010016324,
+  "threshold_stats": {
+    "max_blocks": 4,
+    "max_parts": 4,
+    "rounds": 3,
+    "refinement_intersections": 58
+  },
+  "threshold_solver": {
+    "sat_calls": 19,
+    "fm_work": 53,
+    "sat_cache_hits": 55
+  },
+  "threshold_rank0_code_bytes": 343,
+  "reset_swap_blocks": 4,
+  "reset_swap_stats": {
+    "max_blocks": 4,
+    "max_parts": 4,
+    "rounds": 2,
+    "refinement_intersections": 44
+  },
+  "infinite_status": "unresolved",
+  "infinite_stats": {
+    "max_blocks": 9,
+    "max_parts": 9,
+    "rounds": 4,
+    "refinement_intersections": 328
+  },
+  "nonlinear_projection_compile_seconds": 0.21165287500116392,
+  "nonlinear_identity": {
+    "code_bytes": 1990,
+    "state_bit_upper": 4121,
+    "register_rank_max": 4,
+    "affine_nonzero_ops_upper": 5,
+    "denominator_growth": 1,
+    "magnitude_growth": 2
+  },
+  "nonlinear_reduced": {
+    "code_bytes": 508,
+    "state_bit_upper": 1031,
+    "register_rank_max": 1,
+    "affine_nonzero_ops_upper": 2,
+    "denominator_growth": 1,
+    "magnitude_growth": 2
+  },
+  "nonlinear_stats": {
+    "observable_rank_insertions": 2
+  },
+  "rss_KiB": 49548,
+  "source": "constructed only"
+}

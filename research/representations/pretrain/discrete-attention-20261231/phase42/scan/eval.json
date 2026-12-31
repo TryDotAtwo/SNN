@@ -1,0 +1,22 @@
+{
+  "literal_nearest": {
+    "wrong": 3920,
+    "seconds": 12.405076429000474
+  },
+  "phrase_full": {
+    "none": 3920,
+    "seconds": 0.0244665009995515
+  },
+  "phrase_pruned": {
+    "none": 3920,
+    "seconds": 0.03783352899699821
+  },
+  "grammar_unique": {
+    "exact": 776,
+    "none": 3144,
+    "seconds": 0.05155214700062061
+  },
+  "rows": 3920,
+  "test_sha256": "0760752ed34a75116ae11dcc1ee17526b7500060da1366540730fa24894d7db3",
+  "peak_rss_kib": 60260
+}

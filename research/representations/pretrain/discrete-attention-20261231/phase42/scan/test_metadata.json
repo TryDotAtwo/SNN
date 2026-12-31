@@ -1,0 +1,8 @@
+{
+  "rows": 3920,
+  "unique_input": 3920,
+  "duplicate_input_rows": 0,
+  "train_input_overlap": 0,
+  "oov_input_rows": 0,
+  "oov_output_rows": 0
+}

@@ -1,0 +1,68 @@
+{
+  "initial_wire": 337055,
+  "wire": 1173,
+  "generator": {
+    "arities": [
+      {
+        "evaluated": 99796,
+        "complete_source_menu": true,
+        "max_observed_entry_bytes": 53403,
+        "arity": 1,
+        "planned": 99796,
+        "source_groups": 6810
+      },
+      {
+        "evaluated": 89256,
+        "complete_source_menu": true,
+        "max_observed_entry_bytes": 76051,
+        "arity": 2,
+        "planned": 89256,
+        "source_groups": 682
+      }
+    ],
+    "output_groups_completed": 20,
+    "output_groups_unresolved": 0,
+    "skipped_by_paid_bound": 7472,
+    "unvisited": 0,
+    "complete_output_menu": true
+  },
+  "arity_plan": {
+    "1": 99796,
+    "2": 89256
+  },
+  "distinct_candidates": 2,
+  "proposals_tried": 2,
+  "accepted": [
+    {
+      "arity": 2,
+      "rule_wire": 12,
+      "remaining_literal": 8542,
+      "wire": 169114
+    },
+    {
+      "arity": 2,
+      "rule_wire": 12,
+      "remaining_literal": 94,
+      "wire": 1173
+    }
+  ],
+  "remaining_literal": 94,
+  "rules": 2,
+  "seconds": 6.8180846809991635,
+  "rows": 16990,
+  "unique_pairs": 16990,
+  "vocab": 19,
+  "train_sha256": "b034212dc7cf87ce62f3a067dd6ad49c4d5cd18d51d615d13825516bcb1ebbc2",
+  "parse_s": 0.17822202499883133,
+  "phrase_s": 0.7034322149993386,
+  "phrase_wire": 337055,
+  "phrase_count": 16990,
+  "full_time": 8.166721917001269,
+  "peak_rss_kib": 77192,
+  "grammar_examples_exact": 16990,
+  "files": {
+    "literal.sgm": "119a441855e4b749cafbcc768f63d9e3d042d22c2a8bdccf3a8a3c19997dbaff",
+    "phrase.sgm": "119a441855e4b749cafbcc768f63d9e3d042d22c2a8bdccf3a8a3c19997dbaff",
+    "grammar.sgm": "5edd1d53ae18c9058c707e28088215e749e35bbc1424420e6debe40fba8b963b"
+  }
+}
