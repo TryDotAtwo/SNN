@@ -1,0 +1,24 @@
+{
+  "scope": "source frozen before holdout body retrieval, selected d1/u4096, a15:b1, no further selection; same author independent unseen book",
+  "fit_only": true,
+  "holdout_body_accessed": false,
+  "time_utc": "2026-12-31T17:49:10Z",
+  "files": {
+    "prereg_phase79_context_attention.md": "aa847ce7545c836da10e83c7da7d72d70fe0034b270183f7b859605cef467571",
+    "phase79_context_fit.py": "11ad1a0945e6b1d5bf881969a0e370cf8540f994dfc41378d2095d4ea8045062",
+    "phase79_context_fit_result.json": "604e02650809e22f1fce0d0749188e6a91bcd842971304d7c3d276e7f9b3fc88",
+    "phase79_context_rank.py": "25d7b0a97ca864e1a86b7429ac1efd1425625e843ccec7f9d9dc58d6025070f5",
+    "phase79_context_rank_result.json": "cfe3f1cb3f341f190265d496e2f1e6b4057d17ec7837465e3f84f84d82baaa3b",
+    "phase79_context_attention_model.py": "f763a2967afc8e5c442026bd153171fdcf1d531b1c153db8b0845be320c60daf",
+    "phase79_context_test.py": "e02071c4c517367ef9bbd561aadf14ab96f78c2521b8a3e4731d88f082bd42b6",
+    "phase79_attention_structure.md": "cb1f79ed404f6ba811ba4ccd458771d660c5226a89716369f6f0612fec86db89",
+    "phase79_pg244_fit_meta.json": "0c6720c3beeeabfeb882024978e49e9f6d50444565e695b90ce0425d370e27c7",
+    "phase79_pg244_ppm_result.json": "fc6ee2de6cf2a30c4fbcb12d5ff90ecea1b6bd2aa6895ccfb5f871e4fc1d1b9e",
+    "phase79_pg244_ppm_copy.bin": "3aa8a0072a1229fab4ce598095e558fa5f576304d8c5ef6e13725aba1f748774",
+    "phase79_context_attention_selected.bin": "12938dd3bfeebbfc90e3c86b77897c73fa5ef483c2cb0eef7cdf61c28282ac4e",
+    "semantic_context_copy.cpp": "b7238af9ac715698376596f21229d535979c4466fcac34e8b249c1f871f8866f",
+    "semantic_context_copy.py": "90aee310e22244fe50e58009312ddb6830b5202d127fe4cd2a0b510f2c18847e",
+    "semantic_shared_renewal_io.py": "e1dd1546a72e1c29ce269cbd3e0714021319b124f651ab54c36a47911adf402a",
+    "libsemantic_context_copy.so": "5a5d33d7eeba9bb6e6c2762596daf16c75420300fd9fdf42b60aea703cad6575"
+  }
+}

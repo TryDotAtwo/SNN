@@ -1,0 +1,193 @@
+{
+  "scope": "Frozen two book holdout raw likelihood, fresh BOS; no model or gate selection",
+  "raw_bytes": 241408,
+  "raw_sha": "d6ac1059a4175f9752fe9f44d9333b79999cf1deb429f13239526628dd5bf294",
+  "baseline_log_mass": [
+    4327.852604441115,
+    4327.852604441115
+  ],
+  "selected_log_mass": [
+    10070.159326563418,
+    10070.15932656342
+  ],
+  "gate_control_log_mass": [
+    2386.707402168857,
+    2386.707402168857
+  ],
+  "paid_gain": [
+    5678.306722122305,
+    5678.306722122305
+  ],
+  "gate_control_paid_gain": [
+    -1941.1452022722583,
+    -1941.145202272258
+  ],
+  "frozen_manifest_sha": "0bfb44187e0024009e9dfc83d4ba4d551c46eab6bba92c257526630d9685de4d",
+  "prep": {
+    "baseline": [
+      [
+        16655176447832629349,
+        4264
+      ],
+      [
+        16655176447833527323,
+        4264
+      ]
+    ],
+    "base_inverse": [
+      [
+        13222166699886253111,
+        564573
+      ],
+      [
+        13222166699886605888,
+        564573
+      ]
+    ],
+    "raw_bytes": 241408,
+    "ppm_records": 357315,
+    "ppm_dropped": 0,
+    "ppm_capacity": 6291456,
+    "copy_events": 1657095,
+    "copy_named_peak": 37528612,
+    "ppm_seconds": 0.796612231,
+    "copy_seconds": 0.152421053,
+    "baseline_seconds": 0.309769839,
+    "total_seconds": 1.259610301
+  },
+  "rank": {
+    "bytes": 241408,
+    "levels": 5,
+    "maximum": 16,
+    "named": 4828280,
+    "named_peak": 8690824,
+    "seconds": 0.018839141
+  },
+  "index": {
+    "bytes": 241408,
+    "d": 1,
+    "available": 241407,
+    "groups": 87,
+    "pair_groups": 7,
+    "sweep_groups": 70,
+    "pair_visits": 154,
+    "sweep_queries": 1656988,
+    "sweep_insertions": 3851302,
+    "positive_rows": 240239,
+    "positive_records": 1419542,
+    "runs": 1051866,
+    "strict_rows": 11,
+    "den_positive": 241320,
+    "named": 12277592,
+    "named_peak": 63376080,
+    "seconds": 0.289733134
+  },
+  "score": {
+    "candidates": 2,
+    "positions": 241408,
+    "uniform_records": 1657095,
+    "context_runs": 1051866,
+    "pair_runs": 1285592,
+    "products": 3054024,
+    "propagations": 3797030,
+    "wide_ratios": 0,
+    "named": 1568,
+    "seconds": 0.435688074
+  },
+  "certified": [
+    {
+      "raw": [
+        [
+          10300345718817609782,
+          10007
+        ],
+        [
+          10300345718818655326,
+          10007
+        ]
+      ],
+      "relative_paid": [
+        [
+          11408335537056056947,
+          5615
+        ],
+        [
+          11408335537057830046,
+          5615
+        ]
+      ],
+      "complete": [
+        [
+          10627496477908718518,
+          10006
+        ],
+        [
+          10627496477909797279,
+          10006
+        ]
+      ],
+      "censor": [
+        [
+          9973194959726501046,
+          10006
+        ],
+        [
+          9973194959727513372,
+          10006
+        ]
+      ],
+      "sign": 1,
+      "terms": 1657107,
+      "ring_bytes": 544,
+      "seconds": 0.435687477
+    },
+    {
+      "raw": [
+        [
+          15060486413882400727,
+          2323
+        ],
+        [
+          15060486413883984903,
+          2323
+        ]
+      ],
+      "relative_paid": [
+        [
+          16680516076946532459,
+          -2005
+        ],
+        [
+          16680516076949186383,
+          -2005
+        ]
+      ],
+      "complete": [
+        [
+          13236720616911369015,
+          2323
+        ],
+        [
+          13236720616912761358,
+          2323
+        ]
+      ],
+      "censor": [
+        [
+          14590126375768253696,
+          2320
+        ],
+        [
+          14590126375769788360,
+          2320
+        ]
+      ],
+      "sign": -1,
+      "terms": 1657107,
+      "ring_bytes": 544,
+      "seconds": 0.435688043
+    }
+  ],
+  "seconds": 2.005952553001407,
+  "peak_rss_kib": 95056
+}

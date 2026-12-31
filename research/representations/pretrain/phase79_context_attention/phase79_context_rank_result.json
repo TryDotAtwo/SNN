@@ -1,0 +1,1775 @@
+{
+  "scope": "exact causal first-byte donor eligibility/counts, numerical proposal only; no model fitting/test or global raw ranking",
+  "source_sha": "549cb2c72ef7d6b43f22837d485b7eb5256bc0b84e4fcb6f13dc1807b0e7bd61",
+  "raw_bytes": 248996,
+  "K": 16,
+  "base_depth": 5,
+  "depths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "score_rows": [
+    {
+      "d": 3,
+      "context_groups": 7582,
+      "active": 241411,
+      "positive_matching": 224026,
+      "mean_context_donor_fraction": 0.0017416375101256233,
+      "offered_tickets": 18,
+      "proposals": [
+        {
+          "u": 32768,
+          "proposal_paid": 500427.8745266536,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 497519.16317087715,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 495221.15267298016,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 488922.0737521141,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 479358.17523910047,
+          "extra_bytes": 8
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 476613.8009803507,
+          "extra_bytes": 9
+        },
+        {
+          "u": 524288,
+          "proposal_paid": 462038.15450149844,
+          "extra_bytes": 9
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 450798.4959009336,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 446157.86595784547,
+          "extra_bytes": 9
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 408936.32402722584,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 355366.7326222606,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 294092.28406067175,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 230779.97437844268,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 171288.81140051177,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 120167.1364643285,
+          "extra_bytes": 7
+        },
+        {
+          "u": 16,
+          "proposal_paid": 50175.16245233924,
+          "extra_bytes": 7
+        },
+        {
+          "u": 8,
+          "proposal_paid": 30026.690463443265,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 4973.103708145507,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 0.5275833609994152
+    },
+    {
+      "d": 4,
+      "context_groups": 24967,
+      "active": 224025,
+      "positive_matching": 193293,
+      "mean_context_donor_fraction": 0.0007139385515963103,
+      "offered_tickets": 19,
+      "proposals": [
+        {
+          "u": 65536,
+          "proposal_paid": 472368.31755864684,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 469004.9290781282,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 463910.1376719214,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 451303.01574141416,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 446743.0723838252,
+          "extra_bytes": 9
+        },
+        {
+          "u": 524288,
+          "proposal_paid": 423775.5199671355,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 418345.03501778154,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 397273.9702887407,
+          "extra_bytes": 9
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 371572.7162297184,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 314949.28602481796,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 254137.6644343536,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 195069.02980404272,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 142506.78917077603,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 99225.36571598834,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 65981.776473353,
+          "extra_bytes": 7
+        },
+        {
+          "u": 32,
+          "proposal_paid": 41987.8657032996,
+          "extra_bytes": 7
+        },
+        {
+          "u": 16,
+          "proposal_paid": 25634.781298585625,
+          "extra_bytes": 7
+        },
+        {
+          "u": 8,
+          "proposal_paid": 15051.748885322226,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 2449.5269134447253,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 0.7207035710016498
+    },
+    {
+      "d": 2,
+      "context_groups": 1350,
+      "active": 247644,
+      "positive_matching": 241412,
+      "mean_context_donor_fraction": 0.0072757951308560255,
+      "offered_tickets": 19,
+      "proposals": [
+        {
+          "u": 16384,
+          "proposal_paid": 428554.85450430494,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 427246.9884598156,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 426760.4242775342,
+          "extra_bytes": 8
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 423944.40552276076,
+          "extra_bytes": 9
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 420286.18080634257,
+          "extra_bytes": 8
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 419405.8148744508,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 414129.2243838237,
+          "extra_bytes": 9
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 407141.92898021446,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 402495.71881895163,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 385155.29248055967,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 352628.2781843947,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 309323.0975427382,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 257372.13121524715,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 201423.22884815655,
+          "extra_bytes": 7
+        },
+        {
+          "u": 32,
+          "proposal_paid": 147501.29285412867,
+          "extra_bytes": 7
+        },
+        {
+          "u": 16,
+          "proposal_paid": 101006.94535037942,
+          "extra_bytes": 7
+        },
+        {
+          "u": 8,
+          "proposal_paid": 64897.552961508074,
+          "extra_bytes": 7
+        },
+        {
+          "u": 4,
+          "proposal_paid": 39339.70932884943,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 12464.324916946673,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 0.3279412580013741
+    },
+    {
+      "d": 5,
+      "context_groups": 55699,
+      "active": 193292,
+      "positive_matching": 156499,
+      "mean_context_donor_fraction": 0.00035027337804021975,
+      "offered_tickets": 18,
+      "proposals": [
+        {
+          "u": 65536,
+          "proposal_paid": 397333.0439074791,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 393477.49900958606,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 386745.5030241285,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 377751.02156557876,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 360920.23688014364,
+          "extra_bytes": 9
+        },
+        {
+          "u": 524288,
+          "proposal_paid": 353444.15037294175,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 323606.15428024996,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 321532.426932476,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 272613.49163512455,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 219690.85873138026,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 168360.27179338294,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 122979.51458442479,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 85951.73393840075,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 57761.58170583134,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 37527.498189903294,
+          "extra_bytes": 7
+        },
+        {
+          "u": 32,
+          "proposal_paid": 23662.38461145742,
+          "extra_bytes": 7
+        },
+        {
+          "u": 16,
+          "proposal_paid": 14503.382245080444,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 1453.7912667911219,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 1.18054876899987
+    },
+    {
+      "d": 6,
+      "context_groups": 92492,
+      "active": 156498,
+      "positive_matching": 120743,
+      "mean_context_donor_fraction": 0.00017465757729309708,
+      "offered_tickets": 17,
+      "proposals": [
+        {
+          "u": 65536,
+          "proposal_paid": 309417.78401275445,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 309372.2544484037,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 297202.82881376205,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 295809.69316669845,
+          "extra_bytes": 9
+        },
+        {
+          "u": 524288,
+          "proposal_paid": 275757.5298636962,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 269202.54917843296,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 248094.83157758645,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 232592.53047072623,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 190595.8164235598,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 148266.3529277525,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 109820.40637821132,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 77849.96658818089,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 53187.2758046886,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 35305.35753603613,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 22941.975487005122,
+          "extra_bytes": 7
+        },
+        {
+          "u": 32,
+          "proposal_paid": 14634.90785329678,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 979.9629132520936,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 1.4213703079949482
+    },
+    {
+      "d": 1,
+      "context_groups": 90,
+      "active": 248905,
+      "positive_matching": 247645,
+      "mean_context_donor_fraction": 0.06046370934413845,
+      "offered_tickets": 19,
+      "proposals": [
+        {
+          "u": 4096,
+          "proposal_paid": 292373.0337973265,
+          "extra_bytes": 8
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 292303.9911813448,
+          "extra_bytes": 8
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 291718.4106860261,
+          "extra_bytes": 9
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 291556.56189217395,
+          "extra_bytes": 8
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 290857.82592943776,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 289842.9885646207,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 289249.6344928103,
+          "extra_bytes": 8
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 288744.9445560871,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 287602.20741139003,
+          "extra_bytes": 9
+        },
+        {
+          "u": 524288,
+          "proposal_paid": 286435.5420083747,
+          "extra_bytes": 9
+        },
+        {
+          "u": 512,
+          "proposal_paid": 284501.3976766268,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 275867.52001959586,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 261398.60445241968,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 239107.5055880529,
+          "extra_bytes": 7
+        },
+        {
+          "u": 32,
+          "proposal_paid": 208028.34558160824,
+          "extra_bytes": 7
+        },
+        {
+          "u": 16,
+          "proposal_paid": 169534.13523973894,
+          "extra_bytes": 7
+        },
+        {
+          "u": 8,
+          "proposal_paid": 127764.73166522774,
+          "extra_bytes": 7
+        },
+        {
+          "u": 4,
+          "proposal_paid": 88408.38650949525,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 33135.67656617872,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 0.3705806280049728
+    },
+    {
+      "d": 7,
+      "context_groups": 128247,
+      "active": 120742,
+      "positive_matching": 89086,
+      "mean_context_donor_fraction": 0.00011467749681197344,
+      "offered_tickets": 16,
+      "proposals": [
+        {
+          "u": 131072,
+          "proposal_paid": 233025.35427902095,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 231144.37479395038,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 224027.02509775496,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 217717.51274323202,
+          "extra_bytes": 9
+        },
+        {
+          "u": 524288,
+          "proposal_paid": 206346.1078717027,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 194180.5346660608,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 182678.27287840057,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 163846.30269804268,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 130941.60218616057,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 99472.3514177989,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 72262.08670037398,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 50595.45993334678,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 34433.627196270085,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 22946.5951184437,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 15042.38331214714,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 591.9839622144102,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 2.3567095960024744
+    },
+    {
+      "d": 8,
+      "context_groups": 159903,
+      "active": 89085,
+      "positive_matching": 63866,
+      "mean_context_donor_fraction": 8.676115552997485e-05,
+      "offered_tickets": 16,
+      "proposals": [
+        {
+          "u": 131072,
+          "proposal_paid": 172313.64578705927,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 169076.83952645847,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 166694.64312284146,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 156933.87946423783,
+          "extra_bytes": 9
+        },
+        {
+          "u": 524288,
+          "proposal_paid": 153737.46977072326,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 137581.96829494816,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 135592.69150061102,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 114020.14740679279,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 89595.47745333005,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 67124.493647357,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 48305.65753874285,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 33669.54534288237,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 22900.36176548431,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 15275.327564353365,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 10012.960414748322,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 369.1962751018365,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 3.1821842019999167
+    },
+    {
+      "d": 9,
+      "context_groups": 185122,
+      "active": 63865,
+      "positive_matching": 45110,
+      "mean_context_donor_fraction": 7.200664034375917e-05,
+      "offered_tickets": 16,
+      "proposals": [
+        {
+          "u": 131072,
+          "proposal_paid": 124842.38893497366,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 121656.83900250381,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 121304.73150287727,
+          "extra_bytes": 9
+        },
+        {
+          "u": 524288,
+          "proposal_paid": 112743.17963688113,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 111272.968293563,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 99704.95544655269,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 96298.15992979259,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 78781.98344473398,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 61186.35124843842,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 45423.31808055239,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 32508.10690194165,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 22625.40025163971,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 15423.759745874399,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 10341.086665511568,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 6829.827275692109,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 257.57786351773393,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 2.5226677280006697
+    },
+    {
+      "d": 10,
+      "context_groups": 203877,
+      "active": 45109,
+      "positive_matching": 31675,
+      "mean_context_donor_fraction": 6.515961631264487e-05,
+      "offered_tickets": 16,
+      "proposals": [
+        {
+          "u": 131072,
+          "proposal_paid": 90934.18109973402,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 89434.34082557516,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 87470.57715445312,
+          "extra_bytes": 9
+        },
+        {
+          "u": 524288,
+          "proposal_paid": 83605.66481087092,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 79382.90474203642,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 74613.48753033104,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 67980.89360613858,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 55107.69977373142,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 42510.19080472713,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 31440.910118573014,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 22477.778181221733,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 15645.916639088387,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 10654.397568270771,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 7110.927762271037,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 4653.242695496984,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 132.4057731814942,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 3.834629775999929
+    },
+    {
+      "d": 11,
+      "context_groups": 217311,
+      "active": 31674,
+      "positive_matching": 22191,
+      "mean_context_donor_fraction": 5.556850916946682e-05,
+      "offered_tickets": 15,
+      "proposals": [
+        {
+          "u": 131072,
+          "proposal_paid": 65911.35200820355,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 65358.794498399526,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 62864.332785706705,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 56561.589638282574,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 55483.02412670286,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 48036.27321124691,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 38647.2312774598,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 29606.34135546782,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 21738.99733028009,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 15392.930920539517,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 10555.748921831608,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 7021.55470138251,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 4525.874663361778,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 2826.055295826074,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": 32.14107784908764,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 4.006232437001017
+    },
+    {
+      "d": 12,
+      "context_groups": 226794,
+      "active": 22190,
+      "positive_matching": 15594,
+      "mean_context_donor_fraction": 4.605362584851734e-05,
+      "offered_tickets": 15,
+      "proposals": [
+        {
+          "u": 131072,
+          "proposal_paid": 47636.03732937359,
+          "extra_bytes": 9
+        },
+        {
+          "u": 262144,
+          "proposal_paid": 47591.820739545685,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 45103.05790797378,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 41113.08218310772,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 40289.131980010694,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 33971.49950938432,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 27129.70846180456,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 20604.30524617109,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 14961.828696672193,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 10436.193906279266,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 7014.650187687555,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 4548.622646550439,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 2844.0364829320492,
+          "extra_bytes": 8
+        },
+        {
+          "u": 64,
+          "proposal_paid": 1719.8494111928676,
+          "extra_bytes": 7
+        },
+        {
+          "u": 1,
+          "proposal_paid": -4.006761069552589,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 2.6854798659987864
+    },
+    {
+      "d": 13,
+      "context_groups": 233390,
+      "active": 15593,
+      "positive_matching": 11031,
+      "mean_context_donor_fraction": 3.894147909381506e-05,
+      "offered_tickets": 14,
+      "proposals": [
+        {
+          "u": 262144,
+          "proposal_paid": 34881.191276764235,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 34659.435978668436,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 32592.880578094057,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 30683.703867112108,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 28923.869509505235,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 24233.81440585183,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 19235.845659458028,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 14521.547151226792,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 10483.411269774697,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 7270.390264957698,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 4857.757009327688,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 3129.3605386515346,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 1941.1795599765137,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1,
+          "proposal_paid": -22.065456219101307,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 1.8946749729948351
+    },
+    {
+      "d": 14,
+      "context_groups": 237951,
+      "active": 11031,
+      "positive_matching": 7802,
+      "mean_context_donor_fraction": 3.5419860052107834e-05,
+      "offered_tickets": 13,
+      "proposals": [
+        {
+          "u": 262144,
+          "proposal_paid": 25415.424322224942,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 25151.576664139488,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 23561.061747215434,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 20833.716525773758,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 17399.634034187664,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 13776.112491986278,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 10376.753736329501,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 7475.0369764518855,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 5169.665003210645,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 3439.132418900674,
+          "extra_bytes": 8
+        },
+        {
+          "u": 256,
+          "proposal_paid": 2199.3335530291774,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 1347.478176952186,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1,
+          "proposal_paid": -33.70781329529949,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 1.852326626998547
+    },
+    {
+      "d": 15,
+      "context_groups": 241179,
+      "active": 7802,
+      "positive_matching": 5561,
+      "mean_context_donor_fraction": 3.3772220540245145e-05,
+      "offered_tickets": 13,
+      "proposals": [
+        {
+          "u": 262144,
+          "proposal_paid": 18731.25980796854,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 18439.364173354694,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 17197.671659717635,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 16878.022040243675,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 15151.399454713166,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 12615.957536715068,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 9966.785929651496,
+          "extra_bytes": 8
+        },
+        {
+          "u": 4096,
+          "proposal_paid": 7493.766484434869,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 5390.515560010153,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 3722.6696829385387,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 2471.1788856086077,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 957.2727440159272,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1,
+          "proposal_paid": -40.15829212654377,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 2.6691226019975147
+    },
+    {
+      "d": 16,
+      "context_groups": 243419,
+      "active": 5561,
+      "positive_matching": 4026,
+      "mean_context_donor_fraction": 3.263181654811015e-05,
+      "offered_tickets": 12,
+      "proposals": [
+        {
+          "u": 262144,
+          "proposal_paid": 14083.248320608578,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 13779.029702692731,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 12926.975270159835,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 12791.741966744103,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 11231.24132473962,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 9329.147089665257,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 7360.19275708673,
+          "extra_bytes": 8
+        },
+        {
+          "u": 2048,
+          "proposal_paid": 3974.930101306013,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 2744.5719931250105,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 1821.4993982938884,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 701.3761026036107,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1,
+          "proposal_paid": -44.45748111032187,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 2.2575390380006866
+    },
+    {
+      "d": 17,
+      "context_groups": 244953,
+      "active": 4026,
+      "positive_matching": 2919,
+      "mean_context_donor_fraction": 3.0845792490668636e-05,
+      "offered_tickets": 11,
+      "proposals": [
+        {
+          "u": 262144,
+          "proposal_paid": 10430.992682285916,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 10177.111365921326,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1048576,
+          "proposal_paid": 9635.18495001215,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 9421.072761984631,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 8246.841921407675,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 6827.699154241472,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 5369.058663926773,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 1969.5909225070532,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 1294.01292638942,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 478.518544122123,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1,
+          "proposal_paid": -48.44947722915046,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 2.0597175959992455
+    },
+    {
+      "d": 18,
+      "context_groups": 246059,
+      "active": 2919,
+      "positive_matching": 2118,
+      "mean_context_donor_fraction": 2.838257319360533e-05,
+      "offered_tickets": 10,
+      "proposals": [
+        {
+          "u": 262144,
+          "proposal_paid": 7803.712809501355,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 7596.819995851052,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 7019.450538250979,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 6135.502774653619,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 5074.8191097613435,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 3991.616359830531,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 1466.4832997427802,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 961.157255084624,
+          "extra_bytes": 8
+        },
+        {
+          "u": 128,
+          "proposal_paid": 345.8371497619486,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1,
+          "proposal_paid": -50.484893714444645,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 2.2761933479996515
+    },
+    {
+      "d": 19,
+      "context_groups": 246859,
+      "active": 2118,
+      "positive_matching": 1556,
+      "mean_context_donor_fraction": 2.507362906733825e-05,
+      "offered_tickets": 9,
+      "proposals": [
+        {
+          "u": 262144,
+          "proposal_paid": 5960.903655152338,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 5784.676784215129,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 5337.857422770963,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 4667.392455369027,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 3867.8253561820634,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 3053.3242437549943,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 1131.5585575530936,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 740.6032708925402,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1,
+          "proposal_paid": -51.74034556839171,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 1.6655247189992224
+    },
+    {
+      "d": 20,
+      "context_groups": 247420,
+      "active": 1556,
+      "positive_matching": 1156,
+      "mean_context_donor_fraction": 2.517050773164206e-05,
+      "offered_tickets": 9,
+      "proposals": [
+        {
+          "u": 262144,
+          "proposal_paid": 4529.017408092865,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 4380.964284279989,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 4032.630006164727,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 3519.2282867750355,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 2911.0888067034093,
+          "extra_bytes": 9
+        },
+        {
+          "u": 8192,
+          "proposal_paid": 2294.9479581154374,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 834.5981367234306,
+          "extra_bytes": 8
+        },
+        {
+          "u": 512,
+          "proposal_paid": 536.7565434460017,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1,
+          "proposal_paid": -53.16558640057599,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 2.2807881929984433
+    },
+    {
+      "d": 21,
+      "context_groups": 247819,
+      "active": 1156,
+      "positive_matching": 863,
+      "mean_context_donor_fraction": 2.3833297827158142e-05,
+      "offered_tickets": 7,
+      "proposals": [
+        {
+          "u": 262144,
+          "proposal_paid": 3477.872210516197,
+          "extra_bytes": 9
+        },
+        {
+          "u": 131072,
+          "proposal_paid": 3358.4652107108714,
+          "extra_bytes": 9
+        },
+        {
+          "u": 65536,
+          "proposal_paid": 3088.5362827255635,
+          "extra_bytes": 9
+        },
+        {
+          "u": 32768,
+          "proposal_paid": 2694.594550816563,
+          "extra_bytes": 9
+        },
+        {
+          "u": 16384,
+          "proposal_paid": 2229.3512510568135,
+          "extra_bytes": 9
+        },
+        {
+          "u": 1024,
+          "proposal_paid": 636.4721838022533,
+          "extra_bytes": 8
+        },
+        {
+          "u": 1,
+          "proposal_paid": -53.73769409527205,
+          "extra_bytes": 7
+        }
+      ],
+      "seconds": 2.3341686999992817
+    }
+  ],
+  "seconds": 43.041008240004885,
+  "peak_rss_kib": 366132
+}
