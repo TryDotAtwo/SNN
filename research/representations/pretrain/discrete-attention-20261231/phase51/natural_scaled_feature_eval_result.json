@@ -1,0 +1,15 @@
+{
+  "bytes": 10126,
+  "sha256": "5d391151923463a5e0e29eba53e7d038e7c3c251fb71f889df2aa9d8eb6dd587",
+  "base_order": 4,
+  "base_nll": 30994.143128616925,
+  "model_nll": 30932.989234237724,
+  "raw_gain_bits": 61.15389437920055,
+  "paid_gain_bits": 13.153894379200551,
+  "activated": 172,
+  "target_hits": 10,
+  "model_incremental_bytes": 6,
+  "ppm_cap": 1579680,
+  "seconds": 0.09303336000448326,
+  "peak_rss_kib": 15744
+}

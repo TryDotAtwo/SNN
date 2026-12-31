@@ -1,0 +1,35 @@
+{
+  "source_bytes": 11766,
+  "source_sha256": "ac52aa39ec393ef25b24c965021ef25a6155255326b9bcd39a8be2d3b5cd05d4",
+  "base_order": 4,
+  "base_nll": 34895.751400182344,
+  "feature": [
+    [
+      96
+    ],
+    [],
+    1
+  ],
+  "output": 96,
+  "shift": -2,
+  "incremental_bytes": 6,
+  "paid_gain_bits": 37.86706600879472,
+  "raw_gain_bits": 85.86706600879472,
+  "checkpoint_sha256": "3b707fbed004d36f1e368e84dc4d5a847d904238dd32fd28948291f02dfa57f8",
+  "search": {
+    "complete": false,
+    "gate_nodes": 79,
+    "pattern_nodes": 67,
+    "exact_scales": 38264,
+    "upper_excluded": 36641,
+    "remaining_gate_frontier": 0,
+    "remaining_pattern_frontier": 4285,
+    "seconds": 120.00070759499795,
+    "paid_ratio_num_bits": 524,
+    "paid_ratio_den_bits": 486
+  },
+  "prep_seconds": 0.08154967900190968,
+  "total_seconds": 120.09522211399963,
+  "peak_rss_kib": 29056,
+  "logical_live_cap": 95206
+}

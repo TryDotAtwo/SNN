@@ -1,0 +1,121 @@
+{
+  "source": "Gutenberg11 first chapter",
+  "bytes": 11766,
+  "sha256": "ac52aa39ec393ef25b24c965021ef25a6155255326b9bcd39a8be2d3b5cd05d4",
+  "base_order": 4,
+  "base_arena_cap": 1835520,
+  "base_trials": [
+    {
+      "order": 0,
+      "arena_cap": 141216,
+      "nll": 53583.02673294719
+    },
+    {
+      "order": 1,
+      "arena_cap": 564792,
+      "nll": 43394.62359241836
+    },
+    {
+      "order": 2,
+      "arena_cap": 988368,
+      "nll": 36992.32881252216
+    },
+    {
+      "order": 3,
+      "arena_cap": 1411944,
+      "nll": 34898.896599375024
+    },
+    {
+      "order": 4,
+      "arena_cap": 1835520,
+      "nll": 34895.751400182344
+    },
+    {
+      "order": 5,
+      "arena_cap": 2259096,
+      "nll": 35159.30701647728
+    },
+    {
+      "order": 6,
+      "arena_cap": 2682672,
+      "nll": 35306.33535629407
+    },
+    {
+      "order": 7,
+      "arena_cap": 3106248,
+      "nll": 35464.207196492105
+    },
+    {
+      "order": 8,
+      "arena_cap": 3529824,
+      "nll": 35507.48937722817
+    },
+    {
+      "order": 9,
+      "arena_cap": 3953400,
+      "nll": 35542.926665457475
+    },
+    {
+      "order": 10,
+      "arena_cap": 4376976,
+      "nll": 35578.494111421445
+    },
+    {
+      "order": 11,
+      "arena_cap": 4800552,
+      "nll": 35596.88926911551
+    },
+    {
+      "order": 12,
+      "arena_cap": 5224128,
+      "nll": 35605.447925541856
+    },
+    {
+      "order": 13,
+      "arena_cap": 5647704,
+      "nll": 35614.419306927324
+    },
+    {
+      "order": 14,
+      "arena_cap": 6071280,
+      "nll": 35618.883536714464
+    },
+    {
+      "order": 15,
+      "arena_cap": 6494856,
+      "nll": 35626.68761650449
+    },
+    {
+      "order": 16,
+      "arena_cap": 6918432,
+      "nll": 35629.78764532282
+    }
+  ],
+  "base_seconds": 1.066101301999879,
+  "search": {
+    "complete": false,
+    "popped": 184,
+    "gates": 1,
+    "patterns": 183,
+    "exact_evals": 550,
+    "pruned": 33,
+    "peak_frontier": 11997,
+    "cache": 516,
+    "paid_ratio": "1",
+    "seconds": 9.313279392998083
+  },
+  "search_total_seconds": 9.335323650000646,
+  "feature": null,
+  "output": null,
+  "incremental_bytes": 0,
+  "paid_gain_bits": 0.0,
+  "raw_gain_bits": 0.0,
+  "checkpoint_sha256": "05734fd0b7d4a6a31afb8a332f5f1c90a259e54eeaa012609e4c7f4cbfab48b8",
+  "memory_logical_share": 1313154389,
+  "estimated_node_bytes": 54728,
+  "max_live": 11997,
+  "max_cached": 14319,
+  "peak_rss_kib": 68204,
+  "total_seconds": 10.415326627000468,
+  "scope": "TRAIN-only; positive paid incumbent required before holdout fetch"
+}
