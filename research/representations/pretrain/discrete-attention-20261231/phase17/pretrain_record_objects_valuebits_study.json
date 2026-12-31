@@ -1,0 +1,227 @@
+{
+ "corpus": "2022 training panel only",
+ "docs": 30,
+ "raw_bytes": 149052,
+ "native_reads": 5022,
+ "distinct_fitted_values": 407,
+ "budget_limit": 512,
+ "background_matrix_shape": [
+  5022,
+  407
+ ],
+ "max_sum_of_dictionary_probabilities": 0.994550138608121,
+ "curve": [
+  {
+   "bits": 0,
+   "tree_fit_raw_gain": -1.3697029621617673e-13,
+   "tree_wire": 5,
+   "literal_off_fit_gain": 0,
+   "literal_off_wire": 0,
+   "literal_other_fit_gain": 0,
+   "literal_other_wire": 0,
+   "tree_loo_gain": -1.3697029621617673e-13,
+   "literal_off_loo_gain": 0,
+   "literal_other_loo_gain": 0,
+   "tree_gt_literal_other_per_document": 0,
+   "tree_equal_literal_other_per_document": 30
+  },
+  {
+   "bits": 1,
+   "tree_fit_raw_gain": 0.03866442315826114,
+   "tree_wire": 5,
+   "literal_off_fit_gain": 731.6254267941742,
+   "literal_off_wire": 8,
+   "literal_other_fit_gain": 879.2511816972342,
+   "literal_other_wire": 8,
+   "tree_loo_gain": 0.03866442315826113,
+   "literal_off_loo_gain": 731.6254267941742,
+   "literal_other_loo_gain": 879.2511816972342,
+   "tree_gt_literal_other_per_document": 0,
+   "tree_equal_literal_other_per_document": 0
+  },
+  {
+   "bits": 2,
+   "tree_fit_raw_gain": 145.75104914500008,
+   "tree_wire": 5,
+   "literal_off_fit_gain": 1023.4531053943513,
+   "literal_off_wire": 13,
+   "literal_other_fit_gain": 1065.8168949529563,
+   "literal_other_wire": 13,
+   "tree_loo_gain": 145.75104914500005,
+   "literal_off_loo_gain": 1023.4531053943513,
+   "literal_other_loo_gain": 1065.8168949529563,
+   "tree_gt_literal_other_per_document": 0,
+   "tree_equal_literal_other_per_document": 0
+  },
+  {
+   "bits": 3,
+   "tree_fit_raw_gain": 253.79964552010273,
+   "tree_wire": 6,
+   "literal_off_fit_gain": 1083.7744925731656,
+   "literal_off_wire": 21,
+   "literal_other_fit_gain": 1130.050264694326,
+   "literal_other_wire": 21,
+   "tree_loo_gain": 253.79964552010276,
+   "literal_off_loo_gain": 1043.32033260009,
+   "literal_other_loo_gain": 1105.1527716649791,
+   "tree_gt_literal_other_per_document": 0,
+   "tree_equal_literal_other_per_document": 0
+  },
+  {
+   "bits": 4,
+   "tree_fit_raw_gain": 1287.0359627327077,
+   "tree_wire": 8,
+   "literal_off_fit_gain": 1096.4639879415338,
+   "literal_off_wire": 23,
+   "literal_other_fit_gain": 1130.050264694326,
+   "literal_other_wire": 21,
+   "tree_loo_gain": 1274.157131168105,
+   "literal_off_loo_gain": 1048.981537929338,
+   "literal_other_loo_gain": 1105.1527716649791,
+   "tree_gt_literal_other_per_document": 23,
+   "tree_equal_literal_other_per_document": 0
+  },
+  {
+   "bits": 5,
+   "tree_fit_raw_gain": 1444.4679549757323,
+   "tree_wire": 12,
+   "literal_off_fit_gain": 1096.4639879415338,
+   "literal_off_wire": 23,
+   "literal_other_fit_gain": 1130.050264694326,
+   "literal_other_wire": 21,
+   "tree_loo_gain": 1433.4426345243646,
+   "literal_off_loo_gain": 1048.981537929338,
+   "literal_other_loo_gain": 1105.1527716649791,
+   "tree_gt_literal_other_per_document": 27,
+   "tree_equal_literal_other_per_document": 0
+  },
+  {
+   "bits": 6,
+   "tree_fit_raw_gain": 1589.1457443603585,
+   "tree_wire": 20,
+   "literal_off_fit_gain": 1096.4639879415338,
+   "literal_off_wire": 23,
+   "literal_other_fit_gain": 1130.050264694326,
+   "literal_other_wire": 21,
+   "tree_loo_gain": 1536.6309956965174,
+   "literal_off_loo_gain": 1048.981537929338,
+   "literal_other_loo_gain": 1105.1527716649791,
+   "tree_gt_literal_other_per_document": 28,
+   "tree_equal_literal_other_per_document": 0
+  },
+  {
+   "bits": 7,
+   "tree_fit_raw_gain": 1749.9635549368938,
+   "tree_wire": 37,
+   "literal_off_fit_gain": 1096.4639879415338,
+   "literal_off_wire": 23,
+   "literal_other_fit_gain": 1130.050264694326,
+   "literal_other_wire": 21,
+   "tree_loo_gain": 1682.5068558788607,
+   "literal_off_loo_gain": 1048.981537929338,
+   "literal_other_loo_gain": 1105.1527716649791,
+   "tree_gt_literal_other_per_document": 29,
+   "tree_equal_literal_other_per_document": 0
+  },
+  {
+   "bits": 8,
+   "tree_fit_raw_gain": 1824.3995455455226,
+   "tree_wire": 49,
+   "literal_off_fit_gain": 1096.4639879415338,
+   "literal_off_wire": 23,
+   "literal_other_fit_gain": 1130.050264694326,
+   "literal_other_wire": 21,
+   "tree_loo_gain": 1702.2683538636652,
+   "literal_off_loo_gain": 1048.981537929338,
+   "literal_other_loo_gain": 1105.1527716649791,
+   "tree_gt_literal_other_per_document": 29,
+   "tree_equal_literal_other_per_document": 0
+  },
+  {
+   "bits": 9,
+   "tree_fit_raw_gain": 1824.3995455455226,
+   "tree_wire": 49,
+   "literal_off_fit_gain": 1096.4639879415338,
+   "literal_off_wire": 23,
+   "literal_other_fit_gain": 1130.050264694326,
+   "literal_other_wire": 21,
+   "tree_loo_gain": 1702.2683538636652,
+   "literal_off_loo_gain": 1048.981537929338,
+   "literal_other_loo_gain": 1105.1527716649791,
+   "tree_gt_literal_other_per_document": 29,
+   "tree_equal_literal_other_per_document": 0
+  }
+ ],
+ "checks": [
+  {
+   "bits": 0,
+   "doc_size": 4426,
+   "delta_vs_factor": 5.684341886080802e-14,
+   "resident_addresses": 140,
+   "last_payload_B": 0
+  },
+  {
+   "bits": 0,
+   "doc_size": 5452,
+   "delta_vs_factor": 1.1368683772161603e-13,
+   "resident_addresses": 165,
+   "last_payload_B": 0
+  },
+  {
+   "bits": 0,
+   "doc_size": 21,
+   "delta_vs_factor": 0,
+   "resident_addresses": 1,
+   "last_payload_B": 0
+  },
+  {
+   "bits": 4,
+   "doc_size": 4426,
+   "delta_vs_factor": 1.1368683772161603e-13,
+   "resident_addresses": 140,
+   "last_payload_B": 70
+  },
+  {
+   "bits": 4,
+   "doc_size": 5452,
+   "delta_vs_factor": 2.0605739337042905e-13,
+   "resident_addresses": 165,
+   "last_payload_B": 83
+  },
+  {
+   "bits": 4,
+   "doc_size": 21,
+   "delta_vs_factor": 0,
+   "resident_addresses": 1,
+   "last_payload_B": 1
+  },
+  {
+   "bits": 8,
+   "doc_size": 4426,
+   "delta_vs_factor": 3.197442310920451e-13,
+   "resident_addresses": 140,
+   "last_payload_B": 140
+  },
+  {
+   "bits": 8,
+   "doc_size": 5452,
+   "delta_vs_factor": 2.842170943040401e-14,
+   "resident_addresses": 165,
+   "last_payload_B": 165
+  },
+  {
+   "bits": 8,
+   "doc_size": 21,
+   "delta_vs_factor": 0,
+   "resident_addresses": 1,
+   "last_payload_B": 1
+  }
+ ],
+ "times": {
+  "base_including_source": 21.945651644999998,
+  "leaf_gains": 20.677844077999907,
+  "strong_control_features": 9.007056548000037,
+  "fit_all_loo_and_deploy": 110.11014732700005
+ },
+ "process_peak_kib": 155448
+}
