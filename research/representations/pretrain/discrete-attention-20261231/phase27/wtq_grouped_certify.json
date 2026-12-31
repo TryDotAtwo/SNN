@@ -1,0 +1,44 @@
+{
+  "docs": 11455,
+  "max_probability_precision_bits": 4120,
+  "ln_scale_bits": 64,
+  "arms": [
+    {
+      "name": "direct",
+      "raw_nll_interval": [
+        134453.49213897085,
+        134453.49213897085
+      ],
+      "fixed_integer_ll": [
+        "-2480229159304114223581238",
+        "-2480229159304114124363830"
+      ],
+      "wire": 114,
+      "numeric_fit_nll": 134453.49213897085
+    },
+    {
+      "name": "relation",
+      "raw_nll_interval": [
+        134382.47739818488,
+        134382.47739818488
+      ],
+      "fixed_integer_ll": [
+        "-2478919168555374996943899",
+        "-2478919168555374897163743"
+      ],
+      "wire": 119,
+      "numeric_fit_nll": 134382.47739818488
+    }
+  ],
+  "exact_one_query_checks": 2,
+  "seconds": 36.70008241300093,
+  "gain_interval": [
+    71.01474078594373,
+    71.01474078595452
+  ],
+  "priced_gain_interval": [
+    43.28885356354591,
+    43.2888535635567
+  ],
+  "certified_strict": true
+}

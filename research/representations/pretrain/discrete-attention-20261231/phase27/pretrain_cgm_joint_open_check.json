@@ -1,0 +1,23 @@
+{
+  "allocation_cases": 2000,
+  "random_trees": {
+    "branch_relaxations": 152,
+    "branched_nodes": 21,
+    "exact_trees": 110,
+    "honest_capped_gaps": 20,
+    "nested_bounds": 76
+  },
+  "transform_states": 791,
+  "triangle": {
+    "actual_count_branch_relaxations": 23,
+    "block_cells_full": 32,
+    "block_cells_single": 36,
+    "branch_relaxations": 23,
+    "capped_upper_score_is_bound": true,
+    "full_cost_gap_bits": 8,
+    "independent_lower_cost_bits": 168,
+    "true_cost_bits": 176,
+    "valid_two_tick_likelihood": true
+  },
+  "wire_checks": 24
+}

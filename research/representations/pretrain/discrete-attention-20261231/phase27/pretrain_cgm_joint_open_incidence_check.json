@@ -1,0 +1,31 @@
+{
+  "chain": {
+    "cycle_rank": 0,
+    "forest_batches": 1,
+    "full_vector_cells": 531540,
+    "heads": 12,
+    "ledger": {
+      "binary_interfaces": 22,
+      "cycle_rank": 0,
+      "head_label_cells": 828,
+      "head_message_cells": 759,
+      "incidence_nodes": 23,
+      "relaxations": 1,
+      "sorted_group_options": 44
+    }
+  },
+  "group_checks": 240,
+  "random_trees": {
+    "acyclic": 88,
+    "cut_rank_sum": 18,
+    "exact_trees": 100,
+    "honest_gaps": 9,
+    "relaxations": 124
+  },
+  "triangle": {
+    "cycle_rank": 4,
+    "relaxations": 15,
+    "wire_bits": 176
+  },
+  "zero_group_DP": 116
+}

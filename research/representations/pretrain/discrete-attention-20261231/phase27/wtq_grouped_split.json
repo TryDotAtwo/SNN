@@ -1,0 +1,17 @@
+{
+  "fit": {
+    "docs": 11455,
+    "tables": 1345,
+    "cells": 1921193,
+    "target_cell_covered": 7063,
+    "max_cells": 3840,
+    "max_feature": 764
+  },
+  "fit_group_sha": "b4230da7f09124840101e5740f01b9d97186bb33f2cfdeec45a3e40ce683df28",
+  "conditional_docs": 2697,
+  "conditional_groups": 332,
+  "conditional_group_sha": "223e400a85aecccd4b1eaaedaf7ac2ce4de59d0b4d5d9495d7a9fc3c1171554c",
+  "base_wire": 18392,
+  "train_sha": "38ed908ab897d1df37852d2c96a2c6c9e0a0c4fa9306cbef912965ef7670b9d0",
+  "prep_seconds": 11.503343137001139
+}

@@ -1,0 +1,207 @@
+{
+  "redundant_writes": {
+    "all_orders_equal": true,
+    "finite_degree_certificate": 4,
+    "probes": [
+      [
+        0,
+        true,
+        3
+      ],
+      [
+        1,
+        true,
+        5
+      ],
+      [
+        2,
+        true,
+        7
+      ],
+      [
+        4,
+        true,
+        11
+      ]
+    ],
+    "proof_rank": 11
+  },
+  "signed_cycle_3": {
+    "all_orders_equal": false,
+    "cross_coefficient": "-1/32",
+    "finite_degree_certificate": 12,
+    "first_order": 3,
+    "peak_numden_bits_final": 1,
+    "probes": [
+      [
+        0,
+        true,
+        3
+      ],
+      [
+        1,
+        true,
+        4
+      ],
+      [
+        2,
+        true,
+        5
+      ],
+      [
+        4,
+        false,
+        3
+      ],
+      [
+        3,
+        false,
+        3
+      ]
+    ],
+    "shortest_raw_witness": [
+      -1,
+      -1,
+      -1
+    ],
+    "terminal_basis": 3
+  },
+  "signed_cycle_5": {
+    "all_orders_equal": false,
+    "cross_coefficient": "-1/512",
+    "finite_degree_certificate": 20,
+    "first_order": 5,
+    "peak_numden_bits_final": 1,
+    "probes": [
+      [
+        0,
+        true,
+        5
+      ],
+      [
+        1,
+        true,
+        6
+      ],
+      [
+        2,
+        true,
+        7
+      ],
+      [
+        4,
+        true,
+        9
+      ],
+      [
+        8,
+        false,
+        7
+      ],
+      [
+        6,
+        false,
+        7
+      ],
+      [
+        5,
+        false,
+        7
+      ]
+    ],
+    "shortest_raw_witness": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "terminal_basis": 7
+  },
+  "signed_cycle_8": {
+    "all_orders_equal": false,
+    "cross_coefficient": "1/32768",
+    "finite_degree_certificate": 32,
+    "first_order": 8,
+    "peak_numden_bits_final": 1,
+    "probes": [
+      [
+        0,
+        true,
+        8
+      ],
+      [
+        1,
+        true,
+        9
+      ],
+      [
+        2,
+        true,
+        10
+      ],
+      [
+        4,
+        true,
+        12
+      ],
+      [
+        8,
+        false,
+        13
+      ],
+      [
+        6,
+        true,
+        14
+      ],
+      [
+        7,
+        true,
+        15
+      ]
+    ],
+    "shortest_raw_witness": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "terminal_basis": 13
+  },
+  "survival": {
+    "all_orders_equal": false,
+    "cross_coefficient": "1/1024",
+    "finite_degree_certificate": 4,
+    "first_order": 2,
+    "peak_numden_bits_final": 2,
+    "probes": [
+      [
+        0,
+        true,
+        3
+      ],
+      [
+        1,
+        true,
+        7
+      ],
+      [
+        2,
+        false,
+        3
+      ]
+    ],
+    "shortest_raw_witness": [
+      "C",
+      "C",
+      "C"
+    ],
+    "terminal_basis": 3
+  },
+  "wall_seconds": 0.13798557900008745
+}

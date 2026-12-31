@@ -1,0 +1,620 @@
+{
+  "train_digest": "15dd1224d3ad865ca960dedade36e650311e287b80dd8166535274aa0db50109",
+  "split": {
+    "mask_sha": "8393598bf5cc87635a0231bc6e3133b938090bc4d3a1b27711ac7d0160d5acf1",
+    "lines": {
+      "fit": 28029,
+      "diagnostic": 7234
+    },
+    "input_keys": 22859,
+    "components": 22859,
+    "diagnostic_components": 5777,
+    "fit_base_fragments": 5639,
+    "fit_base_bytes": 1349589
+  },
+  "diagnostic": {
+    "activations": 7234,
+    "groups": 54,
+    "base_cache": 18614
+  },
+  "base_bytes": 287870,
+  "base_sha": "c0cadc26842952b6527a5e54184250adad5ddaaa33c338b37639a939f6197189",
+  "selected": 2,
+  "roles": [
+    {
+      "key": [
+        "2d3e",
+        "636f6d70617265746f746d6167",
+        2,
+        32,
+        1
+      ],
+      "winner": "4",
+      "events": 168,
+      "distinct_inputs": 161,
+      "arms": {
+        "0": {
+          "raw_gain": 183.57758581573648,
+          "standalone_code_net": -93.68128640824165,
+          "wire_bytes": 50,
+          "active": 168,
+          "complete_mode_hits": 91,
+          "matched_prefix": 91,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "1": {
+          "raw_gain": 187.2590745425006,
+          "standalone_code_net": -51.183555570120575,
+          "wire_bytes": 43,
+          "active": 168,
+          "complete_mode_hits": 90,
+          "matched_prefix": 90,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "2": {
+          "raw_gain": 140.59513395764105,
+          "standalone_code_net": -47.940899154664066,
+          "wire_bytes": 34,
+          "active": 168,
+          "complete_mode_hits": 71,
+          "matched_prefix": 71,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "3": {
+          "raw_gain": 230.12502073094527,
+          "standalone_code_net": -41.58867404855329,
+          "wire_bytes": 49,
+          "active": 168,
+          "complete_mode_hits": 115,
+          "matched_prefix": 115,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "4": {
+          "raw_gain": 230.29930338078302,
+          "standalone_code_net": -46.959568843195115,
+          "wire_bytes": 50,
+          "active": 168,
+          "complete_mode_hits": 112,
+          "matched_prefix": 112,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "off": {
+          "raw_gain": 0,
+          "standalone_code_net": 0,
+          "wire_bytes": 0,
+          "active": 0,
+          "complete_mode_hits": 0,
+          "matched_prefix": 0,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "constant": {
+          "raw_gain": 140.59513395764105,
+          "standalone_code_net": -36.85054426570494,
+          "wire_bytes": 32,
+          "active": 168,
+          "complete_mode_hits": 71,
+          "matched_prefix": 71,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "tuple": {
+          "raw_gain": 0,
+          "standalone_code_net": -138.62943611198907,
+          "wire_bytes": 25,
+          "active": 0,
+          "complete_mode_hits": 0,
+          "matched_prefix": 0,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "context": {
+          "raw_gain": 140.59513395764105,
+          "standalone_code_net": -92.30231871050057,
+          "wire_bytes": 42,
+          "active": 168,
+          "complete_mode_hits": 71,
+          "matched_prefix": 71,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "capture": {
+          "raw_gain": 0,
+          "standalone_code_net": 0,
+          "wire_bytes": 0,
+          "active": 0,
+          "complete_mode_hits": 0,
+          "matched_prefix": 0,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        },
+        "position": {
+          "raw_gain": 140.59513395764105,
+          "standalone_code_net": -64.57643148810274,
+          "wire_bytes": 37,
+          "active": 168,
+          "complete_mode_hits": 71,
+          "matched_prefix": 71,
+          "prefix_kinds": {
+            "whole": 168
+          }
+        }
+      },
+      "pairs": {
+        "0": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 23187,
+            "den_bits": 23120,
+            "log_net": 46.721717565045765
+          },
+          "standalone_code_better": true,
+          "price_exact": {
+            "bits": 0,
+            "num_bits": 23187,
+            "den_bits": 23120,
+            "log_net": 46.721717565045765
+          }
+        },
+        "1": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 25520,
+            "den_bits": 25458,
+            "log_net": 43.040228838286566
+          },
+          "standalone_code_better": true,
+          "price_exact": {
+            "bits": 56,
+            "num_bits": 25520,
+            "den_bits": 25458,
+            "log_net": 4.223986726929631
+          }
+        },
+        "2": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 22835,
+            "den_bits": 22706,
+            "log_net": 89.70416942314296
+          },
+          "standalone_code_better": true,
+          "price_exact": {
+            "bits": 128,
+            "num_bits": 22835,
+            "den_bits": 22706,
+            "log_net": 0.9813303114699607
+          }
+        },
+        "3": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 22182,
+            "den_bits": 22182,
+            "log_net": 0.17428264983573172
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 8,
+            "num_bits": 22182,
+            "den_bits": 22182,
+            "log_net": -5.370894794643831
+          }
+        },
+        "off": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 21331,
+            "den_bits": 20998,
+            "log_net": 230.29930338078339
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 400,
+            "num_bits": 21331,
+            "den_bits": 20998,
+            "log_net": -46.959568843194745
+          }
+        },
+        "constant": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 22835,
+            "den_bits": 22706,
+            "log_net": 89.70416942314296
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 144,
+            "num_bits": 22835,
+            "den_bits": 22706,
+            "log_net": -10.109024577489166
+          }
+        },
+        "tuple": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 21331,
+            "den_bits": 20998,
+            "log_net": 230.29930338078339
+          },
+          "standalone_code_better": true,
+          "price_exact": {
+            "bits": 200,
+            "num_bits": 21331,
+            "den_bits": 20998,
+            "log_net": 91.66986726879432
+          }
+        },
+        "context": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 22835,
+            "den_bits": 22706,
+            "log_net": 89.70416942314296
+          },
+          "standalone_code_better": true,
+          "price_exact": {
+            "bits": 64,
+            "num_bits": 22835,
+            "den_bits": 22706,
+            "log_net": 45.34274986730646
+          }
+        },
+        "capture": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 21331,
+            "den_bits": 20998,
+            "log_net": 230.29930338078339
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 400,
+            "num_bits": 21331,
+            "den_bits": 20998,
+            "log_net": -46.959568843194745
+          }
+        },
+        "position": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 22835,
+            "den_bits": 22706,
+            "log_net": 89.70416942314296
+          },
+          "standalone_code_better": true,
+          "price_exact": {
+            "bits": 104,
+            "num_bits": 22835,
+            "den_bits": 22706,
+            "log_net": 17.61686264490865
+          }
+        }
+      }
+    },
+    {
+      "key": [
+        "2d3e",
+        "616e64",
+        2,
+        32,
+        1
+      ],
+      "winner": "4",
+      "events": 68,
+      "distinct_inputs": 65,
+      "arms": {
+        "0": {
+          "raw_gain": 95.05302044146615,
+          "standalone_code_net": -60.211948003961595,
+          "wire_bytes": 28,
+          "active": 54,
+          "complete_mode_hits": 45,
+          "matched_prefix": 45,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "1": {
+          "raw_gain": 79.5617781167931,
+          "standalone_code_net": -59.06765799519596,
+          "wire_bytes": 25,
+          "active": 68,
+          "complete_mode_hits": 46,
+          "matched_prefix": 46,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "2": {
+          "raw_gain": 105.52119286646871,
+          "standalone_code_net": -110.74072746823421,
+          "wire_bytes": 39,
+          "active": 41,
+          "complete_mode_hits": 41,
+          "matched_prefix": 41,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "3": {
+          "raw_gain": 79.5617781167931,
+          "standalone_code_net": -59.06765799519596,
+          "wire_bytes": 25,
+          "active": 68,
+          "complete_mode_hits": 46,
+          "matched_prefix": 46,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "4": {
+          "raw_gain": 78.73590263552278,
+          "standalone_code_net": -98.70977558782322,
+          "wire_bytes": 32,
+          "active": 45,
+          "complete_mode_hits": 39,
+          "matched_prefix": 39,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "off": {
+          "raw_gain": 0,
+          "standalone_code_net": 0,
+          "wire_bytes": 0,
+          "active": 0,
+          "complete_mode_hits": 0,
+          "matched_prefix": 0,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "constant": {
+          "raw_gain": 79.5617781167931,
+          "standalone_code_net": -47.97730310623683,
+          "wire_bytes": 23,
+          "active": 68,
+          "complete_mode_hits": 46,
+          "matched_prefix": 46,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "tuple": {
+          "raw_gain": 0,
+          "standalone_code_net": -83.17766166719343,
+          "wire_bytes": 15,
+          "active": 0,
+          "complete_mode_hits": 0,
+          "matched_prefix": 0,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "context": {
+          "raw_gain": 79.5617781167931,
+          "standalone_code_net": -103.42907755103244,
+          "wire_bytes": 33,
+          "active": 68,
+          "complete_mode_hits": 46,
+          "matched_prefix": 46,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "capture": {
+          "raw_gain": 17.349137046040163,
+          "standalone_code_net": -99.09958928803064,
+          "wire_bytes": 21,
+          "active": 68,
+          "complete_mode_hits": 14,
+          "matched_prefix": 14,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        },
+        "position": {
+          "raw_gain": 75.17125063573586,
+          "standalone_code_net": -80.09371780969188,
+          "wire_bytes": 28,
+          "active": 65,
+          "complete_mode_hits": 44,
+          "matched_prefix": 44,
+          "prefix_kinds": {
+            "whole": 68
+          }
+        }
+      },
+      "pairs": {
+        "0": {
+          "raw_better": false,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 13110,
+            "den_bits": 13134,
+            "log_net": -16.3171178059456
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 32,
+            "num_bits": 13110,
+            "den_bits": 13134,
+            "log_net": -38.49782758386385
+          }
+        },
+        "1": {
+          "raw_better": false,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 13201,
+            "den_bits": 13202,
+            "log_net": -0.8258754812704865
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 56,
+            "num_bits": 13201,
+            "den_bits": 13202,
+            "log_net": -39.64211759262742
+          }
+        },
+        "2": {
+          "raw_better": false,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 12463,
+            "den_bits": 12502,
+            "log_net": -26.785290230945975
+          },
+          "standalone_code_better": true,
+          "price_exact": {
+            "bits": -56,
+            "num_bits": 12463,
+            "den_bits": 12502,
+            "log_net": 12.03095188041096
+          }
+        },
+        "3": {
+          "raw_better": false,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 13201,
+            "den_bits": 13202,
+            "log_net": -0.8258754812704865
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 56,
+            "num_bits": 13201,
+            "den_bits": 13202,
+            "log_net": -39.64211759262742
+          }
+        },
+        "off": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 11061,
+            "den_bits": 10947,
+            "log_net": 78.7359026355225
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 256,
+            "num_bits": 11061,
+            "den_bits": 10947,
+            "log_net": -98.70977558782349
+          }
+        },
+        "constant": {
+          "raw_better": false,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 13201,
+            "den_bits": 13202,
+            "log_net": -0.8258754812704865
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 72,
+            "num_bits": 13201,
+            "den_bits": 13202,
+            "log_net": -50.73247248158655
+          }
+        },
+        "tuple": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 11061,
+            "den_bits": 10947,
+            "log_net": 78.7359026355225
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 136,
+            "num_bits": 11061,
+            "den_bits": 10947,
+            "log_net": -15.532113920630053
+          }
+        },
+        "context": {
+          "raw_better": false,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 13201,
+            "den_bits": 13202,
+            "log_net": -0.8258754812704865
+          },
+          "standalone_code_better": true,
+          "price_exact": {
+            "bits": -8,
+            "num_bits": 13201,
+            "den_bits": 13202,
+            "log_net": 4.719301963209076
+          }
+        },
+        "capture": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 13185,
+            "den_bits": 13097,
+            "log_net": 61.386765589481
+          },
+          "standalone_code_better": true,
+          "price_exact": {
+            "bits": 88,
+            "num_bits": 13185,
+            "den_bits": 13097,
+            "log_net": 0.3898137002058135
+          }
+        },
+        "position": {
+          "raw_better": true,
+          "raw_exact": {
+            "bits": 0,
+            "num_bits": 13171,
+            "den_bits": 13165,
+            "log_net": 3.5646519997881114
+          },
+          "standalone_code_better": false,
+          "price_exact": {
+            "bits": 32,
+            "num_bits": 13171,
+            "den_bits": 13165,
+            "log_net": -18.616057778130138
+          }
+        }
+      }
+    }
+  ],
+  "elapsed": 11.937371935000556
+}

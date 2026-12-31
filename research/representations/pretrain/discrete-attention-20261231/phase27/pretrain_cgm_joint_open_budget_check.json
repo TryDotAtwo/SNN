@@ -1,0 +1,17 @@
+{
+  "random": {
+    "exact_cap_trees": 190,
+    "honest_capped": 25,
+    "infeasible_relaxed_witnesses": 9,
+    "relaxations": 250
+  },
+  "transform_states": 551,
+  "unsupported": {
+    "hard28_bits": 0,
+    "hard28_branch_batches": 3,
+    "hard32_bits": 32,
+    "infeasible_relaxed_witness_ignored": true,
+    "unconstrained_bits": 56,
+    "unsupported_pareto": true
+  }
+}

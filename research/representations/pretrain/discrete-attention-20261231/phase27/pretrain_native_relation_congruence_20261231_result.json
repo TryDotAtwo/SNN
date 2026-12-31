@@ -1,0 +1,1211 @@
+{
+  "control": {
+    "arity": 3,
+    "alphabet": [
+      35,
+      84,
+      201
+    ],
+    "brute_feasible_rank_maps": 6,
+    "verified": true
+  },
+  "actual": [
+    {
+      "phase": "actual",
+      "key": [
+        "2d3e",
+        "73616d657175616e74756d",
+        2,
+        32,
+        1
+      ],
+      "winner": "1",
+      "old_bytes": 40,
+      "records": 148,
+      "results": [
+        {
+          "kind": 0,
+          "structural_conflicts": 0,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.00024294200011354405,
+          "verified_all_paths": true,
+          "wire_bytes": 189,
+          "groups": [],
+          "lower_bytes": 37,
+          "strict_saving": false
+        },
+        {
+          "kind": 4,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 42,
+              "constraints": 63,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 45,
+              "constraints": 69,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 51,
+              "constraints": 80,
+              "new_conflicts": 1,
+              "objective": 3
+            },
+            {
+              "status": 0,
+              "variables": 57,
+              "constraints": 91,
+              "new_conflicts": 1,
+              "objective": 3
+            },
+            {
+              "status": 0,
+              "variables": 63,
+              "constraints": 102,
+              "new_conflicts": 1,
+              "objective": 4
+            },
+            {
+              "status": 0,
+              "variables": 66,
+              "constraints": 108,
+              "new_conflicts": 1,
+              "objective": 4
+            },
+            {
+              "status": 0,
+              "variables": 72,
+              "constraints": 120,
+              "new_conflicts": 2,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 72,
+              "constraints": 121,
+              "new_conflicts": 1,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 78,
+              "constraints": 132,
+              "new_conflicts": 1,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 81,
+              "constraints": 138,
+              "new_conflicts": 1,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 87,
+              "constraints": 149,
+              "new_conflicts": 1,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 93,
+              "constraints": 160,
+              "new_conflicts": 1,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 96,
+              "constraints": 167,
+              "new_conflicts": 2,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 99,
+              "constraints": 173,
+              "new_conflicts": 1,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 102,
+              "constraints": 179,
+              "new_conflicts": 1,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 108,
+              "constraints": 190,
+              "new_conflicts": 1,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 111,
+              "constraints": 196,
+              "new_conflicts": 1,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 114,
+              "constraints": 202,
+              "new_conflicts": 1,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 117,
+              "constraints": 209,
+              "new_conflicts": 2,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 120,
+              "constraints": 215,
+              "new_conflicts": 1,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 123,
+              "constraints": 221,
+              "new_conflicts": 1,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 123,
+              "constraints": 222,
+              "new_conflicts": 1,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 129,
+              "constraints": 233,
+              "new_conflicts": 1,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 132,
+              "constraints": 240,
+              "new_conflicts": 2,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 135,
+              "constraints": 246,
+              "new_conflicts": 1,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 138,
+              "constraints": 252,
+              "new_conflicts": 1,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 141,
+              "constraints": 259,
+              "new_conflicts": 2,
+              "objective": 8
+            },
+            {
+              "status": 0,
+              "variables": 150,
+              "constraints": 276,
+              "new_conflicts": 2,
+              "objective": 8
+            },
+            {
+              "status": 0,
+              "variables": 153,
+              "constraints": 282,
+              "new_conflicts": 1,
+              "objective": 8
+            },
+            {
+              "status": 0,
+              "variables": 156,
+              "constraints": 288,
+              "new_conflicts": 1,
+              "objective": 8
+            },
+            {
+              "status": 0,
+              "variables": 159,
+              "constraints": 294,
+              "new_conflicts": 1,
+              "objective": 8
+            },
+            {
+              "status": 0,
+              "variables": 165,
+              "constraints": 306,
+              "new_conflicts": 2,
+              "objective": 8
+            },
+            {
+              "status": 0,
+              "variables": 168,
+              "constraints": 312,
+              "new_conflicts": 1,
+              "objective": 8
+            },
+            {
+              "status": 0,
+              "variables": 174,
+              "constraints": 323,
+              "new_conflicts": 1,
+              "objective": 9
+            },
+            {
+              "status": 0,
+              "variables": 177,
+              "constraints": 329,
+              "new_conflicts": 1,
+              "objective": 9
+            },
+            {
+              "status": 0,
+              "variables": 177,
+              "constraints": 330,
+              "new_conflicts": 1,
+              "objective": 8.999999999999998
+            },
+            {
+              "status": 0,
+              "variables": 180,
+              "constraints": 336,
+              "new_conflicts": 1,
+              "objective": 9
+            },
+            {
+              "status": 0,
+              "variables": 183,
+              "constraints": 343,
+              "new_conflicts": 2,
+              "objective": 9
+            },
+            {
+              "status": 0,
+              "variables": 183,
+              "constraints": 344,
+              "new_conflicts": 1,
+              "objective": 9
+            },
+            {
+              "status": 0,
+              "variables": 183,
+              "constraints": 345,
+              "new_conflicts": 1,
+              "objective": 9
+            },
+            {
+              "status": 0,
+              "variables": 186,
+              "constraints": 351,
+              "new_conflicts": 1,
+              "objective": 9
+            },
+            {
+              "status": 0,
+              "variables": 189,
+              "constraints": 358,
+              "new_conflicts": 2,
+              "objective": 9
+            },
+            {
+              "status": 0,
+              "variables": 189,
+              "constraints": 359,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 192,
+              "constraints": 365,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 195,
+              "constraints": 371,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 198,
+              "constraints": 377,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 198,
+              "constraints": 379,
+              "new_conflicts": 2,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 201,
+              "constraints": 385,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 204,
+              "constraints": 392,
+              "new_conflicts": 2,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 207,
+              "constraints": 398,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 207,
+              "constraints": 399,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 207,
+              "constraints": 400,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 210,
+              "constraints": 406,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 0,
+              "variables": 213,
+              "constraints": 412,
+              "new_conflicts": 1,
+              "objective": 10
+            },
+            {
+              "status": 1,
+              "variables": 216,
+              "constraints": 418,
+              "new_conflicts": 1,
+              "objective": 11
+            }
+          ],
+          "conflicts": 67,
+          "reason": "budget",
+          "wall_s": 7.506394340000043,
+          "lower_bytes": 39,
+          "strict_saving": false
+        }
+      ]
+    },
+    {
+      "phase": "actual",
+      "key": [
+        "2d3e",
+        "786f72",
+        2,
+        32,
+        1
+      ],
+      "winner": "0",
+      "old_bytes": 28,
+      "records": 145,
+      "results": []
+    },
+    {
+      "phase": "actual",
+      "key": [
+        "2d3e",
+        "636f6d70617265746f74616c",
+        2,
+        32,
+        1
+      ],
+      "winner": "0",
+      "old_bytes": 52,
+      "records": 334,
+      "results": [
+        {
+          "kind": 0,
+          "structural_conflicts": 0,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.0004774070002895314,
+          "verified_all_paths": true,
+          "wire_bytes": 52,
+          "groups": [],
+          "lower_bytes": 39,
+          "strict_saving": false
+        },
+        {
+          "kind": 1,
+          "structural_conflicts": 2,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.0006802640000387328,
+          "lower_bytes": 42,
+          "strict_saving": false
+        },
+        {
+          "kind": 2,
+          "rounds": [
+            {
+              "status": 2,
+              "variables": 52,
+              "constraints": 80,
+              "new_conflicts": 2,
+              "objective": null
+            }
+          ],
+          "conflicts": 2,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.002680057999896235,
+          "lower_bytes": 42,
+          "strict_saving": false
+        },
+        {
+          "kind": 3,
+          "rounds": [
+            {
+              "status": 2,
+              "variables": 52,
+              "constraints": 81,
+              "new_conflicts": 2,
+              "objective": null
+            }
+          ],
+          "conflicts": 2,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.002588851000837167,
+          "lower_bytes": 42,
+          "strict_saving": false
+        },
+        {
+          "kind": 4,
+          "observed_cells": 334,
+          "alphabet": 22,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 54,
+              "constraints": 83,
+              "new_conflicts": 2,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 60,
+              "constraints": 95,
+              "new_conflicts": 2,
+              "objective": 3
+            },
+            {
+              "status": 0,
+              "variables": 63,
+              "constraints": 102,
+              "new_conflicts": 2,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 72,
+              "constraints": 121,
+              "new_conflicts": 4,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 75,
+              "constraints": 127,
+              "new_conflicts": 1,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 81,
+              "constraints": 139,
+              "new_conflicts": 2,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 84,
+              "constraints": 145,
+              "new_conflicts": 1,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 87,
+              "constraints": 151,
+              "new_conflicts": 1,
+              "objective": 7
+            }
+          ],
+          "certified_trace": true,
+          "conflicts": 15,
+          "wall_s": 0.08477438600129972,
+          "verified_all_paths": true,
+          "wire_bytes": 57,
+          "groups": [
+            "3234",
+            "30",
+            "2d"
+          ],
+          "lower_bytes": 41,
+          "strict_saving": false
+        }
+      ]
+    },
+    {
+      "phase": "actual",
+      "key": [
+        "2d3e",
+        "636f6d70617265746f746d6167",
+        2,
+        32,
+        1
+      ],
+      "winner": "4",
+      "old_bytes": 50,
+      "records": 326,
+      "results": [
+        {
+          "kind": 0,
+          "structural_conflicts": 0,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.0004196359986963216,
+          "verified_all_paths": true,
+          "wire_bytes": 148,
+          "groups": [],
+          "lower_bytes": 40,
+          "strict_saving": false
+        },
+        {
+          "kind": 1,
+          "structural_conflicts": 1,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.0003816440002992749,
+          "lower_bytes": 43,
+          "strict_saving": false
+        },
+        {
+          "kind": 2,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 49,
+              "constraints": 74,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 2,
+              "variables": 54,
+              "constraints": 85,
+              "new_conflicts": 2,
+              "objective": null
+            }
+          ],
+          "conflicts": 3,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.006222890000572079,
+          "lower_bytes": 43,
+          "strict_saving": false
+        },
+        {
+          "kind": 3,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 49,
+              "constraints": 75,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 53,
+              "constraints": 84,
+              "new_conflicts": 1,
+              "objective": 3
+            },
+            {
+              "status": 0,
+              "variables": 61,
+              "constraints": 102,
+              "new_conflicts": 2,
+              "objective": 3
+            },
+            {
+              "status": 0,
+              "variables": 70,
+              "constraints": 124,
+              "new_conflicts": 3,
+              "objective": 4
+            },
+            {
+              "status": 2,
+              "variables": 78,
+              "constraints": 142,
+              "new_conflicts": 2,
+              "objective": null
+            }
+          ],
+          "conflicts": 9,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.051673598998604575,
+          "lower_bytes": 43,
+          "strict_saving": false
+        },
+        {
+          "kind": 4,
+          "observed_cells": 326,
+          "alphabet": 22,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 51,
+              "constraints": 77,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 54,
+              "constraints": 83,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 63,
+              "constraints": 100,
+              "new_conflicts": 2,
+              "objective": 3
+            },
+            {
+              "status": 0,
+              "variables": 72,
+              "constraints": 118,
+              "new_conflicts": 3,
+              "objective": 3
+            },
+            {
+              "status": 0,
+              "variables": 81,
+              "constraints": 135,
+              "new_conflicts": 2,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 84,
+              "constraints": 143,
+              "new_conflicts": 3,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 90,
+              "constraints": 157,
+              "new_conflicts": 4,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 96,
+              "constraints": 169,
+              "new_conflicts": 2,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 105,
+              "constraints": 186,
+              "new_conflicts": 2,
+              "objective": 6
+            },
+            {
+              "status": 0,
+              "variables": 108,
+              "constraints": 195,
+              "new_conflicts": 4,
+              "objective": 7
+            },
+            {
+              "status": 0,
+              "variables": 117,
+              "constraints": 213,
+              "new_conflicts": 3,
+              "objective": 8
+            },
+            {
+              "status": 0,
+              "variables": 120,
+              "constraints": 219,
+              "new_conflicts": 1,
+              "objective": 8
+            }
+          ],
+          "certified_trace": true,
+          "conflicts": 28,
+          "wall_s": 0.3568960309985414,
+          "verified_all_paths": true,
+          "wire_bytes": 50,
+          "groups": [
+            "30313766",
+            "2e45"
+          ],
+          "lower_bytes": 42,
+          "strict_saving": false
+        }
+      ]
+    },
+    {
+      "phase": "actual",
+      "key": [
+        "2d3e",
+        "616e64",
+        2,
+        32,
+        1
+      ],
+      "winner": "4",
+      "old_bytes": 32,
+      "records": 187,
+      "results": [
+        {
+          "kind": 0,
+          "structural_conflicts": 0,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.0001508330005890457,
+          "verified_all_paths": true,
+          "wire_bytes": 196,
+          "groups": [],
+          "lower_bytes": 28,
+          "strict_saving": false
+        },
+        {
+          "kind": 1,
+          "structural_conflicts": 2,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.0003056419991480652,
+          "lower_bytes": 31,
+          "strict_saving": false
+        },
+        {
+          "kind": 2,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 48,
+              "constraints": 73,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 49,
+              "constraints": 76,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 2,
+              "variables": 54,
+              "constraints": 87,
+              "new_conflicts": 2,
+              "objective": null
+            }
+          ],
+          "conflicts": 4,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.009586895001120865,
+          "lower_bytes": 31,
+          "strict_saving": false
+        },
+        {
+          "kind": 3,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 48,
+              "constraints": 74,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 49,
+              "constraints": 78,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 55,
+              "constraints": 95,
+              "new_conflicts": 3,
+              "objective": 3
+            },
+            {
+              "status": 2,
+              "variables": 58,
+              "constraints": 107,
+              "new_conflicts": 3,
+              "objective": null
+            }
+          ],
+          "conflicts": 8,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.01097550600024988,
+          "lower_bytes": 31,
+          "strict_saving": false
+        },
+        {
+          "kind": 4,
+          "observed_cells": 187,
+          "alphabet": 20,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 47,
+              "constraints": 71,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 50,
+              "constraints": 77,
+              "new_conflicts": 1,
+              "objective": 2
+            },
+            {
+              "status": 0,
+              "variables": 56,
+              "constraints": 90,
+              "new_conflicts": 3,
+              "objective": 2
+            }
+          ],
+          "certified_trace": true,
+          "conflicts": 5,
+          "wall_s": 0.015177539999058354,
+          "verified_all_paths": true,
+          "wire_bytes": 32,
+          "groups": [
+            "31"
+          ],
+          "lower_bytes": 30,
+          "strict_saving": false
+        }
+      ]
+    },
+    {
+      "phase": "actual",
+      "key": [
+        "2d3e",
+        "636f6d70617265",
+        2,
+        32,
+        1
+      ],
+      "winner": "0",
+      "old_bytes": 44,
+      "records": 292,
+      "results": [
+        {
+          "kind": 0,
+          "structural_conflicts": 0,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.00034758100082399324,
+          "verified_all_paths": true,
+          "wire_bytes": 44,
+          "groups": [],
+          "lower_bytes": 34,
+          "strict_saving": false
+        },
+        {
+          "kind": 1,
+          "structural_conflicts": 3,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.000638809999145451,
+          "lower_bytes": 37,
+          "strict_saving": false
+        },
+        {
+          "kind": 2,
+          "rounds": [
+            {
+              "status": 2,
+              "variables": 52,
+              "constraints": 81,
+              "new_conflicts": 3,
+              "objective": null
+            }
+          ],
+          "conflicts": 3,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.002429174001008505,
+          "lower_bytes": 37,
+          "strict_saving": false
+        },
+        {
+          "kind": 3,
+          "rounds": [
+            {
+              "status": 2,
+              "variables": 52,
+              "constraints": 82,
+              "new_conflicts": 3,
+              "objective": null
+            }
+          ],
+          "conflicts": 3,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.0027383819997339742,
+          "lower_bytes": 37,
+          "strict_saving": false
+        },
+        {
+          "kind": 4,
+          "observed_cells": 292,
+          "alphabet": 22,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 57,
+              "constraints": 89,
+              "new_conflicts": 3,
+              "objective": 3
+            },
+            {
+              "status": 0,
+              "variables": 66,
+              "constraints": 107,
+              "new_conflicts": 3,
+              "objective": 4
+            },
+            {
+              "status": 0,
+              "variables": 69,
+              "constraints": 113,
+              "new_conflicts": 1,
+              "objective": 4
+            },
+            {
+              "status": 0,
+              "variables": 75,
+              "constraints": 125,
+              "new_conflicts": 2,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 78,
+              "constraints": 131,
+              "new_conflicts": 1,
+              "objective": 6
+            }
+          ],
+          "certified_trace": true,
+          "conflicts": 10,
+          "wall_s": 0.038140421000207425,
+          "verified_all_paths": true,
+          "wire_bytes": 52,
+          "groups": [
+            "2d",
+            "30",
+            "36"
+          ],
+          "lower_bytes": 36,
+          "strict_saving": false
+        }
+      ]
+    },
+    {
+      "phase": "actual",
+      "key": [
+        "2d3e",
+        "636f6d70617265736967",
+        2,
+        32,
+        1
+      ],
+      "winner": "0",
+      "old_bytes": 47,
+      "records": 289,
+      "results": [
+        {
+          "kind": 0,
+          "structural_conflicts": 0,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.0003439150004851399,
+          "verified_all_paths": true,
+          "wire_bytes": 47,
+          "groups": [],
+          "lower_bytes": 37,
+          "strict_saving": false
+        },
+        {
+          "kind": 1,
+          "structural_conflicts": 3,
+          "exact_check": true,
+          "milp": false,
+          "wall_s": 0.0003190649986208882,
+          "lower_bytes": 40,
+          "strict_saving": false
+        },
+        {
+          "kind": 2,
+          "rounds": [
+            {
+              "status": 2,
+              "variables": 52,
+              "constraints": 81,
+              "new_conflicts": 3,
+              "objective": null
+            }
+          ],
+          "conflicts": 3,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.0021736880007665604,
+          "lower_bytes": 40,
+          "strict_saving": false
+        },
+        {
+          "kind": 3,
+          "rounds": [
+            {
+              "status": 2,
+              "variables": 52,
+              "constraints": 82,
+              "new_conflicts": 3,
+              "objective": null
+            }
+          ],
+          "conflicts": 3,
+          "reason": "solver_no_verified_map",
+          "wall_s": 0.002255033999972511,
+          "lower_bytes": 40,
+          "strict_saving": false
+        },
+        {
+          "kind": 4,
+          "observed_cells": 289,
+          "alphabet": 22,
+          "rounds": [
+            {
+              "status": 0,
+              "variables": 57,
+              "constraints": 89,
+              "new_conflicts": 3,
+              "objective": 3
+            },
+            {
+              "status": 0,
+              "variables": 66,
+              "constraints": 107,
+              "new_conflicts": 3,
+              "objective": 4
+            },
+            {
+              "status": 0,
+              "variables": 69,
+              "constraints": 113,
+              "new_conflicts": 1,
+              "objective": 4
+            },
+            {
+              "status": 0,
+              "variables": 75,
+              "constraints": 125,
+              "new_conflicts": 2,
+              "objective": 5
+            },
+            {
+              "status": 0,
+              "variables": 78,
+              "constraints": 131,
+              "new_conflicts": 1,
+              "objective": 6
+            }
+          ],
+          "certified_trace": true,
+          "conflicts": 10,
+          "wall_s": 0.0398895430007542,
+          "verified_all_paths": true,
+          "wire_bytes": 55,
+          "groups": [
+            "2d",
+            "30",
+            "36"
+          ],
+          "lower_bytes": 39,
+          "strict_saving": false
+        }
+      ]
+    },
+    {
+      "phase": "actual",
+      "key": [
+        "2d3e",
+        "6f72",
+        2,
+        32,
+        1
+      ],
+      "winner": "0",
+      "old_bytes": 38,
+      "records": 162,
+      "results": []
+    },
+    {
+      "phase": "end",
+      "elapsed": 8.26807098900099
+    }
+  ]
+}

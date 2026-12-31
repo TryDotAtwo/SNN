@@ -1,0 +1,52 @@
+{
+  "binary64_directed": {
+    "B_row_sum_max_informative_only": 1.6509034738571882,
+    "B_spectral_radius_informative_only": 0.6425858889797281,
+    "KL_nats_upper": "6.52973E-46",
+    "KL_upper_exact_dyadic": [
+      8394285091204457,
+      1.2855504354071922e+61
+    ],
+    "TV_upper": "1.48403E-47",
+    "TV_upper_exact_dyadic": [
+      6104934611785059,
+      4.113761393303015e+62
+    ],
+    "categories": 102,
+    "elementwise_B_upper_max": 0.28113043996883896,
+    "elementwise_B_upper_min": 2.4270975823391018e-14,
+    "nonnegative_bound_matvecs": 254,
+    "osc_log_ratio_upper_nats": 44,
+    "pair_states": 253,
+    "scope": "probabilities from fitted SLM1, any entering prior, upper for learning first byte via hypothesis hidden-state reveal; not corpus quality",
+    "sha": "de61cd6c051ed784ef95395c9315cb340ddd841e6f25e148b684c30cdf528c37",
+    "states": 23,
+    "suffix": 254,
+    "uniform_prior_upper": true,
+    "wall_s": 1.8683527470002446,
+    "wire": 8553
+  },
+  "integer_fixed_point": {
+    "KL_nats_upper": "7.417828E-46",
+    "KL_nats_upper_exact": [
+      1164061509875,
+      1.5692754338466702e+57
+    ],
+    "TV_upper": "1.685870E-47",
+    "TV_upper_exact": [
+      105823773625,
+      6.277101735386681e+57
+    ],
+    "bigint_fallback_steps": 0,
+    "integer_sqrt_roundup_count": 6063241,
+    "largest_grid_entry_scaled": 603724756,
+    "mantissa_exponent_final": -191,
+    "method": "integer-only outward arithmetic; FP seed for sqrt checked by adjacent integer squares",
+    "pair_states": 253,
+    "row_sum_max_scaled": 3546323262,
+    "scale_bits": 31,
+    "sha": "de61cd6c051ed784ef95395c9315cb340ddd841e6f25e148b684c30cdf528c37",
+    "suffix": 254,
+    "wall_s": 0.8695044359992607
+  }
+}

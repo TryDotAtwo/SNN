@@ -1,0 +1,17 @@
+{
+  "format": "GBG1 gzip base64 ordered chunks, concatenate exactly then decode",
+  "bytes": 287870,
+  "sha256": "c0cadc26842952b6527a5e54184250adad5ddaaa33c338b37639a939f6197189",
+  "base64_chars": 383828,
+  "parts": [
+    "pretrain_native_relational_base_20261231_part1.b64",
+    "pretrain_native_relational_base_20261231_part2.b64",
+    "pretrain_native_relational_base_20261231_part3.b64",
+    "pretrain_native_relational_base_20261231_part4.b64",
+    "pretrain_native_relational_base_20261231_part5.b64",
+    "pretrain_native_relational_base_20261231_part6.b64",
+    "pretrain_native_relational_base_20261231_part7.b64",
+    "pretrain_native_relational_base_20261231_part8.b64",
+    "pretrain_native_relational_base_20261231_part9.b64"
+  ]
+}

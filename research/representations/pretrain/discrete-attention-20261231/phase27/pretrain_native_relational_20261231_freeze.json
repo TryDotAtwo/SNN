@@ -1,0 +1,534 @@
+{
+  "protocol": "raw-relation-ablation-v1",
+  "header": {
+    "phase": "header",
+    "train_digest": "15dd1224d3ad865ca960dedade36e650311e287b80dd8166535274aa0db50109",
+    "split": {
+      "mask_sha": "8393598bf5cc87635a0231bc6e3133b938090bc4d3a1b27711ac7d0160d5acf1",
+      "lines": {
+        "fit": 28029,
+        "diagnostic": 7234
+      },
+      "input_keys": 22859,
+      "components": 22859,
+      "diagnostic_components": 5777,
+      "fit_base_fragments": 5639,
+      "fit_base_bytes": 1349589
+    },
+    "fit": {
+      "activations": 21098,
+      "groups": 63,
+      "base_cache": 36576
+    },
+    "screen": {
+      "unary_not_relation_test": 23,
+      "eligible": 28,
+      "exact_no_mode": 1,
+      "single_tuple": 11
+    },
+    "base_bytes": 287870,
+    "base_sha": "c0cadc26842952b6527a5e54184250adad5ddaaa33c338b37639a939f6197189",
+    "base_order": 4,
+    "seconds": 480
+  },
+  "fit_roles_completed": 25,
+  "eligible_roles": 28,
+  "termination": "After 25 completed roles the next role exhausted allotted time; refine returned uninitialized accepted variable (fixed after run, no score/model changed, no replay). Last three large roles not completed. No exhaustive claim. Selected only exact positive learned map winners against all explicit controls from completed roles.",
+  "selected": [
+    {
+      "key": [
+        "2d3e",
+        "636f6d70617265746f746d6167",
+        2,
+        32,
+        1
+      ],
+      "winner": "4",
+      "scores": {
+        "0": {
+          "raw": 576.5719891051305,
+          "net": 299.3131168811523,
+          "bytes": 50,
+          "sha": "2262cb79c923cb405fc31210154648fe873b88416305bdb73ab4ceb76a25456f",
+          "wire": "4e56543201022d3e0d636f6d70617265746f746d6167022001020300323001004e8002010080022d01017f022d3101cc0131"
+        },
+        "1": {
+          "raw": 510.66387237841656,
+          "net": 272.22124226579535,
+          "bytes": 43,
+          "sha": "eb628bf9a2b53f8bc666cb98de5ee16ed25eabb63fa46a24e466a2f951b3d663",
+          "wire": "524c543101022d3e0d636f6d70617265746f746d6167022001000302010000000201019a01300179022d31"
+        },
+        "2": {
+          "raw": 435.5922921805291,
+          "net": 247.056259068224,
+          "bytes": 34,
+          "sha": "d7ffa4349d8dd9bb68954d9014b58ca8f3aff0bfd9a9335aa890cf41f1275d17",
+          "wire": "524c543101022d3e0d636f6d70617265746f746d616702200200000100016b022d31"
+        },
+        "3": {
+          "raw": 601.2109516724424,
+          "net": 329.4972568929439,
+          "bytes": 49,
+          "sha": "7df48e9df749ab3006d59311a2bb76b252e5770fd59e55707897662a6243cc07",
+          "wire": "524c543101022d3e0d636f6d70617265746f746d61670220030201310330376600020100000000010191022d3101a60131"
+        },
+        "4": {
+          "raw": 622.715434926493,
+          "net": 345.4565627025149,
+          "bytes": 50,
+          "sha": "937e909d2582d24e095644703abc3814a730c3f26eb1bfcd1e83e0a828498849",
+          "wire": "524c543101022d3e0d636f6d70617265746f746d6167022004020430313766022e4500020100000101018a022d3101bf0131"
+        },
+        "off": {
+          "raw": 0,
+          "net": 0,
+          "bytes": 0,
+          "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "wire": ""
+        },
+        "constant": {
+          "raw": 435.5922921805291,
+          "net": 258.14661395718315,
+          "bytes": 32,
+          "sha": "d413ea31465037a7946e04ea27231861626734c2d0112f0d75f5ff9636bdb07f",
+          "wire": "4e56543201022d3e0d636f6d70617265746f746d61670220000100016b022d31"
+        },
+        "tuple": {
+          "raw": 0,
+          "net": -138.62943611198907,
+          "bytes": 25,
+          "sha": "ea17846e44a8d11d406533b1fb01d20e8c3387373054e47491aa2fbead0a35f6",
+          "wire": "5455503101022d3e0d636f6d70617265746f746d6167022000"
+        },
+        "context": {
+          "raw": 435.5922921805291,
+          "net": 202.6948395123875,
+          "bytes": 42,
+          "sha": "e7f068f9eca564d1c53f79a9cec5d5c3adc142dea4c860e431148ac48dae6c77",
+          "wire": "4354583101022d3e0d636f6d70617265746f746d6167022009657874656e6465643a010131016b022d31"
+        },
+        "capture": {
+          "raw": 0,
+          "net": 0,
+          "bytes": 0,
+          "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "wire": ""
+        },
+        "position": {
+          "raw": 436.1335233190632,
+          "net": 230.96195787331942,
+          "bytes": 37,
+          "sha": "167d880add43383d05f25c431aa5aeafb8d2dff611d29e0ad78e60434db89333",
+          "wire": "504f533101022d3e0d636f6d70617265746f746d616702200000210181028102016b022d31"
+        }
+      },
+      "exact_priced_winner": {
+        "0": {
+          "positive": true,
+          "bits": 0,
+          "num_bits": 66372,
+          "den_bits": 66306,
+          "log_net": 46.14344582136255
+        },
+        "1": {
+          "positive": true,
+          "bits": 56,
+          "num_bits": 70629,
+          "den_bits": 70468,
+          "log_net": 73.23532043672697
+        },
+        "2": {
+          "positive": true,
+          "bits": 128,
+          "num_bits": 63260,
+          "den_bits": 62990,
+          "log_net": 98.40030363429129
+        },
+        "3": {
+          "positive": true,
+          "bits": 8,
+          "num_bits": 61962,
+          "den_bits": 61931,
+          "log_net": 15.959305809564754
+        },
+        "off": {
+          "positive": true,
+          "bits": 400,
+          "num_bits": 59732,
+          "den_bits": 58834,
+          "log_net": 345.4565627025184
+        },
+        "constant": {
+          "positive": true,
+          "bits": 144,
+          "num_bits": 63260,
+          "den_bits": 62990,
+          "log_net": 87.30994874533216
+        },
+        "tuple": {
+          "positive": true,
+          "bits": 200,
+          "num_bits": 59732,
+          "den_bits": 58834,
+          "log_net": 484.08599881450743
+        },
+        "context": {
+          "positive": true,
+          "bits": 64,
+          "num_bits": 63260,
+          "den_bits": 62990,
+          "log_net": 142.76172319012778
+        },
+        "capture": {
+          "positive": true,
+          "bits": 400,
+          "num_bits": 59732,
+          "den_bits": 58834,
+          "log_net": 345.4565627025184
+        },
+        "position": {
+          "positive": true,
+          "bits": 104,
+          "num_bits": 63260,
+          "den_bits": 62991,
+          "log_net": 114.49460482920014
+        }
+      },
+      "model": {
+        "kind": 4,
+        "groups": [
+          "30313766",
+          "2e45"
+        ],
+        "o": 0,
+        "states": 2,
+        "transitions": [
+          [
+            0,
+            [
+              0,
+              1
+            ],
+            1
+          ]
+        ],
+        "modes": [
+          [
+            "2d31",
+            138
+          ],
+          [
+            "31",
+            191
+          ]
+        ],
+        "raw": 622.7154349264977,
+        "net": 345.45656270251953,
+        "bytes": 50,
+        "sha": "937e909d2582d24e095644703abc3814a730c3f26eb1bfcd1e83e0a828498849",
+        "wire": "524c543101022d3e0d636f6d70617265746f746d6167022004020430313766022e4500020100000101018a022d3101bf0131",
+        "algebra": {
+          "idempotent": true,
+          "commuting": true,
+          "bag_exact": true
+        },
+        "refinement": {
+          "trail": [
+            {
+              "move": "transition",
+              "accepted": false,
+              "certificate": null
+            },
+            {
+              "move": "map",
+              "accepted": true,
+              "certificate": {
+                "bits": 8,
+                "num_bits": 59052,
+                "den_bits": 59037,
+                "log_net": 4.975338407495216
+              }
+            },
+            {
+              "move": "transition",
+              "accepted": false,
+              "certificate": null
+            },
+            {
+              "move": "map",
+              "accepted": true,
+              "certificate": {
+                "bits": 16,
+                "num_bits": 59257,
+                "den_bits": 59233,
+                "log_net": 6.05072277481216
+              }
+            },
+            {
+              "move": "transition",
+              "accepted": false,
+              "certificate": null
+            },
+            {
+              "move": "map",
+              "accepted": true,
+              "certificate": {
+                "bits": 8,
+                "num_bits": 60551,
+                "den_bits": 60526,
+                "log_net": 11.719295398064347
+              }
+            },
+            {
+              "move": "transition",
+              "accepted": false,
+              "certificate": null
+            },
+            {
+              "move": "map",
+              "accepted": false,
+              "certificate": null
+            },
+            {
+              "move": "orientation",
+              "accepted": false,
+              "certificate": null
+            },
+            {
+              "move": "state_birth",
+              "accepted": false,
+              "certificate": null
+            }
+          ],
+          "completed_local_cycle": true
+        }
+      },
+      "fit_events": 496,
+      "distinct_inputs": 469
+    },
+    {
+      "key": [
+        "2d3e",
+        "616e64",
+        2,
+        32,
+        1
+      ],
+      "winner": "4",
+      "scores": {
+        "0": {
+          "raw": 270.46235868833617,
+          "net": 115.19739024290843,
+          "bytes": 28,
+          "sha": "1718da3f6640b06da77be15051b751ef999ab0d6386c1165c54c5a4a039b6708",
+          "wire": "4e56543201022d3e03616e6402200002010031310101d9034e614e00"
+        },
+        "1": {
+          "raw": 217.6075169661917,
+          "net": 78.97808085420263,
+          "bytes": 25,
+          "sha": "c8cdf45838a8936db017aba5fd001cc0d601d19608e3aa631566717667e2b91b",
+          "wire": "524c543101022d3e03616e64022001000001000199034e614e"
+        },
+        "2": {
+          "raw": 313.31252640703525,
+          "net": 97.05060607233233,
+          "bytes": 39,
+          "sha": "4cd6245f8bff9c9d32b0559b39ae09d762a2d4553256d0cecd4e0eb94a30b773",
+          "wire": "524c543101022d3e03616e6402200202052b30316166013906020100000002010001ff034e614e"
+        },
+        "3": {
+          "raw": 217.6075169661917,
+          "net": 78.97808085420263,
+          "bytes": 25,
+          "sha": "2588408e4078538a07ce9c342c247094a1774e1d19c54bb09ff3574f322457cc",
+          "wire": "524c543101022d3e03616e64022003000001000199034e614e"
+        },
+        "4": {
+          "raw": 294.94167024875867,
+          "net": 117.49599202541268,
+          "bytes": 32,
+          "sha": "761cbba7ad176761143dded170c48375eaf34d18f7bcacc086582557ddf15041",
+          "wire": "524c543101022d3e03616e64022004010131030201000000010001f5034e614e"
+        },
+        "off": {
+          "raw": 0,
+          "net": 0,
+          "bytes": 0,
+          "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "wire": ""
+        },
+        "constant": {
+          "raw": 217.6075169661917,
+          "net": 90.06843574316176,
+          "bytes": 23,
+          "sha": "a4fabdb50c4dd79b142887c1a5c3b22fccc5e142b4be0e496242707f93a3f46f",
+          "wire": "4e56543201022d3e03616e6402200001000199034e614e"
+        },
+        "tuple": {
+          "raw": 0,
+          "net": -83.17766166719343,
+          "bytes": 15,
+          "sha": "d249913d49ddb277a6d2e189c1bc919f926b93249596fd59f8c4c93e473b0794",
+          "wire": "5455503101022d3e03616e64022000"
+        },
+        "context": {
+          "raw": 217.6075169661917,
+          "net": 34.616661298366154,
+          "bytes": 33,
+          "sha": "b40b1cb0627f0f6f7a7f2945b0a75019c06f09662babab8995ee423ab261094c",
+          "wire": "4354583101022d3e03616e64022009657874656e6465643a0101310199034e614e"
+        },
+        "capture": {
+          "raw": 134.38715695685087,
+          "net": 17.93843062278006,
+          "bytes": 21,
+          "sha": "38c37ef19c816bf943867cb84dde5b530c3a520488963b69070a64b6db51f333",
+          "wire": "4341503101022d3e03616e6402200100000200002d"
+        },
+        "position": {
+          "raw": 213.23436032839322,
+          "net": 57.96939188296548,
+          "bytes": 28,
+          "sha": "bc527f8137740c61334d63ef3ec85400b5e1cb7a64feaf689061c341cb79d1c1",
+          "wire": "504f533101022d3e03616e64022000000a018102810201a2034e614e"
+        }
+      },
+      "exact_priced_winner": {
+        "0": {
+          "positive": true,
+          "bits": 32,
+          "num_bits": 37361,
+          "den_bits": 37326,
+          "log_net": 2.298601782504253
+        },
+        "1": {
+          "positive": true,
+          "bits": 56,
+          "num_bits": 38648,
+          "den_bits": 38537,
+          "log_net": 38.517911171208304
+        },
+        "2": {
+          "positive": true,
+          "bits": -56,
+          "num_bits": 36807,
+          "den_bits": 36834,
+          "log_net": 20.44538595308166
+        },
+        "3": {
+          "positive": true,
+          "bits": 56,
+          "num_bits": 38648,
+          "den_bits": 38537,
+          "log_net": 38.517911171208304
+        },
+        "off": {
+          "positive": true,
+          "bits": 256,
+          "num_bits": 34846,
+          "den_bits": 34420,
+          "log_net": 117.49599202541188
+        },
+        "constant": {
+          "positive": true,
+          "bits": 72,
+          "num_bits": 38648,
+          "den_bits": 38537,
+          "log_net": 27.427556282249178
+        },
+        "tuple": {
+          "positive": true,
+          "bits": 136,
+          "num_bits": 34846,
+          "den_bits": 34420,
+          "log_net": 200.6736536926053
+        },
+        "context": {
+          "positive": true,
+          "bits": -8,
+          "num_bits": 38648,
+          "den_bits": 38537,
+          "log_net": 82.8793307270448
+        },
+        "capture": {
+          "positive": true,
+          "bits": 88,
+          "num_bits": 47994,
+          "den_bits": 47762,
+          "log_net": 99.55756140263173
+        },
+        "position": {
+          "positive": true,
+          "bits": 32,
+          "num_bits": 38474,
+          "den_bits": 38356,
+          "log_net": 59.52660014244799
+        }
+      },
+      "model": {
+        "kind": 4,
+        "groups": [
+          "31"
+        ],
+        "o": 3,
+        "states": 2,
+        "transitions": [
+          [
+            0,
+            [
+              0,
+              0
+            ],
+            1
+          ]
+        ],
+        "modes": [
+          null,
+          [
+            "4e614e",
+            245
+          ]
+        ],
+        "raw": 294.941670248757,
+        "net": 117.49599202541103,
+        "bytes": 32,
+        "sha": "761cbba7ad176761143dded170c48375eaf34d18f7bcacc086582557ddf15041",
+        "wire": "524c543101022d3e03616e64022004010131030201000000010001f5034e614e",
+        "algebra": {
+          "idempotent": true,
+          "commuting": true,
+          "bag_exact": true
+        },
+        "refinement": {
+          "trail": [
+            {
+              "move": "transition",
+              "accepted": false,
+              "certificate": null
+            },
+            {
+              "move": "map",
+              "accepted": false,
+              "certificate": null
+            },
+            {
+              "move": "orientation",
+              "accepted": false,
+              "certificate": null
+            },
+            {
+              "move": "state_birth",
+              "accepted": false,
+              "certificate": null
+            }
+          ],
+          "completed_local_cycle": true
+        }
+      },
+      "fit_events": 211,
+      "distinct_inputs": 204
+    }
+  ]
+}
