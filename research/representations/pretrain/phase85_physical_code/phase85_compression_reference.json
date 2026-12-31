@@ -1,0 +1,45 @@
+{
+  "scope": "post-hoc lossless physical code comparator on previously scored Darwin prefix; not causal marginal NLL or matched training; exact decode checked",
+  "raw_bytes": 248996,
+  "rows": [
+    {
+      "tool": [
+        "gzip",
+        "-9",
+        "-n"
+      ],
+      "actual_file_bytes": 83782,
+      "bits_per_byte": 2.6918344069784252,
+      "encode_s": 0.05296417100180406
+    },
+    {
+      "tool": [
+        "bzip2",
+        "-9"
+      ],
+      "actual_file_bytes": 64754,
+      "bits_per_byte": 2.080483220613986,
+      "encode_s": 0.08323347799887415
+    },
+    {
+      "tool": [
+        "xz",
+        "-9"
+      ],
+      "actual_file_bytes": 72352,
+      "bits_per_byte": 2.3245995919613165,
+      "encode_s": 0.9058508180023637
+    },
+    {
+      "tool": [
+        "zstd",
+        "-19",
+        "-q",
+        "--no-progress"
+      ],
+      "actual_file_bytes": 73249,
+      "bits_per_byte": 2.3534193320374626,
+      "encode_s": 0.5990306640014751
+    }
+  ]
+}
