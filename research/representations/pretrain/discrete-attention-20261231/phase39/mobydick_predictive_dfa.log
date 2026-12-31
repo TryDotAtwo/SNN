@@ -1,0 +1,3 @@
+BASE BAS1 loss 710520.852908342 wire 64 distinct_qy 7757 T 262144 K 701 setup 0.18539914
+RANK tried 273 type 3 symbol_id 95 state 0 dest 1 display_paid_loss 710710.414474635 wall 0.535900021
+RESULT raw_loss 710078.414474635 old_loss 710520.852908342 wire 79 old_wire 64 exact_paid_vs_BAS1 1 exact_paid_vs_IAT1 1 count_integrated_vs_sequential_match 1 wall 3.075901812

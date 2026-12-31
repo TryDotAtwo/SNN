@@ -1,0 +1,31 @@
+{
+  "checks": {
+    "VE": 100,
+    "adaptive_global": 28,
+    "affine": 200,
+    "blend": 500,
+    "consensus": 34,
+    "cutoff": 28,
+    "min_refine": 32,
+    "monotone_bound": 168,
+    "native_replay": 2016,
+    "path_synthesis": 1,
+    "quantizer": 40872,
+    "refinement_global": 28,
+    "resource_gap": 28,
+    "stochastic_sum": 1
+  },
+  "stats": {
+    "scaling": {
+      "full_assignments": 16777216,
+      "join_units": 217,
+      "paid_score": "282429536481/81129638414606681695789005144064",
+      "profile_units": 320,
+      "profiles": 3,
+      "projection_rows": 55,
+      "replays": 2,
+      "vars": 24,
+      "ve_units": 301
+    }
+  }
+}

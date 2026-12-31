@@ -1,0 +1,146 @@
+{
+ "scope": "separate terminal numeric answer class task; old QPA nested FIT only; not raw generation",
+ "membership": {
+  "official_train_rows": 7473,
+  "eligible": 4844,
+  "distinct_normalized_questions": 4844,
+  "repeated_normalized_groups": 0,
+  "repeated_normalized_rows": 0
+ },
+ "targets": {
+  "classes": 691,
+  "invalid": 0
+ },
+ "native_library": {
+  "bytes": 12058,
+  "sha": "339816ed7c76b1160b7d8e4ceb7a1b09ecf3c2aaf5322992ff732ecde1496c48"
+ },
+ "features": 24760,
+ "total_cap": 224.2346923619989,
+ "free_reserve": 90,
+ "module_cap": 300554,
+ "prior_raw_support_s": 28.84460727500118,
+ "prior_raw_fit_s": 456.3598940010015,
+ "base": {
+  "root_nll": 26325.97044469297,
+  "root_wire": 3848,
+  "count_accept": 0,
+  "count_candidates": 15,
+  "lex_accept": 0,
+  "lex_candidates": 24760,
+  "count_nll": 26325.97044469297,
+  "count_wire": 3848,
+  "lex_menu": 24760,
+  "lex_prepare_s": 3.002921667000919,
+  "lex_nll": 26325.97044469297,
+  "lex_wire": 3848,
+  "base_sha": "a99df65882295c8153b5af9008af8326f0f9c849ac0e07a3d48f211598b124de",
+  "wall": 6.598492766999698
+ },
+ "matrix": {
+  "done": 4844,
+  "groups": {
+   "literal": 691,
+   "copy": 11,
+   "native": 885
+  },
+  "wall": 11.490016198000376,
+  "stats": {
+   "semantic_dag_nodes": 4388664,
+   "rendered_values": 1179898
+  },
+  "hit_cells": {
+   "literal": 4844,
+   "copy": 277,
+   "native": 17479
+  },
+  "providers_with_hit": {
+   "literal": 691,
+   "copy": 6,
+   "native": 801
+  }
+ },
+ "proposal": {
+  "providers_done": 1587,
+  "total": 1587,
+  "proposals": 6134,
+  "gates_considered": 936068,
+  "initial_upper_heuristic_screened": 931432,
+  "wall": 2.002144114998373
+ },
+ "train": {
+  "control": {
+   "components": 0,
+   "component_kinds": {},
+   "module_bytes": 5,
+   "complete_bytes": 3865,
+   "extra_bytes": 0,
+   "sha": "c71086190f0a4c71c424c2299085e2031e9bb9d81530ce7b62ef5b3736e3f8c3",
+   "nll": 26325.97044469297,
+   "gross_gain_nats": 0,
+   "paid_gain_nats": 0,
+   "exact_paid_sign": 0,
+   "attempts": {
+    "proposals": 2587,
+    "surrogate_score_not_admitted": 2022,
+    "surrogate_upper_not_admitted": 565
+   },
+   "accepted": [],
+   "processed": 2587,
+   "proposal_count": 2587,
+   "train_wall": 0.47982068514465936
+  },
+  "joint": {
+   "components": 0,
+   "component_kinds": {},
+   "module_bytes": 5,
+   "complete_bytes": 3865,
+   "extra_bytes": 0,
+   "sha": "c71086190f0a4c71c424c2299085e2031e9bb9d81530ce7b62ef5b3736e3f8c3",
+   "nll": 26325.97044469297,
+   "gross_gain_nats": 0,
+   "paid_gain_nats": 0,
+   "exact_paid_sign": 0,
+   "attempts": {
+    "proposals": 6134,
+    "surrogate_score_not_admitted": 5156,
+    "surrogate_upper_not_admitted": 978
+   },
+   "accepted": [],
+   "processed": 6134,
+   "proposal_count": 6134,
+   "train_wall": 1.3620945120201213
+  }
+ },
+ "before_free_wall": 23.531774274997588,
+ "free": {
+  "done": 4844,
+  "eligible": 4844,
+  "counts": {
+   "base": {
+    "correct": 1
+   },
+   "control": {
+    "correct": 1,
+    "native_boost_winner": 0,
+    "correct_native_novel": 0,
+    "pred_invalid": 0
+   },
+   "joint": {
+    "correct": 1,
+    "native_boost_winner": 0,
+    "correct_native_novel": 0,
+    "pred_invalid": 0
+   }
+  },
+  "paired": {
+   "joint_gain": 0,
+   "joint_loss": 0,
+   "different": 0
+  },
+  "wall": 0.41348753000056604
+ },
+ "status": "bounded answer-only FIT and exact class-mode comparison, no heldout",
+ "wall": 23.945634789997712,
+ "peak_rss_kib": 143548
+}

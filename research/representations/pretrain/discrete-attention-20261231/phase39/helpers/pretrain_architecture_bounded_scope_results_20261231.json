@@ -1,0 +1,51 @@
+{
+  "checks": 544,
+  "rare_event_true": "10099/1000000",
+  "rare_event_naive": "1/10000",
+  "resync_exact": true,
+  "events": 36,
+  "cap_bytes": 44,
+  "max_full_wire": 475,
+  "max_bounded_wire": 44,
+  "max_naive_wire": 44,
+  "max_full_names": 8,
+  "max_bounded_names": 8,
+  "max_name_savings": 3,
+  "explicit_identity_payload_control": {
+    "full_names": 5,
+    "retained_names": 1,
+    "cap": 40,
+    "wire": 33
+  },
+  "max_actual_TV": 0.12428356729982709,
+  "max_naive_TV": 0.012584907811951892,
+  "max_certificate_V": 0.562994384765625,
+  "mean_actual_TV": 0.02158006592056433,
+  "mean_naive_TV": 0.0018873394105571985,
+  "mean_certificate_TV": 0.09684398969032676,
+  "exact_log": -77.66194435888178,
+  "true_log_interval": [
+    -82.76939443766878,
+    -66.10546711099084
+  ],
+  "approx_log": -78.37287005091059,
+  "naive_log": -77.86609448942636,
+  "hard_reset": [
+    {
+      "t": 10,
+      "pre_residual": "22091/32768",
+      "post_residual": "0"
+    },
+    {
+      "t": 25,
+      "pre_residual": "518045685/536870912",
+      "post_residual": "0"
+    }
+  ],
+  "exact_seconds": 0.060493273005704395,
+  "bounded_seconds": 0.14522684300027322,
+  "naive_seconds": 0.12227867200272158,
+  "verification_seconds": 0.4775809730126639,
+  "selector_work": 15819,
+  "maxrss_kib": 14336
+}

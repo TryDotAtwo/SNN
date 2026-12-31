@@ -1,0 +1,1 @@
+{"states": 701, "events": 587736, "sha": "cf187db183dd9b5a861383e825e80cf4d292c262d36726d3334e8b9bce89d26f", "compiled": {"original_states": 706, "output_vector_classes": 604, "quotient_states": 700, "distinct_quotient_output_vectors": 604, "refinement_steps": 4, "raw_table_bytes": 541502, "quotient_payload_bytes": 514075, "compile_sec": 0.08250127200153656}}

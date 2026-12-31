@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "codec": 4536,
+    "combined_global": 8,
+    "dag_brute_roots": 48,
+    "dag_cutoff": 8,
+    "dag_global": 8,
+    "dag_quotient": 250,
+    "partial_cert": 1512,
+    "resource_quotient_fallback": 2,
+    "single_split_xor": 18,
+    "structural_em": 12,
+    "tree_cutoff": 12,
+    "tree_global": 12,
+    "true_dag": 1512,
+    "zero_cutoff": 1
+  },
+  "stats": {
+    "xor": {
+      "R": 107,
+      "expanded": 13,
+      "paid_ratio": "16",
+      "tree_nodes": 7,
+      "wire_bytes": 53
+    }
+  }
+}

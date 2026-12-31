@@ -1,0 +1,120 @@
+{
+  "checks": 295,
+  "workload_events": 2048,
+  "candidates": 16,
+  "baseline": {
+    "events": 2048,
+    "reads": 6762,
+    "writes": 6144,
+    "param_reads": 10665,
+    "effective_access_records": 6753,
+    "version_records": 6144,
+    "param_use_records": 10656,
+    "final_keys": 195,
+    "peak_live_keys": 195
+  },
+  "prep_seconds": 0.05042451899862499,
+  "plain_prep_seconds": 0.016725426001357846,
+  "frontier_seconds": 0.3138739309979428,
+  "direct_seconds": 0.3658826569990197,
+  "total_frontier_stats": {
+    "recomputed": 6367,
+    "expiry_events": 0,
+    "expired_keys": 0,
+    "version_queries": 34891,
+    "index_queries": 13811,
+    "heap_push": 13203,
+    "heap_pop": 13203,
+    "reads": 21444,
+    "writes": 19101,
+    "param_reads": 34138,
+    "direct_events": 602,
+    "read_events": 6313,
+    "peak_delta": 1249,
+    "work": 65467,
+    "peak_scheduled": 1165,
+    "final_delta": 869,
+    "heap_swaps": 80462
+  },
+  "peak_candidate_delta": 190,
+  "peak_candidate_scheduled": 187,
+  "coordinate_refinement": {
+    "candidates": 12,
+    "fine_events": 408,
+    "coarse_events": 697
+  },
+  "learning": {
+    "events": 128,
+    "status": "coordinate-stationary",
+    "accepted": 5,
+    "history": [
+      {
+        "edit": "{('address', 0): 1}",
+        "ratio_log": 23.383661576404865,
+        "priced_log": 23.383661576404865,
+        "menu": 7,
+        "recomputed": 72,
+        "bytes": 26
+      },
+      {
+        "edit": "{('address', 5): 2}",
+        "ratio_log": 61.661368305568594,
+        "priced_log": 61.661368305568594,
+        "menu": 14,
+        "recomputed": 88,
+        "bytes": 26
+      },
+      {
+        "edit": "{('address', 4): 3}",
+        "ratio_log": 61.661368305568594,
+        "priced_log": 61.661368305568594,
+        "menu": 21,
+        "recomputed": 53,
+        "bytes": 26
+      },
+      {
+        "edit": "{('address', 3): 4}",
+        "ratio_log": 58.71692932640215,
+        "priced_log": 58.71692932640215,
+        "menu": 28,
+        "recomputed": 71,
+        "bytes": 26
+      },
+      {
+        "edit": "{('address', 2): 5}",
+        "ratio_log": 73.43912422223435,
+        "priced_log": 73.43912422223435,
+        "menu": 35,
+        "recomputed": 48,
+        "bytes": 26
+      }
+    ],
+    "initial_bytes": 26,
+    "final_bytes": 26,
+    "checkpoint": "53524d310602060100050403020000c00101010001c001010000",
+    "gain_log": 278.86245173617857,
+    "final_addresses": [
+      1,
+      0,
+      5,
+      4,
+      3,
+      2,
+      0
+    ],
+    "prep_seconds": 0.014361142999405274,
+    "score_seconds": 0.39241456201853,
+    "total_seconds": 0.4154197110001405,
+    "direct_total_seconds": 0.29110152299836045,
+    "direct_prep_seconds": 0.0060892360015714075,
+    "direct_score_seconds": 0.26117566301400075,
+    "stats": {
+      "candidates": 140,
+      "recomputed": 8486,
+      "full_events_available": 17920,
+      "fallbacks": 0
+    },
+    "final_menu": 35
+  },
+  "maxrss_kib": 16768
+}

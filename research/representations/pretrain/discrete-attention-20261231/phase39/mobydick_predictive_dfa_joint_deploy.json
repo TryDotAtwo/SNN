@@ -1,0 +1,1 @@
+{"full_cp_bytes": 7608, "module_bytes": 211, "states": 8, "context_states": 701, "all_256_normalization_checks": 256, "exact_reference_event_checks": 256, "sha": "e239704e015ef24492aec0c2103995bc7cb1aeb0e9830a6a990fb9bdae878b5f", "module_sha": "30b5c8701ab9a3917333cccf5d82decf3f63e6d6bedc9c1dfe69cd2f2ed2b4d6", "touched_count_rows": 169, "touched_symbol_counts": 217}

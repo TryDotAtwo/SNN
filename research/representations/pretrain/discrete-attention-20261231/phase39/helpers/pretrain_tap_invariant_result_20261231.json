@@ -1,0 +1,70 @@
+{
+  "BOS_active": false,
+  "active": 26,
+  "arms": [
+    {
+      "all_q_checks": 2965,
+      "body_bytes": 40,
+      "bytes": 29750,
+      "counts": [
+        11,
+        4,
+        1,
+        3,
+        3,
+        1,
+        3
+      ],
+      "decode_seconds": 0.04159665999759454,
+      "dictionary_bytes": 42,
+      "extension": 117,
+      "gate_bytes": 26,
+      "mode": 0,
+      "rank_bits": 263,
+      "sha256": "e349c5d479ef25e171c11479b0e2c603145c7bff6f14e84152293a11f7a7677d"
+    },
+    {
+      "all_q_checks": 2965,
+      "body_bytes": 42,
+      "bytes": 29752,
+      "class_rank_bits": 254,
+      "decode_seconds": 0.059443982998345746,
+      "dictionary_bytes": 42,
+      "extension": 119,
+      "extra_profiles": 0,
+      "gate_bytes": 26,
+      "member_rank_bits": 14,
+      "mode": 1,
+      "positive_classes": 26,
+      "profiles": [
+        11,
+        4,
+        1,
+        3,
+        3,
+        1,
+        3
+      ],
+      "sha256": "d46eb49034f314640ebda9921bc32557798e709b8d2797cc3c6d890852c97c9b"
+    }
+  ],
+  "base_abi_sha": "e4389cc4c91035f7811cfed3b2de56d2ca3d62b6df7588d5e9c929ddffff54fc",
+  "best_bytes": 29750,
+  "best_mode": 0,
+  "best_sha256": "e349c5d479ef25e171c11479b0e2c603145c7bff6f14e84152293a11f7a7677d",
+  "compile_seconds": 0.02312813800017466,
+  "embedded_inner_sha": "bdfb3a092f464f7e8a16e2b7570924ad07047ff01a53616202b11d013b1a0d1a",
+  "encode_seconds": 0.07604671399894869,
+  "extension_hex": "000705207468652003616e6402656406656420746f2007696e6720746f20066f706368c3ad0574686579200b040103030103740d2d076e9966cadcf70742318e794715395b114cab8c79bf2e1693c6bb397720053b350b061710167510192a3f079e37051026281926148e6f29",
+  "max_active_in_any_output_class": 1,
+  "output_classes_including_BOS": 2375,
+  "positive_classes": 26,
+  "renumbering_same_wire": true,
+  "saved_bytes": 38,
+  "scope": "source-only exact all-q law; no raw/transfer or quality change",
+  "source_bytes": 29788,
+  "source_cp_sha": "61a7aba4d85d9983b56cd8f641bb0310c122252565ab3632cb2a0da80ff56ea7",
+  "source_extension": 155,
+  "states_including_BOS": 2965,
+  "word_dictionary_bytes": 42
+}
