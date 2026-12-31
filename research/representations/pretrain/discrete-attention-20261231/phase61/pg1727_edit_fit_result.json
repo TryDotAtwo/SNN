@@ -1,0 +1,67 @@
+{
+  "scope": "FIT-only editable-memory operation, prior heldout unchanged",
+  "base_score_interval": [
+    "115995198667777/1073741824",
+    "463980794671109/4294967296"
+  ],
+  "candidate_count": 2,
+  "best": {
+    "row": "uniform",
+    "a": 28,
+    "b": 3,
+    "c": 1,
+    "wire_bytes": 18665,
+    "paid_delta": [
+      "-37533379714921/4294967296",
+      "-18766689857459/2147483648"
+    ],
+    "paid_delta_display": [
+      -8738.92095753015,
+      -8738.920957529452
+    ],
+    "seconds": 2.26527
+  },
+  "accepted": false,
+  "final": {
+    "kind": "final",
+    "seconds": 47.8378,
+    "named_count_bytes": 264658752
+  },
+  "index_complete": true,
+  "empirical_row_tested": false,
+  "frontier": "incomplete; empirical and remaining gate proposals not scored",
+  "candidates": [
+    {
+      "row": "uniform",
+      "a": 14,
+      "b": 1,
+      "c": 1,
+      "wire_bytes": 18665,
+      "paid_delta": [
+        "-44874463057989/2147483648",
+        "-11218615764497/536870912"
+      ],
+      "paid_delta_display": [
+        -20896.300234826747,
+        -20896.30023482628
+      ],
+      "seconds": 2.66298
+    },
+    {
+      "row": "uniform",
+      "a": 28,
+      "b": 3,
+      "c": 1,
+      "wire_bytes": 18665,
+      "paid_delta": [
+        "-37533379714921/4294967296",
+        "-18766689857459/2147483648"
+      ],
+      "paid_delta_display": [
+        -8738.92095753015,
+        -8738.920957529452
+      ],
+      "seconds": 2.26527
+    }
+  ]
+}

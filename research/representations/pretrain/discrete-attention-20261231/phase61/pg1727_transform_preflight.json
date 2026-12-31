@@ -1,0 +1,12 @@
+{
+  "scope": "new transformed-copy CP, original FIT only, never previous heldout",
+  "base_CIC_SHA": "5cf9209fbeb83588e43c7d6e64c138290ca5b31985fb73324131c18ef43f4c46",
+  "fit_sha": "53ebfcbc85db1181bc5f15edfb00682148080ec846714f28e66431bda55f6b46",
+  "seconds_cap": 47.803,
+  "AS_cap": 3943385088,
+  "previous_full_fit_seconds": 129.04389947299944,
+  "K": 16,
+  "a": 7,
+  "b": 1,
+  "source_sha": "758556bde56c505ee88bb0144ccb577af479020f06d4b7adfe02a5039009bffe"
+}

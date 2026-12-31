@@ -1,0 +1,541 @@
+{
+  "scope": "same retained TRAIN raw labels only after source-only schema; full raw reserve and fallback",
+  "rows": 2269,
+  "OFF_bytes": 175,
+  "OFF_paid": [
+    10675.822052001953,
+    10675.909561157227
+  ],
+  "roles": [
+    {
+      "role": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "parser_role_bytes": 104,
+      "oracle_NLL_lower": 17.8359375,
+      "oracle_paid_lower": 2249.8359375,
+      "depth": {
+        "5": 127,
+        "8": 101,
+        "2": 520,
+        "4": 616,
+        "3": 451,
+        "10": 72,
+        "7": 116,
+        "6": 225,
+        "9": 41
+      },
+      "descriptors": 133,
+      "symbols": 20,
+      "excluded": false
+    },
+    {
+      "role": [
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      "parser_role_bytes": 104,
+      "oracle_NLL_lower": 17.8359375,
+      "oracle_paid_lower": 2249.8359375,
+      "depth": {
+        "5": 127,
+        "8": 101,
+        "2": 520,
+        "4": 616,
+        "3": 451,
+        "10": 72,
+        "7": 116,
+        "6": 225,
+        "9": 41
+      },
+      "descriptors": 133,
+      "symbols": 20,
+      "excluded": false
+    },
+    {
+      "role": [
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "parser_role_bytes": 104,
+      "oracle_NLL_lower": 9266.215759277344,
+      "oracle_paid_lower": 11498.215759277344,
+      "depth": {
+        "None": 2267,
+        "5": 1,
+        "6": 1
+      },
+      "descriptors": 2,
+      "symbols": 20,
+      "excluded": true
+    },
+    {
+      "role": [
+        1,
+        0,
+        2,
+        0,
+        1
+      ],
+      "parser_role_bytes": 104,
+      "oracle_NLL_lower": 9266.215759277344,
+      "oracle_paid_lower": 11498.215759277344,
+      "depth": {
+        "None": 2267,
+        "5": 1,
+        "6": 1
+      },
+      "descriptors": 2,
+      "symbols": 20,
+      "excluded": true
+    },
+    {
+      "role": [
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "parser_role_bytes": 107,
+      "oracle_NLL_lower": 9274.386184692383,
+      "oracle_paid_lower": 11530.386184692383,
+      "depth": {
+        "None": 2269
+      },
+      "descriptors": 0,
+      "symbols": 60,
+      "excluded": true
+    },
+    {
+      "role": [
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "parser_role_bytes": 107,
+      "oracle_NLL_lower": 9274.386184692383,
+      "oracle_paid_lower": 11530.386184692383,
+      "depth": {
+        "None": 2269
+      },
+      "descriptors": 0,
+      "symbols": 60,
+      "excluded": true
+    },
+    {
+      "role": [
+        2,
+        0,
+        1,
+        0,
+        1
+      ],
+      "parser_role_bytes": 107,
+      "oracle_NLL_lower": 9274.386184692383,
+      "oracle_paid_lower": 11530.386184692383,
+      "depth": {
+        "None": 2269
+      },
+      "descriptors": 0,
+      "symbols": 60,
+      "excluded": true
+    },
+    {
+      "role": [
+        2,
+        0,
+        1,
+        1,
+        0
+      ],
+      "parser_role_bytes": 107,
+      "oracle_NLL_lower": 9274.386184692383,
+      "oracle_paid_lower": 11530.386184692383,
+      "depth": {
+        "None": 2269
+      },
+      "descriptors": 0,
+      "symbols": 60,
+      "excluded": true
+    },
+    {
+      "role": [
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      "parser_role_bytes": 107,
+      "oracle_NLL_lower": 9274.386184692383,
+      "oracle_paid_lower": 11530.386184692383,
+      "depth": {
+        "None": 2269
+      },
+      "descriptors": 0,
+      "symbols": 56,
+      "excluded": true
+    },
+    {
+      "role": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "parser_role_bytes": 107,
+      "oracle_NLL_lower": 9274.386184692383,
+      "oracle_paid_lower": 11530.386184692383,
+      "depth": {
+        "None": 2269
+      },
+      "descriptors": 0,
+      "symbols": 56,
+      "excluded": true
+    },
+    {
+      "role": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "parser_role_bytes": 107,
+      "oracle_NLL_lower": 9274.386184692383,
+      "oracle_paid_lower": 11530.386184692383,
+      "depth": {
+        "None": 2269
+      },
+      "descriptors": 0,
+      "symbols": 56,
+      "excluded": true
+    },
+    {
+      "role": [
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      "parser_role_bytes": 107,
+      "oracle_NLL_lower": 9274.386184692383,
+      "oracle_paid_lower": 11530.386184692383,
+      "depth": {
+        "None": 2269
+      },
+      "descriptors": 0,
+      "symbols": 56,
+      "excluded": true
+    }
+  ],
+  "alignment": [
+    {
+      "fields": [
+        [
+          0,
+          1
+        ],
+        2,
+        [
+          0,
+          1
+        ]
+      ],
+      "node_align": {
+        "base": 34383,
+        "bytes": 33637,
+        "checks": 24,
+        "accepted": 1
+      },
+      "relation_align": {
+        "base": 18975,
+        "bytes": 15955,
+        "checks": 64,
+        "accepted": 2
+      }
+    },
+    {
+      "fields": [
+        [
+          0,
+          2
+        ],
+        1,
+        [
+          0,
+          1
+        ]
+      ],
+      "node_align": {
+        "base": 42494,
+        "bytes": 40381,
+        "checks": 64,
+        "accepted": 2
+      },
+      "relation_align": {
+        "base": 18450,
+        "bytes": 18386,
+        "checks": 24,
+        "accepted": 1
+      }
+    },
+    {
+      "fields": [
+        [
+          1,
+          2
+        ],
+        0,
+        [
+          0,
+          1
+        ]
+      ],
+      "node_align": {
+        "base": 41991,
+        "bytes": 40398,
+        "checks": 60,
+        "accepted": 1
+      },
+      "relation_align": {
+        "base": 18864,
+        "bytes": 18383,
+        "checks": 28,
+        "accepted": 2
+      }
+    }
+  ],
+  "completed": [
+    {
+      "role": {
+        "role": [
+          0,
+          1,
+          2,
+          0,
+          1
+        ],
+        "parser_role_bytes": 104,
+        "oracle_NLL_lower": 17.8359375,
+        "oracle_paid_lower": 2249.8359375,
+        "depth": {
+          "5": 127,
+          "8": 101,
+          "2": 520,
+          "4": 616,
+          "3": 451,
+          "10": 72,
+          "7": 116,
+          "6": 225,
+          "9": 41
+        },
+        "descriptors": 133,
+        "symbols": 20,
+        "excluded": false
+      },
+      "controls": [
+        {
+          "name": "lookup",
+          "bytes": 7495,
+          "NLL": [
+            1150.0144958496094,
+            1150.0919952392578
+          ],
+          "paid": [
+            61110.01449584961,
+            61110.09199523926
+          ]
+        },
+        {
+          "name": "bag",
+          "bytes": 3298,
+          "NLL": [
+            2355.052978515625,
+            2355.139923095703
+          ],
+          "paid": [
+            28739.052978515625,
+            28739.139923095703
+          ]
+        }
+      ],
+      "compose": {
+        "bytes": 563,
+        "NLL": [
+          5478.997543334961,
+          5479.0784912109375
+        ],
+        "paid": [
+          9982.997543334961,
+          9983.078491210938
+        ],
+        "rows": 16,
+        "fit": {
+          "status": "finite offered reserved exact fit",
+          "accepted": [
+            {
+              "updated": 5,
+              "paid_gain": [
+                736.4319534301758,
+                736.4901123046875
+              ],
+              "bytes": 210
+            },
+            {
+              "updated": 8,
+              "paid_gain": [
+                272.4850311279297,
+                272.5525665283203
+              ],
+              "bytes": 227
+            },
+            {
+              "updated": 10,
+              "paid_gain": [
+                359.75923919677734,
+                359.8254623413086
+              ],
+              "bytes": 239
+            },
+            {
+              "updated": 10,
+              "paid_gain": [
+                353.396484375,
+                353.49761962890625
+              ],
+              "bytes": 245
+            },
+            {
+              "updated": 11,
+              "paid_gain": [
+                308.29661560058594,
+                308.39031982421875
+              ],
+              "bytes": 251
+            },
+            {
+              "updated": 11,
+              "paid_gain": [
+                325.1898956298828,
+                325.2793426513672
+              ],
+              "bytes": 263
+            },
+            {
+              "updated": 8,
+              "paid_gain": [
+                289.90696716308594,
+                289.99029541015625
+              ],
+              "bytes": 269
+            },
+            {
+              "updated": 7,
+              "paid_gain": [
+                155.1676788330078,
+                155.25364685058594
+              ],
+              "bytes": 269
+            },
+            {
+              "updated": 8,
+              "paid_gain": [
+                112.4783935546875,
+                112.56745910644531
+              ],
+              "bytes": 275
+            },
+            {
+              "updated": 3,
+              "paid_gain": [
+                89.74630737304688,
+                89.82289123535156
+              ],
+              "bytes": 275
+            },
+            {
+              "updated": 3,
+              "paid_gain": [
+                38.7947998046875,
+                38.87725830078125
+              ],
+              "bytes": 275
+            },
+            {
+              "updated": 1,
+              "paid_gain": [
+                13.39892578125,
+                13.471115112304688
+              ],
+              "bytes": 275
+            },
+            {
+              "updated": 1,
+              "paid_gain": [
+                4.780487060546875,
+                4.8641204833984375
+              ],
+              "bytes": 275
+            },
+            {
+              "updated": 1,
+              "paid_gain": [
+                2.0587615966796875,
+                2.1518096923828125
+              ],
+              "bytes": 275
+            },
+            {
+              "updated": 1,
+              "paid_gain": [
+                0.4802703857421875,
+                0.56890869140625
+              ],
+              "bytes": 275
+            }
+          ],
+          "checked": 15,
+          "rowless_valid_NLL": [
+            "76005387/8192",
+            "304023817/32768"
+          ],
+          "rowless_head_bytes": 183
+        }
+      },
+      "same_code_flat_paid": [
+        12675.952774047852,
+        12676.027313232422
+      ],
+      "rowless_paid": [
+        13046.001342773438,
+        13046.070587158203
+      ]
+    }
+  ],
+  "all_role_assignments_complete": true,
+  "all_role_controls_complete": true,
+  "accepted": true,
+  "seconds": 83.84560117200454,
+  "peak_RSS_KiB": 113868,
+  "composition_sha": "73c66e3676438fefd54bb94c028c987ff9e5c9fcc790b2f6025fa5b58780970b",
+  "paid_gain": [
+    692.7435607910156,
+    692.9120178222656
+  ]
+}

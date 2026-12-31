@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "strictly_beats_all_global": true,
+  "off_excluded": true,
+  "all_native_gate_totals_max": 18446744073709551615,
+  "minimum_global_bytes": 34,
+  "context_bytes": 42,
+  "remaining_boxes": 0,
+  "margin_lower_bits": "17318757417/4294967296",
+  "seconds": 0.0098828219997813,
+  "exact_scores": 1,
+  "nodes": 7,
+  "box_scores": 7,
+  "excluded": 4,
+  "scope": "same actual fixed K/base and one raw external-length sequence; all proper native U64 global gate odds, not alternate K or architecture",
+  "peak_KiB": 26976
+}

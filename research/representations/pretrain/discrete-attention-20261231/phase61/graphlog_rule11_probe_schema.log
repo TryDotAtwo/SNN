@@ -1,0 +1,2 @@
+{"source": {"status": "valid source-only probe-derived schema", "docs": 2269, "raw_bytes": 422624, "complete_docs": 2269, "code_bytes": 81361, "base_code": 414934, "schema_bytes": 14, "schema_hex": "52534331000004225d2c5b012c03", "arity": 3, "probes": 218, "proposed": 86369, "exact_replays": 31, "safe_coverage_pruned": 86338, "seconds": 130.39657494899438, "peak_RSS_KiB": 38432}}
+{"query": {"status": "unresolved/no admitted schema", "docs": 2269, "probes": 0, "generated": 0, "seconds": 0.0010659200052032247}}

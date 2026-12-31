@@ -1,0 +1,880 @@
+{
+  "exact": {
+    "exact_native_chart_controls": 45,
+    "exact_gate_box_controls": 60,
+    "max_fp_count_derivative_log_error": 4.440892098500626e-16
+  },
+  "subset": {
+    "fixed_gate_all_subset_checks": 1024,
+    "complete_dyadic_grid_values": 64,
+    "dyadic_birth": {
+      "values": 2,
+      "nodes": 15,
+      "pruned": 7,
+      "complete": true,
+      "scope": "one shared dyadic row + explicit OFF, fixed default, actual context map",
+      "grid_width": 6,
+      "pending": 0
+    },
+    "dyadic_wire": 52,
+    "dyadic_paid_gain": [
+      "275161791/1048576",
+      "137581083/524288"
+    ]
+  },
+  "fit": {
+    "global_model": {
+      "status": "round cap",
+      "scope": "causal byte-prefix external length, fixed K/base; exact paid whole-chart accept, FP proposals, no global optimum",
+      "raw_bytes": 2048,
+      "K": 4,
+      "base_bytes": 26,
+      "initial_bytes": 26,
+      "bytes": 34,
+      "default": [
+        112,
+        73
+      ],
+      "entries": 0,
+      "refs": 0,
+      "inline": 0,
+      "paid_gain_vs_initial_bits": [
+        "17283962437075/4294967296",
+        "4320990609269/1073741824"
+      ],
+      "raw_gain_vs_base_bits": [
+        "17558840344019/4294967296",
+        "4389710086005/1073741824"
+      ],
+      "work": {
+        "exact_chart_scores": 6,
+        "posterior_passes": 6,
+        "support_birth_probes": 1,
+        "accepted": 5
+      },
+      "history": [
+        {
+          "kind": "support-complete joint posterior",
+          "accepted": true,
+          "sign": 1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "8165850232887/2147483648",
+            "16331700465775/4294967296"
+          ],
+          "bytes": 34,
+          "default": [
+            103,
+            19
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 0,
+          "proposal": {
+            "off_contexts": 2,
+            "positive_first_order": "2",
+            "anchor_default": [
+              2048,
+              1
+            ],
+            "anchor_posterior": {
+              "logratio": 1511.3443558549548,
+              "total_base": 1245.663241566561,
+              "total_copy": 229.77680487533044,
+              "finite": 1,
+              "seconds": 0.00481
+            },
+            "auxiliary": {
+              "log": {
+                "row_fits": 1,
+                "row_values": 13,
+                "incomplete_rows": 0,
+                "auxiliary_trials": 1,
+                "auxiliary_commits": 1
+              },
+              "details": [],
+              "aux_gain_bits": [
+                "3470128625137/2147483648",
+                "3470129758273/2147483648"
+              ],
+              "seconds": 0.04347621100168908,
+              "stats": {
+                "exact_expected_counts": false,
+                "scale_bits": 9,
+                "nonzero_contexts": 2,
+                "represented_count_rounding_loss_bits": "670436758405/2199023255552",
+                "scope": "positive gate probabilities\u22651/U64; FP error not certified"
+              },
+              "scope": "one monotone offered auxiliary pass, not raw/global optimum"
+            }
+          },
+          "seconds": 0.06144624700391432,
+          "native_score": {
+            "lo_m": 13228941271749944138,
+            "lo_e": 3803,
+            "hi_m": 13228941271749949139,
+            "hi_e": 3803,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 0.000326339
+          }
+        },
+        {
+          "kind": "ordinary joint posterior",
+          "accepted": true,
+          "sign": 1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "884592745129/4294967296",
+            "884592745131/4294967296"
+          ],
+          "bytes": 34,
+          "default": [
+            44,
+            21
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 0,
+          "proposal": {
+            "posterior": {
+              "logratio": 3866.520331408459,
+              "total_base": 883.6593945094919,
+              "total_copy": 421.6568780187962,
+              "finite": 1,
+              "seconds": 0.004032127
+            },
+            "auxiliary": {
+              "log": {
+                "row_fits": 1,
+                "row_values": 13,
+                "incomplete_rows": 0,
+                "auxiliary_trials": 1,
+                "auxiliary_commits": 1
+              },
+              "details": [],
+              "aux_gain_bits": [
+                "43561715449/268435456",
+                "21781024805/134217728"
+              ],
+              "seconds": 0.06608688199776225,
+              "stats": {
+                "exact_expected_counts": false,
+                "scale_bits": 9,
+                "nonzero_contexts": 2,
+                "represented_count_rounding_loss_bits": "650239554291/4398046511104",
+                "scope": "positive gate probabilities\u22651/U64; FP error not certified"
+              },
+              "scope": "one monotone offered auxiliary pass, not raw/global optimum"
+            }
+          },
+          "seconds": 0.1339165400058846,
+          "native_score": {
+            "lo_m": 12869855235825539657,
+            "lo_e": 4009,
+            "hi_m": 12869855235825544519,
+            "hi_e": 4009,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 0.000417672
+          }
+        },
+        {
+          "kind": "ordinary joint posterior",
+          "accepted": true,
+          "sign": 1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "31085887337/2147483648",
+            "62171774677/4294967296"
+          ],
+          "bytes": 34,
+          "default": [
+            5,
+            3
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 0,
+          "proposal": {
+            "posterior": {
+              "logratio": 4072.480629628623,
+              "total_base": 809.7449056368125,
+              "total_copy": 486.1732430126221,
+              "finite": 1,
+              "seconds": 0.010342371
+            },
+            "auxiliary": {
+              "log": {
+                "row_fits": 1,
+                "row_values": 13,
+                "incomplete_rows": 0,
+                "auxiliary_trials": 1,
+                "auxiliary_commits": 1
+              },
+              "details": [],
+              "aux_gain_bits": [
+                "12136549783/1073741824",
+                "12137545051/1073741824"
+              ],
+              "seconds": 0.03839050999522442,
+              "stats": {
+                "exact_expected_counts": false,
+                "scale_bits": 9,
+                "nonzero_contexts": 2,
+                "represented_count_rounding_loss_bits": "524437219301/2199023255552",
+                "scope": "positive gate probabilities\u22651/U64; FP error not certified"
+              },
+              "scope": "one monotone offered auxiliary pass, not raw/global optimum"
+            }
+          },
+          "seconds": 0.18528739400062477,
+          "native_score": {
+            "lo_m": 17894176362796448589,
+            "lo_e": 4023,
+            "hi_m": 17894176362796453207,
+            "hi_e": 4023,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 0.00042625
+          }
+        },
+        {
+          "kind": "ordinary joint posterior",
+          "accepted": true,
+          "sign": 1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "5078784235/4294967296",
+            "5078784239/4294967296"
+          ],
+          "bytes": 34,
+          "default": [
+            25,
+            16
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 0,
+          "proposal": {
+            "posterior": {
+              "logratio": 4086.9561239434483,
+              "total_base": 789.39068098768,
+              "total_copy": 505.1182237360159,
+              "finite": 1,
+              "seconds": 0.003055544
+            },
+            "auxiliary": {
+              "log": {
+                "row_fits": 1,
+                "row_values": 13,
+                "incomplete_rows": 0,
+                "auxiliary_trials": 1,
+                "auxiliary_commits": 1
+              },
+              "details": [],
+              "aux_gain_bits": [
+                "491437107/536870912",
+                "491869543/536870912"
+              ],
+              "seconds": 0.034168979997048154,
+              "stats": {
+                "exact_expected_counts": false,
+                "scale_bits": 9,
+                "nonzero_contexts": 2,
+                "represented_count_rounding_loss_bits": "299008555299/1099511627776",
+                "scope": "positive gate probabilities\u22651/U64; FP error not certified"
+              },
+              "scope": "one monotone offered auxiliary pass, not raw/global optimum"
+            }
+          },
+          "seconds": 0.22660518000338925,
+          "native_score": {
+            "lo_m": 10153567710248417745,
+            "lo_e": 4025,
+            "hi_m": 10153567710248421146,
+            "hi_e": 4025,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 0.000309794
+          }
+        },
+        {
+          "kind": "ordinary joint posterior",
+          "accepted": true,
+          "sign": 1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "418667257/4294967296",
+            "104666815/1073741824"
+          ],
+          "bytes": 34,
+          "default": [
+            112,
+            73
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 0,
+          "proposal": {
+            "posterior": {
+              "logratio": 4088.1386205463778,
+              "total_base": 783.428642759122,
+              "total_copy": 510.7319103489472,
+              "finite": 1,
+              "seconds": 0.00499839
+            },
+            "auxiliary": {
+              "log": {
+                "row_fits": 1,
+                "row_values": 13,
+                "incomplete_rows": 0,
+                "auxiliary_trials": 1,
+                "auxiliary_commits": 1
+              },
+              "details": [],
+              "aux_gain_bits": [
+                "40290257/536870912",
+                "40887495/536870912"
+              ],
+              "seconds": 0.033883045995025896,
+              "stats": {
+                "exact_expected_counts": false,
+                "scale_bits": 9,
+                "nonzero_contexts": 2,
+                "represented_count_rounding_loss_bits": "246951502993/1099511627776",
+                "scope": "positive gate probabilities\u22651/U64; FP error not certified"
+              },
+              "scope": "one monotone offered auxiliary pass, not raw/global optimum"
+            }
+          },
+          "seconds": 0.26876963800168596,
+          "native_score": {
+            "lo_m": 10863321732556307834,
+            "lo_e": 4025,
+            "hi_m": 10863321732556311899,
+            "hi_e": 4025,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 0.000353273
+          }
+        }
+      ],
+      "seconds": 0.2688216810056474,
+      "native_prep": {
+        "lo_m": 0,
+        "lo_e": 0,
+        "hi_m": 0,
+        "hi_e": 0,
+        "named_bytes": 205072,
+        "nnz": 3150,
+        "seconds": 0.002610833,
+        "csr": true,
+        "contexts": 20,
+        "input_bytes": 198704,
+        "scope": "named native payload; raw/event input and hash-map/Python overhead separately charged"
+      }
+    },
+    "context_model": {
+      "status": "round cap",
+      "scope": "causal byte-prefix external length, fixed K/base; exact paid whole-chart accept, FP proposals, no global optimum",
+      "raw_bytes": 2048,
+      "K": 4,
+      "base_bytes": 26,
+      "initial_bytes": 34,
+      "bytes": 42,
+      "default": [
+        119,
+        78
+      ],
+      "entries": 0,
+      "refs": 0,
+      "inline": 2,
+      "paid_gain_vs_initial_bits": [
+        "1808281243077/4294967296",
+        "1808281243079/4294967296"
+      ],
+      "raw_gain_vs_base_bits": [
+        "19641999494041/4294967296",
+        "9820999747021/2147483648"
+      ],
+      "work": {
+        "exact_chart_scores": 6,
+        "posterior_passes": 4,
+        "accepted": 4
+      },
+      "history": [
+        {
+          "kind": "drop copy",
+          "accepted": false,
+          "sign": -1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "-4320990609269/1073741824",
+            "-17283962437075/4294967296"
+          ],
+          "bytes": 26,
+          "default": [
+            1,
+            0
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 0,
+          "proposal": null,
+          "seconds": 0.0006092460025683977,
+          "native_score": {
+            "lo_m": 9223372036854775808,
+            "lo_e": -63,
+            "hi_m": 9223372036854775808,
+            "hi_e": -63,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 8.7927e-05
+          }
+        },
+        {
+          "kind": "ordinary joint posterior",
+          "accepted": true,
+          "sign": 1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "719472581961/2147483648",
+            "359736290981/1073741824"
+          ],
+          "bytes": 42,
+          "default": [
+            119,
+            78
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 2,
+          "proposal": {
+            "posterior": {
+              "logratio": 4088.236099113584,
+              "total_base": 781.7245072519942,
+              "total_copy": 512.3412231226661,
+              "finite": 1,
+              "seconds": 0.007716303
+            },
+            "auxiliary": {
+              "log": {
+                "row_fits": 4,
+                "row_values": 38,
+                "incomplete_rows": 0,
+                "auxiliary_trials": 10,
+                "auxiliary_commits": 4,
+                "row_cache_hits": 3,
+                "eligible_contexts": 2,
+                "auxiliary_context_exclusions": 0,
+                "singletons_offered": 2,
+                "singletons_ranked": 2,
+                "rate_cuts": 1,
+                "offered_rate_cuts": 1,
+                "gate_values_offered": 4,
+                "gate_values_tested": 3
+              },
+              "details": [
+                {
+                  "kind": "dyadic unknown first gate",
+                  "values": 139,
+                  "nodes": 307,
+                  "pruned": 16,
+                  "complete": true,
+                  "scope": "one shared dyadic row + explicit OFF, fixed default, actual context map",
+                  "grid_width": 14,
+                  "pending": 0
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                }
+              ],
+              "aux_gain_bits": [
+                "250385751373/1073741824",
+                "1956146447/8388608"
+              ],
+              "seconds": 1.1978813959940453,
+              "stats": {
+                "exact_expected_counts": false,
+                "scale_bits": 9,
+                "nonzero_contexts": 2,
+                "represented_count_rounding_loss_bits": "120844971705/549755813888",
+                "scope": "positive gate probabilities\u22651/U64; FP error not certified"
+              },
+              "scope": "one monotone offered auxiliary pass, not raw/global optimum"
+            }
+          },
+          "seconds": 1.210305344000517,
+          "native_score": {
+            "lo_m": 11095648648448544231,
+            "lo_e": 4424,
+            "hi_m": 11095648648448547357,
+            "hi_e": 4424,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 0.00040408
+          }
+        },
+        {
+          "kind": "ordinary joint posterior",
+          "accepted": true,
+          "sign": 1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "141070841033/2147483648",
+            "70535420517/1073741824"
+          ],
+          "bytes": 42,
+          "default": [
+            119,
+            78
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 2,
+          "proposal": {
+            "posterior": {
+              "logratio": 4487.2666278124,
+              "total_base": 782.4687165575832,
+              "total_copy": 509.9031214126762,
+              "finite": 1,
+              "seconds": 0.002367139
+            },
+            "auxiliary": {
+              "log": {
+                "row_fits": 5,
+                "row_values": 40,
+                "incomplete_rows": 0,
+                "auxiliary_trials": 13,
+                "eligible_contexts": 2,
+                "auxiliary_context_exclusions": 0,
+                "auxiliary_commits": 2,
+                "singletons_offered": 2,
+                "singletons_ranked": 2,
+                "row_cache_hits": 2,
+                "rate_cuts": 1,
+                "offered_rate_cuts": 1,
+                "gate_values_offered": 7,
+                "gate_values_tested": 7
+              },
+              "details": [
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                }
+              ],
+              "aux_gain_bits": [
+                "52309192399/1073741824",
+                "52309854095/1073741824"
+              ],
+              "seconds": 0.06111731199780479,
+              "stats": {
+                "exact_expected_counts": false,
+                "scale_bits": 9,
+                "nonzero_contexts": 2,
+                "represented_count_rounding_loss_bits": "1415308086559/4398046511104",
+                "scope": "positive gate probabilities\u22651/U64; FP error not certified"
+              },
+              "scope": "one monotone offered auxiliary pass, not raw/global optimum"
+            }
+          },
+          "seconds": 1.2791979090034147,
+          "native_score": {
+            "lo_m": 17915687995595097668,
+            "lo_e": 4489,
+            "hi_m": 17915687995595102767,
+            "hi_e": 4489,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 0.002833415
+          }
+        },
+        {
+          "kind": "ordinary joint posterior",
+          "accepted": true,
+          "sign": 1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "67211640877/4294967296",
+            "67211640879/4294967296"
+          ],
+          "bytes": 42,
+          "default": [
+            119,
+            78
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 2,
+          "proposal": {
+            "posterior": {
+              "logratio": 4552.957857249634,
+              "total_base": 780.8132195641806,
+              "total_copy": 512.3800655728364,
+              "finite": 1,
+              "seconds": 0.003191651
+            },
+            "auxiliary": {
+              "log": {
+                "row_fits": 5,
+                "row_values": 42,
+                "incomplete_rows": 0,
+                "auxiliary_trials": 13,
+                "eligible_contexts": 2,
+                "auxiliary_context_exclusions": 0,
+                "auxiliary_commits": 2,
+                "singletons_offered": 2,
+                "singletons_ranked": 2,
+                "row_cache_hits": 2,
+                "rate_cuts": 1,
+                "offered_rate_cuts": 1,
+                "gate_values_offered": 7,
+                "gate_values_tested": 7
+              },
+              "details": [
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                }
+              ],
+              "aux_gain_bits": [
+                "12592277789/1073741824",
+                "6296468959/536870912"
+              ],
+              "seconds": 0.06934937700134469,
+              "stats": {
+                "exact_expected_counts": false,
+                "scale_bits": 9,
+                "nonzero_contexts": 2,
+                "represented_count_rounding_loss_bits": "76455792825/274877906944",
+                "scope": "positive gate probabilities\u22651/U64; FP error not certified"
+              },
+              "scope": "one monotone offered auxiliary pass, not raw/global optimum"
+            }
+          },
+          "seconds": 1.3572402790014166,
+          "native_score": {
+            "lo_m": 14045938791045281881,
+            "lo_e": 4505,
+            "hi_m": 14045938791045285849,
+            "hi_e": 4505,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 0.000318535
+          }
+        },
+        {
+          "kind": "ordinary joint posterior",
+          "accepted": true,
+          "sign": 1,
+          "comparison": "directed mantissa strict comparison",
+          "paid_gain_bits": [
+            "19982756209/4294967296",
+            "19982756211/4294967296"
+          ],
+          "bytes": 42,
+          "default": [
+            119,
+            78
+          ],
+          "entries": 0,
+          "refs": 0,
+          "inline": 2,
+          "proposal": {
+            "posterior": {
+              "logratio": 4568.606786856226,
+              "total_base": 779.9143322687194,
+              "total_copy": 513.910647496766,
+              "finite": 1,
+              "seconds": 0.002186784
+            },
+            "auxiliary": {
+              "log": {
+                "row_fits": 5,
+                "row_values": 40,
+                "incomplete_rows": 0,
+                "auxiliary_trials": 13,
+                "eligible_contexts": 2,
+                "auxiliary_context_exclusions": 0,
+                "auxiliary_commits": 2,
+                "singletons_offered": 2,
+                "singletons_ranked": 2,
+                "row_cache_hits": 2,
+                "rate_cuts": 1,
+                "offered_rate_cuts": 1,
+                "gate_values_offered": 7,
+                "gate_values_tested": 7
+              },
+              "details": [
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                },
+                {
+                  "kind": "arbitrary subset fixed gate",
+                  "complete": true,
+                  "status": "first gate arbitrary subset exact"
+                }
+              ],
+              "aux_gain_bits": [
+                "496686409/134217728",
+                "496763483/134217728"
+              ],
+              "seconds": 0.05931191600393504,
+              "stats": {
+                "exact_expected_counts": false,
+                "scale_bits": 9,
+                "nonzero_contexts": 2,
+                "represented_count_rounding_loss_bits": "9929069007207/35184372088832",
+                "scope": "positive gate probabilities\u22651/U64; FP error not certified"
+              },
+              "scope": "one monotone offered auxiliary pass, not raw/global optimum"
+            }
+          },
+          "seconds": 1.4275478859999566,
+          "native_score": {
+            "lo_m": 11040083194197251540,
+            "lo_e": 4510,
+            "hi_m": 11040083194197254440,
+            "hi_e": 4510,
+            "named_bytes": 205072,
+            "nnz": 3150,
+            "seconds": 0.001148712
+          }
+        }
+      ],
+      "seconds": 1.4276754060047097,
+      "native_prep": {
+        "lo_m": 0,
+        "lo_e": 0,
+        "hi_m": 0,
+        "hi_e": 0,
+        "named_bytes": 205072,
+        "nnz": 3150,
+        "seconds": 0.002610833,
+        "csr": true,
+        "contexts": 20,
+        "input_bytes": 198704,
+        "scope": "named native payload; raw/event input and hash-map/Python overhead separately charged"
+      }
+    },
+    "global_wire_hex": "434943311a435451310b010108010108010801080108010801080108010801047049",
+    "context_wire_hex": "434947311a435451310b01010801010801080108010801080108010801080104774e0002020103040140",
+    "actual_context_overrides": {
+      "2": [
+        1,
+        3
+      ],
+      "4": [
+        127,
+        1
+      ]
+    },
+    "seed": 192,
+    "mechanism": "causal prefix uniform interval copy, gate3/4 when last raw byte even else OFF, length2048; no latent labels used"
+  },
+  "scope": "manufactured source-only, no natural data",
+  "seconds": 3.212676196002576,
+  "peak_KiB": 28104
+}

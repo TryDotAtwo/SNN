@@ -1,0 +1,17 @@
+{
+  "status": "valid source-only probe-derived schema",
+  "docs": 2269,
+  "raw_bytes": 12345,
+  "complete_docs": 2269,
+  "code_bytes": 9295,
+  "base_code": 11882,
+  "schema_bytes": 12,
+  "schema_hex": "52534331015b015d00012c02",
+  "arity": 2,
+  "probes": 1,
+  "proposed": 21,
+  "exact_replays": 9,
+  "safe_coverage_pruned": 12,
+  "seconds": 0.43530825799825834,
+  "peak_RSS_KiB": 24524
+}

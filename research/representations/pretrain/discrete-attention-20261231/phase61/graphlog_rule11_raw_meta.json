@@ -1,0 +1,10 @@
+{
+  "scope": "new official rule11 TRAIN prefix only; no TEST/open other members, separate answer file",
+  "member": "comp_r10_n100_ov/train/rule_11/train.jsonl",
+  "member_sha": "8a7a98bb4df659b79c2a6f963af52c03f2fc341146c2182be35d523120ae5a31",
+  "retained": 2269,
+  "raw_bytes": 434969,
+  "next_frame_bytes": 458,
+  "input_sha": "e3165fab61cb349f0d5371d557a8282dc12f959b27e208a34c17eb01179bcf61",
+  "answer_sha": "0d544db620e36cb5783c6c320ae5347b9265e56f474accea160c59d172392281"
+}

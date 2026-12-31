@@ -1,0 +1,21 @@
+{
+  "scope": "same already-scored role controls only, no TEST",
+  "models": {
+    "role_lookup": {
+      "path": "graphlog_rule11_frozen_role_lookup.bin",
+      "bytes": 7495,
+      "sha": "0d88d2d9d0194bdfa90290111733f760b57b797da91d8a9354f28befb80ca278"
+    },
+    "role_bag": {
+      "path": "graphlog_rule11_frozen_role_bag.bin",
+      "bytes": 3298,
+      "sha": "c89ba4334c2f725483d4daefb56652af7de22cddb8dd998ff82c9cab33baebb4"
+    },
+    "rowless": {
+      "path": "graphlog_rule11_frozen_rowless.bin",
+      "bytes": 471,
+      "sha": "e40f7841492c4708b01fad05b02a59aaeb5b4403f04e6333406cb639d014ce4d"
+    }
+  },
+  "seconds": 0.4069160209983238
+}

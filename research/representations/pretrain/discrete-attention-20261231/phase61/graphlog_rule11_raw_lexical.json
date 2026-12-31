@@ -1,0 +1,33 @@
+{
+  "scope": "same retained raw paired TRAIN only; no schema/TEST",
+  "modes": [
+    {
+      "mode": 0,
+      "bytes": 8376,
+      "excluded_by_code": true
+    },
+    {
+      "mode": 1,
+      "bytes": 7843,
+      "excluded_by_code": true
+    },
+    {
+      "mode": 2,
+      "bytes": 9477,
+      "excluded_by_code": true
+    },
+    {
+      "mode": 3,
+      "bytes": 452600,
+      "excluded_by_code": true
+    }
+  ],
+  "OFF_paid": [
+    10675.822052001953,
+    10675.909561157227
+  ],
+  "best_mode": null,
+  "best_paid": null,
+  "seconds": 0.8703105559980031,
+  "peak_RSS_KiB": 31708
+}

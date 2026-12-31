@@ -1,0 +1,65 @@
+{
+  "scope": "new independent raw book, frozen adaptive PPM and same-history causal copy, no retune",
+  "input_sha256": "7a09be388851f46563507f8051974edba664374b610dda95aba2558afeebaf71",
+  "bytes": 435294,
+  "base_sha": "e6a911f06003b69b8ff5a10c9d9cb274f81faa1a89528d5248ab120287015505",
+  "copy_sha": "9aedf8121ba58cfc37427fbb819cd3fdca7fc18d72f93ed0b88e9553ac6fbb6a",
+  "base_bytes": 9,
+  "copy_bytes": 17,
+  "base_NLL": [
+    "3953503034441919/4294967296",
+    "61773484913155/67108864"
+  ],
+  "copy_NLL": [
+    "489930340930011/536870912",
+    "1959721363720045/2147483648"
+  ],
+  "raw_gain": [
+    "17030153500915/2147483648",
+    "34060307001831/4294967296"
+  ],
+  "paid_gain": [
+    "16892714547443/2147483648",
+    "33785429094887/4294967296"
+  ],
+  "base_NLL_display": [
+    920496.6561966387,
+    920496.6561966389
+  ],
+  "copy_NLL_display": [
+    912566.372994354,
+    912566.3729943545
+  ],
+  "paid_gain_display": [
+    7866.283202284481,
+    7866.283202284714
+  ],
+  "depth": 5,
+  "K": 26,
+  "gate": [
+    63,
+    1
+  ],
+  "state": {
+    "kind": "ppm_state",
+    "depth": 5,
+    "capacity_bytes": 83576472,
+    "used_bytes": 5150028,
+    "dropped": 0
+  },
+  "native": {
+    "kind": "frozen",
+    "K": 26,
+    "a": 63,
+    "b": 1,
+    "lo_m": 11223856600030041885,
+    "lo_e": 7867,
+    "hi_m": 11223856600031156348,
+    "hi_e": 7867,
+    "seconds": 6.5e-08
+  },
+  "base_seconds": 3.34835,
+  "total_seconds": 10.377658007993887,
+  "peak_child_RSS_KiB": 165236,
+  "AS_cap": 3927863296
+}

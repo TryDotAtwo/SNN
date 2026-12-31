@@ -1,0 +1,18 @@
+{
+  "scope": "independent PG1497 source not fetched yet, frozen prior FIT PPM2/AIPC",
+  "source": "https://www.gutenberg.org/ebooks/1497",
+  "choice": "first min435294 bytes of official body between standard markers; fresh BOS",
+  "files": {
+    "ppm_interval_copy.cpp": "ac598b9c7e4e5ef4af15340e53b2e000bf1ba6c018b4d2ca7b203b9f5ca48a0c",
+    "ppm_interval_copy": "788cf4b72c3dae194303dc4a42f17f6b33682b5c1bc2d6f84f096a6b090a9484",
+    "ppm_interval_copy_check.py": "649181b275cf7153a1ccaefe355fbfce6a7e0fe7d36fd750f39ec3b242d434af",
+    "ppm_interval_fit.py": "98f1a45418e4361a66277ef8cd35463807ae4675e9985a349f9aba60e6dd3192",
+    "ppm_copy_eval_frozen.py": "640dfc882cabbf31327104f7b3d3db1fadd552db9870150173eea2e7f2181488",
+    "causal_interval_copy.cpp": "143376de52efbba2ca78ec23e6f8eb34b8c72a0f7bcf412768a0f2cb32421fb6",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "certified_log_accumulation.py": "8aae9463bc4cb3ec9a73991e834e3d573f0c3bb54efe177e49fd3979d7773cfb",
+    "raw_lexical_odds.py": "eec26802d2b60dcb8816e6e4f722f80b7bc68a45a5c998cf03ba65f952b134fb",
+    "pg1727_ppm_copy_base.bin": "e6a911f06003b69b8ff5a10c9d9cb274f81faa1a89528d5248ab120287015505",
+    "pg1727_ppm_copy_copy.bin": "9aedf8121ba58cfc37427fbb819cd3fdca7fc18d72f93ed0b88e9553ac6fbb6a"
+  }
+}

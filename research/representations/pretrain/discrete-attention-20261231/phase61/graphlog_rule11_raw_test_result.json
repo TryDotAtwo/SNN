@@ -1,0 +1,3320 @@
+{
+  "scope": "single official rule11 TEST + deterministic node rename and reversed edges, all frozen CP; no adaptation",
+  "test_member": "comp_r10_n100_ov/train/rule_11/test.jsonl",
+  "test_sha": "3cd92cff0fbb585d798151580cb6f5fe7a0bb16e033ef83392ed461a8af82665",
+  "rows": 1000,
+  "counts": {
+    "original_isomorphic": 1000,
+    "original_relation_OOV": 0,
+    "original_depth_4": 506,
+    "renamed_reversed_isomorphic": 1000,
+    "renamed_reversed_relation_OOV": 0,
+    "renamed_reversed_depth_4": 506,
+    "composition_exact_symmetry": 1000,
+    "composition_both_valid": 1000,
+    "original_depth_6": 97,
+    "renamed_reversed_depth_6": 97,
+    "original_depth_7": 54,
+    "renamed_reversed_depth_7": 54,
+    "original_depth_3": 137,
+    "renamed_reversed_depth_3": 137,
+    "original_depth_10": 62,
+    "renamed_reversed_depth_10": 62,
+    "original_depth_5": 80,
+    "renamed_reversed_depth_5": 80,
+    "original_depth_8": 47,
+    "renamed_reversed_depth_8": 47,
+    "original_depth_9": 17,
+    "renamed_reversed_depth_9": 17
+  },
+  "models": {
+    "composition": {
+      "path": "graphlog_rule11_raw_model_composition.bin",
+      "sha": "73c66e3676438fefd54bb94c028c987ff9e5c9fcc790b2f6025fa5b58780970b",
+      "bytes": 563
+    },
+    "paid_lookup": {
+      "path": "graphlog_rule11_raw_model_lookup.bin",
+      "sha": "52b0f67902d5d2a37f62bc1732b79fb0bcc835d236d949faefe497c43e74df96",
+      "bytes": 467
+    },
+    "paid_bag": {
+      "path": "graphlog_rule11_raw_model_bag.bin",
+      "sha": "f7736bc5a5291159f23bcac59b5c740b6af36255b3f52eae491371fea42da5ff",
+      "bytes": 1637
+    },
+    "role_lookup": {
+      "path": "graphlog_rule11_frozen_role_lookup.bin",
+      "sha": "0d88d2d9d0194bdfa90290111733f760b57b797da91d8a9354f28befb80ca278",
+      "bytes": 7495
+    },
+    "role_bag": {
+      "path": "graphlog_rule11_frozen_role_bag.bin",
+      "sha": "c89ba4334c2f725483d4daefb56652af7de22cddb8dd998ff82c9cab33baebb4",
+      "bytes": 3298
+    },
+    "rowless": {
+      "path": "graphlog_rule11_frozen_rowless.bin",
+      "sha": "e40f7841492c4708b01fad05b02a59aaeb5b4403f04e6333406cb639d014ce4d",
+      "bytes": 471
+    }
+  },
+  "aggregate": {
+    "original": {
+      "composition": {
+        "all": {
+          "rows": 1000,
+          "correct": 436,
+          "known_label_MAP_accuracy": 0.436,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "26122381/8192",
+            "3265377/1024"
+          ],
+          "NLL_display": [
+            3188.7672119140625,
+            3188.8447265625
+          ],
+          "paid_display": [
+            7692.7672119140625,
+            7692.8447265625
+          ],
+          "bytes": 563
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 273,
+          "known_label_MAP_accuracy": 0.5395256916996047,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "6206253/4096",
+            "24826213/16384"
+          ],
+          "NLL_display": [
+            1515.198486328125,
+            1515.2717895507812
+          ],
+          "paid_display": [
+            6019.198486328125,
+            6019.271789550781
+          ],
+          "bytes": 563
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 436,
+          "known_label_MAP_accuracy": 0.436,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "26122381/8192",
+            "3265377/1024"
+          ],
+          "NLL_display": [
+            3188.7672119140625,
+            3188.8447265625
+          ],
+          "paid_display": [
+            7692.7672119140625,
+            7692.8447265625
+          ],
+          "bytes": 563
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 8,
+          "known_label_MAP_accuracy": 0.08247422680412371,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "817357/2048",
+            "408727/1024"
+          ],
+          "NLL_display": [
+            399.10009765625,
+            399.1474609375
+          ],
+          "paid_display": [
+            4903.10009765625,
+            4903.1474609375
+          ],
+          "bytes": 563
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 13,
+          "known_label_MAP_accuracy": 0.24074074074074073,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "110085/512",
+            "3441/16"
+          ],
+          "NLL_display": [
+            215.009765625,
+            215.0625
+          ],
+          "paid_display": [
+            4719.009765625,
+            4719.0625
+          ],
+          "bytes": 563
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 104,
+          "known_label_MAP_accuracy": 0.7591240875912408,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "117069/512",
+            "936857/4096"
+          ],
+          "NLL_display": [
+            228.650390625,
+            228.724853515625
+          ],
+          "paid_display": [
+            4732.650390625,
+            4732.724853515625
+          ],
+          "bytes": 563
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "133703/512",
+            "267499/1024"
+          ],
+          "NLL_display": [
+            261.138671875,
+            261.2294921875
+          ],
+          "paid_display": [
+            4765.138671875,
+            4765.2294921875
+          ],
+          "bytes": 563
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 19,
+          "known_label_MAP_accuracy": 0.2375,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "324417/1024",
+            "40565/128"
+          ],
+          "NLL_display": [
+            316.8134765625,
+            316.9140625
+          ],
+          "paid_display": [
+            4820.8134765625,
+            4820.9140625
+          ],
+          "bytes": 563
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 9,
+          "known_label_MAP_accuracy": 0.19148936170212766,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "193417/1024",
+            "386995/2048"
+          ],
+          "NLL_display": [
+            188.8837890625,
+            188.96240234375
+          ],
+          "paid_display": [
+            4692.8837890625,
+            4692.96240234375
+          ],
+          "bytes": 563
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 10,
+          "known_label_MAP_accuracy": 0.5882352941176471,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "32613/512",
+            "4083/64"
+          ],
+          "NLL_display": [
+            63.697265625,
+            63.796875
+          ],
+          "paid_display": [
+            4567.697265625,
+            4567.796875
+          ],
+          "bytes": 563
+        }
+      },
+      "paid_lookup": {
+        "all": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 1000,
+          "NLL": [
+            "33486823/8192",
+            "33487323/8192"
+          ],
+          "NLL_display": [
+            4087.7469482421875,
+            4087.8079833984375
+          ],
+          "paid_display": [
+            7823.7469482421875,
+            7823.8079833984375
+          ],
+          "bytes": 467
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.12450592885375494,
+          "OOV": 0,
+          "fallback": 506,
+          "NLL": [
+            "16937481/8192",
+            "33876151/16384"
+          ],
+          "NLL_display": [
+            2067.5635986328125,
+            2067.6361694335938
+          ],
+          "paid_display": [
+            5803.5635986328125,
+            5803.636169433594
+          ],
+          "bytes": 467
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 1000,
+          "NLL": [
+            "33486823/8192",
+            "33487323/8192"
+          ],
+          "NLL_display": [
+            4087.7469482421875,
+            4087.8079833984375
+          ],
+          "paid_display": [
+            7823.7469482421875,
+            7823.8079833984375
+          ],
+          "bytes": 467
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 97,
+          "NLL": [
+            "50795/128",
+            "812817/2048"
+          ],
+          "NLL_display": [
+            396.8359375,
+            396.88330078125
+          ],
+          "paid_display": [
+            4132.8359375,
+            4132.88330078125
+          ],
+          "bytes": 467
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 54,
+          "NLL": [
+            "226015/1024",
+            "113041/512"
+          ],
+          "NLL_display": [
+            220.7177734375,
+            220.783203125
+          ],
+          "paid_display": [
+            3956.7177734375,
+            3956.783203125
+          ],
+          "bytes": 467
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 137,
+          "NLL": [
+            "71695/128",
+            "1147257/2048"
+          ],
+          "NLL_display": [
+            560.1171875,
+            560.18408203125
+          ],
+          "paid_display": [
+            4296.1171875,
+            4296.18408203125
+          ],
+          "bytes": 467
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 62,
+          "NLL": [
+            "129921/512",
+            "4061/16"
+          ],
+          "NLL_display": [
+            253.751953125,
+            253.8125
+          ],
+          "paid_display": [
+            3989.751953125,
+            3989.8125
+          ],
+          "bytes": 467
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 80,
+          "NLL": [
+            "669525/2048",
+            "334865/1024"
+          ],
+          "NLL_display": [
+            326.91650390625,
+            327.0166015625
+          ],
+          "paid_display": [
+            4062.91650390625,
+            4063.0166015625
+          ],
+          "bytes": 467
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 47,
+          "NLL": [
+            "98385/512",
+            "98413/512"
+          ],
+          "NLL_display": [
+            192.158203125,
+            192.212890625
+          ],
+          "paid_display": [
+            3928.158203125,
+            3928.212890625
+          ],
+          "bytes": 467
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 17,
+          "NLL": [
+            "35555/512",
+            "35599/512"
+          ],
+          "NLL_display": [
+            69.443359375,
+            69.529296875
+          ],
+          "paid_display": [
+            3805.443359375,
+            3805.529296875
+          ],
+          "bytes": 467
+        }
+      },
+      "paid_bag": {
+        "all": {
+          "rows": 1000,
+          "correct": 359,
+          "known_label_MAP_accuracy": 0.359,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "100682149/32768",
+            "100684679/32768"
+          ],
+          "NLL_display": [
+            3072.5753479003906,
+            3072.652557373047
+          ],
+          "paid_display": [
+            16168.57534790039,
+            16168.652557373047
+          ],
+          "bytes": 1637
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 144,
+          "known_label_MAP_accuracy": 0.2845849802371542,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "3496047/2048",
+            "27969651/16384"
+          ],
+          "NLL_display": [
+            1707.05419921875,
+            1707.1320190429688
+          ],
+          "paid_display": [
+            14803.05419921875,
+            14803.132019042969
+          ],
+          "bytes": 1637
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 359,
+          "known_label_MAP_accuracy": 0.359,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "100682149/32768",
+            "100684679/32768"
+          ],
+          "NLL_display": [
+            3072.5753479003906,
+            3072.652557373047
+          ],
+          "paid_display": [
+            16168.57534790039,
+            16168.652557373047
+          ],
+          "bytes": 1637
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 60,
+          "known_label_MAP_accuracy": 0.6185567010309279,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "258663/2048",
+            "517573/4096"
+          ],
+          "NLL_display": [
+            126.30029296875,
+            126.360595703125
+          ],
+          "paid_display": [
+            13222.30029296875,
+            13222.360595703125
+          ],
+          "bytes": 1637
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 27,
+          "known_label_MAP_accuracy": 0.5,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "205609/2048",
+            "12859/128"
+          ],
+          "NLL_display": [
+            100.39501953125,
+            100.4609375
+          ],
+          "paid_display": [
+            13196.39501953125,
+            13196.4609375
+          ],
+          "bytes": 1637
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 9,
+          "known_label_MAP_accuracy": 0.06569343065693431,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "3240751/4096",
+            "810277/1024"
+          ],
+          "NLL_display": [
+            791.198974609375,
+            791.2861328125
+          ],
+          "paid_display": [
+            13887.198974609375,
+            13887.2861328125
+          ],
+          "bytes": 1637
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 53,
+          "known_label_MAP_accuracy": 0.8548387096774194,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "38857/1024",
+            "38937/1024"
+          ],
+          "NLL_display": [
+            37.9462890625,
+            38.0244140625
+          ],
+          "paid_display": [
+            13133.9462890625,
+            13134.0244140625
+          ],
+          "bytes": 1637
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 40,
+          "known_label_MAP_accuracy": 0.5,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "193683/1024",
+            "96891/512"
+          ],
+          "NLL_display": [
+            189.1435546875,
+            189.240234375
+          ],
+          "paid_display": [
+            13285.1435546875,
+            13285.240234375
+          ],
+          "bytes": 1637
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 20,
+          "known_label_MAP_accuracy": 0.425531914893617,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "89095/1024",
+            "178313/2048"
+          ],
+          "NLL_display": [
+            87.0068359375,
+            87.06689453125
+          ],
+          "paid_display": [
+            13183.0068359375,
+            13183.06689453125
+          ],
+          "bytes": 1637
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 6,
+          "known_label_MAP_accuracy": 0.35294117647058826,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "17033/512",
+            "2135/64"
+          ],
+          "NLL_display": [
+            33.267578125,
+            33.359375
+          ],
+          "paid_display": [
+            13129.267578125,
+            13129.359375
+          ],
+          "bytes": 1637
+        }
+      },
+      "role_lookup": {
+        "all": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "66973397/16384",
+            "66974397/16384"
+          ],
+          "NLL_display": [
+            4087.7317504882812,
+            4087.7927856445312
+          ],
+          "paid_display": [
+            64047.73175048828,
+            64047.79278564453
+          ],
+          "bytes": 7495
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.12450592885375494,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "33875139/16384",
+            "33876151/16384"
+          ],
+          "NLL_display": [
+            2067.5744018554688,
+            2067.6361694335938
+          ],
+          "paid_display": [
+            62027.57440185547,
+            62027.636169433594
+          ],
+          "bytes": 7495
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "66973397/16384",
+            "66974397/16384"
+          ],
+          "NLL_display": [
+            4087.7317504882812,
+            4087.7927856445312
+          ],
+          "paid_display": [
+            64047.73175048828,
+            64047.79278564453
+          ],
+          "bytes": 7495
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "101585/256",
+            "1625731/4096"
+          ],
+          "NLL_display": [
+            396.81640625,
+            396.906982421875
+          ],
+          "paid_display": [
+            60356.81640625,
+            60356.906982421875
+          ],
+          "bytes": 7495
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "226001/1024",
+            "226109/1024"
+          ],
+          "NLL_display": [
+            220.7041015625,
+            220.8095703125
+          ],
+          "paid_display": [
+            60180.7041015625,
+            60180.8095703125
+          ],
+          "bytes": 7495
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "143385/256",
+            "2294651/4096"
+          ],
+          "NLL_display": [
+            560.09765625,
+            560.217529296875
+          ],
+          "paid_display": [
+            60520.09765625,
+            60520.217529296875
+          ],
+          "bytes": 7495
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "259811/1024",
+            "259935/1024"
+          ],
+          "NLL_display": [
+            253.7216796875,
+            253.8427734375
+          ],
+          "paid_display": [
+            60213.7216796875,
+            60213.8427734375
+          ],
+          "bytes": 7495
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "334745/1024",
+            "334905/1024"
+          ],
+          "NLL_display": [
+            326.8994140625,
+            327.0556640625
+          ],
+          "paid_display": [
+            60286.8994140625,
+            60287.0556640625
+          ],
+          "bytes": 7495
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "393511/2048",
+            "393699/2048"
+          ],
+          "NLL_display": [
+            192.14404296875,
+            192.23583984375
+          ],
+          "paid_display": [
+            60152.14404296875,
+            60152.23583984375
+          ],
+          "bytes": 7495
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "35555/512",
+            "35589/512"
+          ],
+          "NLL_display": [
+            69.443359375,
+            69.509765625
+          ],
+          "paid_display": [
+            60029.443359375,
+            60029.509765625
+          ],
+          "bytes": 7495
+        }
+      },
+      "role_bag": {
+        "all": {
+          "rows": 1000,
+          "correct": 352,
+          "known_label_MAP_accuracy": 0.352,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "205859401/32768",
+            "205861905/32768"
+          ],
+          "NLL_display": [
+            6282.330352783203,
+            6282.406768798828
+          ],
+          "paid_display": [
+            32666.330352783203,
+            32666.406768798828
+          ],
+          "bytes": 3298
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 112,
+          "known_label_MAP_accuracy": 0.22134387351778656,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "8469311/2048",
+            "33877887/8192"
+          ],
+          "NLL_display": [
+            4135.40576171875,
+            4135.4842529296875
+          ],
+          "paid_display": [
+            30519.40576171875,
+            30519.484252929688
+          ],
+          "bytes": 3298
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 352,
+          "known_label_MAP_accuracy": 0.352,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "205859401/32768",
+            "205861905/32768"
+          ],
+          "NLL_display": [
+            6282.330352783203,
+            6282.406768798828
+          ],
+          "paid_display": [
+            32666.330352783203,
+            32666.406768798828
+          ],
+          "bytes": 3298
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 71,
+          "known_label_MAP_accuracy": 0.7319587628865979,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "468613/4096",
+            "468867/4096"
+          ],
+          "NLL_display": [
+            114.407470703125,
+            114.469482421875
+          ],
+          "paid_display": [
+            26498.407470703125,
+            26498.469482421875
+          ],
+          "bytes": 3298
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 28,
+          "known_label_MAP_accuracy": 0.5185185185185185,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "200021/2048",
+            "100083/1024"
+          ],
+          "NLL_display": [
+            97.66650390625,
+            97.7373046875
+          ],
+          "paid_display": [
+            26481.66650390625,
+            26481.7373046875
+          ],
+          "bytes": 3298
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 17,
+          "known_label_MAP_accuracy": 0.12408759124087591,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "5592821/4096",
+            "699145/512"
+          ],
+          "NLL_display": [
+            1365.434814453125,
+            1365.517578125
+          ],
+          "paid_display": [
+            27749.434814453125,
+            27749.517578125
+          ],
+          "bytes": 3298
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 61,
+          "known_label_MAP_accuracy": 0.9838709677419355,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "3061/2048",
+            "3215/2048"
+          ],
+          "NLL_display": [
+            1.49462890625,
+            1.56982421875
+          ],
+          "paid_display": [
+            26385.49462890625,
+            26385.56982421875
+          ],
+          "bytes": 3298
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 27,
+          "known_label_MAP_accuracy": 0.3375,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "996969/2048",
+            "498589/1024"
+          ],
+          "NLL_display": [
+            486.80126953125,
+            486.9033203125
+          ],
+          "paid_display": [
+            26870.80126953125,
+            26870.9033203125
+          ],
+          "bytes": 3298
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 19,
+          "known_label_MAP_accuracy": 0.40425531914893614,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "80095/1024",
+            "40077/512"
+          ],
+          "NLL_display": [
+            78.2177734375,
+            78.275390625
+          ],
+          "paid_display": [
+            26462.2177734375,
+            26462.275390625
+          ],
+          "bytes": 3298
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 17,
+          "known_label_MAP_accuracy": 1.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "1351/512",
+            "87/32"
+          ],
+          "NLL_display": [
+            2.638671875,
+            2.71875
+          ],
+          "paid_display": [
+            26386.638671875,
+            26386.71875
+          ],
+          "bytes": 3298
+        }
+      },
+      "rowless": {
+        "all": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "66988897/16384",
+            "66989897/16384"
+          ],
+          "NLL_display": [
+            4088.6777954101562,
+            4088.7388305664062
+          ],
+          "paid_display": [
+            7856.677795410156,
+            7856.738830566406
+          ],
+          "bytes": 471
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.12450592885375494,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "33882729/16384",
+            "33884247/16384"
+          ],
+          "NLL_display": [
+            2068.0376586914062,
+            2068.1303100585938
+          ],
+          "paid_display": [
+            5836.037658691406,
+            5836.130310058594
+          ],
+          "bytes": 471
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "66988897/16384",
+            "66989897/16384"
+          ],
+          "NLL_display": [
+            4088.6777954101562,
+            4088.7388305664062
+          ],
+          "paid_display": [
+            7856.677795410156,
+            7856.738830566406
+          ],
+          "bytes": 471
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "406437/1024",
+            "813011/2048"
+          ],
+          "NLL_display": [
+            396.9111328125,
+            396.97802734375
+          ],
+          "paid_display": [
+            4164.9111328125,
+            4164.97802734375
+          ],
+          "bytes": 471
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "226055/1024",
+            "226163/1024"
+          ],
+          "NLL_display": [
+            220.7568359375,
+            220.8623046875
+          ],
+          "paid_display": [
+            3988.7568359375,
+            3988.8623046875
+          ],
+          "bytes": 471
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "573677/1024",
+            "1147531/2048"
+          ],
+          "NLL_display": [
+            560.2314453125,
+            560.31787109375
+          ],
+          "paid_display": [
+            4328.2314453125,
+            4328.31787109375
+          ],
+          "bytes": 471
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "259873/1024",
+            "259997/1024"
+          ],
+          "NLL_display": [
+            253.7822265625,
+            253.9033203125
+          ],
+          "paid_display": [
+            4021.7822265625,
+            4021.9033203125
+          ],
+          "bytes": 471
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "334825/1024",
+            "334985/1024"
+          ],
+          "NLL_display": [
+            326.9775390625,
+            327.1337890625
+          ],
+          "paid_display": [
+            4094.9775390625,
+            4095.1337890625
+          ],
+          "bytes": 471
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "393605/2048",
+            "393793/2048"
+          ],
+          "NLL_display": [
+            192.18994140625,
+            192.28173828125
+          ],
+          "paid_display": [
+            3960.18994140625,
+            3960.28173828125
+          ],
+          "bytes": 471
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "35555/512",
+            "17803/256"
+          ],
+          "NLL_display": [
+            69.443359375,
+            69.54296875
+          ],
+          "paid_display": [
+            3837.443359375,
+            3837.54296875
+          ],
+          "bytes": 471
+        }
+      },
+      "flat": {
+        "all": {
+          "rows": 1000,
+          "correct": 59,
+          "known_label_MAP_accuracy": 0.059,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "35403185/8192",
+            "141614865/32768"
+          ],
+          "NLL_display": [
+            4321.6778564453125,
+            4321.742706298828
+          ],
+          "paid_display": [
+            8825.677856445312,
+            8825.742706298828
+          ],
+          "bytes": 563
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 47,
+          "known_label_MAP_accuracy": 0.09288537549407115,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "33798279/16384",
+            "33799699/16384"
+          ],
+          "NLL_display": [
+            2062.8832397460938,
+            2062.9699096679688
+          ],
+          "paid_display": [
+            6566.883239746094,
+            6566.969909667969
+          ],
+          "bytes": 563
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 59,
+          "known_label_MAP_accuracy": 0.059,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "35403185/8192",
+            "141614865/32768"
+          ],
+          "NLL_display": [
+            4321.6778564453125,
+            4321.742706298828
+          ],
+          "paid_display": [
+            8825.677856445312,
+            8825.742706298828
+          ],
+          "bytes": 563
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "1695377/4096",
+            "1695633/4096"
+          ],
+          "NLL_display": [
+            413.910400390625,
+            413.972900390625
+          ],
+          "paid_display": [
+            4917.910400390625,
+            4917.972900390625
+          ],
+          "bytes": 563
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "125033/512",
+            "250147/1024"
+          ],
+          "NLL_display": [
+            244.205078125,
+            244.2841796875
+          ],
+          "paid_display": [
+            4748.205078125,
+            4748.2841796875
+          ],
+          "bytes": 563
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "2852709/4096",
+            "2853063/4096"
+          ],
+          "NLL_display": [
+            696.462158203125,
+            696.548583984375
+          ],
+          "paid_display": [
+            5200.462158203125,
+            5200.548583984375
+          ],
+          "bytes": 563
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "282813/1024",
+            "141453/512"
+          ],
+          "NLL_display": [
+            276.1845703125,
+            276.275390625
+          ],
+          "paid_display": [
+            4780.1845703125,
+            4780.275390625
+          ],
+          "bytes": 563
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 12,
+          "known_label_MAP_accuracy": 0.15,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "685151/2048",
+            "685425/2048"
+          ],
+          "NLL_display": [
+            334.54638671875,
+            334.68017578125
+          ],
+          "paid_display": [
+            4838.54638671875,
+            4838.68017578125
+          ],
+          "bytes": 563
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "440135/2048",
+            "110069/512"
+          ],
+          "NLL_display": [
+            214.90966796875,
+            214.978515625
+          ],
+          "paid_display": [
+            4718.90966796875,
+            4718.978515625
+          ],
+          "bytes": 563
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "20045/256",
+            "40141/512"
+          ],
+          "NLL_display": [
+            78.30078125,
+            78.400390625
+          ],
+          "paid_display": [
+            4582.30078125,
+            4582.400390625
+          ],
+          "bytes": 563
+        }
+      },
+      "OFF": {
+        "all": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 1000,
+          "NLL": [
+            "33486823/8192",
+            "33487323/8192"
+          ],
+          "NLL_display": [
+            4087.7469482421875,
+            4087.8079833984375
+          ],
+          "paid_display": [
+            5487.7469482421875,
+            5487.8079833984375
+          ],
+          "bytes": 175
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.12450592885375494,
+          "OOV": 0,
+          "fallback": 506,
+          "NLL": [
+            "16937481/8192",
+            "33876151/16384"
+          ],
+          "NLL_display": [
+            2067.5635986328125,
+            2067.6361694335938
+          ],
+          "paid_display": [
+            3467.5635986328125,
+            3467.6361694335938
+          ],
+          "bytes": 175
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 1000,
+          "NLL": [
+            "33486823/8192",
+            "33487323/8192"
+          ],
+          "NLL_display": [
+            4087.7469482421875,
+            4087.8079833984375
+          ],
+          "paid_display": [
+            5487.7469482421875,
+            5487.8079833984375
+          ],
+          "bytes": 175
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 97,
+          "NLL": [
+            "50795/128",
+            "812817/2048"
+          ],
+          "NLL_display": [
+            396.8359375,
+            396.88330078125
+          ],
+          "paid_display": [
+            1796.8359375,
+            1796.88330078125
+          ],
+          "bytes": 175
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 54,
+          "NLL": [
+            "226015/1024",
+            "113041/512"
+          ],
+          "NLL_display": [
+            220.7177734375,
+            220.783203125
+          ],
+          "paid_display": [
+            1620.7177734375,
+            1620.783203125
+          ],
+          "bytes": 175
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 137,
+          "NLL": [
+            "71695/128",
+            "1147257/2048"
+          ],
+          "NLL_display": [
+            560.1171875,
+            560.18408203125
+          ],
+          "paid_display": [
+            1960.1171875,
+            1960.18408203125
+          ],
+          "bytes": 175
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 62,
+          "NLL": [
+            "129921/512",
+            "4061/16"
+          ],
+          "NLL_display": [
+            253.751953125,
+            253.8125
+          ],
+          "paid_display": [
+            1653.751953125,
+            1653.8125
+          ],
+          "bytes": 175
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 80,
+          "NLL": [
+            "669525/2048",
+            "334865/1024"
+          ],
+          "NLL_display": [
+            326.91650390625,
+            327.0166015625
+          ],
+          "paid_display": [
+            1726.91650390625,
+            1727.0166015625
+          ],
+          "bytes": 175
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 47,
+          "NLL": [
+            "98385/512",
+            "98413/512"
+          ],
+          "NLL_display": [
+            192.158203125,
+            192.212890625
+          ],
+          "paid_display": [
+            1592.158203125,
+            1592.212890625
+          ],
+          "bytes": 175
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 17,
+          "NLL": [
+            "35555/512",
+            "35599/512"
+          ],
+          "NLL_display": [
+            69.443359375,
+            69.529296875
+          ],
+          "paid_display": [
+            1469.443359375,
+            1469.529296875
+          ],
+          "bytes": 175
+        }
+      }
+    },
+    "renamed_reversed": {
+      "composition": {
+        "all": {
+          "rows": 1000,
+          "correct": 436,
+          "known_label_MAP_accuracy": 0.436,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "26122381/8192",
+            "3265377/1024"
+          ],
+          "NLL_display": [
+            3188.7672119140625,
+            3188.8447265625
+          ],
+          "paid_display": [
+            7692.7672119140625,
+            7692.8447265625
+          ],
+          "bytes": 563
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 273,
+          "known_label_MAP_accuracy": 0.5395256916996047,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "6206253/4096",
+            "24826213/16384"
+          ],
+          "NLL_display": [
+            1515.198486328125,
+            1515.2717895507812
+          ],
+          "paid_display": [
+            6019.198486328125,
+            6019.271789550781
+          ],
+          "bytes": 563
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 436,
+          "known_label_MAP_accuracy": 0.436,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "26122381/8192",
+            "3265377/1024"
+          ],
+          "NLL_display": [
+            3188.7672119140625,
+            3188.8447265625
+          ],
+          "paid_display": [
+            7692.7672119140625,
+            7692.8447265625
+          ],
+          "bytes": 563
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 8,
+          "known_label_MAP_accuracy": 0.08247422680412371,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "817357/2048",
+            "408727/1024"
+          ],
+          "NLL_display": [
+            399.10009765625,
+            399.1474609375
+          ],
+          "paid_display": [
+            4903.10009765625,
+            4903.1474609375
+          ],
+          "bytes": 563
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 13,
+          "known_label_MAP_accuracy": 0.24074074074074073,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "110085/512",
+            "3441/16"
+          ],
+          "NLL_display": [
+            215.009765625,
+            215.0625
+          ],
+          "paid_display": [
+            4719.009765625,
+            4719.0625
+          ],
+          "bytes": 563
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 104,
+          "known_label_MAP_accuracy": 0.7591240875912408,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "117069/512",
+            "936857/4096"
+          ],
+          "NLL_display": [
+            228.650390625,
+            228.724853515625
+          ],
+          "paid_display": [
+            4732.650390625,
+            4732.724853515625
+          ],
+          "bytes": 563
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "133703/512",
+            "267499/1024"
+          ],
+          "NLL_display": [
+            261.138671875,
+            261.2294921875
+          ],
+          "paid_display": [
+            4765.138671875,
+            4765.2294921875
+          ],
+          "bytes": 563
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 19,
+          "known_label_MAP_accuracy": 0.2375,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "324417/1024",
+            "40565/128"
+          ],
+          "NLL_display": [
+            316.8134765625,
+            316.9140625
+          ],
+          "paid_display": [
+            4820.8134765625,
+            4820.9140625
+          ],
+          "bytes": 563
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 9,
+          "known_label_MAP_accuracy": 0.19148936170212766,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "193417/1024",
+            "386995/2048"
+          ],
+          "NLL_display": [
+            188.8837890625,
+            188.96240234375
+          ],
+          "paid_display": [
+            4692.8837890625,
+            4692.96240234375
+          ],
+          "bytes": 563
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 10,
+          "known_label_MAP_accuracy": 0.5882352941176471,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "32613/512",
+            "4083/64"
+          ],
+          "NLL_display": [
+            63.697265625,
+            63.796875
+          ],
+          "paid_display": [
+            4567.697265625,
+            4567.796875
+          ],
+          "bytes": 563
+        }
+      },
+      "paid_lookup": {
+        "all": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 1000,
+          "NLL": [
+            "33486823/8192",
+            "33487323/8192"
+          ],
+          "NLL_display": [
+            4087.7469482421875,
+            4087.8079833984375
+          ],
+          "paid_display": [
+            7823.7469482421875,
+            7823.8079833984375
+          ],
+          "bytes": 467
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.12450592885375494,
+          "OOV": 0,
+          "fallback": 506,
+          "NLL": [
+            "16937481/8192",
+            "33876151/16384"
+          ],
+          "NLL_display": [
+            2067.5635986328125,
+            2067.6361694335938
+          ],
+          "paid_display": [
+            5803.5635986328125,
+            5803.636169433594
+          ],
+          "bytes": 467
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 1000,
+          "NLL": [
+            "33486823/8192",
+            "33487323/8192"
+          ],
+          "NLL_display": [
+            4087.7469482421875,
+            4087.8079833984375
+          ],
+          "paid_display": [
+            7823.7469482421875,
+            7823.8079833984375
+          ],
+          "bytes": 467
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 97,
+          "NLL": [
+            "50795/128",
+            "812817/2048"
+          ],
+          "NLL_display": [
+            396.8359375,
+            396.88330078125
+          ],
+          "paid_display": [
+            4132.8359375,
+            4132.88330078125
+          ],
+          "bytes": 467
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 54,
+          "NLL": [
+            "226015/1024",
+            "113041/512"
+          ],
+          "NLL_display": [
+            220.7177734375,
+            220.783203125
+          ],
+          "paid_display": [
+            3956.7177734375,
+            3956.783203125
+          ],
+          "bytes": 467
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 137,
+          "NLL": [
+            "71695/128",
+            "1147257/2048"
+          ],
+          "NLL_display": [
+            560.1171875,
+            560.18408203125
+          ],
+          "paid_display": [
+            4296.1171875,
+            4296.18408203125
+          ],
+          "bytes": 467
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 62,
+          "NLL": [
+            "129921/512",
+            "4061/16"
+          ],
+          "NLL_display": [
+            253.751953125,
+            253.8125
+          ],
+          "paid_display": [
+            3989.751953125,
+            3989.8125
+          ],
+          "bytes": 467
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 80,
+          "NLL": [
+            "669525/2048",
+            "334865/1024"
+          ],
+          "NLL_display": [
+            326.91650390625,
+            327.0166015625
+          ],
+          "paid_display": [
+            4062.91650390625,
+            4063.0166015625
+          ],
+          "bytes": 467
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 47,
+          "NLL": [
+            "98385/512",
+            "98413/512"
+          ],
+          "NLL_display": [
+            192.158203125,
+            192.212890625
+          ],
+          "paid_display": [
+            3928.158203125,
+            3928.212890625
+          ],
+          "bytes": 467
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 17,
+          "NLL": [
+            "35555/512",
+            "35599/512"
+          ],
+          "NLL_display": [
+            69.443359375,
+            69.529296875
+          ],
+          "paid_display": [
+            3805.443359375,
+            3805.529296875
+          ],
+          "bytes": 467
+        }
+      },
+      "paid_bag": {
+        "all": {
+          "rows": 1000,
+          "correct": 359,
+          "known_label_MAP_accuracy": 0.359,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "100682149/32768",
+            "100684679/32768"
+          ],
+          "NLL_display": [
+            3072.5753479003906,
+            3072.652557373047
+          ],
+          "paid_display": [
+            16168.57534790039,
+            16168.652557373047
+          ],
+          "bytes": 1637
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 144,
+          "known_label_MAP_accuracy": 0.2845849802371542,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "3496047/2048",
+            "27969651/16384"
+          ],
+          "NLL_display": [
+            1707.05419921875,
+            1707.1320190429688
+          ],
+          "paid_display": [
+            14803.05419921875,
+            14803.132019042969
+          ],
+          "bytes": 1637
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 359,
+          "known_label_MAP_accuracy": 0.359,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "100682149/32768",
+            "100684679/32768"
+          ],
+          "NLL_display": [
+            3072.5753479003906,
+            3072.652557373047
+          ],
+          "paid_display": [
+            16168.57534790039,
+            16168.652557373047
+          ],
+          "bytes": 1637
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 60,
+          "known_label_MAP_accuracy": 0.6185567010309279,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "258663/2048",
+            "517573/4096"
+          ],
+          "NLL_display": [
+            126.30029296875,
+            126.360595703125
+          ],
+          "paid_display": [
+            13222.30029296875,
+            13222.360595703125
+          ],
+          "bytes": 1637
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 27,
+          "known_label_MAP_accuracy": 0.5,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "205609/2048",
+            "12859/128"
+          ],
+          "NLL_display": [
+            100.39501953125,
+            100.4609375
+          ],
+          "paid_display": [
+            13196.39501953125,
+            13196.4609375
+          ],
+          "bytes": 1637
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 9,
+          "known_label_MAP_accuracy": 0.06569343065693431,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "3240751/4096",
+            "810277/1024"
+          ],
+          "NLL_display": [
+            791.198974609375,
+            791.2861328125
+          ],
+          "paid_display": [
+            13887.198974609375,
+            13887.2861328125
+          ],
+          "bytes": 1637
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 53,
+          "known_label_MAP_accuracy": 0.8548387096774194,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "38857/1024",
+            "38937/1024"
+          ],
+          "NLL_display": [
+            37.9462890625,
+            38.0244140625
+          ],
+          "paid_display": [
+            13133.9462890625,
+            13134.0244140625
+          ],
+          "bytes": 1637
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 40,
+          "known_label_MAP_accuracy": 0.5,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "193683/1024",
+            "96891/512"
+          ],
+          "NLL_display": [
+            189.1435546875,
+            189.240234375
+          ],
+          "paid_display": [
+            13285.1435546875,
+            13285.240234375
+          ],
+          "bytes": 1637
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 20,
+          "known_label_MAP_accuracy": 0.425531914893617,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "89095/1024",
+            "178313/2048"
+          ],
+          "NLL_display": [
+            87.0068359375,
+            87.06689453125
+          ],
+          "paid_display": [
+            13183.0068359375,
+            13183.06689453125
+          ],
+          "bytes": 1637
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 6,
+          "known_label_MAP_accuracy": 0.35294117647058826,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "17033/512",
+            "2135/64"
+          ],
+          "NLL_display": [
+            33.267578125,
+            33.359375
+          ],
+          "paid_display": [
+            13129.267578125,
+            13129.359375
+          ],
+          "bytes": 1637
+        }
+      },
+      "role_lookup": {
+        "all": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "66973397/16384",
+            "66974397/16384"
+          ],
+          "NLL_display": [
+            4087.7317504882812,
+            4087.7927856445312
+          ],
+          "paid_display": [
+            64047.73175048828,
+            64047.79278564453
+          ],
+          "bytes": 7495
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.12450592885375494,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "33875139/16384",
+            "33876151/16384"
+          ],
+          "NLL_display": [
+            2067.5744018554688,
+            2067.6361694335938
+          ],
+          "paid_display": [
+            62027.57440185547,
+            62027.636169433594
+          ],
+          "bytes": 7495
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "66973397/16384",
+            "66974397/16384"
+          ],
+          "NLL_display": [
+            4087.7317504882812,
+            4087.7927856445312
+          ],
+          "paid_display": [
+            64047.73175048828,
+            64047.79278564453
+          ],
+          "bytes": 7495
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "101585/256",
+            "1625731/4096"
+          ],
+          "NLL_display": [
+            396.81640625,
+            396.906982421875
+          ],
+          "paid_display": [
+            60356.81640625,
+            60356.906982421875
+          ],
+          "bytes": 7495
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "226001/1024",
+            "226109/1024"
+          ],
+          "NLL_display": [
+            220.7041015625,
+            220.8095703125
+          ],
+          "paid_display": [
+            60180.7041015625,
+            60180.8095703125
+          ],
+          "bytes": 7495
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "143385/256",
+            "2294651/4096"
+          ],
+          "NLL_display": [
+            560.09765625,
+            560.217529296875
+          ],
+          "paid_display": [
+            60520.09765625,
+            60520.217529296875
+          ],
+          "bytes": 7495
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "259811/1024",
+            "259935/1024"
+          ],
+          "NLL_display": [
+            253.7216796875,
+            253.8427734375
+          ],
+          "paid_display": [
+            60213.7216796875,
+            60213.8427734375
+          ],
+          "bytes": 7495
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "334745/1024",
+            "334905/1024"
+          ],
+          "NLL_display": [
+            326.8994140625,
+            327.0556640625
+          ],
+          "paid_display": [
+            60286.8994140625,
+            60287.0556640625
+          ],
+          "bytes": 7495
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "393511/2048",
+            "393699/2048"
+          ],
+          "NLL_display": [
+            192.14404296875,
+            192.23583984375
+          ],
+          "paid_display": [
+            60152.14404296875,
+            60152.23583984375
+          ],
+          "bytes": 7495
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "35555/512",
+            "35589/512"
+          ],
+          "NLL_display": [
+            69.443359375,
+            69.509765625
+          ],
+          "paid_display": [
+            60029.443359375,
+            60029.509765625
+          ],
+          "bytes": 7495
+        }
+      },
+      "role_bag": {
+        "all": {
+          "rows": 1000,
+          "correct": 352,
+          "known_label_MAP_accuracy": 0.352,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "205859401/32768",
+            "205861905/32768"
+          ],
+          "NLL_display": [
+            6282.330352783203,
+            6282.406768798828
+          ],
+          "paid_display": [
+            32666.330352783203,
+            32666.406768798828
+          ],
+          "bytes": 3298
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 112,
+          "known_label_MAP_accuracy": 0.22134387351778656,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "8469311/2048",
+            "33877887/8192"
+          ],
+          "NLL_display": [
+            4135.40576171875,
+            4135.4842529296875
+          ],
+          "paid_display": [
+            30519.40576171875,
+            30519.484252929688
+          ],
+          "bytes": 3298
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 352,
+          "known_label_MAP_accuracy": 0.352,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "205859401/32768",
+            "205861905/32768"
+          ],
+          "NLL_display": [
+            6282.330352783203,
+            6282.406768798828
+          ],
+          "paid_display": [
+            32666.330352783203,
+            32666.406768798828
+          ],
+          "bytes": 3298
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 71,
+          "known_label_MAP_accuracy": 0.7319587628865979,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "468613/4096",
+            "468867/4096"
+          ],
+          "NLL_display": [
+            114.407470703125,
+            114.469482421875
+          ],
+          "paid_display": [
+            26498.407470703125,
+            26498.469482421875
+          ],
+          "bytes": 3298
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 28,
+          "known_label_MAP_accuracy": 0.5185185185185185,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "200021/2048",
+            "100083/1024"
+          ],
+          "NLL_display": [
+            97.66650390625,
+            97.7373046875
+          ],
+          "paid_display": [
+            26481.66650390625,
+            26481.7373046875
+          ],
+          "bytes": 3298
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 17,
+          "known_label_MAP_accuracy": 0.12408759124087591,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "5592821/4096",
+            "699145/512"
+          ],
+          "NLL_display": [
+            1365.434814453125,
+            1365.517578125
+          ],
+          "paid_display": [
+            27749.434814453125,
+            27749.517578125
+          ],
+          "bytes": 3298
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 61,
+          "known_label_MAP_accuracy": 0.9838709677419355,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "3061/2048",
+            "3215/2048"
+          ],
+          "NLL_display": [
+            1.49462890625,
+            1.56982421875
+          ],
+          "paid_display": [
+            26385.49462890625,
+            26385.56982421875
+          ],
+          "bytes": 3298
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 27,
+          "known_label_MAP_accuracy": 0.3375,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "996969/2048",
+            "498589/1024"
+          ],
+          "NLL_display": [
+            486.80126953125,
+            486.9033203125
+          ],
+          "paid_display": [
+            26870.80126953125,
+            26870.9033203125
+          ],
+          "bytes": 3298
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 19,
+          "known_label_MAP_accuracy": 0.40425531914893614,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "80095/1024",
+            "40077/512"
+          ],
+          "NLL_display": [
+            78.2177734375,
+            78.275390625
+          ],
+          "paid_display": [
+            26462.2177734375,
+            26462.275390625
+          ],
+          "bytes": 3298
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 17,
+          "known_label_MAP_accuracy": 1.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "1351/512",
+            "87/32"
+          ],
+          "NLL_display": [
+            2.638671875,
+            2.71875
+          ],
+          "paid_display": [
+            26386.638671875,
+            26386.71875
+          ],
+          "bytes": 3298
+        }
+      },
+      "rowless": {
+        "all": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "66988897/16384",
+            "66989897/16384"
+          ],
+          "NLL_display": [
+            4088.6777954101562,
+            4088.7388305664062
+          ],
+          "paid_display": [
+            7856.677795410156,
+            7856.738830566406
+          ],
+          "bytes": 471
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.12450592885375494,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "33882729/16384",
+            "33884247/16384"
+          ],
+          "NLL_display": [
+            2068.0376586914062,
+            2068.1303100585938
+          ],
+          "paid_display": [
+            5836.037658691406,
+            5836.130310058594
+          ],
+          "bytes": 471
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "66988897/16384",
+            "66989897/16384"
+          ],
+          "NLL_display": [
+            4088.6777954101562,
+            4088.7388305664062
+          ],
+          "paid_display": [
+            7856.677795410156,
+            7856.738830566406
+          ],
+          "bytes": 471
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "406437/1024",
+            "813011/2048"
+          ],
+          "NLL_display": [
+            396.9111328125,
+            396.97802734375
+          ],
+          "paid_display": [
+            4164.9111328125,
+            4164.97802734375
+          ],
+          "bytes": 471
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "226055/1024",
+            "226163/1024"
+          ],
+          "NLL_display": [
+            220.7568359375,
+            220.8623046875
+          ],
+          "paid_display": [
+            3988.7568359375,
+            3988.8623046875
+          ],
+          "bytes": 471
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "573677/1024",
+            "1147531/2048"
+          ],
+          "NLL_display": [
+            560.2314453125,
+            560.31787109375
+          ],
+          "paid_display": [
+            4328.2314453125,
+            4328.31787109375
+          ],
+          "bytes": 471
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "259873/1024",
+            "259997/1024"
+          ],
+          "NLL_display": [
+            253.7822265625,
+            253.9033203125
+          ],
+          "paid_display": [
+            4021.7822265625,
+            4021.9033203125
+          ],
+          "bytes": 471
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "334825/1024",
+            "334985/1024"
+          ],
+          "NLL_display": [
+            326.9775390625,
+            327.1337890625
+          ],
+          "paid_display": [
+            4094.9775390625,
+            4095.1337890625
+          ],
+          "bytes": 471
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "393605/2048",
+            "393793/2048"
+          ],
+          "NLL_display": [
+            192.18994140625,
+            192.28173828125
+          ],
+          "paid_display": [
+            3960.18994140625,
+            3960.28173828125
+          ],
+          "bytes": 471
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "35555/512",
+            "17803/256"
+          ],
+          "NLL_display": [
+            69.443359375,
+            69.54296875
+          ],
+          "paid_display": [
+            3837.443359375,
+            3837.54296875
+          ],
+          "bytes": 471
+        }
+      },
+      "flat": {
+        "all": {
+          "rows": 1000,
+          "correct": 59,
+          "known_label_MAP_accuracy": 0.059,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "35403185/8192",
+            "141614865/32768"
+          ],
+          "NLL_display": [
+            4321.6778564453125,
+            4321.742706298828
+          ],
+          "paid_display": [
+            8825.677856445312,
+            8825.742706298828
+          ],
+          "bytes": 563
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 47,
+          "known_label_MAP_accuracy": 0.09288537549407115,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "33798279/16384",
+            "33799699/16384"
+          ],
+          "NLL_display": [
+            2062.8832397460938,
+            2062.9699096679688
+          ],
+          "paid_display": [
+            6566.883239746094,
+            6566.969909667969
+          ],
+          "bytes": 563
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 59,
+          "known_label_MAP_accuracy": 0.059,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "35403185/8192",
+            "141614865/32768"
+          ],
+          "NLL_display": [
+            4321.6778564453125,
+            4321.742706298828
+          ],
+          "paid_display": [
+            8825.677856445312,
+            8825.742706298828
+          ],
+          "bytes": 563
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "1695377/4096",
+            "1695633/4096"
+          ],
+          "NLL_display": [
+            413.910400390625,
+            413.972900390625
+          ],
+          "paid_display": [
+            4917.910400390625,
+            4917.972900390625
+          ],
+          "bytes": 563
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "125033/512",
+            "250147/1024"
+          ],
+          "NLL_display": [
+            244.205078125,
+            244.2841796875
+          ],
+          "paid_display": [
+            4748.205078125,
+            4748.2841796875
+          ],
+          "bytes": 563
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "2852709/4096",
+            "2853063/4096"
+          ],
+          "NLL_display": [
+            696.462158203125,
+            696.548583984375
+          ],
+          "paid_display": [
+            5200.462158203125,
+            5200.548583984375
+          ],
+          "bytes": 563
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "282813/1024",
+            "141453/512"
+          ],
+          "NLL_display": [
+            276.1845703125,
+            276.275390625
+          ],
+          "paid_display": [
+            4780.1845703125,
+            4780.275390625
+          ],
+          "bytes": 563
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 12,
+          "known_label_MAP_accuracy": 0.15,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "685151/2048",
+            "685425/2048"
+          ],
+          "NLL_display": [
+            334.54638671875,
+            334.68017578125
+          ],
+          "paid_display": [
+            4838.54638671875,
+            4838.68017578125
+          ],
+          "bytes": 563
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "440135/2048",
+            "110069/512"
+          ],
+          "NLL_display": [
+            214.90966796875,
+            214.978515625
+          ],
+          "paid_display": [
+            4718.90966796875,
+            4718.978515625
+          ],
+          "bytes": 563
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 0,
+          "NLL": [
+            "20045/256",
+            "40141/512"
+          ],
+          "NLL_display": [
+            78.30078125,
+            78.400390625
+          ],
+          "paid_display": [
+            4582.30078125,
+            4582.400390625
+          ],
+          "bytes": 563
+        }
+      },
+      "OFF": {
+        "all": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 1000,
+          "NLL": [
+            "33486823/8192",
+            "33487323/8192"
+          ],
+          "NLL_display": [
+            4087.7469482421875,
+            4087.8079833984375
+          ],
+          "paid_display": [
+            5487.7469482421875,
+            5487.8079833984375
+          ],
+          "bytes": 175
+        },
+        "depth_4": {
+          "rows": 506,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.12450592885375494,
+          "OOV": 0,
+          "fallback": 506,
+          "NLL": [
+            "16937481/8192",
+            "33876151/16384"
+          ],
+          "NLL_display": [
+            2067.5635986328125,
+            2067.6361694335938
+          ],
+          "paid_display": [
+            3467.5635986328125,
+            3467.6361694335938
+          ],
+          "bytes": 175
+        },
+        "descriptor_unseen": {
+          "rows": 1000,
+          "correct": 63,
+          "known_label_MAP_accuracy": 0.063,
+          "OOV": 0,
+          "fallback": 1000,
+          "NLL": [
+            "33486823/8192",
+            "33487323/8192"
+          ],
+          "NLL_display": [
+            4087.7469482421875,
+            4087.8079833984375
+          ],
+          "paid_display": [
+            5487.7469482421875,
+            5487.8079833984375
+          ],
+          "bytes": 175
+        },
+        "depth_6": {
+          "rows": 97,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 97,
+          "NLL": [
+            "50795/128",
+            "812817/2048"
+          ],
+          "NLL_display": [
+            396.8359375,
+            396.88330078125
+          ],
+          "paid_display": [
+            1796.8359375,
+            1796.88330078125
+          ],
+          "bytes": 175
+        },
+        "depth_7": {
+          "rows": 54,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 54,
+          "NLL": [
+            "226015/1024",
+            "113041/512"
+          ],
+          "NLL_display": [
+            220.7177734375,
+            220.783203125
+          ],
+          "paid_display": [
+            1620.7177734375,
+            1620.783203125
+          ],
+          "bytes": 175
+        },
+        "depth_3": {
+          "rows": 137,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 137,
+          "NLL": [
+            "71695/128",
+            "1147257/2048"
+          ],
+          "NLL_display": [
+            560.1171875,
+            560.18408203125
+          ],
+          "paid_display": [
+            1960.1171875,
+            1960.18408203125
+          ],
+          "bytes": 175
+        },
+        "depth_10": {
+          "rows": 62,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 62,
+          "NLL": [
+            "129921/512",
+            "4061/16"
+          ],
+          "NLL_display": [
+            253.751953125,
+            253.8125
+          ],
+          "paid_display": [
+            1653.751953125,
+            1653.8125
+          ],
+          "bytes": 175
+        },
+        "depth_5": {
+          "rows": 80,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 80,
+          "NLL": [
+            "669525/2048",
+            "334865/1024"
+          ],
+          "NLL_display": [
+            326.91650390625,
+            327.0166015625
+          ],
+          "paid_display": [
+            1726.91650390625,
+            1727.0166015625
+          ],
+          "bytes": 175
+        },
+        "depth_8": {
+          "rows": 47,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 47,
+          "NLL": [
+            "98385/512",
+            "98413/512"
+          ],
+          "NLL_display": [
+            192.158203125,
+            192.212890625
+          ],
+          "paid_display": [
+            1592.158203125,
+            1592.212890625
+          ],
+          "bytes": 175
+        },
+        "depth_9": {
+          "rows": 17,
+          "correct": 0,
+          "known_label_MAP_accuracy": 0.0,
+          "OOV": 0,
+          "fallback": 17,
+          "NLL": [
+            "35555/512",
+            "35599/512"
+          ],
+          "NLL_display": [
+            69.443359375,
+            69.529296875
+          ],
+          "paid_display": [
+            1469.443359375,
+            1469.529296875
+          ],
+          "bytes": 175
+        }
+      }
+    }
+  },
+  "times": {
+    "original_composition": 0.5710440437978832,
+    "original_paid_lookup": 0.09475087302416796,
+    "original_paid_bag": 1.0147292421170278,
+    "original_role_lookup": 0.19698795603471808,
+    "original_role_bag": 1.3220010639488464,
+    "original_rowless": 0.44613902401033556,
+    "original_flat": 0.4957183330261614,
+    "original_OFF": 0.003381975919182878,
+    "renamed_reversed_composition": 0.567498360927857,
+    "renamed_reversed_paid_lookup": 0.07906134197401116,
+    "renamed_reversed_paid_bag": 1.018225972133223,
+    "renamed_reversed_role_lookup": 0.17702836813259637,
+    "renamed_reversed_role_bag": 1.3127194300977862,
+    "renamed_reversed_rowless": 0.4457466779858805,
+    "renamed_reversed_flat": 0.4877112328540534,
+    "renamed_reversed_OFF": 0.0033197830416611396
+  },
+  "seconds": 23.02420567000081,
+  "peak_RSS_KiB": 57216
+}

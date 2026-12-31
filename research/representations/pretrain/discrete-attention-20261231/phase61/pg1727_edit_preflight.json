@@ -1,0 +1,9 @@
+{
+  "scope": "new editable-memory CP, original FIT only; no old suffix",
+  "seconds_cap": 47.803,
+  "AS_cap": 3911022592,
+  "fit_sha": "53ebfcbc85db1181bc5f15edfb00682148080ec846714f28e66431bda55f6b46",
+  "base_CIC_SHA": "5cf9209fbeb83588e43c7d6e64c138290ca5b31985fb73324131c18ef43f4c46",
+  "source_sha": "a602b58e803fdd12248443687584794fdab6541257063fe910d429ff967762d7",
+  "named_mask_and_id_count_bytes": 264658752
+}

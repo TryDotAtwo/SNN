@@ -1,0 +1,51 @@
+{
+  "scope": "frozen before official TEST; one variant per test deterministic fresh injective node renaming + reversed edges",
+  "train_member_sha": "8a7a98bb4df659b79c2a6f963af52c03f2fc341146c2182be35d523120ae5a31",
+  "models": {
+    "composition": {
+      "path": "graphlog_rule11_raw_model_composition.bin",
+      "sha": "73c66e3676438fefd54bb94c028c987ff9e5c9fcc790b2f6025fa5b58780970b",
+      "bytes": 563
+    },
+    "paid_lookup": {
+      "path": "graphlog_rule11_raw_model_lookup.bin",
+      "sha": "52b0f67902d5d2a37f62bc1732b79fb0bcc835d236d949faefe497c43e74df96",
+      "bytes": 467
+    },
+    "paid_bag": {
+      "path": "graphlog_rule11_raw_model_bag.bin",
+      "sha": "f7736bc5a5291159f23bcac59b5c740b6af36255b3f52eae491371fea42da5ff",
+      "bytes": 1637
+    },
+    "role_lookup": {
+      "path": "graphlog_rule11_frozen_role_lookup.bin",
+      "sha": "0d88d2d9d0194bdfa90290111733f760b57b797da91d8a9354f28befb80ca278",
+      "bytes": 7495
+    },
+    "role_bag": {
+      "path": "graphlog_rule11_frozen_role_bag.bin",
+      "sha": "c89ba4334c2f725483d4daefb56652af7de22cddb8dd998ff82c9cab33baebb4",
+      "bytes": 3298
+    },
+    "rowless": {
+      "path": "graphlog_rule11_frozen_rowless.bin",
+      "sha": "e40f7841492c4708b01fad05b02a59aaeb5b4403f04e6333406cb639d014ce4d",
+      "bytes": 471
+    }
+  },
+  "sources": {
+    "raw_record_schema.py": "3be54a13cf946e309aa2793a046a20b5482338ba1d5a28c872ab0017cef233fd",
+    "raw_graph_role_fit.py": "cfb0d92c1f74cd6aacff0fa743c32474e96c2f3043ad14748cda4eda5534504e",
+    "raw_graph_role_deploy.py": "7876a79f27f2dd220984bc466e6c033cf18a9a86d572faf5047a4931cd1fd42e",
+    "raw_graph_controls.py": "8945b4d8b13f185a0d3b50d816515d5a1c9eb971503b80ddfdd55c299c5602a8",
+    "graphlog_raw_eval_frozen.py": "5eb64313ee794a9497e823d17fcb7fd61e33ad3d0ad299504794c631834379c7",
+    "graphlog_assay.py": "7e4b91daba25cdefc7dbe1513da0ff11bc4e404fae98e1450f3c7af8329de93d",
+    "binary_composition_learning.py": "73035fe3b36aa78a40bf3103c6490c717f6372bfdce6d415afc8046adb8545cc",
+    "integer_composition_chart.py": "81b8912bb9b273a6acf8c6505b1628215b6f10a28ed888e3af58664adaf795b0",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "certified_log_accumulation.py": "8aae9463bc4cb3ec9a73991e834e3d573f0c3bb54efe177e49fd3979d7773cfb",
+    "raw_lexical_odds.py": "eec26802d2b60dcb8816e6e4f722f80b7bc68a45a5c998cf03ba65f952b134fb",
+    "grouped_composition_learner.py": "146744f4702b36cc2f71795ea5d8f1dad27921e2cbd00d0a0abc252d78cc650e"
+  },
+  "raw_control_scope": "all four direct lexical/lookup modes excluded by actual code alone on TRAIN; no heldout direct raw arm"
+}
