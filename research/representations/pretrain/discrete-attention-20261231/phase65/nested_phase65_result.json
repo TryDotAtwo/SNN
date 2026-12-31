@@ -1,0 +1,933 @@
+{
+  "scope": "raw-only learned parser and inferred continuation, generic numeric DSL prior and learned table; actual full raw renewal score later",
+  "contexts": 373,
+  "atoms": 10,
+  "opaque_ops": 4,
+  "matched": 373,
+  "suffix_hex": "0a",
+  "literal_menu": [
+    [
+      "",
+      373,
+      373
+    ],
+    [
+      "0a",
+      373,
+      746
+    ]
+  ],
+  "program": {
+    "scope": "raw inferred target proposals and exact all-use subtree update; candidate library operator selection, not arbitrary arithmetic invention",
+    "shallow": [
+      {
+        "operator_index": 0,
+        "shallow_records": 24,
+        "selected": 22,
+        "best_correct": 24
+      },
+      {
+        "operator_index": 1,
+        "shallow_records": 24,
+        "selected": 4,
+        "best_correct": 24
+      },
+      {
+        "operator_index": 2,
+        "shallow_records": 24,
+        "selected": 0,
+        "best_correct": 24
+      },
+      {
+        "operator_index": 3,
+        "shallow_records": 18,
+        "selected": 1,
+        "best_correct": 18
+      }
+    ],
+    "initial_correct": 373,
+    "final_correct": 373,
+    "total_raw_matches": 373,
+    "primitive_candidates": 37,
+    "checks": 0,
+    "changed_node_recomputes": 26515,
+    "unique_nodes": 26515,
+    "changes": [],
+    "model_bytes": 42,
+    "seconds": 0.2516647259981255,
+    "complete": true
+  },
+  "flat": {
+    "scope": "same primitive library but root operation on ALL raw leaves, ignores nesting; full raw objective separate",
+    "correct": 188,
+    "rows": [
+      {
+        "root_records": 92,
+        "selected": 22,
+        "correct": 39
+      },
+      {
+        "root_records": 98,
+        "selected": 4,
+        "correct": 37
+      },
+      {
+        "root_records": 105,
+        "selected": 0,
+        "correct": 61
+      },
+      {
+        "root_records": 78,
+        "selected": 1,
+        "correct": 51
+      }
+    ]
+  },
+  "fold": {
+    "scope": "learned categorical left-fold table without arithmetic primitive semantics; raw inferred target proposal only, actual full causal score separate",
+    "shallow_binary_records": 26,
+    "initial_correct": 87,
+    "final_correct": 197,
+    "checks": 3028,
+    "unique_nodes": 26515,
+    "exact_node_recomputes": 41433419,
+    "changes": [
+      {
+        "pair": [
+          0,
+          5,
+          5
+        ],
+        "correct_before": 87,
+        "correct_after": 92,
+        "bytes": 78
+      },
+      {
+        "pair": [
+          0,
+          5,
+          7
+        ],
+        "correct_before": 92,
+        "correct_after": 95,
+        "bytes": 80
+      },
+      {
+        "pair": [
+          0,
+          5,
+          0
+        ],
+        "correct_before": 95,
+        "correct_after": 96,
+        "bytes": 82
+      },
+      {
+        "pair": [
+          0,
+          5,
+          2
+        ],
+        "correct_before": 96,
+        "correct_after": 99,
+        "bytes": 84
+      },
+      {
+        "pair": [
+          0,
+          5,
+          3
+        ],
+        "correct_before": 99,
+        "correct_after": 101,
+        "bytes": 86
+      },
+      {
+        "pair": [
+          3,
+          5,
+          5
+        ],
+        "correct_before": 101,
+        "correct_after": 103,
+        "bytes": 89
+      },
+      {
+        "pair": [
+          2,
+          5,
+          5
+        ],
+        "correct_before": 103,
+        "correct_after": 104,
+        "bytes": 92
+      },
+      {
+        "pair": [
+          1,
+          4,
+          5
+        ],
+        "correct_before": 104,
+        "correct_after": 105,
+        "bytes": 95
+      },
+      {
+        "pair": [
+          1,
+          5,
+          5
+        ],
+        "correct_before": 105,
+        "correct_after": 106,
+        "bytes": 98
+      },
+      {
+        "pair": [
+          3,
+          1,
+          5
+        ],
+        "correct_before": 106,
+        "correct_after": 107,
+        "bytes": 101
+      },
+      {
+        "pair": [
+          3,
+          7,
+          5
+        ],
+        "correct_before": 107,
+        "correct_after": 108,
+        "bytes": 104
+      },
+      {
+        "pair": [
+          2,
+          7,
+          5
+        ],
+        "correct_before": 108,
+        "correct_after": 109,
+        "bytes": 107
+      },
+      {
+        "pair": [
+          2,
+          0,
+          5
+        ],
+        "correct_before": 109,
+        "correct_after": 110,
+        "bytes": 110
+      },
+      {
+        "pair": [
+          3,
+          5,
+          7
+        ],
+        "correct_before": 110,
+        "correct_after": 111,
+        "bytes": 113
+      },
+      {
+        "pair": [
+          2,
+          8,
+          5
+        ],
+        "correct_before": 111,
+        "correct_after": 112,
+        "bytes": 116
+      },
+      {
+        "pair": [
+          2,
+          4,
+          5
+        ],
+        "correct_before": 112,
+        "correct_after": 113,
+        "bytes": 119
+      },
+      {
+        "pair": [
+          3,
+          4,
+          5
+        ],
+        "correct_before": 113,
+        "correct_after": 116,
+        "bytes": 122
+      },
+      {
+        "pair": [
+          2,
+          5,
+          7
+        ],
+        "correct_before": 116,
+        "correct_after": 117,
+        "bytes": 125
+      },
+      {
+        "pair": [
+          3,
+          2,
+          5
+        ],
+        "correct_before": 117,
+        "correct_after": 118,
+        "bytes": 128
+      },
+      {
+        "pair": [
+          1,
+          1,
+          5
+        ],
+        "correct_before": 118,
+        "correct_after": 119,
+        "bytes": 130
+      },
+      {
+        "pair": [
+          2,
+          1,
+          5
+        ],
+        "correct_before": 119,
+        "correct_after": 120,
+        "bytes": 133
+      },
+      {
+        "pair": [
+          3,
+          5,
+          6
+        ],
+        "correct_before": 120,
+        "correct_after": 121,
+        "bytes": 136
+      },
+      {
+        "pair": [
+          1,
+          3,
+          9
+        ],
+        "correct_before": 121,
+        "correct_after": 124,
+        "bytes": 139
+      },
+      {
+        "pair": [
+          3,
+          6,
+          5
+        ],
+        "correct_before": 124,
+        "correct_after": 125,
+        "bytes": 142
+      },
+      {
+        "pair": [
+          2,
+          5,
+          3
+        ],
+        "correct_before": 125,
+        "correct_after": 126,
+        "bytes": 145
+      },
+      {
+        "pair": [
+          3,
+          5,
+          1
+        ],
+        "correct_before": 126,
+        "correct_after": 127,
+        "bytes": 148
+      },
+      {
+        "pair": [
+          1,
+          3,
+          3
+        ],
+        "correct_before": 127,
+        "correct_after": 128,
+        "bytes": 151
+      },
+      {
+        "pair": [
+          2,
+          2,
+          5
+        ],
+        "correct_before": 128,
+        "correct_after": 130,
+        "bytes": 154
+      },
+      {
+        "pair": [
+          1,
+          4,
+          0
+        ],
+        "correct_before": 130,
+        "correct_after": 131,
+        "bytes": 157
+      },
+      {
+        "pair": [
+          1,
+          0,
+          2
+        ],
+        "correct_before": 131,
+        "correct_after": 132,
+        "bytes": 159
+      },
+      {
+        "pair": [
+          1,
+          0,
+          6
+        ],
+        "correct_before": 132,
+        "correct_after": 134,
+        "bytes": 161
+      },
+      {
+        "pair": [
+          1,
+          0,
+          8
+        ],
+        "correct_before": 134,
+        "correct_after": 136,
+        "bytes": 163
+      },
+      {
+        "pair": [
+          2,
+          7,
+          7
+        ],
+        "correct_before": 136,
+        "correct_after": 137,
+        "bytes": 166
+      },
+      {
+        "pair": [
+          1,
+          0,
+          4
+        ],
+        "correct_before": 137,
+        "correct_after": 138,
+        "bytes": 168
+      },
+      {
+        "pair": [
+          1,
+          4,
+          6
+        ],
+        "correct_before": 138,
+        "correct_after": 139,
+        "bytes": 171
+      },
+      {
+        "pair": [
+          3,
+          2,
+          7
+        ],
+        "correct_before": 139,
+        "correct_after": 140,
+        "bytes": 174
+      },
+      {
+        "pair": [
+          3,
+          7,
+          6
+        ],
+        "correct_before": 140,
+        "correct_after": 143,
+        "bytes": 177
+      },
+      {
+        "pair": [
+          2,
+          0,
+          9
+        ],
+        "correct_before": 143,
+        "correct_after": 144,
+        "bytes": 180
+      },
+      {
+        "pair": [
+          1,
+          4,
+          2
+        ],
+        "correct_before": 144,
+        "correct_after": 145,
+        "bytes": 183
+      },
+      {
+        "pair": [
+          3,
+          2,
+          6
+        ],
+        "correct_before": 145,
+        "correct_after": 147,
+        "bytes": 186
+      },
+      {
+        "pair": [
+          1,
+          7,
+          8
+        ],
+        "correct_before": 147,
+        "correct_after": 148,
+        "bytes": 189
+      },
+      {
+        "pair": [
+          2,
+          2,
+          9
+        ],
+        "correct_before": 148,
+        "correct_after": 149,
+        "bytes": 192
+      },
+      {
+        "pair": [
+          3,
+          4,
+          7
+        ],
+        "correct_before": 149,
+        "correct_after": 151,
+        "bytes": 195
+      },
+      {
+        "pair": [
+          1,
+          5,
+          1
+        ],
+        "correct_before": 151,
+        "correct_after": 152,
+        "bytes": 195
+      },
+      {
+        "pair": [
+          2,
+          0,
+          4
+        ],
+        "correct_before": 152,
+        "correct_after": 153,
+        "bytes": 198
+      },
+      {
+        "pair": [
+          3,
+          1,
+          4
+        ],
+        "correct_before": 153,
+        "correct_after": 155,
+        "bytes": 201
+      },
+      {
+        "pair": [
+          3,
+          0,
+          3
+        ],
+        "correct_before": 155,
+        "correct_after": 157,
+        "bytes": 204
+      },
+      {
+        "pair": [
+          3,
+          2,
+          0
+        ],
+        "correct_before": 157,
+        "correct_after": 158,
+        "bytes": 207
+      },
+      {
+        "pair": [
+          1,
+          5,
+          3
+        ],
+        "correct_before": 158,
+        "correct_after": 159,
+        "bytes": 210
+      },
+      {
+        "pair": [
+          3,
+          2,
+          2
+        ],
+        "correct_before": 159,
+        "correct_after": 160,
+        "bytes": 213
+      },
+      {
+        "pair": [
+          3,
+          1,
+          0
+        ],
+        "correct_before": 160,
+        "correct_after": 162,
+        "bytes": 216
+      },
+      {
+        "pair": [
+          2,
+          2,
+          2
+        ],
+        "correct_before": 162,
+        "correct_after": 163,
+        "bytes": 219
+      },
+      {
+        "pair": [
+          2,
+          0,
+          8
+        ],
+        "correct_before": 163,
+        "correct_after": 166,
+        "bytes": 222
+      },
+      {
+        "pair": [
+          2,
+          8,
+          8
+        ],
+        "correct_before": 166,
+        "correct_after": 167,
+        "bytes": 225
+      },
+      {
+        "pair": [
+          2,
+          4,
+          2
+        ],
+        "correct_before": 167,
+        "correct_after": 168,
+        "bytes": 228
+      },
+      {
+        "pair": [
+          2,
+          7,
+          9
+        ],
+        "correct_before": 168,
+        "correct_after": 170,
+        "bytes": 231
+      },
+      {
+        "pair": [
+          3,
+          4,
+          0
+        ],
+        "correct_before": 170,
+        "correct_after": 172,
+        "bytes": 234
+      },
+      {
+        "pair": [
+          3,
+          6,
+          0
+        ],
+        "correct_before": 172,
+        "correct_after": 173,
+        "bytes": 237
+      },
+      {
+        "pair": [
+          2,
+          1,
+          4
+        ],
+        "correct_before": 173,
+        "correct_after": 175,
+        "bytes": 240
+      },
+      {
+        "pair": [
+          2,
+          8,
+          2
+        ],
+        "correct_before": 175,
+        "correct_after": 176,
+        "bytes": 243
+      },
+      {
+        "pair": [
+          2,
+          7,
+          1
+        ],
+        "correct_before": 176,
+        "correct_after": 177,
+        "bytes": 246
+      },
+      {
+        "pair": [
+          1,
+          7,
+          3
+        ],
+        "correct_before": 177,
+        "correct_after": 178,
+        "bytes": 249
+      },
+      {
+        "pair": [
+          2,
+          4,
+          1
+        ],
+        "correct_before": 178,
+        "correct_after": 179,
+        "bytes": 252
+      },
+      {
+        "pair": [
+          2,
+          9,
+          7
+        ],
+        "correct_before": 179,
+        "correct_after": 180,
+        "bytes": 255
+      },
+      {
+        "pair": [
+          2,
+          0,
+          2
+        ],
+        "correct_before": 180,
+        "correct_after": 182,
+        "bytes": 258
+      },
+      {
+        "pair": [
+          3,
+          6,
+          4
+        ],
+        "correct_before": 182,
+        "correct_after": 183,
+        "bytes": 261
+      },
+      {
+        "pair": [
+          3,
+          2,
+          3
+        ],
+        "correct_before": 183,
+        "correct_after": 184,
+        "bytes": 264
+      },
+      {
+        "pair": [
+          3,
+          7,
+          2
+        ],
+        "correct_before": 184,
+        "correct_after": 185,
+        "bytes": 267
+      },
+      {
+        "pair": [
+          2,
+          0,
+          1
+        ],
+        "correct_before": 185,
+        "correct_after": 186,
+        "bytes": 270
+      },
+      {
+        "pair": [
+          1,
+          9,
+          1
+        ],
+        "correct_before": 186,
+        "correct_after": 187,
+        "bytes": 273
+      },
+      {
+        "pair": [
+          1,
+          2,
+          0
+        ],
+        "correct_before": 187,
+        "correct_after": 188,
+        "bytes": 275
+      },
+      {
+        "pair": [
+          3,
+          2,
+          4
+        ],
+        "correct_before": 188,
+        "correct_after": 189,
+        "bytes": 278
+      },
+      {
+        "pair": [
+          2,
+          3,
+          7
+        ],
+        "correct_before": 189,
+        "correct_after": 191,
+        "bytes": 281
+      },
+      {
+        "pair": [
+          2,
+          2,
+          8
+        ],
+        "correct_before": 191,
+        "correct_after": 192,
+        "bytes": 284
+      },
+      {
+        "pair": [
+          1,
+          9,
+          8
+        ],
+        "correct_before": 192,
+        "correct_after": 193,
+        "bytes": 287
+      },
+      {
+        "pair": [
+          2,
+          2,
+          7
+        ],
+        "correct_before": 193,
+        "correct_after": 194,
+        "bytes": 290
+      },
+      {
+        "pair": [
+          2,
+          6,
+          3
+        ],
+        "correct_before": 194,
+        "correct_after": 195,
+        "bytes": 293
+      },
+      {
+        "pair": [
+          0,
+          7,
+          4
+        ],
+        "correct_before": 195,
+        "correct_after": 196,
+        "bytes": 295
+      },
+      {
+        "pair": [
+          2,
+          3,
+          8
+        ],
+        "correct_before": 196,
+        "correct_after": 197,
+        "bytes": 298
+      }
+    ],
+    "bytes": 298,
+    "seconds": 83.85406132299977,
+    "completed": false
+  },
+  "arms": {
+    "prior": {
+      "head_bytes": 35,
+      "checkpoint_bytes_gate1": 76,
+      "delta_bytes_gate1": 67,
+      "table_bytes": 18289,
+      "table_sha": "00084fcc9217901c8b7a439ba2e86f6456560289f7f08a645db8909e6c59d287",
+      "active": 373,
+      "matched": 373,
+      "events": 373
+    },
+    "nested": {
+      "head_bytes": 42,
+      "checkpoint_bytes_gate1": 83,
+      "delta_bytes_gate1": 74,
+      "table_bytes": 18289,
+      "table_sha": "c0c4c4cd07a206070ebb287ae3f19e571d6020fcd664ce81dae3ebff090f8192",
+      "active": 373,
+      "matched": 373,
+      "events": 373
+    },
+    "flat": {
+      "head_bytes": 42,
+      "checkpoint_bytes_gate1": 83,
+      "delta_bytes_gate1": 74,
+      "table_bytes": 11444,
+      "table_sha": "dc879e88ec97472ea00a96d4b0adb417f8b4662f8122b988addcc4b6e61341d6",
+      "active": 373,
+      "matched": 188,
+      "events": 188
+    },
+    "fold": {
+      "head_bytes": 298,
+      "checkpoint_bytes_gate1": 340,
+      "delta_bytes_gate1": 331,
+      "table_bytes": 11777,
+      "table_sha": "2553bcba8f2394447dc33771a6ded77c7ad71fa9ba08d35cad4ca553bba2cee1",
+      "active": 373,
+      "matched": 197,
+      "events": 197
+    }
+  },
+  "seconds": 85.97125874099584
+}

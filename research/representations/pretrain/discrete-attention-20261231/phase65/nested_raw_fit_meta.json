@@ -1,0 +1,27 @@
+{
+  "scope": "independent generated mathematical data; no official benchmark score and no side labels to learner",
+  "mode": "fit",
+  "records": 373,
+  "raw_bytes": 435171,
+  "raw_sha": "cf5d40053e4445c5a008ba170a6dcd3226512cd82d79abdf364066d7ecf54625",
+  "attempts": 375,
+  "max_depth": 10,
+  "max_arity": 10,
+  "branch_probability": "1/4",
+  "depth_counts": {
+    "10": 213,
+    "2": 90,
+    "3": 31,
+    "7": 2,
+    "4": 16,
+    "5": 10,
+    "6": 7,
+    "9": 3,
+    "8": 1
+  },
+  "length_min": 4,
+  "length_max": 4429,
+  "primary_operator_root": true,
+  "official_source_blob": "bfcc53d7b545c79ac1e6866d1206e5187ea0c2b8",
+  "seed_domain": "fit"
+}

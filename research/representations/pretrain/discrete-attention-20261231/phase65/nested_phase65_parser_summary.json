@@ -1,0 +1,42 @@
+{
+  "grammar_search": {
+    "status": "unresolved deadline/resource",
+    "literal_bytes": 435179,
+    "completed": 1168,
+    "seconds": 129.0440162310042,
+    "meter": {
+      "pairs": 1,
+      "scan_bytes": 435171,
+      "delimiter_tokens": 57710,
+      "nodes": 28855,
+      "complete_nodes": 28855,
+      "separators": 174,
+      "probe_substrings": 695,
+      "grammar_prices": 1168
+    },
+    "offers": [
+      {
+        "grammar": "4e5850310128012901200001",
+        "price": 112442,
+        "roots": 373,
+        "nodes": 28855,
+        "coverage": 434052,
+        "events": 28855
+      }
+    ],
+    "scope": "aggregate of completed source family; full raw records and literal candidate probes intentionally omitted"
+  },
+  "causal_parser": {
+    "grammar": "4e5850310128012901200001",
+    "parser": "4e584f310c4e5850310128012901200001013d01",
+    "source_price": 112442,
+    "context_count": 373,
+    "atom_count": 10,
+    "supported": 373,
+    "source_count": 373,
+    "suffix_proposals": 338,
+    "prefix_work": 3498,
+    "complete_recurrent_menu": true,
+    "seconds": 1.1771388939960161
+  }
+}
