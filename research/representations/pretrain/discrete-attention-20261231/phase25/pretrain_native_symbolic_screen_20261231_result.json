@@ -1,0 +1,36 @@
+{
+  "fit_docs": 1634,
+  "fit_bytes": 1692411,
+  "fit_digest": "04e81164c55ba835721d0aee6c0aeb8b85bdc6e0101f4023e29bdafa8ce22bc6",
+  "conditional_docs_count": 388,
+  "raw_complete_adjacent_rows": 53830,
+  "source_rows_with_copy_candidate": 11050,
+  "source_skeletons": 7626,
+  "abstract_program_groups": 11986,
+  "candidate_rules": 147,
+  "varying_referenced_class_counts": {
+    "1": 121,
+    "2": 15,
+    "3": 7,
+    "4": 3,
+    "6": 1,
+    "independent_multi": 9
+  },
+  "hit_distinct_source_tuple_support": {
+    "1": 300,
+    "2": 40,
+    "3": 24,
+    "4": 6,
+    "6": 3,
+    "independent_multi": 39
+  },
+  "max_group_support": {
+    "1": 15,
+    "2": 8,
+    "3": 7,
+    "4": 2,
+    "6": 3
+  },
+  "wall_s": 1.7123144099987258,
+  "scope": "Fresh SymPy TRAIN inner FIT only, no conditional partition score; raw lexical typed equality/multi-copy candidate generation, no likelihood or fit, no known arithmetic/API."
+}

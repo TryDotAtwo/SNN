@@ -1,0 +1,15 @@
+{
+  "exact_global_fixed_default_gate": true,
+  "achieved_key_cap": 1,
+  "denominator": 15,
+  "gate": 1,
+  "full_train_eligible": 15501,
+  "potential_nodes": 16,
+  "tight_value_budgets": 15,
+  "collapsed_comparison_edges": 239,
+  "bellman_ford_passes": 2,
+  "compressed_nontrivial_marginals_add": 2588,
+  "compressed_nontrivial_marginals_remove": 1172,
+  "max_potential_bit_length": 76,
+  "wall_seconds": 1.1128026099995623
+}

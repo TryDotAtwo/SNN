@@ -1,0 +1,43 @@
+{
+  "encoding": "base64 concatenated in order",
+  "bytes": 296803,
+  "sha256": "56e1e1437e8adcb41fe6b37c8a6bd1c1877306d15f7c0a8a32f7d9dcd66f2fe2",
+  "parts": [
+    {
+      "path": "pretrain_native_dectest_base_20261231_part01.b64",
+      "chars": 48000
+    },
+    {
+      "path": "pretrain_native_dectest_base_20261231_part02.b64",
+      "chars": 48000
+    },
+    {
+      "path": "pretrain_native_dectest_base_20261231_part03.b64",
+      "chars": 48000
+    },
+    {
+      "path": "pretrain_native_dectest_base_20261231_part04.b64",
+      "chars": 48000
+    },
+    {
+      "path": "pretrain_native_dectest_base_20261231_part05.b64",
+      "chars": 48000
+    },
+    {
+      "path": "pretrain_native_dectest_base_20261231_part06.b64",
+      "chars": 48000
+    },
+    {
+      "path": "pretrain_native_dectest_base_20261231_part07.b64",
+      "chars": 48000
+    },
+    {
+      "path": "pretrain_native_dectest_base_20261231_part08.b64",
+      "chars": 48000
+    },
+    {
+      "path": "pretrain_native_dectest_base_20261231_part09.b64",
+      "chars": 11740
+    }
+  ]
+}

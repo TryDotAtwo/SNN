@@ -1,0 +1,9 @@
+{
+  "path_cells": 2240,
+  "covered_points": 11243,
+  "code_choice": 160,
+  "pruned_interval_points": 1422,
+  "poly": 106,
+  "direct": 7,
+  "one_use": 104
+}

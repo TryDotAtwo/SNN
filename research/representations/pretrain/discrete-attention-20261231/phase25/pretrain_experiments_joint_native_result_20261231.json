@@ -1,0 +1,313 @@
+{
+  "scope": "513 earlier nested JNV FIT documents, 262025B; new backbone diagnostic within same prior provider FIT, not independent provider heldout; no JNV conditional accessed.",
+  "prep": {
+    "kind": "PREPARE",
+    "docs": 513,
+    "bytes": 262025,
+    "doc_sha256": "4f0656519bb9da66ab547774487e11b324b78b5a2edeae5043f1596a74093896",
+    "raw_sha256": "f91760a8269e95e0e281fa0421787dcf8b11392c93bd74d2628f150b801f5108",
+    "provider_wire": 1928,
+    "old_base_wire": 538356,
+    "provider_sha256": "d8709e1716f3b978376d8b5a7bd2ef42c2ada83406f6f79a4b9ae1873bdb93f7",
+    "joint_base_cap": 7390,
+    "sec": 0.1172673590008344
+  },
+  "initial_joint": {
+    "kind": "INITIAL",
+    "mode": "joint",
+    "wire": 2203,
+    "base_wire": 263,
+    "base_cap": 7390,
+    "grid_scale": 17592186044416,
+    "rounding_surrogate_error_bits_bound": 4.7662069846410304e-7,
+    "graph_stats": {
+      "start_sites": 2284,
+      "offered": 3866,
+      "matching_edges": 2714,
+      "censored": 0,
+      "compiler_composition_offers": 8001,
+      "compiler_immutable_compiles": 1,
+      "compiler_actual_compositions": 179
+    },
+    "graph_prep_wall": 7.451626355999906,
+    "bits": 1220786.5786965992,
+    "mdl": 1238410.5786965992,
+    "relative_gain": 68384.96247528921,
+    "posterior_native_covered_bytes": 10888.327849261765,
+    "sec": 10.669052859000658,
+    "sha256": "af192284399d1b1f7540970a04af2211cb8e9ff4f79b46e3df7e5bd5cf3c49f7"
+  },
+  "initial_base": {
+    "kind": "INITIAL",
+    "mode": "base",
+    "wire": 263,
+    "base_wire": 263,
+    "base_cap": 9330,
+    "grid_scale": 17592186044416,
+    "rounding_surrogate_error_bits_bound": 4.7662069846410304e-7,
+    "graph_stats": {},
+    "graph_prep_wall": 0.0008118430014292244,
+    "bits": 1289171.5411718898,
+    "mdl": 1291275.5411718898,
+    "relative_gain": 0,
+    "posterior_native_covered_bytes": 0,
+    "sec": 2.38265703900106,
+    "sha256": "724f6cc3c252cfbac0caf441b9022c0fcd3ea49d97c17f5f8a73e5798af6b815"
+  },
+  "joint_fit": {
+    "kind": "FIT",
+    "mode": "joint",
+    "wire": 9330,
+    "base_wire": 7390,
+    "provider_wire": 1928,
+    "initial_bits": 1220786.5786965992,
+    "initial_wire": 2203,
+    "train_bits": 649484.5391694959,
+    "train_bpb": 2.478712104453758,
+    "final_mdl": 724124.5391694959,
+    "accepted": 25,
+    "attempted": 26,
+    "stop": "exact rejection or tie",
+    "wall": 91.93113323800026,
+    "graph_stats": {
+      "start_sites": 2284,
+      "offered": 3866,
+      "matching_edges": 2714,
+      "censored": 0,
+      "compiler_composition_offers": 8001,
+      "compiler_immutable_compiles": 1,
+      "compiler_actual_compositions": 179
+    },
+    "graph_prep_wall": 7.451626355999906,
+    "full_final_relative_gain": 39699.764378858024,
+    "posterior_native_covered_bytes": 10809.909651724181,
+    "relative_factor_max_bits": 4441,
+    "child_peak_rss_kb": 315148,
+    "own_peak_rss_kb": 54676,
+    "exact_cmp": {
+      "compare_decimalinterval": 26,
+      "compare_ns": 666889243
+    },
+    "sha256": "d81624827683e702d5a8ab12eafc008a9441529f01248e3287fde46463568490"
+  },
+  "base_fit": {
+    "kind": "FIT",
+    "mode": "base",
+    "wire": 9329,
+    "base_wire": 9329,
+    "provider_wire": 0,
+    "initial_bits": 1289171.5411718898,
+    "initial_wire": 263,
+    "train_bits": 662793.4913826659,
+    "train_bpb": 2.5295047853550843,
+    "final_mdl": 737425.4913826659,
+    "accepted": 33,
+    "attempted": 34,
+    "stop": "exact rejection or tie",
+    "wall": 96.7083955320013,
+    "graph_stats": {},
+    "graph_prep_wall": 0.0008118430014292244,
+    "full_final_relative_gain": 0,
+    "posterior_native_covered_bytes": 0,
+    "relative_factor_max_bits": 0,
+    "child_peak_rss_kb": 317068,
+    "own_peak_rss_kb": 37220,
+    "exact_cmp": {
+      "compare_decimalinterval": 34,
+      "compare_ns": 20084888
+    },
+    "sha256": "9e84e9aa4fa8296995cd138a7a093115c341960454aaf8cadffe367362051d8e"
+  },
+  "cost": {
+    "eager_aborted_wall_upper_approx_s": 103,
+    "prior_JNV_fit_seconds": 95.53725421400122,
+    "prior_FG_cost": "not isolated; historical full cost superiority not claimed",
+    "joint_new_requested_s": 90,
+    "base_requested_s": 288.5372542140012,
+    "compile_weighted_s": 6.347404561000076,
+    "compiler_control_s": 0.09089190799932112,
+    "provider_graph_actual_s": 7.451626355999906,
+    "joint_sums": {
+      "dp_calls": 369,
+      "sweep_wall": 50.42646200699892,
+      "score_sec": 29.34805593300007,
+      "weights_io_sec": 0.06465481000304862,
+      "compare_sec": 0.7060237469977437,
+      "group_edits": 1944,
+      "births": 718,
+      "deaths": 104,
+      "row_adds": 4043,
+      "row_drops": 1794,
+      "last_accepted": {
+        "kind": "SWEEP",
+        "wire": 7390,
+        "predicted_gain_bits": 176.13021493624606,
+        "delta_bytes": 0,
+        "price": 13.297546314104423,
+        "dp_calls": 15,
+        "prep_sec": 1.280921007,
+        "sec": 1.827307844,
+        "candidate_context_nodes": 397916,
+        "count_cells": 3574979,
+        "merge_cells": 3574832,
+        "proposal_rows": 2185524,
+        "max_candidate_depth": 105,
+        "edits": 21,
+        "group_births": 1,
+        "group_deaths": 1,
+        "row_adds": 12,
+        "row_drops": 11,
+        "groups": 614,
+        "rows": 2249,
+        "max_active_depth": 8
+      }
+    },
+    "base_sums": {
+      "dp_calls": 505,
+      "sweep_wall": 64.9116730960086,
+      "score_sec": 28.435739656995793,
+      "weights_io_sec": 0.05447959999946761,
+      "compare_sec": 0.029829281000274932,
+      "group_edits": 2471,
+      "births": 928,
+      "deaths": 141,
+      "row_adds": 5089,
+      "row_drops": 2276,
+      "last_accepted": {
+        "kind": "SWEEP",
+        "wire": 9329,
+        "predicted_gain_bits": 38.90487231665065,
+        "delta_bytes": 0,
+        "price": 10.785471235391741,
+        "dp_calls": 13,
+        "prep_sec": 1.928189681,
+        "sec": 2.556484049,
+        "candidate_context_nodes": 397958,
+        "count_cells": 3579178,
+        "merge_cells": 3579031,
+        "proposal_rows": 2004094,
+        "max_candidate_depth": 105,
+        "edits": 1,
+        "group_births": 0,
+        "group_deaths": 0,
+        "row_adds": 0,
+        "row_drops": 0,
+        "groups": 787,
+        "rows": 2813,
+        "max_active_depth": 9
+      }
+    },
+    "decoder_control_s": 0.6128191999996488
+  },
+  "diagnostic": {
+    "base": {
+      "kind": "EVAL",
+      "docs": 126,
+      "raw_bytes": 65367,
+      "doc_sha256": "10aeea480709254f3cde51671e86e71fcefc21f458b0d122bf8c77246464019a",
+      "wire": 9329,
+      "base_wire": 9329,
+      "bits": 175137.4070266406,
+      "bpb": 2.6792939407750183,
+      "graph_stats": {},
+      "native_relative_gain": 0,
+      "relative_factor_max_bits": 0,
+      "sec": 0.2481998340008431,
+      "sha256": "9e84e9aa4fa8296995cd138a7a093115c341960454aaf8cadffe367362051d8e"
+    },
+    "joint": {
+      "kind": "EVAL",
+      "docs": 126,
+      "raw_bytes": 65367,
+      "doc_sha256": "10aeea480709254f3cde51671e86e71fcefc21f458b0d122bf8c77246464019a",
+      "wire": 9330,
+      "base_wire": 7390,
+      "bits": 169406.92676893808,
+      "bpb": 2.591627683218414,
+      "graph_stats": {
+        "start_sites": 585,
+        "offered": 990,
+        "matching_edges": 711,
+        "censored": 0
+      },
+      "native_relative_gain": 10968.658581920636,
+      "relative_factor_max_bits": 4110,
+      "sec": 0.9393018709997705,
+      "sha256": "d81624827683e702d5a8ab12eafc008a9441529f01248e3287fde46463568490"
+    }
+  },
+  "derived": {
+    "train_gain_bits": 13308.952213170007,
+    "train_mdl_gain_bits": 13300.952213170007,
+    "train_bpb_gain": 0.05079268090132638,
+    "joint_own_base_bits": 689184.303548354,
+    "diagnostic_gain_bits": 5730.480257702526,
+    "diagnostic_bpb_gain": 0.08766625755660407,
+    "diagnostic_relative_gain": 0.032719910354906984,
+    "joint_own_base_diag_bits": 180375.58535085872,
+    "joint_own_base_diag_bpb": 2.7594288456080087
+  },
+  "decoder": {
+    "kind": "CONTROL",
+    "tiny": {
+      "exact_relative_probability": true,
+      "exact_posterior_rounded_tickets": true,
+      "overlap_paths": 3,
+      "matching_native_edges": 2
+    },
+    "actual_prefix_bytes": 620,
+    "activation_positions_checked": 620,
+    "all256_normalized": 3,
+    "exact_stream_batch_equal": true,
+    "relative_graph_stats": {
+      "start_sites": 1,
+      "offered": 2,
+      "matching_edges": 1,
+      "censored": 0
+    },
+    "exact_numerator_bits": 35566,
+    "exact_denominator_bits": 37032,
+    "original_numeric_reference_log_difference": 3.637978807091713e-12,
+    "sec": 0.6128191999996488
+  },
+  "compiler_control": {
+    "exact_equality": true,
+    "controls": 5,
+    "composition_offers": 2,
+    "immutable_compiles": 1,
+    "actual_compositions": 2
+  },
+  "checkpoint_meta": [
+    {
+      "name": "joint.bin",
+      "bytes": 9330,
+      "sha256": "d81624827683e702d5a8ab12eafc008a9441529f01248e3287fde46463568490"
+    },
+    {
+      "name": "base.bin",
+      "bytes": 9329,
+      "sha256": "9e84e9aa4fa8296995cd138a7a093115c341960454aaf8cadffe367362051d8e"
+    },
+    {
+      "name": "joint_init.bin",
+      "bytes": 2203,
+      "sha256": "af192284399d1b1f7540970a04af2211cb8e9ff4f79b46e3df7e5bd5cf3c49f7"
+    },
+    {
+      "name": "base_init.bin",
+      "bytes": 263,
+      "sha256": "724f6cc3c252cfbac0caf441b9022c0fcd3ea49d97c17f5f8a73e5798af6b815"
+    },
+    {
+      "name": "provider.bin",
+      "bytes": 1928,
+      "sha256": "d8709e1716f3b978376d8b5a7bd2ef42c2ada83406f6f79a4b9ae1873bdb93f7"
+    },
+    {
+      "name": "joint.current",
+      "bytes": 7390,
+      "sha256": "7627c1d5e79a1c5bf4939d1d46132b161d95cb6cd600a08ab59ba29b9547ea20"
+    }
+  ],
+  "frozen_hashes": "217d6447854b5d1d57510119c28c626a002c6e49af8d520efa3b9d4d525175d4  weighted.cpp\n07b45eff541b87bbd6dd5c803e6c4ed4b6e636c6e6854802e941004041d2bfcc  joint_native.py\ncbd3576da4a77594aa981cbf04aeccc17514dabd596c2d6a1b9927859e0769cd  joint_decode.py\nd81624827683e702d5a8ab12eafc008a9441529f01248e3287fde46463568490  joint.bin\n9e84e9aa4fa8296995cd138a7a093115c341960454aaf8cadffe367362051d8e  base.bin\naf192284399d1b1f7540970a04af2211cb8e9ff4f79b46e3df7e5bd5cf3c49f7  joint_init.bin\n724f6cc3c252cfbac0caf441b9022c0fcd3ea49d97c17f5f8a73e5798af6b815  base_init.bin\nd8709e1716f3b978376d8b5a7bd2ef42c2ada83406f6f79a4b9ae1873bdb93f7  provider.bin\nf91760a8269e95e0e281fa0421787dcf8b11392c93bd74d2628f150b801f5108  raw_train.bin\nc2ad50e39ebee03beaaac765df61b62b6ec94c19754447dde59953621ace1d48  positions.bin\n18ea1f7661d01b2a870a7218ecc5829f08de0b9f57f367abec79eb2fa16f61f9  lengths.json"
+}

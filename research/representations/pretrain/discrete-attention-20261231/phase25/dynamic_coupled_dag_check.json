@@ -1,0 +1,79 @@
+{
+  "exact_trials": 3328,
+  "strict_commits": 13,
+  "changed_dependency_records": 1145540,
+  "seconds": 53.030575577999116,
+  "rows": [
+    {
+      "T": 2,
+      "H": 1,
+      "K": 1,
+      "nodes": 4,
+      "joint_state_space": "2^1",
+      "initial_trace_records": 11,
+      "prep": 4,
+      "counterfactual_calls": 64,
+      "direct_calls": 64,
+      "actual_read_calls": 192,
+      "reverse_edge_visits": 87,
+      "final_loss": 1
+    },
+    {
+      "T": 10,
+      "H": 5,
+      "K": 9,
+      "nodes": 60,
+      "joint_state_space": "2^5",
+      "initial_trace_records": 262,
+      "prep": 60,
+      "counterfactual_calls": 16559,
+      "direct_calls": 34560,
+      "actual_read_calls": 61942,
+      "reverse_edge_visits": 21712,
+      "final_loss": 0
+    },
+    {
+      "T": 32,
+      "H": 8,
+      "K": 21,
+      "nodes": 288,
+      "joint_state_space": "2^8",
+      "initial_trace_records": 1290,
+      "prep": 288,
+      "counterfactual_calls": 118260,
+      "direct_calls": 290304,
+      "actual_read_calls": 458141,
+      "reverse_edge_visits": 147685,
+      "final_loss": 5
+    },
+    {
+      "T": 50,
+      "H": 20,
+      "K": 53,
+      "nodes": 1050,
+      "joint_state_space": "2^20",
+      "initial_trace_records": 4881,
+      "prep": 1050,
+      "counterfactual_calls": 167481,
+      "direct_calls": 667800,
+      "actual_read_calls": 660275,
+      "reverse_edge_visits": 198653,
+      "final_loss": 12
+    },
+    {
+      "T": 80,
+      "H": 64,
+      "K": 91,
+      "nodes": 5200,
+      "joint_state_space": "2^64",
+      "initial_trace_records": 23529,
+      "prep": 5200,
+      "counterfactual_calls": 955628,
+      "direct_calls": 5678400,
+      "actual_read_calls": 3804410,
+      "reverse_edge_visits": 1086318,
+      "final_loss": 25
+    }
+  ],
+  "scope": "manufactured coupled recurrent boolean cells, fixed node universe, dynamic read edges; work counts not GPU timing"
+}

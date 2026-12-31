@@ -1,0 +1,55 @@
+{
+  "cp_sha256": "d81624827683e702d5a8ab12eafc008a9441529f01248e3287fde46463568490",
+  "docs": 513,
+  "engineering": {
+    "graph_base_s": 13.561483359992053,
+    "peak_RSS_KiB": 32472,
+    "score_s": 2.5958493349808123,
+    "setup_s": 0.08992885900079273
+  },
+  "evidence": "Frozen previous FIT only. Exact rational source/finite-theta relative laws. Diagnostic real Taylor coefficients use float posterior transitions. No score-directed changes.",
+  "maxima": {
+    "dyn_bits": 4433,
+    "first_derivative_abs_gap": 8.881784197001252e-16,
+    "fr_bits": 22204,
+    "maxfilter": 4,
+    "maxread": 9
+  },
+  "provider_ids": [
+    2,
+    0,
+    1
+  ],
+  "raw_bytes": 262025,
+  "read_path_scope": {
+    "multi": 321,
+    "one": 141,
+    "zero": 51
+  },
+  "sha": "4f0656519bb9da66ab547774487e11b324b78b5a2edeae5043f1596a74093896",
+  "sign_dyn_vs_fr": {
+    "0": 192,
+    "1": 185,
+    "-1": 136
+  },
+  "sites": {
+    "censored": 0,
+    "matching_edges": 2714,
+    "offered": 3866,
+    "start_sites": 2284
+  },
+  "totals": {
+    "H_dyn": -47.04717412783665,
+    "H_fr": -46.44340987518761,
+    "active": 1289,
+    "ambig": 1289,
+    "cheap_nats": -52.351244933462,
+    "dyn_fr_nats": -0.45764084767239344,
+    "dyn_nats": -52.052687769295574,
+    "expected_active": 1170.1344958369725,
+    "fr_nats": -51.59504692162314,
+    "gradient_dyn": -8.945834283574746,
+    "gradient_fr": -8.945834283574753,
+    "p_two": 312.132789608277
+  }
+}

@@ -1,0 +1,4 @@
+init H 53 T 2095152 wire 1914 prep 0.985865
+exact actual joint delta histogram PASS 2.25236
+after init gate 0 gain 7.35969e-09 sec 7.34965 commits 551
+FINAL H 53 gate 0 bits 707678 base 707678 gain 7.35969e-09 rawbytes 261894 wire 1914 sec 7.35728 candidate_local 334455984 reverse_edges 714052 candidates 2545 commits 551 replay_local 333129168

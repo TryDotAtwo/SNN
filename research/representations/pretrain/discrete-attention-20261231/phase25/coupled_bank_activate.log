@@ -1,0 +1,20 @@
+activation before slope -20476.1 sec 1.15911
+slope optimal labels 410 slope 27457 gate 0 gain 7.36014e-09 sec 2.68662
+aux slope accept k 2 cell 2 dslope 443.414 global slope 27990.8 gate 0 gain 7.36003e-09 labels 4 sec 11.9232
+aux slope accept k 2 cell 3 dslope 65.6038 global slope 28164.9 gate 0 gain 7.36003e-09 labels 4 sec 19.3327
+aux slope accept k 2 cell 4 dslope 49.2898 global slope 28360.4 gate 0 gain 7.35997e-09 labels 5 sec 24.7242
+aux slope accept k 2 cell 5 dslope 142.646 global slope 28631 gate 0 gain 7.36043e-09 labels 1 sec 28.8221
+aux slope accept k 2 cell 6 dslope 34.8393 global slope 28666 gate 0 gain 7.36043e-09 labels 1 sec 33.3404
+aux slope accept k 2 cell 7 dslope 257.131 global slope 28923.1 gate 0 gain 7.36054e-09 labels 1 sec 38.457
+aux slope accept k 2 cell 8 dslope 194.421 global slope 29117.5 gate 0 gain 7.36088e-09 labels 0 sec 45.4336
+aux slope accept k 2 cell 9 dslope 361.769 global slope 29479.3 gate 0 gain 7.36065e-09 labels 0 sec 50.1761
+aux slope accept k 2 cell 10 dslope 31.7303 global slope 29511 gate 0 gain 7.3606e-09 labels 0 sec 52.8523
+aux slope accept k 2 cell 11 dslope 35.083 global slope 29546.1 gate 0 gain 7.36054e-09 labels 0 sec 56.3495
+aux slope accept k 2 cell 12 dslope 369.241 global slope 29915.4 gate 0 gain 7.36065e-09 labels 0 sec 59.8638
+aux slope accept k 2 cell 14 dslope 8.54321 global slope 29923.9 gate 0 gain 7.3606e-09 labels 0 sec 63.2665
+aux slope accept k 2 cell 15 dslope 66.3274 global slope 30031.5 gate 0 gain 7.36082e-09 labels 1 sec 67.0363
+aux slope accept k 2 cell 18 dslope 329.367 global slope 30475.8 gate 0 gain 7.36088e-09 labels 5 sec 74.0737
+aux slope accept k 2 cell 19 dslope 200.14 global slope 30764.5 gate 0 gain 7.36082e-09 labels 3 sec 80.9724
+aux slope accept k 2 cell 20 dslope 49.2898 global slope 30960 gate 0 gain 7.36037e-09 labels 5 sec 86.0624
+aux slope accept k 2 cell 21 dslope 142.646 global slope 31230.6 gate 0 gain 7.36077e-09 labels 1 sec 91.7157
+ACTIVATION FINAL H 53 gate 0 slope 31230.6 bits 707678 base 707678 gain 7.36077e-09 rawbytes 261894 wire 1914 sec 91.7241 candidate_local 1877828316 reverse_edges 726189272 candidates 2618 commits 17 replay_local 3997550016
