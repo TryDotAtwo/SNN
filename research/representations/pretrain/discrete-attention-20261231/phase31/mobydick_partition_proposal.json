@@ -1,0 +1,11 @@
+{
+  "K": 701,
+  "T": 262144,
+  "alpha": 32,
+  "base_fine_bits": 711356.6175349314,
+  "proposed_bits": 711357.6175349313,
+  "wire": 7,
+  "trace": [],
+  "elapsed": 0.7836564090011962,
+  "scope": "floating likelihood proposal; exact whole evidence certificate required before acceptance"
+}

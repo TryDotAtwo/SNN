@@ -1,0 +1,29 @@
+BASE 749844.332552806 K 701 D 18
+IDENTITY 712385.480728448 gate 172 exp 18 wire 7 exact_vs_base 1 wall 1.804e-06
+INITIAL 724060.071431194 gate 145 wire 1585 wall 0.247261336
+EDIT 19 bit 16 loss 723926.24946337 gate 145 verified 1 tried 1 wall 2.214980612
+EDIT 174 bit 3 loss 723691.188965203 gate 146 verified 1 tried 2 wall 4.117947633
+EDIT 395 bit 8 loss 723508.380703536 gate 147 verified 1 tried 3 wall 5.958437055
+EDIT 53 bit 10 loss 723446.974350198 gate 147 verified 1 tried 4 wall 7.835209032
+EDIT 27 bit 1 loss 723323.133216203 gate 148 verified 1 tried 5 wall 10.652099902
+EDIT 28 bit 9 loss 723310.448763689 gate 148 verified 1 tried 6 wall 13.411237431
+EDIT 70 bit 8 loss 723250.729978718 gate 148 verified 1 tried 7 wall 16.165213793
+EDIT 1 bit 13 loss 723199.850574786 gate 148 verified 1 tried 8 wall 18.944897156
+EDIT 18 bit 3 loss 723049.541077769 gate 149 verified 1 tried 9 wall 21.877579343
+EDIT 562 bit 8 loss 722991.60703384 gate 149 verified 1 tried 10 wall 24.913471908
+EDIT 124 bit 9 loss 722902.416580909 gate 150 verified 1 tried 11 wall 28.842518168
+EDIT 336 bit 11 loss 722824.978824563 gate 150 verified 1 tried 12 wall 33.185287579
+EDIT 315 bit 4 loss 722815.317435317 gate 150 verified 1 tried 13 wall 36.985386226
+EDIT 178 bit 10 loss 722785.30796968 gate 150 verified 1 tried 14 wall 40.568669838
+EDIT 61 bit 1 loss 722747.857449937 gate 150 verified 1 tried 15 wall 44.748145777
+EDIT 148 bit 15 loss 722693.961660424 gate 150 verified 1 tried 16 wall 49.686086079
+EDIT 365 bit 6 loss 722653.430435912 gate 150 verified 1 tried 17 wall 55.957601411
+EDIT 46 bit 7 loss 722634.148195012 gate 151 verified 1 tried 18 wall 60.333410587
+EDIT 623 bit 16 loss 722602.423629401 gate 151 verified 1 tried 19 wall 65.085163038
+EDIT 375 bit 15 loss 722589.177100861 gate 151 verified 1 tried 20 wall 69.601519787
+EDIT 330 bit 14 loss 722568.043556875 gate 151 verified 1 tried 21 wall 73.705902181
+EDIT 187 bit 1 loss 722553.696534688 gate 151 verified 1 tried 22 wall 77.784657781
+EDIT 43 bit 2 loss 722433.212119267 gate 151 verified 1 tried 23 wall 82.097893239
+EDIT 15 bit 9 loss 722426.407293209 gate 151 verified 1 tried 24 wall 86.184975864
+EDIT 442 bit 17 loss 722400.265921942 gate 151 verified 1 tried 25 wall 90.298773048
+RESULT 722400.265921942 identity 712385.480728448 base 749844.332552806 tried 25 accepted 25 wire 1585 exact_vs_identity -1 wall 93.032417888

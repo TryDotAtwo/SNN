@@ -1,0 +1,6 @@
+{
+  "branch_example_oracle": "7",
+  "exact_bruteforce_policy_controls": 105,
+  "product_row_sum": "49",
+  "scope": "exact training upper not deployed oracle; no corpus or quality claims"
+}

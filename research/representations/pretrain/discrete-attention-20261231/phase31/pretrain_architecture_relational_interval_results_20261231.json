@@ -1,0 +1,24 @@
+{
+  "bench": {
+    "batch_s": 0.6795216729988169,
+    "complete_reference_visits": 0,
+    "complete_weight_calls": 0,
+    "direct_ref_s": 36.521547252001255,
+    "fenwick_steps": 294532,
+    "reference_endpoint_visits": 6287360,
+    "requests": 8192,
+    "scope": "synthetic first-close causal capture compiler, repeated snapshots, exact.",
+    "selected_endpoint_visits": 8188,
+    "sweep": 2,
+    "unique_denominators": 4096
+  },
+  "controls": {
+    "counts": {
+      "interval_class": 1688,
+      "interval_raw_mass_batch": 46314,
+      "query_class": 684,
+      "query_read": 501
+    },
+    "wall_s": 3.7466721599994344
+  }
+}

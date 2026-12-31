@@ -1,0 +1,178 @@
+{
+  "bench": {
+    "batch_s": 0.2070364779992815,
+    "count_queries": 20471,
+    "direct_reference_s": 14.088628581999728,
+    "endpos_endpoint_copies": 57344,
+    "exact_checks": 8192,
+    "moment_integer_cells": 65548,
+    "naive_occurrence_calls": 12574720,
+    "prep_s": 0.032280586998240324,
+    "range_nodes": 16384,
+    "raw_bytes": 4096,
+    "raw_possible_write_pairs": 1048576,
+    "requests": 8192,
+    "scope": "synthetic overlapping all-parse matching/compiler only; no data fit or physical GPU",
+    "shift_group_passes": 4,
+    "states": 4097,
+    "swept_endpoints": 16376,
+    "transitions": 4099,
+    "unique_denominators": 4096,
+    "weight_calls": 16376
+  },
+  "controls": {
+    "cases": 11,
+    "checks": {
+      "class_aggregate_checks": 365,
+      "rational_batch_checks": 11050,
+      "rational_single_checks": 11050,
+      "three_hop_checks": 4684
+    },
+    "structures": [
+      {
+        "archive_states": 23,
+        "cost": {
+          "count_queries": 4332,
+          "naive_occurrence_calls": 2670,
+          "requests": 3404,
+          "shift_group_passes": 70,
+          "swept_endpoints": 0,
+          "unique_denominators": 90,
+          "weight_calls": 2670
+        },
+        "raw_bytes": 18
+      },
+      {
+        "archive_states": 16,
+        "cost": {
+          "count_queries": 2338,
+          "naive_occurrence_calls": 1948,
+          "requests": 2756,
+          "shift_group_passes": 62,
+          "swept_endpoints": 0,
+          "unique_denominators": 154,
+          "weight_calls": 1948
+        },
+        "raw_bytes": 14
+      },
+      {
+        "archive_states": 21,
+        "cost": {
+          "count_queries": 756,
+          "naive_occurrence_calls": 324,
+          "requests": 886,
+          "shift_group_passes": 46,
+          "swept_endpoints": 0,
+          "unique_denominators": 84,
+          "weight_calls": 324
+        },
+        "raw_bytes": 14
+      },
+      {
+        "archive_states": 12,
+        "cost": {
+          "count_queries": 240,
+          "naive_occurrence_calls": 90,
+          "requests": 224,
+          "shift_group_passes": 28,
+          "swept_endpoints": 0,
+          "unique_denominators": 30,
+          "weight_calls": 90
+        },
+        "raw_bytes": 10
+      },
+      {
+        "archive_states": 7,
+        "cost": {
+          "count_queries": 132,
+          "naive_occurrence_calls": 36,
+          "requests": 248,
+          "shift_group_passes": 14,
+          "swept_endpoints": 0,
+          "unique_denominators": 24,
+          "weight_calls": 36
+        },
+        "raw_bytes": 6
+      },
+      {
+        "archive_states": 9,
+        "cost": {
+          "count_queries": 280,
+          "naive_occurrence_calls": 190,
+          "requests": 154,
+          "shift_group_passes": 28,
+          "swept_endpoints": 0,
+          "unique_denominators": 28,
+          "weight_calls": 190
+        },
+        "raw_bytes": 7
+      },
+      {
+        "archive_states": 11,
+        "cost": {
+          "count_queries": 258,
+          "naive_occurrence_calls": 120,
+          "requests": 260,
+          "shift_group_passes": 32,
+          "swept_endpoints": 0,
+          "unique_denominators": 24,
+          "weight_calls": 120
+        },
+        "raw_bytes": 8
+      },
+      {
+        "archive_states": 13,
+        "cost": {
+          "count_queries": 336,
+          "naive_occurrence_calls": 140,
+          "requests": 692,
+          "shift_group_passes": 20,
+          "swept_endpoints": 0,
+          "unique_denominators": 36,
+          "weight_calls": 140
+        },
+        "raw_bytes": 9
+      },
+      {
+        "archive_states": 13,
+        "cost": {
+          "count_queries": 1104,
+          "naive_occurrence_calls": 682,
+          "requests": 934,
+          "shift_group_passes": 34,
+          "swept_endpoints": 0,
+          "unique_denominators": 60,
+          "weight_calls": 682
+        },
+        "raw_bytes": 10
+      },
+      {
+        "archive_states": 16,
+        "cost": {
+          "count_queries": 638,
+          "naive_occurrence_calls": 360,
+          "requests": 552,
+          "shift_group_passes": 40,
+          "swept_endpoints": 0,
+          "unique_denominators": 44,
+          "weight_calls": 360
+        },
+        "raw_bytes": 11
+      },
+      {
+        "archive_states": 17,
+        "cost": {
+          "count_queries": 1470,
+          "naive_occurrence_calls": 904,
+          "requests": 940,
+          "shift_group_passes": 44,
+          "swept_endpoints": 0,
+          "unique_denominators": 60,
+          "weight_calls": 904
+        },
+        "raw_bytes": 12
+      }
+    ],
+    "wall_s": 1.2739963059993897
+  }
+}

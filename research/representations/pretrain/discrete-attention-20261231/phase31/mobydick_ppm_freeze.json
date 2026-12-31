@@ -1,0 +1,40 @@
+{
+  "frozen": [
+    {
+      "file": "mobydick_base_model.bin",
+      "bytes": 7389,
+      "sha": "7331e27d7db49fa5ada135e69f85375c2e168819c4c5d6c48a0cd0e77edf472f"
+    },
+    {
+      "file": "mobydick_combined_model.bin",
+      "bytes": 9328,
+      "sha": "757bb7904bca6fba18578635f948e9d826b5652aeb23fec9e639e0acbccab0bd"
+    },
+    {
+      "file": "mobydick_integer_identity.bin",
+      "bytes": 7,
+      "sha": "a184c0593bcb29c4af498850e130e139cd47396e42fa67d8d51d0826210fbf41"
+    },
+    {
+      "file": "mobydick_bayes_simple.bin",
+      "bytes": 8,
+      "sha": "609b8518c1e65535d314a3ae2b591352840f51302b75fb1cacb55b9c8c95e3b3"
+    },
+    {
+      "file": "mobydick_bayes_adapt.bin",
+      "bytes": 64,
+      "sha": "fa82796c17065e1b978354e044282201206e8b57607c62232dbf078867bc065f"
+    },
+    {
+      "file": "mobydick_ppm_capped.bin",
+      "bytes": 9,
+      "sha": "0723192b0c4745068c9cda32ba5fa6555efc1caeaec09b0e3a370c2e92130365"
+    },
+    {
+      "file": "mobydick_ppm_full.bin",
+      "bytes": 9,
+      "sha": "20f2acece66d1ed05fef091fbe0c23410852c98dc68b2afbbee628a794bdea35"
+    }
+  ],
+  "scope": "New fixed 65536-byte segment [589824,655360) for PPM comparator only; all prior models frozen, no previous conditional replay."
+}

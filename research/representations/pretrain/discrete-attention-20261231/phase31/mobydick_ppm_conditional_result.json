@@ -1,0 +1,26 @@
+{
+  "capped": {
+    "order": 4,
+    "cap_bytes": 1955328,
+    "used_bytes": 1132524,
+    "dropped": 0,
+    "bytes": 65536,
+    "bits": 181517.69002672,
+    "bpb": 2.76974014322997,
+    "complete_sec": 0.14818651,
+    "rss_kib": 8832,
+    "normalization_checks": 256
+  },
+  "full": {
+    "order": 4,
+    "cap_bytes": 40894488,
+    "used_bytes": 1132524,
+    "dropped": 0,
+    "bytes": 65536,
+    "bits": 181517.69002672,
+    "bpb": 2.76974014322997,
+    "complete_sec": 0.273627623,
+    "rss_kib": 41600,
+    "normalization_checks": 256
+  }
+}

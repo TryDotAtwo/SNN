@@ -1,0 +1,5 @@
+BASE 749844.332552755
+mobydick_integer_identity.bin NLL 712385.48072845 extra_wire 15 exact_vs_incumbent 1 total_wall 1.739852587
+mobydick_integer_learned.bin NLL 722400.26592194 extra_wire 1593 exact_vs_incumbent -1 total_wall 4.863838298
+mobydick_bayes_simple.bin NLL 711356.617534931 extra_wire 16 exact_vs_incumbent 1 total_wall 6.381331025
+mobydick_bayes_adapt.bin NLL 710520.852908342 extra_wire 72 exact_vs_incumbent 1 total_wall 6.538978223

@@ -1,0 +1,45 @@
+{
+  "models": [
+    {
+      "file": "mobydick_base_model.bin",
+      "bytes": 7389,
+      "sha": "7331e27d7db49fa5ada135e69f85375c2e168819c4c5d6c48a0cd0e77edf472f"
+    },
+    {
+      "file": "mobydick_combined_model.bin",
+      "bytes": 9328,
+      "sha": "757bb7904bca6fba18578635f948e9d826b5652aeb23fec9e639e0acbccab0bd"
+    },
+    {
+      "file": "mobydick_integer_identity.bin",
+      "bytes": 7,
+      "sha": "a184c0593bcb29c4af498850e130e139cd47396e42fa67d8d51d0826210fbf41"
+    },
+    {
+      "file": "mobydick_integer_learned.bin",
+      "bytes": 1585,
+      "sha": "e2e139af38f4e69f367b5d9f5e2a4fd56307f4a328805e18a01cf8e20a68408f"
+    },
+    {
+      "file": "mobydick_bayes_simple.bin",
+      "bytes": 8,
+      "sha": "609b8518c1e65535d314a3ae2b591352840f51302b75fb1cacb55b9c8c95e3b3"
+    },
+    {
+      "file": "mobydick_bayes_adapt.bin",
+      "bytes": 64,
+      "sha": "fa82796c17065e1b978354e044282201206e8b57607c62232dbf078867bc065f"
+    },
+    {
+      "file": "mobydick_bayes_adapt_full.bin",
+      "bytes": 7461,
+      "sha": "6d2df79247c8a976e81abd2797a1b17d4f83230138042faf9861bb566a31e105"
+    },
+    {
+      "file": "mobydick_integer_learned_full.bin",
+      "bytes": 8982,
+      "sha": "e340a24b7c966a8735fdbffce9d26b3845d8db8fde8bbced289f478ac55b3468"
+    }
+  ],
+  "scope": "All final models frozen before conditional extraction; base trained first FIT only, all modules next memory FIT, combined comparator both FIT; 65536 conditional fresh next; reset at each segment; no training on conditional."
+}
