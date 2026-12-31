@@ -1,0 +1,558 @@
+{
+  "scope": "additional full TRAIN grouped exact whole-score search within prereg budget, no TEST",
+  "directional": {
+    "status": "unresolved budget",
+    "actual_tests": 72,
+    "updates": [
+      {
+        "updated_rows": 1,
+        "rows": 17,
+        "bytes": 299,
+        "strict_paid_gain_bits": [
+          "4364237/16384",
+          "4368783/16384"
+        ],
+        "fp_rank_score": 882.9284797928532,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.29680633000680245
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 18,
+        "bytes": 305,
+        "strict_paid_gain_bits": [
+          "8509455/32768",
+          "8518593/32768"
+        ],
+        "fp_rank_score": 645.1803376843916,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.30672165299620247
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 19,
+        "bytes": 311,
+        "strict_paid_gain_bits": [
+          "3684311/16384",
+          "7377373/32768"
+        ],
+        "fp_rank_score": 559.5747637395496,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.3211244250051095
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 20,
+        "bytes": 317,
+        "strict_paid_gain_bits": [
+          "4931469/32768",
+          "1235039/8192"
+        ],
+        "fp_rank_score": 430.9034928435847,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.3189352539993706
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 21,
+        "bytes": 323,
+        "strict_paid_gain_bits": [
+          "6174163/32768",
+          "6183365/32768"
+        ],
+        "fp_rank_score": 485.0611392914876,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.4438748799948371
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 22,
+        "bytes": 329,
+        "strict_paid_gain_bits": [
+          "2674419/32768",
+          "167705/2048"
+        ],
+        "fp_rank_score": 250.49506315596733,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.38770392399601405
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 23,
+        "bytes": 335,
+        "strict_paid_gain_bits": [
+          "461011/4096",
+          "231063/2048"
+        ],
+        "fp_rank_score": 161.65001320527517,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.3218762570031686
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 24,
+        "bytes": 340,
+        "strict_paid_gain_bits": [
+          "576135/8192",
+          "2313365/32768"
+        ],
+        "fp_rank_score": 105.04773305175556,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.3406044799994561
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 25,
+        "bytes": 345,
+        "strict_paid_gain_bits": [
+          "3655437/32768",
+          "229023/2048"
+        ],
+        "fp_rank_score": 100.21681466275354,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.45374848000210477
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 26,
+        "bytes": 350,
+        "strict_paid_gain_bits": [
+          "2504159/32768",
+          "2512995/32768"
+        ],
+        "fp_rank_score": 108.93847356293062,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.4170182419984485
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 27,
+        "bytes": 355,
+        "strict_paid_gain_bits": [
+          "1637935/32768",
+          "411659/8192"
+        ],
+        "fp_rank_score": 103.43505272702365,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.5031997280020732
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 28,
+        "bytes": 361,
+        "strict_paid_gain_bits": [
+          "1360823/32768",
+          "685001/16384"
+        ],
+        "fp_rank_score": 74.32587295577187,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.5682472910048091
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 29,
+        "bytes": 367,
+        "strict_paid_gain_bits": [
+          "2869539/32768",
+          "1439353/16384"
+        ],
+        "fp_rank_score": 74.7361393667188,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.3866305680057849
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 30,
+        "bytes": 373,
+        "strict_paid_gain_bits": [
+          "1783705/32768",
+          "1793267/32768"
+        ],
+        "fp_rank_score": 73.39768802259044,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.3652197530027479
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 31,
+        "bytes": 379,
+        "strict_paid_gain_bits": [
+          "2300137/32768",
+          "2309819/32768"
+        ],
+        "fp_rank_score": 81.43734492342614,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.5979529970063595
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 32,
+        "bytes": 384,
+        "strict_paid_gain_bits": [
+          "642733/16384",
+          "80923/2048"
+        ],
+        "fp_rank_score": 71.78854759426042,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.376255041002878
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 33,
+        "bytes": 390,
+        "strict_paid_gain_bits": [
+          "17229/256",
+          "2214293/32768"
+        ],
+        "fp_rank_score": 77.07124727990792,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.35209927200048696
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 34,
+        "bytes": 396,
+        "strict_paid_gain_bits": [
+          "417797/8192",
+          "1680329/32768"
+        ],
+        "fp_rank_score": 74.11711880961329,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.38082300200039754
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 35,
+        "bytes": 402,
+        "strict_paid_gain_bits": [
+          "1705211/32768",
+          "1714185/32768"
+        ],
+        "fp_rank_score": 96.41997272150084,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.42202027599705616
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 36,
+        "bytes": 408,
+        "strict_paid_gain_bits": [
+          "1142759/16384",
+          "71703/1024"
+        ],
+        "fp_rank_score": 91.86111730651317,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.3905209750009817
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 37,
+        "bytes": 414,
+        "strict_paid_gain_bits": [
+          "2222371/32768",
+          "2231443/32768"
+        ],
+        "fp_rank_score": 89.00502363719465,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.43937808999908157
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 38,
+        "bytes": 420,
+        "strict_paid_gain_bits": [
+          "1351459/32768",
+          "340065/8192"
+        ],
+        "fp_rank_score": 77.4307517811158,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.6209833929970046
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 39,
+        "bytes": 426,
+        "strict_paid_gain_bits": [
+          "833/16",
+          "857479/16384"
+        ],
+        "fp_rank_score": 80.93804785148586,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.497269026003778
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 40,
+        "bytes": 432,
+        "strict_paid_gain_bits": [
+          "266301/4096",
+          "267457/4096"
+        ],
+        "fp_rank_score": 70.9639183706878,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.3991731529968092
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 41,
+        "bytes": 438,
+        "strict_paid_gain_bits": [
+          "737623/16384",
+          "370999/8192"
+        ],
+        "fp_rank_score": 71.45653557153676,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.3993346620045486
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 42,
+        "bytes": 444,
+        "strict_paid_gain_bits": [
+          "1457111/32768",
+          "732975/16384"
+        ],
+        "fp_rank_score": 75.58972497576221,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.407957051997073
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 43,
+        "bytes": 450,
+        "strict_paid_gain_bits": [
+          "469257/8192",
+          "1885665/32768"
+        ],
+        "fp_rank_score": 69.84225070437134,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.4164938649992109
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 44,
+        "bytes": 455,
+        "strict_paid_gain_bits": [
+          "586803/16384",
+          "591217/16384"
+        ],
+        "fp_rank_score": 67.5170725761658,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.41697200299677206
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 45,
+        "bytes": 461,
+        "strict_paid_gain_bits": [
+          "631309/16384",
+          "635643/16384"
+        ],
+        "fp_rank_score": 65.52317192176078,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.6167908460047329
+        }
+      },
+      {
+        "updated_rows": 1,
+        "rows": 46,
+        "bytes": 467,
+        "strict_paid_gain_bits": [
+          "869201/16384",
+          "13651/256"
+        ],
+        "fp_rank_score": 66.07191276949128,
+        "exact_replay": {
+          "status": "complete",
+          "words": 382,
+          "descriptors": 382,
+          "seconds": 0.4427003579985467
+        }
+      }
+    ],
+    "seconds": 104.35394901299878,
+    "model_bytes": 467,
+    "rows": 46,
+    "base": {
+      "status": "complete",
+      "words": 382,
+      "descriptors": 382,
+      "seconds": 0.3037180149985943
+    }
+  },
+  "prior_total": 19.808736383005453,
+  "budget": 129.031,
+  "estimated_final_reserve": 4.850293363000674,
+  "new_partial": {
+    "status": "unresolved partial budget",
+    "checked": 3,
+    "paid_gain_bits": [
+      "681791551/65536",
+      "681803117/65536"
+    ],
+    "gate": "3/4",
+    "bytes": 473,
+    "seconds": 4.902505061996635,
+    "successful_descriptors": 367
+  },
+  "partial_note": "retained initial same-bank proof candidate, new bank gate unresolved",
+  "models": {
+    "composition": {
+      "path": "graphlog_rule10_seed.composition.bin",
+      "bytes": 281,
+      "sha256": "8c98b023ac70782159e36ad3e985df7513e8c789af43a7f3e4e9c6e52ed0b764"
+    },
+    "prior": {
+      "path": "graphlog_rule10_seed.prior.bin",
+      "bytes": 192,
+      "sha256": "e6ee481ce7509bc55d370e3fbd63d2c587ebbfe29222eb8b6cc532272283527d"
+    },
+    "full_lookup": {
+      "path": "graphlog_rule10_seed.full_lookup.bin",
+      "bytes": 11815,
+      "sha256": "b43f03a3d1fc7a2dcf0abf5997e6ec0565614b89eefa3cb3079d66ab0b048339"
+    },
+    "full_bag": {
+      "path": "graphlog_rule10_seed.full_bag.bin",
+      "bytes": 2581,
+      "sha256": "57b292fd682dc3cc86e5a59d84fcd045311c5c481d92b334928fbcbe44398b36"
+    },
+    "matched_bag": {
+      "path": "graphlog_rule10_seed.matched_bag.bin",
+      "bytes": 951,
+      "sha256": "013f21680dcca67ae88f7a552518ad50e88cde5b8029fe2fa798c9cdeabcee31"
+    },
+    "full_composition": {
+      "path": "graphlog_rule10_directional.full_composition.bin",
+      "bytes": 467,
+      "sha256": "520cd14a88b2629436d59a607934ea5dc0387b7951bd908bf1413c48b649ae7f"
+    },
+    "full_prior": {
+      "path": "graphlog_rule10_full.full_prior.bin",
+      "bytes": 204,
+      "sha256": "4ac7bb8ffc3ab4da53d2f342111083f36db416706da956fde432dd887225211d"
+    },
+    "partial_proof": {
+      "path": "graphlog_rule10_full.partial_proof.bin",
+      "bytes": 299,
+      "sha256": "21f8cfdb151f222f8672f1ad366d4636174864aef441f5b42523278f7287d792"
+    }
+  },
+  "total_seconds": 129.1099952720033,
+  "peak_RSS_KiB": 65376
+}

@@ -1,0 +1,27 @@
+{
+  "world": "rule_10",
+  "selection": "lex next admitted author TRAIN world excluding prior two worlds",
+  "mem_cap": 3935279104,
+  "members": {
+    "train.jsonl": {
+      "path": "comp_r10_n100_ov/train/rule_10/train.jsonl",
+      "bytes": 2461775,
+      "crc": 2933066357,
+      "compressed": 388308
+    },
+    "valid.jsonl": {
+      "path": "comp_r10_n100_ov/train/rule_10/valid.jsonl",
+      "bytes": 507934,
+      "crc": 2853517900,
+      "compressed": 79932
+    },
+    "test.jsonl": {
+      "path": "comp_r10_n100_ov/train/rule_10/test.jsonl",
+      "bytes": 496448,
+      "crc": 1690310302,
+      "compressed": 78400
+    }
+  },
+  "archive_md5": "6aeda25d56251328dcdca0b23b4abe0a",
+  "archive_bytes": 31702692
+}

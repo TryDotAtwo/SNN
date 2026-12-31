@@ -1,0 +1,39 @@
+{
+  "scope": "GraphLog v1.0 rule_0 fixed full heldout panel. No model/evaluator changes after test access.",
+  "world": "rule_0",
+  "train_sha256": "d44a19390bf4b262aa66ba6fb89c81614e9d8a9c65e680fb466812a1c789cc22",
+  "models": {
+    "composition": {
+      "path": "graphlog_rule0.composition.bin",
+      "bytes": 313,
+      "sha256": "48b8616c3287cccda6308107c33a1f49068cf78d79a38136c5021cdb3e21b652"
+    },
+    "prior": {
+      "path": "graphlog_rule0.prior.bin",
+      "bytes": 194,
+      "sha256": "5e60d9b7e6d49308ba19917be9e2bbbdca6cabc42da3be2e1740092690302bad"
+    },
+    "full_lookup": {
+      "path": "graphlog_rule0.full_lookup.bin",
+      "bytes": 5879,
+      "sha256": "55e5fd4b3499b799a7ae4eb2c6257942643f27606cfcce9256146226d8f2e43b"
+    },
+    "full_bag": {
+      "path": "graphlog_rule0.full_bag.bin",
+      "bytes": 2179,
+      "sha256": "ed4210d9b0449cee7db7c25353c3ff3b0a92e38224d3c98c23c8cb33f0dc5f62"
+    },
+    "matched_bag": {
+      "path": "graphlog_rule0.matched_bag.bin",
+      "bytes": 1032,
+      "sha256": "c54eb8803c3dbf061c6b59afd40425fc660bce7dd4cb12ac3ad8ddf6f947311a"
+    }
+  },
+  "evaluator_sha256": {
+    "graphlog_eval_frozen.py": "cdc5b89c076cdaedb11c276e3e5ba0893507106974bbe461de119f196eb9775c",
+    "graphlog_assay.py": "7e4b91daba25cdefc7dbe1513da0ff11bc4e404fae98e1450f3c7af8329de93d",
+    "binary_composition_learning.py": "73035fe3b36aa78a40bf3103c6490c717f6372bfdce6d415afc8046adb8545cc",
+    "certified_log_accumulation.py": "8aae9463bc4cb3ec9a73991e834e3d573f0c3bb54efe177e49fd3979d7773cfb",
+    "gcd_product_compare.py": "fb4658c59e543ec14cc12093353319896b6b3ca3f6f4b261b923f7a58a788ba6"
+  }
+}

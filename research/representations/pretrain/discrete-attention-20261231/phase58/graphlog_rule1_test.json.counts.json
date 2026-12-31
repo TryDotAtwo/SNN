@@ -1,0 +1,905 @@
+{
+  "scope": "all frozen test predictions completed; immutable counts, certified NLL pending",
+  "world": "rule_1",
+  "test_sha256": "00ac66533b5a029e2990a4b171196e85051cb1a39a3612078b3ae778bc688bcc",
+  "test_rows": 1000,
+  "test_depths": {
+    "3": 284,
+    "5": 94,
+    "9": 34,
+    "10": 45,
+    "4": 484,
+    "8": 25,
+    "7": 24,
+    "6": 10
+  },
+  "results": {
+    "composition": {
+      "all": {
+        "rows": 1000,
+        "correct": 643,
+        "accuracy": 0.643,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 243,
+        "accuracy": 0.8556338028169014,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 643,
+        "accuracy": 0.643,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 643,
+        "accuracy": 0.643,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 146,
+        "accuracy": 0.553030303030303,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 497,
+        "accuracy": 0.6752717391304348,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 400,
+        "accuracy": 0.8264462809917356,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      }
+    },
+    "same_code_flat": {
+      "all": {
+        "rows": 1000,
+        "correct": 67,
+        "accuracy": 0.067,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 67,
+        "accuracy": 0.067,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 67,
+        "accuracy": 0.067,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 30,
+        "accuracy": 0.11363636363636363,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 37,
+        "accuracy": 0.050271739130434784,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 62,
+        "accuracy": 0.128099173553719,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 5,
+        "accuracy": 0.5,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      }
+    },
+    "matched_prior": {
+      "all": {
+        "rows": 1000,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      }
+    },
+    "matched_bag": {
+      "all": {
+        "rows": 1000,
+        "correct": 182,
+        "accuracy": 0.182,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 19,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 34,
+        "accuracy": 0.11971830985915492,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 7,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 182,
+        "accuracy": 0.182,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 19,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 182,
+        "accuracy": 0.182,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 19,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 72,
+        "accuracy": 0.2727272727272727,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 110,
+        "accuracy": 0.14945652173913043,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 19,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 32,
+        "accuracy": 0.3404255319148936,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 7,
+        "accuracy": 0.20588235294117646,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 7,
+        "accuracy": 0.15555555555555556,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 100,
+        "accuracy": 0.2066115702479339,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 7,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 3,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 2,
+        "accuracy": 0.2,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      }
+    },
+    "full_lookup": {
+      "all": {
+        "rows": 1000,
+        "correct": 71,
+        "accuracy": 0.071,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1000,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 20,
+        "accuracy": 0.07042253521126761,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 284,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 71,
+        "accuracy": 0.071,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1000,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 71,
+        "accuracy": 0.071,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1000,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 31,
+        "accuracy": 0.11742424242424243,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 264,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 40,
+        "accuracy": 0.05434782608695652,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 736,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 12,
+        "accuracy": 0.1276595744680851,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 94,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 34,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 45,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 39,
+        "accuracy": 0.08057851239669421,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 484,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 25,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 24,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 10,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      }
+    },
+    "full_bag": {
+      "all": {
+        "rows": 1000,
+        "correct": 337,
+        "accuracy": 0.337,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 58,
+        "accuracy": 0.20422535211267606,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 337,
+        "accuracy": 0.337,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 337,
+        "accuracy": 0.337,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 53,
+        "accuracy": 0.20075757575757575,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 284,
+        "accuracy": 0.3858695652173913,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 48,
+        "accuracy": 0.5106382978723404,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 33,
+        "accuracy": 0.9705882352941176,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 31,
+        "accuracy": 0.6888888888888889,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 121,
+        "accuracy": 0.25,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 22,
+        "accuracy": 0.88,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 14,
+        "accuracy": 0.5833333333333334,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 10,
+        "accuracy": 1.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true
+      }
+    }
+  },
+  "routes": {
+    "exact integer chart": 1000
+  },
+  "times": {
+    "compile_and_model_read": 0.007488221999665257,
+    "source_parse": 0.04307348399743205,
+    "per_model_and_common": {
+      "common_input_features": 0.11623547599447193,
+      "composition": 0.42140600095444825,
+      "same_code_flat": 0.44613069095794344,
+      "matched_prior": 0.002661732127307914,
+      "full_lookup": 0.0014364797752932645,
+      "full_bag": 1.188126119908702,
+      "matched_bag": 1.0375057707933593
+    },
+    "before_score": 18.593338405000395
+  }
+}

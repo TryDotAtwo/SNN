@@ -1,0 +1,41 @@
+{
+  "scope": "GraphLog v1.0 rule_1 independent world full frozen heldout. No model/evaluator changes after test access.",
+  "world": "rule_1",
+  "train_sha256": "423c0c1aec8ce87cffc628f92e1e81b0b688a79dbae93a19ed6bb1cbc56d5661",
+  "models": {
+    "composition": {
+      "path": "graphlog_rule1.composition.bin",
+      "bytes": 348,
+      "sha256": "cc40a15df5ace79608f6d78183a3f435a1299a86c6e4d9b5c7e1ef41940f6bba"
+    },
+    "prior": {
+      "path": "graphlog_rule1.prior.bin",
+      "bytes": 194,
+      "sha256": "a4042d2c63354f785d02200783071c3ac91629821c298c098df0e849fdbc9fc9"
+    },
+    "full_lookup": {
+      "path": "graphlog_rule1.full_lookup.bin",
+      "bytes": 4234,
+      "sha256": "51793ba25109e074a0e0e68b02b3567f633de05f15610abcd35ef951a037f747"
+    },
+    "full_bag": {
+      "path": "graphlog_rule1.full_bag.bin",
+      "bytes": 2023,
+      "sha256": "38ab32972e7816504ebeeb8ca8c1dca10cdfa7c6023a827d1fe27c08410deea7"
+    },
+    "matched_bag": {
+      "path": "graphlog_rule1.matched_bag.bin",
+      "bytes": 1045,
+      "sha256": "7ff3fffd0cd331f6f95367fdca8919acce44ad8bc79b71ebde3dd23bb8a925dd"
+    }
+  },
+  "evaluator_sha256": {
+    "graphlog_eval_integer_frozen.py": "6886589abc1e1d61ec187f4e5aa65b8533c1e3040c78f684c7cbe66f25bf6209",
+    "graphlog_assay.py": "7e4b91daba25cdefc7dbe1513da0ff11bc4e404fae98e1450f3c7af8329de93d",
+    "binary_composition_learning.py": "73035fe3b36aa78a40bf3103c6490c717f6372bfdce6d415afc8046adb8545cc",
+    "integer_composition_chart.py": "81b8912bb9b273a6acf8c6505b1628215b6f10a28ed888e3af58664adaf795b0",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "certified_log_accumulation.py": "8aae9463bc4cb3ec9a73991e834e3d573f0c3bb54efe177e49fd3979d7773cfb",
+    "gcd_product_compare.py": "fb4658c59e543ec14cc12093353319896b6b3ca3f6f4b261b923f7a58a788ba6"
+  }
+}

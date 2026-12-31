@@ -1,0 +1,303 @@
+{
+  "scope": "official selected TRAIN member only; depth2 subset fit, full train references, no test/valid",
+  "world": "rule_0",
+  "train_sha256": "d44a19390bf4b262aa66ba6fb89c81614e9d8a9c65e680fb466812a1c789cc22",
+  "train_rows": 5000,
+  "train_depths": {
+    "7": 352,
+    "3": 640,
+    "4": 1354,
+    "2": 1399,
+    "8": 101,
+    "9": 178,
+    "5": 566,
+    "10": 410
+  },
+  "binary_rows": 1399,
+  "binary_ambiguous": 0,
+  "binary_distinct_pairs": 21,
+  "symbols": 20,
+  "full_descriptor_rows": 193,
+  "descriptor_refused": 0,
+  "training": {
+    "sweeps": 2,
+    "complete": true,
+    "checked": 6770,
+    "updates": [
+      {
+        "pair": [
+          13,
+          3
+        ],
+        "paid_gain_bits": [
+          491.3833917928042,
+          491.3833917928053
+        ],
+        "bytes": 200
+      },
+      {
+        "pair": [
+          13,
+          1
+        ],
+        "paid_gain_bits": [
+          614.6370583570998,
+          614.6370583571008
+        ],
+        "bytes": 206
+      },
+      {
+        "pair": [
+          9,
+          15
+        ],
+        "paid_gain_bits": [
+          450.94788706312323,
+          450.9478870631235
+        ],
+        "bytes": 212
+      },
+      {
+        "pair": [
+          19,
+          19
+        ],
+        "paid_gain_bits": [
+          268.25307906690426,
+          268.2530790669044
+        ],
+        "bytes": 218
+      },
+      {
+        "pair": [
+          18,
+          10
+        ],
+        "paid_gain_bits": [
+          236.40582685130533,
+          236.4058268513054
+        ],
+        "bytes": 224
+      },
+      {
+        "pair": [
+          19,
+          17
+        ],
+        "paid_gain_bits": [
+          156.7252054309723,
+          156.72520543097232
+        ],
+        "bytes": 230
+      },
+      {
+        "pair": [
+          6,
+          6
+        ],
+        "paid_gain_bits": [
+          189.6017887428853,
+          189.60178874288533
+        ],
+        "bytes": 235
+      },
+      {
+        "pair": [
+          1,
+          7
+        ],
+        "paid_gain_bits": [
+          126.09780817984546,
+          126.09780817984547
+        ],
+        "bytes": 240
+      },
+      {
+        "pair": [
+          1,
+          11
+        ],
+        "paid_gain_bits": [
+          168.27739769752088,
+          168.2773976975209
+        ],
+        "bytes": 245
+      },
+      {
+        "pair": [
+          4,
+          12
+        ],
+        "paid_gain_bits": [
+          125.96185136750806,
+          125.96185136750807
+        ],
+        "bytes": 250
+      },
+      {
+        "pair": [
+          4,
+          8
+        ],
+        "paid_gain_bits": [
+          104.68469093577626,
+          104.68469093577627
+        ],
+        "bytes": 255
+      },
+      {
+        "pair": [
+          12,
+          6
+        ],
+        "paid_gain_bits": [
+          125.84230441922685,
+          125.84230441922685
+        ],
+        "bytes": 261
+      },
+      {
+        "pair": [
+          13,
+          15
+        ],
+        "paid_gain_bits": [
+          55.155628187125494,
+          55.15562818712551
+        ],
+        "bytes": 267
+      },
+      {
+        "pair": [
+          9,
+          9
+        ],
+        "paid_gain_bits": [
+          51.717107247554644,
+          51.71710724755466
+        ],
+        "bytes": 273
+      },
+      {
+        "pair": [
+          4,
+          18
+        ],
+        "paid_gain_bits": [
+          80.28897186693061,
+          80.28897186693061
+        ],
+        "bytes": 278
+      },
+      {
+        "pair": [
+          9,
+          17
+        ],
+        "paid_gain_bits": [
+          31.085981610129547,
+          31.085981610129554
+        ],
+        "bytes": 284
+      },
+      {
+        "pair": [
+          12,
+          10
+        ],
+        "paid_gain_bits": [
+          87.7072412997861,
+          87.70724129978612
+        ],
+        "bytes": 290
+      },
+      {
+        "pair": [
+          17,
+          9
+        ],
+        "paid_gain_bits": [
+          20.770418791416997,
+          20.770418791417004
+        ],
+        "bytes": 296
+      },
+      {
+        "pair": [
+          4,
+          6
+        ],
+        "paid_gain_bits": [
+          55.2287693946534,
+          55.2287693946534
+        ],
+        "bytes": 301
+      },
+      {
+        "pair": [
+          6,
+          16
+        ],
+        "paid_gain_bits": [
+          69.22022281848291,
+          69.22022281848291
+        ],
+        "bytes": 307
+      },
+      {
+        "pair": [
+          19,
+          9
+        ],
+        "paid_gain_bits": [
+          22.62534070944675,
+          22.625340709446753
+        ],
+        "bytes": 313
+      }
+    ],
+    "seconds": 7.976496967996354,
+    "model_bytes": 313,
+    "rows": 21,
+    "finite_grid_k_cap": 8
+  },
+  "fit_paid_gain_bits": [
+    3532.617971830491,
+    3532.6179718305107
+  ],
+  "models": {
+    "composition": {
+      "path": "graphlog_rule0.composition.bin",
+      "bytes": 313,
+      "sha256": "48b8616c3287cccda6308107c33a1f49068cf78d79a38136c5021cdb3e21b652"
+    },
+    "prior": {
+      "path": "graphlog_rule0.prior.bin",
+      "bytes": 194,
+      "sha256": "5e60d9b7e6d49308ba19917be9e2bbbdca6cabc42da3be2e1740092690302bad"
+    },
+    "full_lookup": {
+      "path": "graphlog_rule0.full_lookup.bin",
+      "bytes": 5879,
+      "sha256": "55e5fd4b3499b799a7ae4eb2c6257942643f27606cfcce9256146226d8f2e43b"
+    },
+    "full_bag": {
+      "path": "graphlog_rule0.full_bag.bin",
+      "bytes": 2179,
+      "sha256": "ed4210d9b0449cee7db7c25353c3ff3b0a92e38224d3c98c23c8cb33f0dc5f62"
+    },
+    "matched_bag": {
+      "path": "graphlog_rule0.matched_bag.bin",
+      "bytes": 1032,
+      "sha256": "c54eb8803c3dbf061c6b59afd40425fc660bce7dd4cb12ac3ad8ddf6f947311a"
+    }
+  },
+  "qualifies": true,
+  "times": {
+    "source_parse": 0.3498591389943613,
+    "structured_controls": 0.38614385799883166,
+    "control_build": 0.0013638010059366934,
+    "total": 8.941988177000894
+  },
+  "peak_RSS_KiB": 34816
+}

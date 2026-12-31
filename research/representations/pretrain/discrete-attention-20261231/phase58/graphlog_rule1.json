@@ -1,0 +1,370 @@
+{
+  "scope": "official selected TRAIN member only; depth2 subset fit, full train references, no test/valid",
+  "world": "rule_1",
+  "train_sha256": "423c0c1aec8ce87cffc628f92e1e81b0b688a79dbae93a19ed6bb1cbc56d5661",
+  "train_rows": 5000,
+  "train_depths": {
+    "3": 1016,
+    "4": 1132,
+    "2": 1728,
+    "7": 102,
+    "5": 330,
+    "8": 135,
+    "9": 217,
+    "10": 292,
+    "6": 48
+  },
+  "binary_rows": 1728,
+  "binary_ambiguous": 0,
+  "binary_distinct_pairs": 27,
+  "symbols": 20,
+  "full_descriptor_rows": 142,
+  "descriptor_refused": 0,
+  "training": {
+    "sweeps": 2,
+    "complete": true,
+    "checked": 8694,
+    "updates": [
+      {
+        "pair": [
+          13,
+          1
+        ],
+        "paid_gain_bits": [
+          743.5769875428049,
+          743.5769875428061
+        ],
+        "bytes": 200
+      },
+      {
+        "pair": [
+          19,
+          3
+        ],
+        "paid_gain_bits": [
+          327.8361054620426,
+          327.83610546204284
+        ],
+        "bytes": 206
+      },
+      {
+        "pair": [
+          19,
+          7
+        ],
+        "paid_gain_bits": [
+          386.1617313626309,
+          386.16173136263103
+        ],
+        "bytes": 212
+      },
+      {
+        "pair": [
+          19,
+          9
+        ],
+        "paid_gain_bits": [
+          249.77783740454143,
+          249.77783740454154
+        ],
+        "bytes": 218
+      },
+      {
+        "pair": [
+          9,
+          19
+        ],
+        "paid_gain_bits": [
+          240.35593601975526,
+          240.35593601975532
+        ],
+        "bytes": 224
+      },
+      {
+        "pair": [
+          5,
+          7
+        ],
+        "paid_gain_bits": [
+          238.2970080190661,
+          238.2970080190662
+        ],
+        "bytes": 229
+      },
+      {
+        "pair": [
+          1,
+          7
+        ],
+        "paid_gain_bits": [
+          177.93956104658153,
+          177.93956104658156
+        ],
+        "bytes": 234
+      },
+      {
+        "pair": [
+          19,
+          17
+        ],
+        "paid_gain_bits": [
+          169.93956104658153,
+          169.93956104658156
+        ],
+        "bytes": 240
+      },
+      {
+        "pair": [
+          4,
+          18
+        ],
+        "paid_gain_bits": [
+          233.03498848874602,
+          233.03498848874608
+        ],
+        "bytes": 245
+      },
+      {
+        "pair": [
+          7,
+          9
+        ],
+        "paid_gain_bits": [
+          157.83180765510477,
+          157.8318076551048
+        ],
+        "bytes": 251
+      },
+      {
+        "pair": [
+          17,
+          11
+        ],
+        "paid_gain_bits": [
+          174.38107790892136,
+          174.3810779089214
+        ],
+        "bytes": 257
+      },
+      {
+        "pair": [
+          9,
+          15
+        ],
+        "paid_gain_bits": [
+          141.67797821643293,
+          141.677978216433
+        ],
+        "bytes": 263
+      },
+      {
+        "pair": [
+          19,
+          19
+        ],
+        "paid_gain_bits": [
+          125.32642837018874,
+          125.32642837018875
+        ],
+        "bytes": 269
+      },
+      {
+        "pair": [
+          9,
+          17
+        ],
+        "paid_gain_bits": [
+          103.11162512818112,
+          103.11162512818115
+        ],
+        "bytes": 275
+      },
+      {
+        "pair": [
+          4,
+          6
+        ],
+        "paid_gain_bits": [
+          126.1952103844541,
+          126.19521038445411
+        ],
+        "bytes": 280
+      },
+      {
+        "pair": [
+          17,
+          9
+        ],
+        "paid_gain_bits": [
+          87.03592032731079,
+          87.0359203273108
+        ],
+        "bytes": 286
+      },
+      {
+        "pair": [
+          9,
+          9
+        ],
+        "paid_gain_bits": [
+          77.39049744678859,
+          77.3904974467886
+        ],
+        "bytes": 292
+      },
+      {
+        "pair": [
+          12,
+          6
+        ],
+        "paid_gain_bits": [
+          156.5681596583466,
+          156.56815965834662
+        ],
+        "bytes": 298
+      },
+      {
+        "pair": [
+          6,
+          6
+        ],
+        "paid_gain_bits": [
+          156.27769843426765,
+          156.27769843426768
+        ],
+        "bytes": 303
+      },
+      {
+        "pair": [
+          6,
+          16
+        ],
+        "paid_gain_bits": [
+          144.0712240561691,
+          144.0712240561691
+        ],
+        "bytes": 309
+      },
+      {
+        "pair": [
+          13,
+          15
+        ],
+        "paid_gain_bits": [
+          58.09965168574419,
+          58.099651685744206
+        ],
+        "bytes": 315
+      },
+      {
+        "pair": [
+          3,
+          7
+        ],
+        "paid_gain_bits": [
+          119.66588413476724,
+          119.66588413476725
+        ],
+        "bytes": 320
+      },
+      {
+        "pair": [
+          13,
+          3
+        ],
+        "paid_gain_bits": [
+          32.37852400435166,
+          32.37852400435167
+        ],
+        "bytes": 326
+      },
+      {
+        "pair": [
+          12,
+          10
+        ],
+        "paid_gain_bits": [
+          61.770295342652474,
+          61.77029534265248
+        ],
+        "bytes": 332
+      },
+      {
+        "pair": [
+          4,
+          8
+        ],
+        "paid_gain_bits": [
+          50.44597416055357,
+          50.445974160553575
+        ],
+        "bytes": 337
+      },
+      {
+        "pair": [
+          4,
+          12
+        ],
+        "paid_gain_bits": [
+          26.327047717739287,
+          26.327047717739287
+        ],
+        "bytes": 342
+      },
+      {
+        "pair": [
+          18,
+          10
+        ],
+        "paid_gain_bits": [
+          25.65282560633405,
+          25.652825606334055
+        ],
+        "bytes": 348
+      }
+    ],
+    "seconds": 12.072432955996192,
+    "model_bytes": 348,
+    "rows": 27,
+    "finite_grid_k_cap": 8
+  },
+  "fit_paid_gain_bits": [
+    4591.127546631044,
+    4591.127546631069
+  ],
+  "models": {
+    "composition": {
+      "path": "graphlog_rule1.composition.bin",
+      "bytes": 348,
+      "sha256": "cc40a15df5ace79608f6d78183a3f435a1299a86c6e4d9b5c7e1ef41940f6bba"
+    },
+    "prior": {
+      "path": "graphlog_rule1.prior.bin",
+      "bytes": 194,
+      "sha256": "a4042d2c63354f785d02200783071c3ac91629821c298c098df0e849fdbc9fc9"
+    },
+    "full_lookup": {
+      "path": "graphlog_rule1.full_lookup.bin",
+      "bytes": 4234,
+      "sha256": "51793ba25109e074a0e0e68b02b3567f633de05f15610abcd35ef951a037f747"
+    },
+    "full_bag": {
+      "path": "graphlog_rule1.full_bag.bin",
+      "bytes": 2023,
+      "sha256": "38ab32972e7816504ebeeb8ca8c1dca10cdfa7c6023a827d1fe27c08410deea7"
+    },
+    "matched_bag": {
+      "path": "graphlog_rule1.matched_bag.bin",
+      "bytes": 1045,
+      "sha256": "7ff3fffd0cd331f6f95367fdca8919acce44ad8bc79b71ebde3dd23bb8a925dd"
+    }
+  },
+  "qualifies": true,
+  "times": {
+    "source_parse": 0.25066421500378055,
+    "structured_controls": 0.3260267229998135,
+    "control_build": 0.0007813359989086166,
+    "total": 12.923081663997436
+  },
+  "peak_RSS_KiB": 29056
+}

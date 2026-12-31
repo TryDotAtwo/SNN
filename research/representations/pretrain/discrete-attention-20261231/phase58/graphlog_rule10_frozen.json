@@ -1,0 +1,57 @@
+{
+  "scope": "GraphLog v1.0 rule_10 full TRAIN structured composition frozen one-shot official TEST; no model changes after test",
+  "world": "rule_10",
+  "train_sha256": "ff001852de03b7c274a8cbf6d4d575497802e4acd9ecfb99b163f583becda15a",
+  "models": {
+    "composition": {
+      "path": "graphlog_rule10_seed.composition.bin",
+      "bytes": 281,
+      "sha256": "8c98b023ac70782159e36ad3e985df7513e8c789af43a7f3e4e9c6e52ed0b764"
+    },
+    "prior": {
+      "path": "graphlog_rule10_seed.prior.bin",
+      "bytes": 192,
+      "sha256": "e6ee481ce7509bc55d370e3fbd63d2c587ebbfe29222eb8b6cc532272283527d"
+    },
+    "full_lookup": {
+      "path": "graphlog_rule10_seed.full_lookup.bin",
+      "bytes": 11815,
+      "sha256": "b43f03a3d1fc7a2dcf0abf5997e6ec0565614b89eefa3cb3079d66ab0b048339"
+    },
+    "full_bag": {
+      "path": "graphlog_rule10_seed.full_bag.bin",
+      "bytes": 2581,
+      "sha256": "57b292fd682dc3cc86e5a59d84fcd045311c5c481d92b334928fbcbe44398b36"
+    },
+    "matched_bag": {
+      "path": "graphlog_rule10_seed.matched_bag.bin",
+      "bytes": 951,
+      "sha256": "013f21680dcca67ae88f7a552518ad50e88cde5b8029fe2fa798c9cdeabcee31"
+    },
+    "full_composition": {
+      "path": "graphlog_rule10_directional.full_composition.bin",
+      "bytes": 467,
+      "sha256": "520cd14a88b2629436d59a607934ea5dc0387b7951bd908bf1413c48b649ae7f"
+    },
+    "full_prior": {
+      "path": "graphlog_rule10_full.full_prior.bin",
+      "bytes": 204,
+      "sha256": "4ac7bb8ffc3ab4da53d2f342111083f36db416706da956fde432dd887225211d"
+    },
+    "partial_proof": {
+      "path": "graphlog_rule10_full.partial_proof.bin",
+      "bytes": 299,
+      "sha256": "21f8cfdb151f222f8672f1ad366d4636174864aef441f5b42523278f7287d792"
+    }
+  },
+  "evaluator_sha256": {
+    "graphlog_eval_full_frozen.py": "14bcab75f83db097ec3e3abe670aa57f2ce3268e23979f561426dc3db78d38e2",
+    "graphlog_assay.py": "7e4b91daba25cdefc7dbe1513da0ff11bc4e404fae98e1450f3c7af8329de93d",
+    "binary_composition_learning.py": "73035fe3b36aa78a40bf3103c6490c717f6372bfdce6d415afc8046adb8545cc",
+    "integer_composition_chart.py": "81b8912bb9b273a6acf8c6505b1628215b6f10a28ed888e3af58664adaf795b0",
+    "partial_proof_composition.py": "0903380a4bbc16fb7f811686d7d17bbd75736081d07b0d1ce455db4198bfa744",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "certified_log_accumulation.py": "8aae9463bc4cb3ec9a73991e834e3d573f0c3bb54efe177e49fd3979d7773cfb",
+    "gcd_product_compare.py": "fb4658c59e543ec14cc12093353319896b6b3ca3f6f4b261b923f7a58a788ba6"
+  }
+}

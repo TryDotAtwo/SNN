@@ -1,0 +1,2260 @@
+{
+  "scope": "single heldout official TEST, no fit/adaptation/selection; depth from input only, structured task",
+  "world": "rule_1",
+  "test_sha256": "00ac66533b5a029e2990a4b171196e85051cb1a39a3612078b3ae778bc688bcc",
+  "test_rows": 1000,
+  "test_depths": {
+    "3": 284,
+    "5": 94,
+    "9": 34,
+    "10": 45,
+    "4": 484,
+    "8": 25,
+    "7": 24,
+    "6": 10
+  },
+  "models": {
+    "composition": {
+      "path": "graphlog_rule1.composition.bin",
+      "bytes": 348,
+      "sha256": "cc40a15df5ace79608f6d78183a3f435a1299a86c6e4d9b5c7e1ef41940f6bba"
+    },
+    "prior": {
+      "path": "graphlog_rule1.prior.bin",
+      "bytes": 194,
+      "sha256": "a4042d2c63354f785d02200783071c3ac91629821c298c098df0e849fdbc9fc9"
+    },
+    "full_lookup": {
+      "path": "graphlog_rule1.full_lookup.bin",
+      "bytes": 4234,
+      "sha256": "51793ba25109e074a0e0e68b02b3567f633de05f15610abcd35ef951a037f747"
+    },
+    "full_bag": {
+      "path": "graphlog_rule1.full_bag.bin",
+      "bytes": 2023,
+      "sha256": "38ab32972e7816504ebeeb8ca8c1dca10cdfa7c6023a827d1fe27c08410deea7"
+    },
+    "matched_bag": {
+      "path": "graphlog_rule1.matched_bag.bin",
+      "bytes": 1045,
+      "sha256": "7ff3fffd0cd331f6f95367fdca8919acce44ad8bc79b71ebde3dd23bb8a925dd"
+    }
+  },
+  "results": {
+    "composition": {
+      "all": {
+        "rows": 1000,
+        "correct": 643,
+        "accuracy": 0.643,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2905.8958740234375,
+          2906.196044921875
+        ],
+        "exact_NLL_interval": [
+          "23805099/8192",
+          "11903779/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 179
+        },
+        "nll_per_finite_answer": [
+          2.9058958740234373,
+          2.906196044921875
+        ]
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 243,
+        "accuracy": 0.8556338028169014,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          294.1474609375,
+          294.47607421875
+        ],
+        "exact_NLL_interval": [
+          "301207/1024",
+          "603087/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 568,
+          "max_factor_bits": 41
+        },
+        "nll_per_finite_answer": [
+          1.0357304962588028,
+          1.0368875852772887
+        ]
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 643,
+        "accuracy": 0.643,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2905.8958740234375,
+          2906.196044921875
+        ],
+        "exact_NLL_interval": [
+          "23805099/8192",
+          "11903779/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 179
+        },
+        "nll_per_finite_answer": [
+          2.9058958740234373,
+          2.906196044921875
+        ]
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 643,
+        "accuracy": 0.643,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2905.8958740234375,
+          2906.196044921875
+        ],
+        "exact_NLL_interval": [
+          "23805099/8192",
+          "11903779/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 179
+        },
+        "nll_per_finite_answer": [
+          2.9058958740234373,
+          2.906196044921875
+        ]
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 146,
+        "accuracy": 0.553030303030303,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          382.333984375,
+          382.638671875
+        ],
+        "exact_NLL_interval": [
+          "195755/512",
+          "195911/512"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 528,
+          "max_factor_bits": 79
+        },
+        "nll_per_finite_answer": [
+          1.4482347892992424,
+          1.4493889086174243
+        ]
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 497,
+        "accuracy": 0.6752717391304348,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2523.48193359375,
+          2523.704345703125
+        ],
+        "exact_NLL_interval": [
+          "5168091/2048",
+          "10337093/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 1472,
+          "max_factor_bits": 179
+        },
+        "nll_per_finite_answer": [
+          3.428643931513247,
+          3.428946121879246
+        ]
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          322.2548828125,
+          322.5263671875
+        ],
+        "exact_NLL_interval": [
+          "329989/1024",
+          "330267/1024"
+        ],
+        "log_certificate": {
+          "tick_bits": 10,
+          "total_abs_exponents": 188,
+          "max_factor_bits": 81
+        },
+        "nll_per_finite_answer": [
+          3.428243434175532,
+          3.431131565824468
+        ]
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          326.87109375,
+          327.13671875
+        ],
+        "exact_NLL_interval": [
+          "83679/256",
+          "83747/256"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 68,
+          "max_factor_bits": 159
+        },
+        "nll_per_finite_answer": [
+          9.613855698529411,
+          9.621668198529411
+        ]
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          444.208984375,
+          444.404296875
+        ],
+        "exact_NLL_interval": [
+          "227435/512",
+          "227535/512"
+        ],
+        "log_certificate": {
+          "tick_bits": 9,
+          "total_abs_exponents": 90,
+          "max_factor_bits": 179
+        },
+        "nll_per_finite_answer": [
+          9.87131076388889,
+          9.875651041666666
+        ]
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 400,
+        "accuracy": 0.8264462809917356,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          970.861083984375,
+          971.1484375
+        ],
+        "exact_NLL_interval": [
+          "3976647/4096",
+          "124307/128"
+        ],
+        "log_certificate": {
+          "tick_bits": 12,
+          "total_abs_exponents": 968,
+          "max_factor_bits": 60
+        },
+        "nll_per_finite_answer": [
+          2.0059113305462293,
+          2.0065050361570247
+        ]
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          243.8984375,
+          244.109375
+        ],
+        "exact_NLL_interval": [
+          "31219/128",
+          "15623/64"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 50,
+          "max_factor_bits": 140
+        },
+        "nll_per_finite_answer": [
+          9.7559375,
+          9.764375
+        ]
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          236.34765625,
+          236.53515625
+        ],
+        "exact_NLL_interval": [
+          "60505/256",
+          "60553/256"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 48,
+          "max_factor_bits": 117
+        },
+        "nll_per_finite_answer": [
+          9.847819010416666,
+          9.855631510416666
+        ]
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          66.171875,
+          66.796875
+        ],
+        "exact_NLL_interval": [
+          "4235/64",
+          "4275/64"
+        ],
+        "log_certificate": {
+          "tick_bits": 6,
+          "total_abs_exponents": 20,
+          "max_factor_bits": 98
+        },
+        "nll_per_finite_answer": [
+          6.6171875,
+          6.6796875
+        ]
+      }
+    },
+    "same_code_flat": {
+      "all": {
+        "rows": 1000,
+        "correct": 67,
+        "accuracy": 0.067,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          6649.6669921875,
+          6649.91943359375
+        ],
+        "exact_NLL_interval": [
+          "6809259/1024",
+          "13619035/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 22
+        },
+        "nll_per_finite_answer": [
+          6.6496669921875,
+          6.64991943359375
+        ]
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2079.27978515625,
+          2079.56689453125
+        ],
+        "exact_NLL_interval": [
+          "4258365/2048",
+          "4258953/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 568,
+          "max_factor_bits": 21
+        },
+        "nll_per_finite_answer": [
+          7.321407694212148,
+          7.322418642715669
+        ]
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 67,
+        "accuracy": 0.067,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          6649.6669921875,
+          6649.91943359375
+        ],
+        "exact_NLL_interval": [
+          "6809259/1024",
+          "13619035/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 22
+        },
+        "nll_per_finite_answer": [
+          6.6496669921875,
+          6.64991943359375
+        ]
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 67,
+        "accuracy": 0.067,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          6649.6669921875,
+          6649.91943359375
+        ],
+        "exact_NLL_interval": [
+          "6809259/1024",
+          "13619035/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 22
+        },
+        "nll_per_finite_answer": [
+          6.6496669921875,
+          6.64991943359375
+        ]
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 30,
+        "accuracy": 0.11363636363636363,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2084.34033203125,
+          2084.61474609375
+        ],
+        "exact_NLL_interval": [
+          "4268729/2048",
+          "4269291/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 528,
+          "max_factor_bits": 20
+        },
+        "nll_per_finite_answer": [
+          7.895228530421401,
+          7.896267977627841
+        ]
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 37,
+        "accuracy": 0.050271739130434784,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          4565.2813720703125,
+          4565.4656982421875
+        ],
+        "exact_NLL_interval": [
+          "37398785/8192",
+          "37400295/8192"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 1472,
+          "max_factor_bits": 22
+        },
+        "nll_per_finite_answer": [
+          6.20282795118249,
+          6.203078394350798
+        ]
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          670.50390625,
+          670.69921875
+        ],
+        "exact_NLL_interval": [
+          "171649/256",
+          "171699/256"
+        ],
+        "log_certificate": {
+          "tick_bits": 10,
+          "total_abs_exponents": 188,
+          "max_factor_bits": 22
+        },
+        "nll_per_finite_answer": [
+          7.1330202792553195,
+          7.13509807180851
+        ]
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          332.90625,
+          333.171875
+        ],
+        "exact_NLL_interval": [
+          "10653/32",
+          "21323/64"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 68,
+          "max_factor_bits": 22
+        },
+        "nll_per_finite_answer": [
+          9.791360294117647,
+          9.799172794117647
+        ]
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          458.857421875,
+          459.033203125
+        ],
+        "exact_NLL_interval": [
+          "234935/512",
+          "235025/512"
+        ],
+        "log_certificate": {
+          "tick_bits": 9,
+          "total_abs_exponents": 90,
+          "max_factor_bits": 22
+        },
+        "nll_per_finite_answer": [
+          10.196831597222221,
+          10.200737847222221
+        ]
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 62,
+        "accuracy": 0.128099173553719,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2583.330810546875,
+          2583.577392578125
+        ],
+        "exact_NLL_interval": [
+          "10581323/4096",
+          "10582333/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 12,
+          "total_abs_exponents": 968,
+          "max_factor_bits": 20
+        },
+        "nll_per_finite_answer": [
+          5.337460352369576,
+          5.3379698193762914
+        ]
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          232.640625,
+          232.89453125
+        ],
+        "exact_NLL_interval": [
+          "14889/64",
+          "59621/256"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 50,
+          "max_factor_bits": 22
+        },
+        "nll_per_finite_answer": [
+          9.305625,
+          9.31578125
+        ]
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          241.90234375,
+          242.08984375
+        ],
+        "exact_NLL_interval": [
+          "61927/256",
+          "61975/256"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 48,
+          "max_factor_bits": 21
+        },
+        "nll_per_finite_answer": [
+          10.079264322916666,
+          10.087076822916666
+        ]
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 5,
+        "accuracy": 0.5,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          49.453125,
+          49.765625
+        ],
+        "exact_NLL_interval": [
+          "3165/64",
+          "3185/64"
+        ],
+        "log_certificate": {
+          "tick_bits": 6,
+          "total_abs_exponents": 20,
+          "max_factor_bits": 20
+        },
+        "nll_per_finite_answer": [
+          4.9453125,
+          4.9765625
+        ]
+      }
+    },
+    "matched_prior": {
+      "all": {
+        "rows": 1000,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          5057.207275390625,
+          5057.442626953125
+        ],
+        "exact_NLL_interval": [
+          "20714321/4096",
+          "20715285/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 1928,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          5.057207275390625,
+          5.057442626953125
+        ]
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          1172.61474609375,
+          1172.89208984375
+        ],
+        "exact_NLL_interval": [
+          "2401515/2048",
+          "2402083/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 568,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          4.128925162301937,
+          4.129901724801937
+        ]
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          5057.207275390625,
+          5057.442626953125
+        ],
+        "exact_NLL_interval": [
+          "20714321/4096",
+          "20715285/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 1928,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          5.057207275390625,
+          5.057442626953125
+        ]
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          5057.207275390625,
+          5057.442626953125
+        ],
+        "exact_NLL_interval": [
+          "20714321/4096",
+          "20715285/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 1928,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          5.057207275390625,
+          5.057442626953125
+        ]
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          902.63330078125,
+          902.89111328125
+        ],
+        "exact_NLL_interval": [
+          "1848593/2048",
+          "1849121/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 528,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          3.4190655332623106,
+          3.4200420957623106
+        ]
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          4154.516845703125,
+          4154.687744140625
+        ],
+        "exact_NLL_interval": [
+          "17016901/4096",
+          "17017601/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 1400,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          5.644723975140115,
+          5.64495617410411
+        ]
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          478.6953125,
+          478.87890625
+        ],
+        "exact_NLL_interval": [
+          "61273/128",
+          "122593/256"
+        ],
+        "log_certificate": {
+          "tick_bits": 10,
+          "total_abs_exponents": 188,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          5.092503324468085,
+          5.094456449468085
+        ]
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          322.90625,
+          323.1015625
+        ],
+        "exact_NLL_interval": [
+          "10333/32",
+          "41357/128"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 50,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          9.497242647058824,
+          9.502987132352942
+        ]
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          437.0234375,
+          437.2734375
+        ],
+        "exact_NLL_interval": [
+          "55939/128",
+          "55971/128"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 64,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          9.711631944444445,
+          9.7171875
+        ]
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2105.068603515625,
+          2105.304931640625
+        ],
+        "exact_NLL_interval": [
+          "8622361/4096",
+          "8623329/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 12,
+          "total_abs_exponents": 968,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          4.349315296519887,
+          4.349803577769887
+        ]
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          241.9453125,
+          242.21875
+        ],
+        "exact_NLL_interval": [
+          "30969/128",
+          "7751/32"
+        ],
+        "log_certificate": {
+          "tick_bits": 7,
+          "total_abs_exponents": 35,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          9.6778125,
+          9.68875
+        ]
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          231.1328125,
+          231.40625
+        ],
+        "exact_NLL_interval": [
+          "29585/128",
+          "7405/32"
+        ],
+        "log_certificate": {
+          "tick_bits": 7,
+          "total_abs_exponents": 35,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          9.630533854166666,
+          9.641927083333334
+        ]
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          66.796875,
+          67.109375
+        ],
+        "exact_NLL_interval": [
+          "4275/64",
+          "4295/64"
+        ],
+        "log_certificate": {
+          "tick_bits": 6,
+          "total_abs_exponents": 20,
+          "max_factor_bits": 12
+        },
+        "nll_per_finite_answer": [
+          6.6796875,
+          6.7109375
+        ]
+      }
+    },
+    "matched_bag": {
+      "all": {
+        "rows": 1000,
+        "correct": 182,
+        "accuracy": 0.182,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 19,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          9040.986450195312,
+          9041.293090820312
+        ],
+        "exact_NLL_interval": [
+          "74063761/8192",
+          "74066273/8192"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 9637
+        },
+        "nll_per_finite_answer": [
+          9.040986450195312,
+          9.041293090820313
+        ]
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 34,
+        "accuracy": 0.11971830985915492,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 7,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2584.14697265625,
+          2584.49560546875
+        ],
+        "exact_NLL_interval": [
+          "5292333/2048",
+          "5293047/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 568,
+          "max_factor_bits": 6822
+        },
+        "nll_per_finite_answer": [
+          9.099109058648768,
+          9.100336638974472
+        ]
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 182,
+        "accuracy": 0.182,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 19,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          9040.986450195312,
+          9041.293090820312
+        ],
+        "exact_NLL_interval": [
+          "74063761/8192",
+          "74066273/8192"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 9637
+        },
+        "nll_per_finite_answer": [
+          9.040986450195312,
+          9.041293090820313
+        ]
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 182,
+        "accuracy": 0.182,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 19,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          9040.986450195312,
+          9041.293090820312
+        ],
+        "exact_NLL_interval": [
+          "74063761/8192",
+          "74066273/8192"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 9637
+        },
+        "nll_per_finite_answer": [
+          9.040986450195312,
+          9.041293090820313
+        ]
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 72,
+        "accuracy": 0.2727272727272727,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2228.9365234375,
+          2229.25537109375
+        ],
+        "exact_NLL_interval": [
+          "2282431/1024",
+          "4565515/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 528,
+          "max_factor_bits": 5461
+        },
+        "nll_per_finite_answer": [
+          8.442941376657197,
+          8.444149132930871
+        ]
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 110,
+        "accuracy": 0.14945652173913043,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 19,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          6811.923095703125,
+          6812.1517333984375
+        ],
+        "exact_NLL_interval": [
+          "27901637/4096",
+          "55805147/8192"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 1472,
+          "max_factor_bits": 9637
+        },
+        "nll_per_finite_answer": [
+          9.255330293074898,
+          9.255640942117441
+        ]
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 32,
+        "accuracy": 0.3404255319148936,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          530.1826171875,
+          530.423828125
+        ],
+        "exact_NLL_interval": [
+          "542907/1024",
+          "271577/512"
+        ],
+        "log_certificate": {
+          "tick_bits": 10,
+          "total_abs_exponents": 188,
+          "max_factor_bits": 7004
+        },
+        "nll_per_finite_answer": [
+          5.64024060837766,
+          5.642806682180851
+        ]
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 7,
+        "accuracy": 0.20588235294117646,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          365.99609375,
+          366.3359375
+        ],
+        "exact_NLL_interval": [
+          "93695/256",
+          "46891/128"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 68,
+          "max_factor_bits": 7939
+        },
+        "nll_per_finite_answer": [
+          10.764590992647058,
+          10.774586397058824
+        ]
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 7,
+        "accuracy": 0.15555555555555556,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          630.427734375,
+          630.640625
+        ],
+        "exact_NLL_interval": [
+          "322779/512",
+          "40361/64"
+        ],
+        "log_certificate": {
+          "tick_bits": 9,
+          "total_abs_exponents": 90,
+          "max_factor_bits": 9637
+        },
+        "nll_per_finite_answer": [
+          14.009505208333334,
+          14.014236111111112
+        ]
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 100,
+        "accuracy": 0.2066115702479339,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 7,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          3912.37060546875,
+          3912.673583984375
+        ],
+        "exact_NLL_interval": [
+          "8012535/2048",
+          "16026311/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 12,
+          "total_abs_exponents": 968,
+          "max_factor_bits": 4472
+        },
+        "nll_per_finite_answer": [
+          8.083410341877583,
+          8.08403633054623
+        ]
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 3,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          414.61328125,
+          414.8515625
+        ],
+        "exact_NLL_interval": [
+          "106141/256",
+          "53101/128"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 50,
+          "max_factor_bits": 7486
+        },
+        "nll_per_finite_answer": [
+          16.58453125,
+          16.5940625
+        ]
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          522.625,
+          522.875
+        ],
+        "exact_NLL_interval": [
+          "4181/8",
+          "4183/8"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 48,
+          "max_factor_bits": 9270
+        },
+        "nll_per_finite_answer": [
+          21.776041666666668,
+          21.786458333333332
+        ]
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 2,
+        "accuracy": 0.2,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          79.609375,
+          79.984375
+        ],
+        "exact_NLL_interval": [
+          "5095/64",
+          "5119/64"
+        ],
+        "log_certificate": {
+          "tick_bits": 6,
+          "total_abs_exponents": 20,
+          "max_factor_bits": 5969
+        },
+        "nll_per_finite_answer": [
+          7.9609375,
+          7.9984375
+        ]
+      }
+    },
+    "full_lookup": {
+      "all": {
+        "rows": 1000,
+        "correct": 71,
+        "accuracy": 0.071,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1000,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          3907.41455078125,
+          3907.65869140625
+        ],
+        "exact_NLL_interval": [
+          "8002385/2048",
+          "8002885/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.90741455078125,
+          3.90765869140625
+        ]
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 20,
+        "accuracy": 0.07042253521126761,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 284,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          1109.48388671875,
+          1109.76123046875
+        ],
+        "exact_NLL_interval": [
+          "2272223/2048",
+          "2272791/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 568,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.9066334039392605,
+          3.9076099664392605
+        ]
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 71,
+        "accuracy": 0.071,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1000,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          3907.41455078125,
+          3907.65869140625
+        ],
+        "exact_NLL_interval": [
+          "8002385/2048",
+          "8002885/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.90741455078125,
+          3.90765869140625
+        ]
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 71,
+        "accuracy": 0.071,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 1000,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          3907.41455078125,
+          3907.65869140625
+        ],
+        "exact_NLL_interval": [
+          "8002385/2048",
+          "8002885/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.90741455078125,
+          3.90765869140625
+        ]
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 31,
+        "accuracy": 0.11742424242424243,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 264,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          1030.98486328125,
+          1031.24267578125
+        ],
+        "exact_NLL_interval": [
+          "2111457/2048",
+          "2111985/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 528,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.905245694247159,
+          3.906222256747159
+        ]
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 40,
+        "accuracy": 0.05434782608695652,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 736,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2876.3399658203125,
+          2876.5196533203125
+        ],
+        "exact_NLL_interval": [
+          "23562977/8192",
+          "23564449/8192"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 1472,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.90807060573412,
+          3.90831474635912
+        ]
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 12,
+        "accuracy": 0.1276595744680851,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 94,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          367.2099609375,
+          367.3935546875
+        ],
+        "exact_NLL_interval": [
+          "376023/1024",
+          "376211/1024"
+        ],
+        "log_certificate": {
+          "tick_bits": 10,
+          "total_abs_exponents": 188,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.906488946143617,
+          3.908442071143617
+        ]
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 34,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          132.8125,
+          133.078125
+        ],
+        "exact_NLL_interval": [
+          "2125/16",
+          "8517/64"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 68,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.90625,
+          3.9140625
+        ]
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 45,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          175.78125,
+          175.95703125
+        ],
+        "exact_NLL_interval": [
+          "5625/32",
+          "45045/256"
+        ],
+        "log_certificate": {
+          "tick_bits": 9,
+          "total_abs_exponents": 90,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.90625,
+          3.91015625
+        ]
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 39,
+        "accuracy": 0.08057851239669421,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 484,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          1891.08984375,
+          1891.326171875
+        ],
+        "exact_NLL_interval": [
+          "484119/256",
+          "968359/512"
+        ],
+        "log_certificate": {
+          "tick_bits": 12,
+          "total_abs_exponents": 968,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.9072104209710745,
+          3.9076987022210745
+        ]
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 25,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          97.65625,
+          97.8515625
+        ],
+        "exact_NLL_interval": [
+          "3125/32",
+          "12525/128"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 50,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.90625,
+          3.9140625
+        ]
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 24,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          93.75,
+          93.9375
+        ],
+        "exact_NLL_interval": [
+          "375/4",
+          "1503/16"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 48,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.90625,
+          3.9140625
+        ]
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 0,
+        "accuracy": 0.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 10,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          38.90625,
+          39.21875
+        ],
+        "exact_NLL_interval": [
+          "1245/32",
+          "1255/32"
+        ],
+        "log_certificate": {
+          "tick_bits": 6,
+          "total_abs_exponents": 20,
+          "max_factor_bits": 14
+        },
+        "nll_per_finite_answer": [
+          3.890625,
+          3.921875
+        ]
+      }
+    },
+    "full_bag": {
+      "all": {
+        "rows": 1000,
+        "correct": 337,
+        "accuracy": 0.337,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          6459.33740234375,
+          6459.64404296875
+        ],
+        "exact_NLL_interval": [
+          "13228723/2048",
+          "13229351/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 9695
+        },
+        "nll_per_finite_answer": [
+          6.45933740234375,
+          6.45964404296875
+        ]
+      },
+      "depth_3": {
+        "rows": 284,
+        "correct": 58,
+        "accuracy": 0.20422535211267606,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 284,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          1759.14697265625,
+          1759.49365234375
+        ],
+        "exact_NLL_interval": [
+          "3602733/2048",
+          "3603443/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 568,
+          "max_factor_bits": 6926
+        },
+        "nll_per_finite_answer": [
+          6.194179481183979,
+          6.195400184308979
+        ]
+      },
+      "longer_than_train": {
+        "rows": 1000,
+        "correct": 337,
+        "accuracy": 0.337,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          6459.33740234375,
+          6459.64404296875
+        ],
+        "exact_NLL_interval": [
+          "13228723/2048",
+          "13229351/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 9695
+        },
+        "nll_per_finite_answer": [
+          6.45933740234375,
+          6.45964404296875
+        ]
+      },
+      "full_descriptor_unseen": {
+        "rows": 1000,
+        "correct": 337,
+        "accuracy": 0.337,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 1000,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          6459.33740234375,
+          6459.64404296875
+        ],
+        "exact_NLL_interval": [
+          "13228723/2048",
+          "13229351/2048"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 2000,
+          "max_factor_bits": 9695
+        },
+        "nll_per_finite_answer": [
+          6.45933740234375,
+          6.45964404296875
+        ]
+      },
+      "all_adjacent_pairs_learned": {
+        "rows": 264,
+        "correct": 53,
+        "accuracy": 0.20075757575757575,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 264,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2072.54638671875,
+          2072.873046875
+        ],
+        "exact_NLL_interval": [
+          "4244575/2048",
+          "1061311/512"
+        ],
+        "log_certificate": {
+          "tick_bits": 11,
+          "total_abs_exponents": 528,
+          "max_factor_bits": 5483
+        },
+        "nll_per_finite_answer": [
+          7.85055449514678,
+          7.851791844223484
+        ]
+      },
+      "partial_or_no_pair_support": {
+        "rows": 736,
+        "correct": 284,
+        "accuracy": 0.3858695652173913,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 736,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          4386.673828125,
+          4386.9013671875
+        ],
+        "exact_NLL_interval": [
+          "2245977/512",
+          "4492187/1024"
+        ],
+        "log_certificate": {
+          "tick_bits": 13,
+          "total_abs_exponents": 1472,
+          "max_factor_bits": 9695
+        },
+        "nll_per_finite_answer": [
+          5.960154657778532,
+          5.960463814113451
+        ]
+      },
+      "depth_5": {
+        "rows": 94,
+        "correct": 48,
+        "accuracy": 0.5106382978723404,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 94,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          479.5654296875,
+          479.7900390625
+        ],
+        "exact_NLL_interval": [
+          "491075/1024",
+          "491305/1024"
+        ],
+        "log_certificate": {
+          "tick_bits": 10,
+          "total_abs_exponents": 188,
+          "max_factor_bits": 7050
+        },
+        "nll_per_finite_answer": [
+          5.101759890292553,
+          5.104149351728723
+        ]
+      },
+      "depth_9": {
+        "rows": 34,
+        "correct": 33,
+        "accuracy": 0.9705882352941176,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 34,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          2.82421875,
+          3.16015625
+        ],
+        "exact_NLL_interval": [
+          "723/256",
+          "809/256"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 68,
+          "max_factor_bits": 7932
+        },
+        "nll_per_finite_answer": [
+          0.08306525735294118,
+          0.09294577205882353
+        ]
+      },
+      "depth_10": {
+        "rows": 45,
+        "correct": 31,
+        "accuracy": 0.6888888888888889,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 45,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          203.658203125,
+          203.869140625
+        ],
+        "exact_NLL_interval": [
+          "104273/512",
+          "104381/512"
+        ],
+        "log_certificate": {
+          "tick_bits": 9,
+          "total_abs_exponents": 90,
+          "max_factor_bits": 9695
+        },
+        "nll_per_finite_answer": [
+          4.5257378472222225,
+          4.530425347222222
+        ]
+      },
+      "depth_4": {
+        "rows": 484,
+        "correct": 121,
+        "accuracy": 0.25,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 484,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          3906.4140625,
+          3906.702392578125
+        ],
+        "exact_NLL_interval": [
+          "500021/128",
+          "16001853/4096"
+        ],
+        "log_certificate": {
+          "tick_bits": 12,
+          "total_abs_exponents": 968,
+          "max_factor_bits": 4491
+        },
+        "nll_per_finite_answer": [
+          8.071103434917354,
+          8.071699158219266
+        ]
+      },
+      "depth_8": {
+        "rows": 25,
+        "correct": 22,
+        "accuracy": 0.88,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 25,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          17.73046875,
+          17.9921875
+        ],
+        "exact_NLL_interval": [
+          "4539/256",
+          "2303/128"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 50,
+          "max_factor_bits": 7515
+        },
+        "nll_per_finite_answer": [
+          0.70921875,
+          0.7196875
+        ]
+      },
+      "depth_7": {
+        "rows": 24,
+        "correct": 14,
+        "accuracy": 0.5833333333333334,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 24,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          89.00390625,
+          89.23046875
+        ],
+        "exact_NLL_interval": [
+          "22785/256",
+          "22843/256"
+        ],
+        "log_certificate": {
+          "tick_bits": 8,
+          "total_abs_exponents": 48,
+          "max_factor_bits": 9343
+        },
+        "nll_per_finite_answer": [
+          3.70849609375,
+          3.7179361979166665
+        ]
+      },
+      "depth_6": {
+        "rows": 10,
+        "correct": 10,
+        "accuracy": 1.0,
+        "unknown_answers": 0,
+        "zero_prob_answers": 0,
+        "tied_argmax": 0,
+        "finite_NLL_rows": 10,
+        "known_NLL_infinite": false,
+        "complete_known_vocab": true,
+        "finite_NLL_bits_interval": [
+          -0.03125,
+          0.40625
+        ],
+        "exact_NLL_interval": [
+          "-1/32",
+          "13/32"
+        ],
+        "log_certificate": {
+          "tick_bits": 6,
+          "total_abs_exponents": 20,
+          "max_factor_bits": 6006
+        },
+        "nll_per_finite_answer": [
+          -0.003125,
+          0.040625
+        ]
+      }
+    }
+  },
+  "routes": {
+    "exact integer chart": 1000
+  },
+  "times": {
+    "compile_and_model_read": 0.007488221999665257,
+    "source_parse": 0.04307348399743205,
+    "per_model_and_common": {
+      "common_input_features": 0.11623547599447193,
+      "composition": 0.42140600095444825,
+      "same_code_flat": 0.44613069095794344,
+      "matched_prior": 0.002661732127307914,
+      "full_lookup": 0.0014364797752932645,
+      "full_bag": 1.188126119908702,
+      "matched_bag": 1.0375057707933593
+    },
+    "exact_aggregate_score": 1.7968025070003932,
+    "total": 20.391774556999735
+  },
+  "peak_RSS_KiB": 22784
+}
