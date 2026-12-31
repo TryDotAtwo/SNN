@@ -1,0 +1,20 @@
+{
+  "scope": "both final source-trained models and validation evaluator frozen before any official validation body access; one-pass conventional transformer not optimized frontier",
+  "utc": "2026-12-31T19:04:10Z",
+  "files": {
+    "phase96_tinystories_prereg.md": "85883736e65862e5d15c3688269bcaa637d49f52324ecdd5fc3989dd639d3ed2",
+    "phase96_tinystories_fetch.py": "3f14cd62ef69663a24240535e9bab6882be68cb04e37605657cb4caa49bcc112",
+    "phase96_tinystories_train_meta.json": "34ac9932a4115e337d1a9365f73167e62708e4297fbc1898cfdcaba7fa050767",
+    "phase96_train_frozen.py": "51506b027dfc90f13f4a35bf831de8d68862cca0f541e7222bc8d77ed022d728",
+    "phase96_training_result.json": "a8ea7d5a7f229bebd2dfbf076ac6d7d2fa1ce8cf39df4508dce69bc5c0e12809",
+    "phase96_story_calibration.cpp": "aa76a5ecd1c51325db08e2d57c7180253592c8d5c44b7cadcdd254bceb2cec7b",
+    "phase96_calibrate.py": "81558c160d9cf11b26effcdcaae3992cc8a2bb85768b65aceec0a7c4c3376138",
+    "phase96_calibration_result.json": "d9f2aed558aa322c3f03a2630f4a45970143f094e5f0ed85d23443af693c0621",
+    "phase96_smoothed_selected.bin": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970",
+    "phase96_tiny_transformer.py": "87d1703bad55aa11269f72f08cc14967eb8e5c2a33164b385d3ef1bf2ffc582f",
+    "phase96_transformer_train_result.json": "c1cc60b16c888a382c4b8c8edd588cd5a952f64ad346dd97fc884bbecafb3d8e",
+    "phase96_transformer_selected.bin": "a1566ed296764a2ee5b0c2e52090f35c97bc2571b4716ac0b3bdc56a2e299d4e",
+    "phase96_validate.py": "e2a28c214e1bbd70b43f385e564843b6164690fe3aa0cfe32fe2eaf5d55e71bc",
+    "libfrozen_context_native.so": "c20fabfa5145c034a5fccbd8b082190152701acbfedc95ff6cf933372eb902a5"
+  }
+}

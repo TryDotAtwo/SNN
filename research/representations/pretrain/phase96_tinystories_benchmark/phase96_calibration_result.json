@@ -1,0 +1,220 @@
+{
+  "scope": "FIT-only leave-one-complete-story count removal, full-FIT context structure/quantization retained (not independent validation), numerical source log score and actual code",
+  "source_bytes": 5464305,
+  "docs": 6533,
+  "native_counts": "rows 11295 nodes 14853 docs 6533 bytes 5464305 matches 24855115 leaf 5464305 lo -7 hi 20",
+  "selected": {
+    "eta": "1",
+    "leave_story_count_out_NLL": 8281895.927890873,
+    "bpb": 1.515635735540178,
+    "code_bytes": 108344,
+    "paid_NLL": 9148647.927890873
+  },
+  "candidates": [
+    {
+      "eta": "0",
+      "leave_story_count_out_NLL": 8337658.442765854,
+      "bpb": 1.5258406042059978,
+      "code_bytes": 108335,
+      "paid_NLL": 9204338.442765854
+    },
+    {
+      "eta": "1/128",
+      "leave_story_count_out_NLL": 8337658.442765854,
+      "bpb": 1.5258406042059978,
+      "code_bytes": 108345,
+      "paid_NLL": 9204418.442765854
+    },
+    {
+      "eta": "1/64",
+      "leave_story_count_out_NLL": 8337577.187533154,
+      "bpb": 1.5258257340198167,
+      "code_bytes": 108344,
+      "paid_NLL": 9204329.187533155
+    },
+    {
+      "eta": "1/32",
+      "leave_story_count_out_NLL": 8336604.697304405,
+      "bpb": 1.5256477625799447,
+      "code_bytes": 108344,
+      "paid_NLL": 9203356.697304405
+    },
+    {
+      "eta": "1/16",
+      "leave_story_count_out_NLL": 8331662.217515896,
+      "bpb": 1.5247432596672215,
+      "code_bytes": 108344,
+      "paid_NLL": 9198414.217515897
+    },
+    {
+      "eta": "1/8",
+      "leave_story_count_out_NLL": 8323300.919111837,
+      "bpb": 1.5232130928108583,
+      "code_bytes": 108344,
+      "paid_NLL": 9190052.919111837
+    },
+    {
+      "eta": "1/4",
+      "leave_story_count_out_NLL": 8309043.36136519,
+      "bpb": 1.5206038757655713,
+      "code_bytes": 108344,
+      "paid_NLL": 9175795.36136519
+    },
+    {
+      "eta": "1/2",
+      "leave_story_count_out_NLL": 8291608.838448523,
+      "bpb": 1.5174132553817041,
+      "code_bytes": 108344,
+      "paid_NLL": 9158360.838448523
+    },
+    {
+      "eta": "1",
+      "leave_story_count_out_NLL": 8281895.927890873,
+      "bpb": 1.515635735540178,
+      "code_bytes": 108344,
+      "paid_NLL": 9148647.927890873
+    },
+    {
+      "eta": "2",
+      "leave_story_count_out_NLL": 8326566.749157705,
+      "bpb": 1.5238107589451366,
+      "code_bytes": 108344,
+      "paid_NLL": 9193318.749157704
+    },
+    {
+      "eta": "4",
+      "leave_story_count_out_NLL": 8472565.386686692,
+      "bpb": 1.5505293695514237,
+      "code_bytes": 108344,
+      "paid_NLL": 9339317.386686692
+    },
+    {
+      "eta": "8",
+      "leave_story_count_out_NLL": 8729608.732361427,
+      "bpb": 1.597569815806663,
+      "code_bytes": 108344,
+      "paid_NLL": 9596360.732361427
+    },
+    {
+      "eta": "16",
+      "leave_story_count_out_NLL": 9111863.0808167,
+      "bpb": 1.6675246130691277,
+      "code_bytes": 108344,
+      "paid_NLL": 9978615.0808167
+    },
+    {
+      "eta": "32",
+      "leave_story_count_out_NLL": 9642502.28048026,
+      "bpb": 1.7646347120960963,
+      "code_bytes": 108344,
+      "paid_NLL": 10509254.28048026
+    },
+    {
+      "eta": "64",
+      "leave_story_count_out_NLL": 10349335.299282582,
+      "bpb": 1.8939893178149065,
+      "code_bytes": 108344,
+      "paid_NLL": 11216087.299282582
+    },
+    {
+      "eta": "128",
+      "leave_story_count_out_NLL": 11255525.827607539,
+      "bpb": 2.059827522000975,
+      "code_bytes": 108345,
+      "paid_NLL": 12122285.827607539
+    },
+    {
+      "eta": "256",
+      "leave_story_count_out_NLL": 12374489.447876202,
+      "bpb": 2.2646044552557374,
+      "code_bytes": 108345,
+      "paid_NLL": 13241249.447876202
+    },
+    {
+      "eta": "512",
+      "leave_story_count_out_NLL": 13715064.34689303,
+      "bpb": 2.509937557821723,
+      "code_bytes": 108345,
+      "paid_NLL": 14581824.34689303
+    },
+    {
+      "eta": "1024",
+      "leave_story_count_out_NLL": 15299470.426426996,
+      "bpb": 2.7998932025988656,
+      "code_bytes": 108345,
+      "paid_NLL": 16166230.426426996
+    },
+    {
+      "eta": "2048",
+      "leave_story_count_out_NLL": 17192812.71679581,
+      "bpb": 3.1463859936068372,
+      "code_bytes": 108345,
+      "paid_NLL": 18059572.71679581
+    },
+    {
+      "eta": "4096",
+      "leave_story_count_out_NLL": 19513909.55168908,
+      "bpb": 3.571160385756117,
+      "code_bytes": 108345,
+      "paid_NLL": 20380669.55168908
+    },
+    {
+      "eta": "8192",
+      "leave_story_count_out_NLL": 22366044.554441333,
+      "bpb": 4.093117890462069,
+      "code_bytes": 108345,
+      "paid_NLL": 23232804.554441333
+    },
+    {
+      "eta": "16384",
+      "leave_story_count_out_NLL": 25707774.19314956,
+      "bpb": 4.70467409728219,
+      "code_bytes": 108346,
+      "paid_NLL": 26574542.19314956
+    },
+    {
+      "eta": "32768",
+      "leave_story_count_out_NLL": 29307505.78906161,
+      "bpb": 5.363446181913639,
+      "code_bytes": 108346,
+      "paid_NLL": 30174273.78906161
+    },
+    {
+      "eta": "65536",
+      "leave_story_count_out_NLL": 32833450.92357038,
+      "bpb": 6.008714909502742,
+      "code_bytes": 108346,
+      "paid_NLL": 33700218.92357038
+    },
+    {
+      "eta": "131072",
+      "leave_story_count_out_NLL": 35978480.5363682,
+      "bpb": 6.584273853009339,
+      "code_bytes": 108346,
+      "paid_NLL": 36845248.5363682
+    },
+    {
+      "eta": "262144",
+      "leave_story_count_out_NLL": 38541968.62531549,
+      "bpb": 7.053407272345795,
+      "code_bytes": 108346,
+      "paid_NLL": 39408736.62531549
+    },
+    {
+      "eta": "524288",
+      "leave_story_count_out_NLL": 40457567.16794684,
+      "bpb": 7.4039730886081285,
+      "code_bytes": 108346,
+      "paid_NLL": 41324335.16794684
+    },
+    {
+      "eta": "1048576",
+      "leave_story_count_out_NLL": 41775556.366116144,
+      "bpb": 7.645172874888233,
+      "code_bytes": 108346,
+      "paid_NLL": 42642324.366116144
+    }
+  ],
+  "sha": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970",
+  "seconds": 27.786015538003994
+}

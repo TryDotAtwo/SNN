@@ -1,0 +1,79 @@
+{
+  "scope": "prospective same official valid document bytes, frozen FNG2 and actual decoded fp16 byte Transformer, no validation tuning; native exact directed FNG log bounds and stable numerical transformer logits; same train bytes and near same physical storage but different training times/operations",
+  "raw_bytes": 248652,
+  "docs": 287,
+  "raw_sha": "87acbe1b89db2fc1634652afdde0ef611cdcd2ded0a97341a58793e0f552d8c4",
+  "FNG2_code_bytes": 108344,
+  "FNG2_raw_NLL_bounds": [
+    364506.2870025635,
+    364507.23553466797
+  ],
+  "FNG2_bpb_bounds": [
+    1.4659294395482982,
+    1.4659332542455639
+  ],
+  "FNG2_full_code_paid_bpb_bounds": [
+    4.951732891762638,
+    4.951736706459903
+  ],
+  "FNG2_score_s": 1.0094951089995448,
+  "FNG2_native": {
+    "ticks": 19,
+    "events": 248652,
+    "docs": 287,
+    "pairs": 25842,
+    "route": 1,
+    "chunks": 1,
+    "goto_dense": 0,
+    "lookups": 455299,
+    "failures": 206647,
+    "exact_word": 25842,
+    "wide_interval": 0,
+    "memo_hits": 0,
+    "log_calls": 65290,
+    "log_hits": 0,
+    "named_scratch": 23385164,
+    "prepare": 8.0038e-05,
+    "scan": 0.103979037,
+    "score": 0.04594008,
+    "total": 0.150886583,
+    "raw_ticks": [
+      191106272200,
+      191106769504
+    ],
+    "paid_ticks": [
+      645533944776,
+      645534442080
+    ],
+    "python_packet_seconds": 0.0009613830043235794,
+    "full_seconds": 0.15196770100737922
+  },
+  "FNG2_preparation": {
+    "rows": 11295,
+    "nodes": 14853,
+    "edges": 14852,
+    "weights": 43395,
+    "maxdepth": 15,
+    "maxchain": 9,
+    "word_rows": 11295,
+    "wide_rows": 0,
+    "named": 3121696,
+    "peak_named": 4898656,
+    "memo": 0,
+    "log_cache": 0,
+    "dense_bytes": 0,
+    "seconds": 0.025810447,
+    "python_packet_bytes": 1194648,
+    "python_decode_seconds": 0.810031508008251,
+    "full_seconds": 0.8360856930084992
+  },
+  "transformer_code_bytes": 99724,
+  "transformer_raw_NLL": 756154.8344964201,
+  "transformer_bpb": 3.041016498948008,
+  "transformer_full_code_paid_bpb": 6.249484558726333,
+  "transformer_decode_s": 0.010662172004231252,
+  "transformer_score_s": 7.389666151997517,
+  "transformer_context_chunk": 512,
+  "peak_rss_kib": 561812,
+  "freeze_sha": "71f2abeb43d20fadf2b259cc64aaec86e8796904e1da227fe5653296baf7bf0e"
+}

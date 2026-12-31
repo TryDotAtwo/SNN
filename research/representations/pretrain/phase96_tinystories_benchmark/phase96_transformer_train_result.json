@@ -1,0 +1,1879 @@
+{
+  "scope": "conventional two-layer byte Transformer, matched exact source bytes one complete pass, physical fp16 checkpoint budget matched to source discrete FNG1, source-only adaptive batch, no validation",
+  "source_bytes": 5464305,
+  "docs": 6533,
+  "source_targets_exposed": 5464305,
+  "model_bytes": 99724,
+  "discrete_budget_bytes": 108335,
+  "params": 49800,
+  "width": 40,
+  "heads": 5,
+  "layers": 2,
+  "context": 512,
+  "median_story_bytes": 775,
+  "train_NLL_bits": 21850903.441846233,
+  "train_bpb_online": 3.9988440326530514,
+  "seconds": 235.8626611619984,
+  "all_in_seconds": 289.0452010070003,
+  "threads": 2,
+  "peak_rss_kib": 1953124,
+  "prior_stopped_attempt": "slow initial B1 selector, at least45347 targets/66.878s; variance and measured source pilot corrected before any validation",
+  "pilot_seconds": 49.87076983500447,
+  "pilots": [
+    {
+      "threads": 1,
+      "batch": 1,
+      "targets": 512,
+      "seconds": 0.0471950100036338,
+      "rate": 10848.60454443337,
+      "rss_kib": 386644
+    },
+    {
+      "threads": 1,
+      "batch": 2,
+      "targets": 1024,
+      "seconds": 0.07345882299705409,
+      "rate": 13939.78229192517,
+      "rss_kib": 392916
+    },
+    {
+      "threads": 1,
+      "batch": 4,
+      "targets": 2048,
+      "seconds": 0.15906781899684574,
+      "rate": 12875.011507139676,
+      "rss_kib": 405392
+    },
+    {
+      "threads": 1,
+      "batch": 8,
+      "targets": 4096,
+      "seconds": 0.31243712500145193,
+      "rate": 13109.837699284186,
+      "rss_kib": 429012
+    },
+    {
+      "threads": 1,
+      "batch": 16,
+      "targets": 8192,
+      "seconds": 0.5839404330035904,
+      "rate": 14028.828176639774,
+      "rss_kib": 475520
+    },
+    {
+      "threads": 1,
+      "batch": 32,
+      "targets": 16384,
+      "seconds": 0.8611137780098943,
+      "rate": 19026.52171919115,
+      "rss_kib": 565900
+    },
+    {
+      "threads": 1,
+      "batch": 64,
+      "targets": 32768,
+      "seconds": 1.5816174579958897,
+      "rate": 20718.031300388666,
+      "rss_kib": 759444
+    },
+    {
+      "threads": 1,
+      "batch": 128,
+      "targets": 65536,
+      "seconds": 2.8358653750037774,
+      "rate": 23109.700685249456,
+      "rss_kib": 1125916
+    },
+    {
+      "threads": 1,
+      "batch": 256,
+      "targets": 131072,
+      "seconds": 6.910427390001132,
+      "rate": 18967.2783755244,
+      "rss_kib": 1879688
+    },
+    {
+      "threads": 2,
+      "batch": 1,
+      "targets": 512,
+      "seconds": 0.04208855298929848,
+      "rate": 12164.827812687743,
+      "rss_kib": 1879688
+    },
+    {
+      "threads": 2,
+      "batch": 2,
+      "targets": 1024,
+      "seconds": 0.07663314799719956,
+      "rate": 13362.36376505661,
+      "rss_kib": 1879688
+    },
+    {
+      "threads": 2,
+      "batch": 4,
+      "targets": 2048,
+      "seconds": 0.09921370599477086,
+      "rate": 20642.309240095732,
+      "rss_kib": 1879688
+    },
+    {
+      "threads": 2,
+      "batch": 8,
+      "targets": 4096,
+      "seconds": 0.18200036700000055,
+      "rate": 22505.449123627248,
+      "rss_kib": 1879688
+    },
+    {
+      "threads": 2,
+      "batch": 16,
+      "targets": 8192,
+      "seconds": 0.37834235199261457,
+      "rate": 21652.34729037132,
+      "rss_kib": 1879688
+    },
+    {
+      "threads": 2,
+      "batch": 32,
+      "targets": 16384,
+      "seconds": 0.46159638999961317,
+      "rate": 35494.211729025286,
+      "rss_kib": 1879688
+    },
+    {
+      "threads": 2,
+      "batch": 64,
+      "targets": 32768,
+      "seconds": 0.8997096020029858,
+      "rate": 36420.640534512444,
+      "rss_kib": 1879688
+    },
+    {
+      "threads": 2,
+      "batch": 128,
+      "targets": 65536,
+      "seconds": 2.241704825006309,
+      "rate": 29234.892689235105,
+      "rss_kib": 1879688
+    },
+    {
+      "threads": 2,
+      "batch": 256,
+      "targets": 131072,
+      "seconds": 4.734115554994787,
+      "rate": 27686.692155562378,
+      "rss_kib": 1901976
+    },
+    {
+      "threads": 4,
+      "batch": 1,
+      "targets": 512,
+      "seconds": 0.041331635002279654,
+      "rate": 12387.60576424718,
+      "rss_kib": 1901976
+    },
+    {
+      "threads": 4,
+      "batch": 2,
+      "targets": 1024,
+      "seconds": 0.07472956299898215,
+      "rate": 13702.743049814802,
+      "rss_kib": 1901976
+    },
+    {
+      "threads": 4,
+      "batch": 4,
+      "targets": 2048,
+      "seconds": 0.1359168120106915,
+      "rate": 15068.04029393288,
+      "rss_kib": 1901976
+    },
+    {
+      "threads": 4,
+      "batch": 8,
+      "targets": 4096,
+      "seconds": 0.2044441540056141,
+      "rate": 20034.81107064339,
+      "rss_kib": 1901976
+    },
+    {
+      "threads": 4,
+      "batch": 16,
+      "targets": 8192,
+      "seconds": 0.4429933759965934,
+      "rate": 18492.375831965026,
+      "rss_kib": 1901976
+    },
+    {
+      "threads": 4,
+      "batch": 32,
+      "targets": 16384,
+      "seconds": 0.7351128680020338,
+      "rate": 22287.73391565045,
+      "rss_kib": 1901976
+    },
+    {
+      "threads": 4,
+      "batch": 64,
+      "targets": 32768,
+      "seconds": 1.3656914949970087,
+      "rate": 23993.705840623817,
+      "rss_kib": 1901976
+    },
+    {
+      "threads": 4,
+      "batch": 128,
+      "targets": 65536,
+      "seconds": 2.312037847994361,
+      "rate": 28345.556737685307,
+      "rss_kib": 1901976
+    },
+    {
+      "threads": 4,
+      "batch": 256,
+      "targets": 131072,
+      "seconds": 4.362530688988045,
+      "rate": 30044.946235187206,
+      "rss_kib": 1945916
+    },
+    {
+      "threads": 8,
+      "batch": 1,
+      "targets": 512,
+      "seconds": 0.3338570689957123,
+      "rate": 1533.5904120292134,
+      "rss_kib": 1945916
+    },
+    {
+      "threads": 8,
+      "batch": 2,
+      "targets": 1024,
+      "seconds": 0.7654305059986655,
+      "rate": 1337.8092354236342,
+      "rss_kib": 1945916
+    },
+    {
+      "threads": 8,
+      "batch": 4,
+      "targets": 2048,
+      "seconds": 1.013035381998634,
+      "rate": 2021.6470583282762,
+      "rss_kib": 1945916
+    },
+    {
+      "threads": 8,
+      "batch": 8,
+      "targets": 4096,
+      "seconds": 1.7436548120022053,
+      "rate": 2349.088805769212,
+      "rss_kib": 1945916
+    },
+    {
+      "threads": 8,
+      "batch": 16,
+      "targets": 8192,
+      "seconds": 1.7945730929932324,
+      "rate": 4564.873970296897,
+      "rss_kib": 1945916
+    },
+    {
+      "threads": 8,
+      "batch": 32,
+      "targets": 16384,
+      "seconds": 1.519781516995863,
+      "rate": 10780.496944314791,
+      "rss_kib": 1945916
+    },
+    {
+      "threads": 8,
+      "batch": 64,
+      "targets": 32768,
+      "seconds": 1.70497485800297,
+      "rate": 19219.05173333818,
+      "rss_kib": 1945916
+    },
+    {
+      "threads": 8,
+      "batch": 128,
+      "targets": 65536,
+      "seconds": 2.8959127370035276,
+      "rate": 22630.516162517975,
+      "rss_kib": 1945916
+    },
+    {
+      "threads": 8,
+      "batch": 256,
+      "targets": 131072,
+      "seconds": 5.825033860004623,
+      "rate": 22501.500102850212,
+      "rss_kib": 1953124
+    }
+  ],
+  "optimizer": {
+    "name": "AdamW",
+    "defaults": {
+      "lr": "0.001",
+      "betas": "(0.9, 0.999)",
+      "eps": "1e-08",
+      "weight_decay": "0.01",
+      "amsgrad": "False",
+      "maximize": "False",
+      "foreach": "None",
+      "capturable": "False",
+      "differentiable": "False",
+      "fused": "None",
+      "decoupled_weight_decay": "True"
+    }
+  },
+  "sha": "a1566ed296764a2ee5b0c2e52090f35c97bc2571b4716ac0b3bdc56a2e299d4e",
+  "steps": 221,
+  "batch_history": [
+    {
+      "batch": 64,
+      "targets": 23249,
+      "seconds": 1.2054242320009507,
+      "rate": 19286.985762189044,
+      "total_targets": 23249
+    },
+    {
+      "batch": 64,
+      "targets": 24845,
+      "seconds": 1.0525587129959604,
+      "rate": 23604.38395809978,
+      "total_targets": 48094
+    },
+    {
+      "batch": 64,
+      "targets": 25541,
+      "seconds": 1.177204712992534,
+      "rate": 21696.311370579762,
+      "total_targets": 73635
+    },
+    {
+      "batch": 64,
+      "targets": 25166,
+      "seconds": 1.3524780800071312,
+      "rate": 18607.32559884986,
+      "total_targets": 98801
+    },
+    {
+      "batch": 64,
+      "targets": 25412,
+      "seconds": 1.3676568090013461,
+      "rate": 18580.684739584394,
+      "total_targets": 124213
+    },
+    {
+      "batch": 64,
+      "targets": 25811,
+      "seconds": 1.2014573760097846,
+      "rate": 21483.075900471893,
+      "total_targets": 150024
+    },
+    {
+      "batch": 64,
+      "targets": 25043,
+      "seconds": 1.1443629679997684,
+      "rate": 21883.790982657058,
+      "total_targets": 175067
+    },
+    {
+      "batch": 64,
+      "targets": 25211,
+      "seconds": 1.0172189059958328,
+      "rate": 24784.242458921897,
+      "total_targets": 200278
+    },
+    {
+      "batch": 64,
+      "targets": 25451,
+      "seconds": 1.0357906319986796,
+      "rate": 24571.56805028185,
+      "total_targets": 225729
+    },
+    {
+      "batch": 64,
+      "targets": 25029,
+      "seconds": 1.074908944996423,
+      "rate": 23284.762971326178,
+      "total_targets": 250758
+    },
+    {
+      "batch": 64,
+      "targets": 25592,
+      "seconds": 1.2281110109906876,
+      "rate": 20838.507081990534,
+      "total_targets": 276350
+    },
+    {
+      "batch": 64,
+      "targets": 25202,
+      "seconds": 1.2270630499988329,
+      "rate": 20538.47192287631,
+      "total_targets": 301552
+    },
+    {
+      "batch": 64,
+      "targets": 24268,
+      "seconds": 1.2415028469986282,
+      "rate": 19547.276962488362,
+      "total_targets": 325820
+    },
+    {
+      "batch": 64,
+      "targets": 24732,
+      "seconds": 1.2394504830008373,
+      "rate": 19954.00408423036,
+      "total_targets": 350552
+    },
+    {
+      "batch": 64,
+      "targets": 23602,
+      "seconds": 1.1830105859989999,
+      "rate": 19950.793576432083,
+      "total_targets": 374154
+    },
+    {
+      "batch": 64,
+      "targets": 23809,
+      "seconds": 1.2294933840021258,
+      "rate": 19364.88663525727,
+      "total_targets": 397963
+    },
+    {
+      "batch": 64,
+      "targets": 25426,
+      "seconds": 1.5863567540072836,
+      "rate": 16027.920539167231,
+      "total_targets": 423389
+    },
+    {
+      "batch": 64,
+      "targets": 23813,
+      "seconds": 1.527045643000747,
+      "rate": 15594.163873979469,
+      "total_targets": 447202
+    },
+    {
+      "batch": 64,
+      "targets": 23175,
+      "seconds": 1.0785038780013565,
+      "rate": 21488.100759495694,
+      "total_targets": 470377
+    },
+    {
+      "batch": 64,
+      "targets": 23787,
+      "seconds": 1.1247438019927358,
+      "rate": 21148.816252960005,
+      "total_targets": 494164
+    },
+    {
+      "batch": 64,
+      "targets": 24094,
+      "seconds": 0.9963219199999003,
+      "rate": 24182.94681301643,
+      "total_targets": 518258
+    },
+    {
+      "batch": 64,
+      "targets": 23728,
+      "seconds": 1.2883315209910506,
+      "rate": 18417.619699118444,
+      "total_targets": 541986
+    },
+    {
+      "batch": 64,
+      "targets": 25546,
+      "seconds": 1.2549573370051803,
+      "rate": 20356.0704788282,
+      "total_targets": 567532
+    },
+    {
+      "batch": 64,
+      "targets": 27629,
+      "seconds": 1.083936798007926,
+      "rate": 25489.493530228847,
+      "total_targets": 595161
+    },
+    {
+      "batch": 64,
+      "targets": 27847,
+      "seconds": 1.0068625270068878,
+      "rate": 27657.201706355194,
+      "total_targets": 623008
+    },
+    {
+      "batch": 64,
+      "targets": 29428,
+      "seconds": 1.0276129999983823,
+      "rate": 28637.239894830374,
+      "total_targets": 652436
+    },
+    {
+      "batch": 64,
+      "targets": 28286,
+      "seconds": 1.0656288280006265,
+      "rate": 26543.951568081422,
+      "total_targets": 680722
+    },
+    {
+      "batch": 64,
+      "targets": 27161,
+      "seconds": 1.1680639629921643,
+      "rate": 23253.00742129154,
+      "total_targets": 707883
+    },
+    {
+      "batch": 64,
+      "targets": 23527,
+      "seconds": 1.1299480899906484,
+      "rate": 20821.310472939258,
+      "total_targets": 731410
+    },
+    {
+      "batch": 64,
+      "targets": 23282,
+      "seconds": 1.0528613149945159,
+      "rate": 22113.073838334796,
+      "total_targets": 754692
+    },
+    {
+      "batch": 64,
+      "targets": 23627,
+      "seconds": 1.1636471609963337,
+      "rate": 20304.26472210887,
+      "total_targets": 778319
+    },
+    {
+      "batch": 64,
+      "targets": 27721,
+      "seconds": 1.1929061230039224,
+      "rate": 23238.20748794065,
+      "total_targets": 806040
+    },
+    {
+      "batch": 64,
+      "targets": 28058,
+      "seconds": 1.2397630110062892,
+      "rate": 22631.744737428424,
+      "total_targets": 834098
+    },
+    {
+      "batch": 64,
+      "targets": 28782,
+      "seconds": 1.100672761007445,
+      "rate": 26149.461510845293,
+      "total_targets": 862880
+    },
+    {
+      "batch": 64,
+      "targets": 28750,
+      "seconds": 1.0807193919899873,
+      "rate": 26602.6502467593,
+      "total_targets": 891630
+    },
+    {
+      "batch": 64,
+      "targets": 28562,
+      "seconds": 1.0386127329984447,
+      "rate": 27500.144271813748,
+      "total_targets": 920192
+    },
+    {
+      "batch": 64,
+      "targets": 27131,
+      "seconds": 1.1365831500006607,
+      "rate": 23870.668855142038,
+      "total_targets": 947323
+    },
+    {
+      "batch": 64,
+      "targets": 22954,
+      "seconds": 1.0597327259893063,
+      "rate": 21660.178493186995,
+      "total_targets": 970277
+    },
+    {
+      "batch": 64,
+      "targets": 23626,
+      "seconds": 1.0387666720052948,
+      "rate": 22744.279958839084,
+      "total_targets": 993903
+    },
+    {
+      "batch": 64,
+      "targets": 23133,
+      "seconds": 1.180893559998367,
+      "rate": 19589.40312963684,
+      "total_targets": 1017036
+    },
+    {
+      "batch": 64,
+      "targets": 23583,
+      "seconds": 1.073134967009537,
+      "rate": 21975.800551647124,
+      "total_targets": 1040619
+    },
+    {
+      "batch": 64,
+      "targets": 23271,
+      "seconds": 1.1191477949905675,
+      "rate": 20793.500290277687,
+      "total_targets": 1063890
+    },
+    {
+      "batch": 64,
+      "targets": 23682,
+      "seconds": 1.1287096080050105,
+      "rate": 20981.481713314937,
+      "total_targets": 1087572
+    },
+    {
+      "batch": 64,
+      "targets": 24220,
+      "seconds": 1.048638997002854,
+      "rate": 23096.604331160575,
+      "total_targets": 1111792
+    },
+    {
+      "batch": 64,
+      "targets": 25137,
+      "seconds": 1.0360078259982402,
+      "rate": 24263.330227046663,
+      "total_targets": 1136929
+    },
+    {
+      "batch": 64,
+      "targets": 23492,
+      "seconds": 0.9928179400012596,
+      "rate": 23661.94148342061,
+      "total_targets": 1160421
+    },
+    {
+      "batch": 64,
+      "targets": 23853,
+      "seconds": 1.0240665610035649,
+      "rate": 23292.431281639092,
+      "total_targets": 1184274
+    },
+    {
+      "batch": 64,
+      "targets": 23843,
+      "seconds": 1.0488106239936315,
+      "rate": 22733.37002366671,
+      "total_targets": 1208117
+    },
+    {
+      "batch": 64,
+      "targets": 21777,
+      "seconds": 1.0268453579919878,
+      "rate": 21207.672441140763,
+      "total_targets": 1229894
+    },
+    {
+      "batch": 64,
+      "targets": 21765,
+      "seconds": 1.1039838470023824,
+      "rate": 19714.962369329874,
+      "total_targets": 1251659
+    },
+    {
+      "batch": 64,
+      "targets": 23074,
+      "seconds": 1.0757411759987008,
+      "rate": 21449.397415301566,
+      "total_targets": 1274733
+    },
+    {
+      "batch": 64,
+      "targets": 21939,
+      "seconds": 1.1128877260052832,
+      "rate": 19713.578905888528,
+      "total_targets": 1296672
+    },
+    {
+      "batch": 64,
+      "targets": 24374,
+      "seconds": 1.1659413449960994,
+      "rate": 20904.99672612737,
+      "total_targets": 1321046
+    },
+    {
+      "batch": 64,
+      "targets": 24970,
+      "seconds": 1.0409771270060446,
+      "rate": 23987.078440249923,
+      "total_targets": 1346016
+    },
+    {
+      "batch": 64,
+      "targets": 24688,
+      "seconds": 1.0962838580016978,
+      "rate": 22519.714962328457,
+      "total_targets": 1370704
+    },
+    {
+      "batch": 64,
+      "targets": 24485,
+      "seconds": 1.173908203985775,
+      "rate": 20857.678579011535,
+      "total_targets": 1395189
+    },
+    {
+      "batch": 64,
+      "targets": 24702,
+      "seconds": 1.1281767210020917,
+      "rate": 21895.505854843996,
+      "total_targets": 1419891
+    },
+    {
+      "batch": 64,
+      "targets": 24262,
+      "seconds": 1.235031768999761,
+      "rate": 19644.838787952423,
+      "total_targets": 1444153
+    },
+    {
+      "batch": 64,
+      "targets": 23768,
+      "seconds": 1.1215299930045148,
+      "rate": 21192.478264738053,
+      "total_targets": 1467921
+    },
+    {
+      "batch": 64,
+      "targets": 25058,
+      "seconds": 1.0618401899992023,
+      "rate": 23598.654709065802,
+      "total_targets": 1492979
+    },
+    {
+      "batch": 64,
+      "targets": 23675,
+      "seconds": 1.0894701819925103,
+      "rate": 21730.746184077532,
+      "total_targets": 1516654
+    },
+    {
+      "batch": 64,
+      "targets": 24960,
+      "seconds": 1.1942319579975447,
+      "rate": 20900.46228695156,
+      "total_targets": 1541614
+    },
+    {
+      "batch": 64,
+      "targets": 25306,
+      "seconds": 1.1239414169976953,
+      "rate": 22515.408380979603,
+      "total_targets": 1566920
+    },
+    {
+      "batch": 64,
+      "targets": 25071,
+      "seconds": 1.130799491002108,
+      "rate": 22171.0393394166,
+      "total_targets": 1591991
+    },
+    {
+      "batch": 64,
+      "targets": 24549,
+      "seconds": 1.0734651829989161,
+      "rate": 22868.92988128222,
+      "total_targets": 1616540
+    },
+    {
+      "batch": 64,
+      "targets": 26427,
+      "seconds": 1.1343767719954485,
+      "rate": 23296.49253440993,
+      "total_targets": 1642967
+    },
+    {
+      "batch": 64,
+      "targets": 24462,
+      "seconds": 1.0178183789976174,
+      "rate": 24033.75740187657,
+      "total_targets": 1667429
+    },
+    {
+      "batch": 64,
+      "targets": 25487,
+      "seconds": 1.010385342000518,
+      "rate": 25225.0294422689,
+      "total_targets": 1692916
+    },
+    {
+      "batch": 64,
+      "targets": 24403,
+      "seconds": 1.070227218006039,
+      "rate": 22801.700040357504,
+      "total_targets": 1717319
+    },
+    {
+      "batch": 64,
+      "targets": 24539,
+      "seconds": 1.0667136590054724,
+      "rate": 23004.299038299003,
+      "total_targets": 1741858
+    },
+    {
+      "batch": 64,
+      "targets": 25286,
+      "seconds": 1.2589371130015934,
+      "rate": 20085.197059376864,
+      "total_targets": 1767144
+    },
+    {
+      "batch": 64,
+      "targets": 26314,
+      "seconds": 0.8794705770123983,
+      "rate": 29920.273273257033,
+      "total_targets": 1793458
+    },
+    {
+      "batch": 64,
+      "targets": 27073,
+      "seconds": 1.0567048299999442,
+      "rate": 25620.210328745663,
+      "total_targets": 1820531
+    },
+    {
+      "batch": 64,
+      "targets": 27537,
+      "seconds": 0.7242912759975297,
+      "rate": 38019.234681619884,
+      "total_targets": 1848068
+    },
+    {
+      "batch": 64,
+      "targets": 28896,
+      "seconds": 0.7142905820073793,
+      "rate": 40454.1243128157,
+      "total_targets": 1876964
+    },
+    {
+      "batch": 64,
+      "targets": 28420,
+      "seconds": 0.7739722599944798,
+      "rate": 36719.662278597294,
+      "total_targets": 1905384
+    },
+    {
+      "batch": 64,
+      "targets": 26893,
+      "seconds": 0.7297623269987525,
+      "rate": 36851.72419162982,
+      "total_targets": 1932277
+    },
+    {
+      "batch": 64,
+      "targets": 23562,
+      "seconds": 0.8727049760054797,
+      "rate": 26998.814774549945,
+      "total_targets": 1955839
+    },
+    {
+      "batch": 64,
+      "targets": 25810,
+      "seconds": 1.080431474998477,
+      "rate": 23888.604318970236,
+      "total_targets": 1981649
+    },
+    {
+      "batch": 64,
+      "targets": 27705,
+      "seconds": 1.0916428810014622,
+      "rate": 25379.178925789092,
+      "total_targets": 2009354
+    },
+    {
+      "batch": 64,
+      "targets": 28425,
+      "seconds": 1.530103801007499,
+      "rate": 18577.17102675225,
+      "total_targets": 2037779
+    },
+    {
+      "batch": 64,
+      "targets": 28228,
+      "seconds": 1.28966923400003,
+      "rate": 21887.78273980237,
+      "total_targets": 2066007
+    },
+    {
+      "batch": 64,
+      "targets": 28153,
+      "seconds": 0.9506712069996865,
+      "rate": 29613.813685228484,
+      "total_targets": 2094160
+    },
+    {
+      "batch": 64,
+      "targets": 26827,
+      "seconds": 0.7174322869977914,
+      "rate": 37393.075954612825,
+      "total_targets": 2120987
+    },
+    {
+      "batch": 64,
+      "targets": 23192,
+      "seconds": 0.8180484089971287,
+      "rate": 28350.40047132639,
+      "total_targets": 2144179
+    },
+    {
+      "batch": 64,
+      "targets": 22806,
+      "seconds": 0.7082202890014742,
+      "rate": 32201.84503913941,
+      "total_targets": 2166985
+    },
+    {
+      "batch": 64,
+      "targets": 23680,
+      "seconds": 0.714929713998572,
+      "rate": 33122.13709451066,
+      "total_targets": 2190665
+    },
+    {
+      "batch": 64,
+      "targets": 23297,
+      "seconds": 0.8114685859909514,
+      "rate": 28709.67576834796,
+      "total_targets": 2213962
+    },
+    {
+      "batch": 64,
+      "targets": 23320,
+      "seconds": 1.1494886799919186,
+      "rate": 20287.28112412899,
+      "total_targets": 2237282
+    },
+    {
+      "batch": 64,
+      "targets": 23805,
+      "seconds": 1.3024132199934684,
+      "rate": 18277.609313670342,
+      "total_targets": 2261087
+    },
+    {
+      "batch": 64,
+      "targets": 25586,
+      "seconds": 1.1600455050065648,
+      "rate": 22056.031327715205,
+      "total_targets": 2286673
+    },
+    {
+      "batch": 64,
+      "targets": 24761,
+      "seconds": 1.1375050990027376,
+      "rate": 21767.814510641074,
+      "total_targets": 2311434
+    },
+    {
+      "batch": 64,
+      "targets": 25066,
+      "seconds": 1.1674048699933337,
+      "rate": 21471.556821707567,
+      "total_targets": 2336500
+    },
+    {
+      "batch": 64,
+      "targets": 24557,
+      "seconds": 1.3095973140007118,
+      "rate": 18751.565643472793,
+      "total_targets": 2361057
+    },
+    {
+      "batch": 64,
+      "targets": 25435,
+      "seconds": 1.2343701350037009,
+      "rate": 20605.65083253877,
+      "total_targets": 2386492
+    },
+    {
+      "batch": 64,
+      "targets": 24685,
+      "seconds": 1.1277798700029962,
+      "rate": 21888.13673357587,
+      "total_targets": 2411177
+    },
+    {
+      "batch": 64,
+      "targets": 24691,
+      "seconds": 1.0871952460001921,
+      "rate": 22710.732125474762,
+      "total_targets": 2435868
+    },
+    {
+      "batch": 64,
+      "targets": 25833,
+      "seconds": 1.2207500020012958,
+      "rate": 21161.580960597516,
+      "total_targets": 2461701
+    },
+    {
+      "batch": 64,
+      "targets": 24507,
+      "seconds": 1.07548668301024,
+      "rate": 22786.893029122388,
+      "total_targets": 2486208
+    },
+    {
+      "batch": 64,
+      "targets": 23508,
+      "seconds": 1.2650544940115651,
+      "rate": 18582.598703281703,
+      "total_targets": 2509716
+    },
+    {
+      "batch": 64,
+      "targets": 23197,
+      "seconds": 1.5443381319928449,
+      "rate": 15020.674241894245,
+      "total_targets": 2532913
+    },
+    {
+      "batch": 64,
+      "targets": 23487,
+      "seconds": 1.2036521600093693,
+      "rate": 19513.112492414068,
+      "total_targets": 2556400
+    },
+    {
+      "batch": 64,
+      "targets": 22543,
+      "seconds": 1.1204701869864948,
+      "rate": 20119.23232034349,
+      "total_targets": 2578943
+    },
+    {
+      "batch": 64,
+      "targets": 23614,
+      "seconds": 1.1500445830024546,
+      "rate": 20533.117019124813,
+      "total_targets": 2602557
+    },
+    {
+      "batch": 64,
+      "targets": 23757,
+      "seconds": 1.0615938600094523,
+      "rate": 22378.614736702104,
+      "total_targets": 2626314
+    },
+    {
+      "batch": 64,
+      "targets": 22243,
+      "seconds": 1.0329558739904314,
+      "rate": 21533.349642587,
+      "total_targets": 2648557
+    },
+    {
+      "batch": 64,
+      "targets": 24910,
+      "seconds": 1.0846251720067812,
+      "rate": 22966.459421102445,
+      "total_targets": 2673467
+    },
+    {
+      "batch": 64,
+      "targets": 24648,
+      "seconds": 1.0669948639988434,
+      "rate": 23100.392355803055,
+      "total_targets": 2698115
+    },
+    {
+      "batch": 64,
+      "targets": 23744,
+      "seconds": 1.0393529920111177,
+      "rate": 22844.981620783186,
+      "total_targets": 2721859
+    },
+    {
+      "batch": 64,
+      "targets": 23625,
+      "seconds": 1.073569502987084,
+      "rate": 22006.02749450888,
+      "total_targets": 2745484
+    },
+    {
+      "batch": 64,
+      "targets": 25189,
+      "seconds": 0.878347477002535,
+      "rate": 28677.716575176433,
+      "total_targets": 2770673
+    },
+    {
+      "batch": 64,
+      "targets": 24452,
+      "seconds": 0.8317073289945256,
+      "rate": 29399.76497449014,
+      "total_targets": 2795125
+    },
+    {
+      "batch": 64,
+      "targets": 23291,
+      "seconds": 0.8427213850081898,
+      "rate": 27637.841419882385,
+      "total_targets": 2818416
+    },
+    {
+      "batch": 64,
+      "targets": 24129,
+      "seconds": 0.7913178480084753,
+      "rate": 30492.172090805125,
+      "total_targets": 2842545
+    },
+    {
+      "batch": 64,
+      "targets": 24382,
+      "seconds": 0.7911993980087573,
+      "rate": 30816.50474123608,
+      "total_targets": 2866927
+    },
+    {
+      "batch": 64,
+      "targets": 24180,
+      "seconds": 1.1434793610096676,
+      "rate": 21145.987260014543,
+      "total_targets": 2891107
+    },
+    {
+      "batch": 64,
+      "targets": 24540,
+      "seconds": 1.251056769004208,
+      "rate": 19615.416828392907,
+      "total_targets": 2915647
+    },
+    {
+      "batch": 64,
+      "targets": 23936,
+      "seconds": 1.2539226849912666,
+      "rate": 19088.89621864263,
+      "total_targets": 2939583
+    },
+    {
+      "batch": 64,
+      "targets": 23747,
+      "seconds": 1.1968086080014473,
+      "rate": 19841.93616359023,
+      "total_targets": 2963330
+    },
+    {
+      "batch": 64,
+      "targets": 23762,
+      "seconds": 0.9806058809917886,
+      "rate": 24231.95746691527,
+      "total_targets": 2987092
+    },
+    {
+      "batch": 64,
+      "targets": 23911,
+      "seconds": 0.765914691000944,
+      "rate": 31218.88152941896,
+      "total_targets": 3011003
+    },
+    {
+      "batch": 64,
+      "targets": 24513,
+      "seconds": 0.6978485920117237,
+      "rate": 35126.53071253627,
+      "total_targets": 3035516
+    },
+    {
+      "batch": 64,
+      "targets": 25547,
+      "seconds": 0.9922288389934693,
+      "rate": 25747.084740970877,
+      "total_targets": 3061063
+    },
+    {
+      "batch": 64,
+      "targets": 23920,
+      "seconds": 1.0085614510026062,
+      "rate": 23716.94850742237,
+      "total_targets": 3084983
+    },
+    {
+      "batch": 64,
+      "targets": 25164,
+      "seconds": 1.0032560559920967,
+      "rate": 25082.330527390543,
+      "total_targets": 3110147
+    },
+    {
+      "batch": 64,
+      "targets": 26184,
+      "seconds": 1.027203935009311,
+      "rate": 25490.556556096777,
+      "total_targets": 3136331
+    },
+    {
+      "batch": 64,
+      "targets": 26521,
+      "seconds": 1.0288410850043874,
+      "rate": 25777.547559628125,
+      "total_targets": 3162852
+    },
+    {
+      "batch": 64,
+      "targets": 25012,
+      "seconds": 1.0321851210028399,
+      "rate": 24232.08733691016,
+      "total_targets": 3187864
+    },
+    {
+      "batch": 64,
+      "targets": 25257,
+      "seconds": 1.0680100280005718,
+      "rate": 23648.654355131654,
+      "total_targets": 3213121
+    },
+    {
+      "batch": 64,
+      "targets": 25211,
+      "seconds": 1.1181472619937267,
+      "rate": 22547.11955833725,
+      "total_targets": 3238332
+    },
+    {
+      "batch": 64,
+      "targets": 25719,
+      "seconds": 1.0249917500041192,
+      "rate": 25091.909276242117,
+      "total_targets": 3264051
+    },
+    {
+      "batch": 64,
+      "targets": 25701,
+      "seconds": 1.0131298479973339,
+      "rate": 25367.923026651995,
+      "total_targets": 3289752
+    },
+    {
+      "batch": 64,
+      "targets": 24420,
+      "seconds": 1.0627856780047296,
+      "rate": 22977.35141279475,
+      "total_targets": 3314172
+    },
+    {
+      "batch": 64,
+      "targets": 25669,
+      "seconds": 1.0640079849981703,
+      "rate": 24124.818950530847,
+      "total_targets": 3339841
+    },
+    {
+      "batch": 64,
+      "targets": 23832,
+      "seconds": 1.028461645997595,
+      "rate": 23172.473268930953,
+      "total_targets": 3363673
+    },
+    {
+      "batch": 64,
+      "targets": 23788,
+      "seconds": 1.0012455039977795,
+      "rate": 23758.408806850188,
+      "total_targets": 3387461
+    },
+    {
+      "batch": 64,
+      "targets": 22912,
+      "seconds": 1.0250016930076526,
+      "rate": 22353.133810705753,
+      "total_targets": 3410373
+    },
+    {
+      "batch": 64,
+      "targets": 21586,
+      "seconds": 1.043591281006229,
+      "rate": 20684.342992197875,
+      "total_targets": 3431959
+    },
+    {
+      "batch": 64,
+      "targets": 22548,
+      "seconds": 1.0290898039966123,
+      "rate": 21910.624235544583,
+      "total_targets": 3454507
+    },
+    {
+      "batch": 64,
+      "targets": 22068,
+      "seconds": 1.1255164860049263,
+      "rate": 19606.998453067004,
+      "total_targets": 3476575
+    },
+    {
+      "batch": 64,
+      "targets": 24193,
+      "seconds": 0.7800670799915679,
+      "rate": 31013.99946304812,
+      "total_targets": 3500768
+    },
+    {
+      "batch": 64,
+      "targets": 24305,
+      "seconds": 0.7176028490066528,
+      "rate": 33869.70945508979,
+      "total_targets": 3525073
+    },
+    {
+      "batch": 64,
+      "targets": 24934,
+      "seconds": 0.7961189070047112,
+      "rate": 31319.442084111248,
+      "total_targets": 3550007
+    },
+    {
+      "batch": 64,
+      "targets": 23308,
+      "seconds": 0.7520890859887004,
+      "rate": 30991.009488402797,
+      "total_targets": 3573315
+    },
+    {
+      "batch": 64,
+      "targets": 25531,
+      "seconds": 0.8466157270013355,
+      "rate": 30156.538776369467,
+      "total_targets": 3598846
+    },
+    {
+      "batch": 64,
+      "targets": 24152,
+      "seconds": 0.7198071500024525,
+      "rate": 33553.43163779036,
+      "total_targets": 3622998
+    },
+    {
+      "batch": 64,
+      "targets": 24642,
+      "seconds": 0.8032765109965112,
+      "rate": 30676.858669040586,
+      "total_targets": 3647640
+    },
+    {
+      "batch": 64,
+      "targets": 24788,
+      "seconds": 0.9467851130029885,
+      "rate": 26181.23126310897,
+      "total_targets": 3672428
+    },
+    {
+      "batch": 64,
+      "targets": 25420,
+      "seconds": 1.2160007439961191,
+      "rate": 20904.592472914745,
+      "total_targets": 3697848
+    },
+    {
+      "batch": 64,
+      "targets": 25334,
+      "seconds": 1.1901746170042315,
+      "rate": 21285.95219394595,
+      "total_targets": 3723182
+    },
+    {
+      "batch": 64,
+      "targets": 25695,
+      "seconds": 1.106513940001605,
+      "rate": 23221.57821162445,
+      "total_targets": 3748877
+    },
+    {
+      "batch": 64,
+      "targets": 25823,
+      "seconds": 1.116129907008144,
+      "rate": 23136.195740171646,
+      "total_targets": 3774700
+    },
+    {
+      "batch": 64,
+      "targets": 23569,
+      "seconds": 1.1791614039975684,
+      "rate": 19987.933729934568,
+      "total_targets": 3798269
+    },
+    {
+      "batch": 64,
+      "targets": 22783,
+      "seconds": 1.1729555810015881,
+      "rate": 19423.58292932591,
+      "total_targets": 3821052
+    },
+    {
+      "batch": 64,
+      "targets": 24110,
+      "seconds": 1.1676913779956521,
+      "rate": 20647.57902159467,
+      "total_targets": 3845162
+    },
+    {
+      "batch": 64,
+      "targets": 24020,
+      "seconds": 1.183767230992089,
+      "rate": 20291.151310101202,
+      "total_targets": 3869182
+    },
+    {
+      "batch": 64,
+      "targets": 24862,
+      "seconds": 1.5567225919949124,
+      "rate": 15970.732439965292,
+      "total_targets": 3894044
+    },
+    {
+      "batch": 64,
+      "targets": 24002,
+      "seconds": 1.093655774006038,
+      "rate": 21946.576400434646,
+      "total_targets": 3918046
+    },
+    {
+      "batch": 64,
+      "targets": 25143,
+      "seconds": 0.8968172860040795,
+      "rate": 28035.811075886897,
+      "total_targets": 3943189
+    },
+    {
+      "batch": 64,
+      "targets": 24934,
+      "seconds": 0.8735931470000651,
+      "rate": 28541.890564988764,
+      "total_targets": 3968123
+    },
+    {
+      "batch": 64,
+      "targets": 26477,
+      "seconds": 1.044184423997649,
+      "rate": 25356.631828152622,
+      "total_targets": 3994600
+    },
+    {
+      "batch": 64,
+      "targets": 25065,
+      "seconds": 1.0419503080047434,
+      "rate": 24055.849695939523,
+      "total_targets": 4019665
+    },
+    {
+      "batch": 64,
+      "targets": 24631,
+      "seconds": 0.8090355330059538,
+      "rate": 30444.89270883327,
+      "total_targets": 4044296
+    },
+    {
+      "batch": 64,
+      "targets": 24933,
+      "seconds": 0.7744250440009637,
+      "rate": 32195.498057742272,
+      "total_targets": 4069229
+    },
+    {
+      "batch": 64,
+      "targets": 24530,
+      "seconds": 0.6862081659928663,
+      "rate": 35747.170050807894,
+      "total_targets": 4093759
+    },
+    {
+      "batch": 64,
+      "targets": 25108,
+      "seconds": 0.7195194800005993,
+      "rate": 34895.51109857246,
+      "total_targets": 4118867
+    },
+    {
+      "batch": 64,
+      "targets": 24114,
+      "seconds": 0.7589055690041278,
+      "rate": 31774.70423842527,
+      "total_targets": 4142981
+    },
+    {
+      "batch": 64,
+      "targets": 25855,
+      "seconds": 1.0694724519999,
+      "rate": 24175.47076752793,
+      "total_targets": 4168836
+    },
+    {
+      "batch": 64,
+      "targets": 25019,
+      "seconds": 1.592307491999236,
+      "rate": 15712.417435521307,
+      "total_targets": 4193855
+    },
+    {
+      "batch": 64,
+      "targets": 24949,
+      "seconds": 1.7332901899935678,
+      "rate": 14394.012118705054,
+      "total_targets": 4218804
+    },
+    {
+      "batch": 64,
+      "targets": 25379,
+      "seconds": 1.1234322050004266,
+      "rate": 22590.59326146909,
+      "total_targets": 4244183
+    },
+    {
+      "batch": 64,
+      "targets": 26096,
+      "seconds": 1.104545173002407,
+      "rate": 23626.014252604164,
+      "total_targets": 4270279
+    },
+    {
+      "batch": 64,
+      "targets": 24937,
+      "seconds": 0.8880982240079902,
+      "rate": 28079.10130419948,
+      "total_targets": 4295216
+    },
+    {
+      "batch": 64,
+      "targets": 25194,
+      "seconds": 1.1769339899910847,
+      "rate": 21406.46817430334,
+      "total_targets": 4320410
+    },
+    {
+      "batch": 64,
+      "targets": 24032,
+      "seconds": 1.3062582139973529,
+      "rate": 18397.587661063084,
+      "total_targets": 4344442
+    },
+    {
+      "batch": 64,
+      "targets": 22947,
+      "seconds": 1.3187466880044667,
+      "rate": 17400.61242142227,
+      "total_targets": 4367389
+    },
+    {
+      "batch": 64,
+      "targets": 23868,
+      "seconds": 1.4842262950114673,
+      "rate": 16081.105745276931,
+      "total_targets": 4391257
+    },
+    {
+      "batch": 64,
+      "targets": 23713,
+      "seconds": 0.7836943559959764,
+      "rate": 30257.969600742854,
+      "total_targets": 4414970
+    },
+    {
+      "batch": 64,
+      "targets": 23476,
+      "seconds": 0.783854629000416,
+      "rate": 29949.430840176286,
+      "total_targets": 4438446
+    },
+    {
+      "batch": 64,
+      "targets": 24672,
+      "seconds": 0.7348892220034031,
+      "rate": 33572.4069169785,
+      "total_targets": 4463118
+    },
+    {
+      "batch": 64,
+      "targets": 23640,
+      "seconds": 0.7650507299986202,
+      "rate": 30899.91169610757,
+      "total_targets": 4486758
+    },
+    {
+      "batch": 64,
+      "targets": 23270,
+      "seconds": 0.9659552390075987,
+      "rate": 24090.143166371858,
+      "total_targets": 4510028
+    },
+    {
+      "batch": 64,
+      "targets": 24082,
+      "seconds": 1.0538237540022237,
+      "rate": 22852.018573828034,
+      "total_targets": 4534110
+    },
+    {
+      "batch": 64,
+      "targets": 26119,
+      "seconds": 1.1929380529909395,
+      "rate": 21894.682573428126,
+      "total_targets": 4560229
+    },
+    {
+      "batch": 64,
+      "targets": 24854,
+      "seconds": 1.4995374569989508,
+      "rate": 16574.444262126486,
+      "total_targets": 4585083
+    },
+    {
+      "batch": 64,
+      "targets": 23730,
+      "seconds": 1.456667035992723,
+      "rate": 16290.613718616853,
+      "total_targets": 4608813
+    },
+    {
+      "batch": 64,
+      "targets": 24238,
+      "seconds": 1.2158224970044103,
+      "rate": 19935.47582786016,
+      "total_targets": 4633051
+    },
+    {
+      "batch": 64,
+      "targets": 27539,
+      "seconds": 1.4231830420030747,
+      "rate": 19350.286777756945,
+      "total_targets": 4660590
+    },
+    {
+      "batch": 64,
+      "targets": 29174,
+      "seconds": 1.8741872380051063,
+      "rate": 15566.214201230472,
+      "total_targets": 4689764
+    },
+    {
+      "batch": 64,
+      "targets": 28569,
+      "seconds": 1.606509842997184,
+      "rate": 17783.271060885792,
+      "total_targets": 4718333
+    },
+    {
+      "batch": 64,
+      "targets": 29199,
+      "seconds": 1.2158467820117949,
+      "rate": 24015.36150113094,
+      "total_targets": 4747532
+    },
+    {
+      "batch": 64,
+      "targets": 28522,
+      "seconds": 1.2785444549954263,
+      "rate": 22308.18012511112,
+      "total_targets": 4776054
+    },
+    {
+      "batch": 64,
+      "targets": 26417,
+      "seconds": 1.3631610249867663,
+      "rate": 19379.221908326243,
+      "total_targets": 4802471
+    },
+    {
+      "batch": 64,
+      "targets": 23362,
+      "seconds": 1.172700019000331,
+      "rate": 19921.548240371783,
+      "total_targets": 4825833
+    },
+    {
+      "batch": 64,
+      "targets": 23969,
+      "seconds": 1.200241118989652,
+      "rate": 19970.154013867483,
+      "total_targets": 4849802
+    },
+    {
+      "batch": 64,
+      "targets": 23553,
+      "seconds": 1.1609811509988504,
+      "rate": 20287.151070227257,
+      "total_targets": 4873355
+    },
+    {
+      "batch": 64,
+      "targets": 24155,
+      "seconds": 1.3128126340016024,
+      "rate": 18399.42682938144,
+      "total_targets": 4897510
+    },
+    {
+      "batch": 64,
+      "targets": 23207,
+      "seconds": 1.2460601339989807,
+      "rate": 18624.30180277237,
+      "total_targets": 4920717
+    },
+    {
+      "batch": 64,
+      "targets": 25360,
+      "seconds": 1.1829510130046401,
+      "rate": 21437.91223914403,
+      "total_targets": 4946077
+    },
+    {
+      "batch": 64,
+      "targets": 24512,
+      "seconds": 0.9792394099931698,
+      "rate": 25031.672285504697,
+      "total_targets": 4970589
+    },
+    {
+      "batch": 64,
+      "targets": 23632,
+      "seconds": 0.7209879279980669,
+      "rate": 32777.247832176414,
+      "total_targets": 4994221
+    },
+    {
+      "batch": 64,
+      "targets": 22722,
+      "seconds": 0.746322547987802,
+      "rate": 30445.281415203033,
+      "total_targets": 5016943
+    },
+    {
+      "batch": 64,
+      "targets": 21180,
+      "seconds": 0.7534122299985029,
+      "rate": 28112.10006511586,
+      "total_targets": 5038123
+    },
+    {
+      "batch": 64,
+      "targets": 23494,
+      "seconds": 0.6865831200120738,
+      "rate": 34218.726495324925,
+      "total_targets": 5061617
+    },
+    {
+      "batch": 64,
+      "targets": 23545,
+      "seconds": 0.7767176650086185,
+      "rate": 30313.460167973317,
+      "total_targets": 5085162
+    },
+    {
+      "batch": 64,
+      "targets": 28312,
+      "seconds": 0.7062996549939271,
+      "rate": 40084.96931836025,
+      "total_targets": 5113474
+    },
+    {
+      "batch": 64,
+      "targets": 28535,
+      "seconds": 0.7804386479983805,
+      "rate": 36562.77155569468,
+      "total_targets": 5142009
+    },
+    {
+      "batch": 64,
+      "targets": 25728,
+      "seconds": 0.8933022870041896,
+      "rate": 28801.000931367074,
+      "total_targets": 5167737
+    },
+    {
+      "batch": 64,
+      "targets": 22746,
+      "seconds": 1.2300349330034805,
+      "rate": 18492.157734463006,
+      "total_targets": 5190483
+    },
+    {
+      "batch": 64,
+      "targets": 22701,
+      "seconds": 1.184582864996628,
+      "rate": 19163.70789312795,
+      "total_targets": 5213184
+    },
+    {
+      "batch": 64,
+      "targets": 24004,
+      "seconds": 0.9085333269904368,
+      "rate": 26420.60482196562,
+      "total_targets": 5237188
+    },
+    {
+      "batch": 64,
+      "targets": 24898,
+      "seconds": 0.69906808900123,
+      "rate": 35615.987042939094,
+      "total_targets": 5262086
+    },
+    {
+      "batch": 64,
+      "targets": 25648,
+      "seconds": 0.684738653988461,
+      "rate": 37456.6264816594,
+      "total_targets": 5287734
+    },
+    {
+      "batch": 64,
+      "targets": 25512,
+      "seconds": 0.8501831360044889,
+      "rate": 30007.652374635312,
+      "total_targets": 5313246
+    },
+    {
+      "batch": 64,
+      "targets": 25637,
+      "seconds": 0.7572353090072284,
+      "rate": 33856.0546438482,
+      "total_targets": 5338883
+    },
+    {
+      "batch": 64,
+      "targets": 25154,
+      "seconds": 0.7082568409969099,
+      "rate": 35515.364686904235,
+      "total_targets": 5364037
+    },
+    {
+      "batch": 64,
+      "targets": 24795,
+      "seconds": 0.9122218749980675,
+      "rate": 27180.887325303975,
+      "total_targets": 5388832
+    },
+    {
+      "batch": 64,
+      "targets": 25447,
+      "seconds": 1.1692637630039826,
+      "rate": 21763.2674552605,
+      "total_targets": 5414279
+    },
+    {
+      "batch": 64,
+      "targets": 24268,
+      "seconds": 1.159362713995506,
+      "rate": 20932.189475341424,
+      "total_targets": 5438547
+    },
+    {
+      "batch": 64,
+      "targets": 24929,
+      "seconds": 0.9952521139930468,
+      "rate": 25047.9246911443,
+      "total_targets": 5463476
+    },
+    {
+      "batch": 3,
+      "targets": 829,
+      "seconds": 0.07825357299589086,
+      "rate": 10593.76547628734,
+      "total_targets": 5464305
+    }
+  ]
+}
