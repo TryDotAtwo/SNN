@@ -1,0 +1,164 @@
+{
+  "scope": "same exact byte prefix of already-scored Darwin, causal adaptive state vs pretrained canonical-token path; no matched training or prior-exposure claim",
+  "raw_bytes": 4555,
+  "sha": "5e532e0d415bf7b841207692c27768430f92ea6e3ac9c41910bce91939234e80",
+  "transformer_canonical_bpb": 0.9412051689578083,
+  "byte_models": [
+    {
+      "model": "original AIPC",
+      "raw_NLL_bits": [
+        15854.908982857405,
+        15854.908982857405
+      ],
+      "raw_bpb": [
+        3.48077035847583,
+        3.48077035847583
+      ],
+      "checkpoint_bytes": 17,
+      "full_checkpoint_paid_bpb": [
+        3.5106276581465212,
+        3.5106276581465212
+      ]
+    },
+    {
+      "model": "frozen KAT1",
+      "raw_NLL_bits": [
+        15853.549440152547,
+        15853.549440152547
+      ],
+      "raw_bpb": [
+        3.4804718858732264,
+        3.4804718858732264
+      ],
+      "checkpoint_bytes": 25,
+      "full_checkpoint_paid_bpb": [
+        3.5243796795065965,
+        3.5243796795065965
+      ]
+    },
+    {
+      "model": "frozen RKT1",
+      "raw_NLL_bits": [
+        15777.408590696903,
+        15777.408590696903
+      ],
+      "raw_bpb": [
+        3.463756002348387,
+        3.463756002348387
+      ],
+      "checkpoint_bytes": 92,
+      "full_checkpoint_paid_bpb": [
+        3.6253366829191886,
+        3.6253366829191886
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "raw": [
+        [
+          11507398108698149138,
+          84
+        ],
+        [
+          11507398108698170810,
+          84
+        ]
+      ],
+      "relative_paid": [
+        [
+          11833762958986230324,
+          -126
+        ],
+        [
+          11833762958986263556,
+          -126
+        ]
+      ],
+      "complete": [
+        [
+          16761376139667551550,
+          83
+        ],
+        [
+          16761376139667583119,
+          83
+        ]
+      ],
+      "censor": [
+        [
+          12506840155457493455,
+          82
+        ],
+        [
+          12506840155457517001,
+          82
+        ]
+      ],
+      "sign": -1,
+      "terms": 20033,
+      "ring_bytes": 544,
+      "seconds": 0.008317056
+    },
+    {
+      "raw": [
+        [
+          12687529036547155045,
+          160
+        ],
+        [
+          12687529036547178258,
+          160
+        ]
+      ],
+      "relative_paid": [
+        [
+          13047363942355141084,
+          -586
+        ],
+        [
+          13047363942355177023,
+          -586
+        ]
+      ],
+      "complete": [
+        [
+          9541683765224067515,
+          160
+        ],
+        [
+          9541683765224084973,
+          160
+        ]
+      ],
+      "censor": [
+        [
+          12583381085292350123,
+          158
+        ],
+        [
+          12583381085292373137,
+          158
+        ]
+      ],
+      "sign": -1,
+      "terms": 20033,
+      "ring_bytes": 544,
+      "seconds": 0.008317582
+    }
+  ],
+  "stats": {
+    "candidates": 2,
+    "positions": 4555,
+    "uniform_records": 20027,
+    "context_runs": 16354,
+    "pair_runs": 12388,
+    "products": 33898,
+    "propagations": 49176,
+    "wide_ratios": 0,
+    "named": 1664,
+    "seconds": 0.008317637
+  },
+  "seconds": 0.04961417699814774,
+  "rss_kib": 26216
+}

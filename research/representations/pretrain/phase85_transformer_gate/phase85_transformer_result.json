@@ -1,0 +1,293 @@
+{
+  "scope": "post-hoc practical pretrained Qwen comparison on already evaluated public Darwin text; unknown pretraining overlap, no matched training claim; exact decode canonical token path from fixed BOS, not byte-marginal",
+  "model": "Qwen/Qwen2.5-0.5B",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1",
+  "parameter_count": 494032768,
+  "weight_bytes": 988097824,
+  "dtype": "float32",
+  "bos": 151643,
+  "full_tokens": 53954,
+  "context_limit": 32768,
+  "scored_tokens": 1112,
+  "common_tokens": 1112,
+  "common_bytes": 4555,
+  "common_sha": "5e532e0d415bf7b841207692c27768430f92ea6e3ac9c41910bce91939234e80",
+  "canonical_NLL_bits": 4287.189544602817,
+  "canonical_bpb": 0.9412051689578083,
+  "budget_s": 178.608440257005,
+  "prior_attempt": "exit137 after at least255 tokens, no result saved; retry measured cap128 and rowwise FP64 reduction",
+  "load_tokenize_s": 8.108698394004023,
+  "actual_score_s": 179.4642718469986,
+  "peak_rss_kib": 3363144,
+  "threads": 8,
+  "chunks": [
+    {
+      "n": 1,
+      "seconds": 2.117066980994423,
+      "tokens_per_s": 0.4723516114404102,
+      "position": 1,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 2,
+      "seconds": 1.926459205991705,
+      "tokens_per_s": 1.0381740728168898,
+      "position": 3,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 4,
+      "seconds": 1.8512033139995765,
+      "tokens_per_s": 2.160756719561985,
+      "position": 7,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 8,
+      "seconds": 2.4171508510044077,
+      "tokens_per_s": 3.309681725770541,
+      "position": 15,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 16,
+      "seconds": 3.2320691009954317,
+      "tokens_per_s": 4.95038920890405,
+      "position": 31,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 3.097040462991572,
+      "tokens_per_s": 10.33244492036431,
+      "position": 63,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 64,
+      "seconds": 7.816390200998285,
+      "tokens_per_s": 8.187922858793067,
+      "position": 127,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 3.6830769660009537,
+      "tokens_per_s": 8.688387534498164,
+      "position": 159,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 2.629827625991311,
+      "tokens_per_s": 12.168097894985658,
+      "position": 191,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 2.0851330159930512,
+      "tokens_per_s": 15.346742751929376,
+      "position": 223,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 3.6167745209968416,
+      "tokens_per_s": 8.847662416948316,
+      "position": 255,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 3.4238885899976594,
+      "tokens_per_s": 9.34609849557689,
+      "position": 287,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.763135286004399,
+      "tokens_per_s": 6.718263933007769,
+      "position": 319,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.184142276993953,
+      "tokens_per_s": 7.647923488631945,
+      "position": 351,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.133370233001187,
+      "tokens_per_s": 7.741866369605417,
+      "position": 383,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 3.706893240014324,
+      "tokens_per_s": 8.632565851795707,
+      "position": 415,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.618128325004363,
+      "tokens_per_s": 6.929214120521383,
+      "position": 447,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.559648352005752,
+      "tokens_per_s": 7.018085064810637,
+      "position": 479,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.811183694997453,
+      "tokens_per_s": 6.6511698635146255,
+      "position": 511,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.876894026994705,
+      "tokens_per_s": 6.561553280196946,
+      "position": 543,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.186876499996288,
+      "tokens_per_s": 7.642929042695282,
+      "position": 575,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.341641726001399,
+      "tokens_per_s": 7.3704837984113505,
+      "position": 607,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.215302089010947,
+      "tokens_per_s": 7.591389495766431,
+      "position": 639,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 3.693230399003369,
+      "tokens_per_s": 8.664501410103012,
+      "position": 671,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.695432811000501,
+      "tokens_per_s": 6.815133191775233,
+      "position": 703,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.368315968007664,
+      "tokens_per_s": 7.325477422960961,
+      "position": 735,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 4.12623795599211,
+      "tokens_per_s": 7.755248325785404,
+      "position": 767,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 5.186470708998968,
+      "tokens_per_s": 6.169898914974547,
+      "position": 799,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 5.641114037003717,
+      "tokens_per_s": 5.672638381371356,
+      "position": 831,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 6.219877975992858,
+      "tokens_per_s": 5.144795464398471,
+      "position": 863,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 7.96428501700575,
+      "tokens_per_s": 4.017937571504781,
+      "position": 895,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 9.52631569300138,
+      "tokens_per_s": 3.359116056116971,
+      "position": 927,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 8.567745542008197,
+      "tokens_per_s": 3.734938186842966,
+      "position": 959,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 6.4191854469972895,
+      "tokens_per_s": 4.985056167051332,
+      "position": 991,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 5.66677516499476,
+      "tokens_per_s": 5.646950702698223,
+      "position": 1023,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 7.843698297001538,
+      "tokens_per_s": 4.079708166775467,
+      "position": 1055,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 32,
+      "seconds": 6.706901876008487,
+      "tokens_per_s": 4.771204438590106,
+      "position": 1087,
+      "rss_kib": 3363144
+    },
+    {
+      "n": 25,
+      "seconds": 6.092866815000889,
+      "tokens_per_s": 4.103158785360115,
+      "position": 1112,
+      "rss_kib": 3363144
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Practical transformer comparator — negative gate, not matched training
+Official pretrained base Qwen/Qwen2.5-0.5B revision060db6499f32faf8b98477b0a26969ef7d8b9987, 494,032,768 parameters, 988,097,824-byte safetensors. Isolated CPU FP32 runtime, actual canonical token path scoring under fixed BOS151643, stable numerical FP64 row reductions. Public-domain Darwin prefix was previously scored; pretraining exposure unknown, radically unmatched training cost. This is a practical falsification gate for claims of comparable language quality, not a controlled comparison of training methods.
+
+First adaptive attempt exited137 after at least255 tokens and no loss result; likely memory pressure, exact cause not independently observed. Retried only because a measured successful block128 existed; capped block at actual completed128 and removed full logits FP64 copy. Actual retry 1,112 canonical tokens decoding exactly to the same 4,555 raw bytes; 179.464s scoring (178.608s budget plus final operation), 8.109s load/tokenization, 3,363,144KiB peak process RSS,8 threads. Download/setup and failed attempt extra, not included in scoring time. Canonical token NLL4,287.190 bits = **0.941205 bpb**. Exact lossless token path is compatible with byte cylinder, so canonical NLL upper-bounds raw marginal NLL under stated fixed token state; no token marginal search needed to show this ordering. Numerical model scoring is not an exact directed real arithmetic certificate.
+
+On the identical exact 4,555 raw bytes, actual same-model adaptive byte likelihood:
+* original AIPC 3.480770 bpb
+* frozen KAT1 3.480472 bpb
+* frozen RKT1 3.463756 bpb; full 92B checkpoint code fee gives3.625337 bpb.
+ 
+The small pretrained transformer already predicts this prefix much better, despite its much larger model and unmatched pretraining. No 70B inference rental, no claim byte model is competitive on language quality yet. The byte models rebuild PPM/COPY occurrence history causally on each document; learned checkpoints here encode mainly structure/gates, not a large persistent semantic knowledge store. This motivates source-trained persistent representations and operations, rather than additional tiny adaptive-copy improvements. The separate whole-book physical compression result remains valid; it is not comparable language quality.
