@@ -1,0 +1,55 @@
+{
+  "scope": "PG345 pre-heldout frozen full four-arm panel, external length. No retune or candidate selection after materialization.",
+  "source_url": "https://www.gutenberg.org/cache/epub/345/pg345.txt",
+  "source_sha256": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
+  "source_bytes": 890348,
+  "body_start": 865,
+  "body_end": 871454,
+  "midpoint": 435294,
+  "fit_sha256": "b8ef3adab8359b36b9ffaad0e60689a9d6529c035263bb2af9643534ead903d1",
+  "heldout_bytes": 435294,
+  "head_cap_bytes": 299,
+  "models": [
+    {
+      "name": "base",
+      "path": "pg345_ctq.bin",
+      "sha256": "a1123cdb34c204d2d17dc3200dbd721660399ab60cda599df5e415391271eedf",
+      "bytes": 18916,
+      "residual": false
+    },
+    {
+      "name": "expanded",
+      "path": "pg345_ctq_expand299.bin",
+      "sha256": "fec6fb644c06f0bfbdd9be415a534fc9f50545d30066a0df4b231b0b567d70fa",
+      "bytes": 19215,
+      "residual": false
+    },
+    {
+      "name": "static",
+      "path": "pg345_rfa.static.bin",
+      "sha256": "a1123cdb34c204d2d17dc3200dbd721660399ab60cda599df5e415391271eedf",
+      "bytes": 18916,
+      "residual": true
+    },
+    {
+      "name": "recurrent",
+      "path": "pg345_rfa.recurrent.bin",
+      "sha256": "fa198828f977d4d32402a438f6a08cbc9f2df71f635f365ff3ff71d284d6f473",
+      "bytes": 18946,
+      "residual": true
+    }
+  ],
+  "evaluator_sha256": {
+    "frozen_ac_rfa.py": "b5b75eb9b276b602559c35351b00b7905b44f0c89a423a07dc49b6b3c1bbd5e6",
+    "frozen_ac_rfa_native.cpp": "8683b98c21c4ca47d11bae71dcec7a6eea3304bd4c074f593a56a071645d09bf",
+    "libfrozen_ac_rfa.so": "bb8a280340b2ad82fd03c77e66ce2045083be6d53d67deffec953925c3f5baca",
+    "ctw_quant_joint.py": "78c23cd9eee55664c497a2ce89e731f254656c8131f724871898545c9753998a",
+    "ctw_quant_ac.py": "4bca18e517fe53588088d3a100ee10a6d9a344ee4d1220e103137cb58c421470",
+    "ctw_quant_eval_frozen.py": "5fa6755e830954b3173aa89944ea771487eaf213dbacbec869ee80b96cc2b6b6",
+    "residual_raw.py": "eb3b7ebdc1c32c7bb2f77dee40a83833a58c6dd3f31de238a8aca5dda54908a4",
+    "ctw_mdl.py": "6c7f9e5fde51e9b16f18a4247b10690bbbfa008911cd42e80f9ed4896a26cc08",
+    "ctw_ac.py": "a485c3dde7fd9461c04856b43c6060612c73d46a6651d1a3d5095a2cfe2d2f03",
+    "ctw_expand_driver.py": "a42907b2bd01cffbfd0f87e75d8d67546dc2c1aea521bbfb8fd5e688f6de3da3",
+    "certified_log_accumulation.py": "8aae9463bc4cb3ec9a73991e834e3d573f0c3bb54efe177e49fd3979d7773cfb"
+  }
+}

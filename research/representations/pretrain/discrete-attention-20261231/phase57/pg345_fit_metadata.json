@@ -1,0 +1,12 @@
+{
+  "url": "https://www.gutenberg.org/cache/epub/345/pg345.txt",
+  "source_bytes": 890348,
+  "source_sha256": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
+  "body_start": 865,
+  "body_end": 871454,
+  "body_bytes": 870589,
+  "midpoint": 435294,
+  "fit_bytes": 435294,
+  "fit_sha256": "b8ef3adab8359b36b9ffaad0e60689a9d6529c035263bb2af9643534ead903d1",
+  "scope": "FIT only written; heldout bytes discarded, no scoring"
+}
