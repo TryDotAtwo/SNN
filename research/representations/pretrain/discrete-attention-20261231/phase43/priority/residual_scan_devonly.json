@@ -1,0 +1,111 @@
+{
+  "initial_wire": 337055,
+  "wire": 337,
+  "literals": 10,
+  "rules": 10,
+  "rounds": [
+    {
+      "size": 169114,
+      "literals": 8542,
+      "rules": 1,
+      "arity": 2,
+      "backend": "insert",
+      "visited_in_round": 1
+    },
+    {
+      "size": 1173,
+      "literals": 94,
+      "rules": 2,
+      "arity": 2,
+      "backend": "insert",
+      "visited_in_round": 1
+    },
+    {
+      "size": 754,
+      "literals": 60,
+      "rules": 3,
+      "arity": 1,
+      "backend": "insert",
+      "visited_in_round": 1
+    },
+    {
+      "size": 455,
+      "literals": 34,
+      "rules": 4,
+      "arity": 1,
+      "backend": "insert",
+      "visited_in_round": 1
+    },
+    {
+      "size": 427,
+      "literals": 30,
+      "rules": 5,
+      "arity": 1,
+      "backend": "insert",
+      "visited_in_round": 1
+    },
+    {
+      "size": 399,
+      "literals": 26,
+      "rules": 6,
+      "arity": 1,
+      "backend": "insert",
+      "visited_in_round": 1
+    },
+    {
+      "size": 381,
+      "literals": 22,
+      "rules": 7,
+      "arity": 1,
+      "backend": "insert",
+      "visited_in_round": 1
+    },
+    {
+      "size": 363,
+      "literals": 18,
+      "rules": 8,
+      "arity": 1,
+      "backend": "insert",
+      "visited_in_round": 1
+    },
+    {
+      "size": 350,
+      "literals": 14,
+      "rules": 9,
+      "arity": 1,
+      "backend": "insert",
+      "visited_in_round": 1
+    },
+    {
+      "size": 337,
+      "literals": 10,
+      "rules": 10,
+      "arity": 1,
+      "backend": "insert",
+      "visited_in_round": 1
+    }
+  ],
+  "attempts": 55,
+  "full_priority_compiles": 0,
+  "unresolved": 0,
+  "visited": 10,
+  "source_groups": 7492,
+  "generation": [
+    {
+      "arity": 1,
+      "planned": 99796,
+      "evaluated": 99796,
+      "complete_source_menu": true,
+      "max_observed_entry_bytes": 53403
+    },
+    {
+      "arity": 2,
+      "planned": 89256,
+      "evaluated": 89256,
+      "complete_source_menu": true,
+      "max_observed_entry_bytes": 76051
+    }
+  ],
+  "seconds": 37.59135187100037,
+  "peak_rss_kib": 76848
+}

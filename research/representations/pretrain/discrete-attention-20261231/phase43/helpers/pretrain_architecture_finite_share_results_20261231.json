@@ -1,0 +1,68 @@
+{
+  "controls": 296,
+  "benchmark": {
+    "rows": 12,
+    "distinct_types": 12,
+    "parent_atoms": 8,
+    "observations": 12,
+    "exact_routes": {
+      "auto": {
+        "seconds": 0.017868900999019388,
+        "mode": "rank",
+        "rank": 2,
+        "stats": {
+          "rank_elimination_ops": 459,
+          "log_moment_terms": 720,
+          "series_pairs": 1729,
+          "series_coefficients": 91,
+          "outer_terms": 112,
+          "peak_outer_coefficients": 11
+        },
+        "plans": {
+          "atom": [
+            100776,
+            1007760
+          ],
+          "type": [
+            12288,
+            924657
+          ],
+          "rank": [
+            273,
+            3458
+          ]
+        }
+      },
+      "atom": {
+        "seconds": 3.5773586590003106,
+        "mode": "atom",
+        "rank": 2,
+        "stats": {
+          "rank_elimination_ops": 459,
+          "outer_terms": 604656,
+          "peak_outer_coefficients": 50388,
+          "moment_terms": 50388
+        },
+        "plans": {
+          "atom": [
+            100776,
+            1007760
+          ],
+          "type": [
+            12288,
+            924657
+          ],
+          "rank": [
+            273,
+            3458
+          ]
+        }
+      }
+    },
+    "all_equal": true,
+    "full_active_wire_bytes": 166,
+    "one_active_closed_wire_bytes": 327,
+    "peak_RSS_KiB": 42488,
+    "source": "constructed only"
+  }
+}

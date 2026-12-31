@@ -1,0 +1,152 @@
+{
+  "cache": {
+    "fresh_paid_bits": 10.328463125403118,
+    "fresh_raw_bits": 58.32846312540312,
+    "gate": [
+      256,
+      22
+    ],
+    "paid_bits": 75.06126805964891,
+    "point_evals": 270,
+    "raw_bits": 123.06126805964891,
+    "seconds": 0.5977849480004807,
+    "wire_bytes": 6
+  },
+  "extension_cap": 16,
+  "fresh_bytes": 67,
+  "fresh_docs": 4,
+  "literal": {
+    "complete": true,
+    "fresh_paid_bits": 0,
+    "fresh_raw_bits": 0,
+    "paid_bits": 0,
+    "posterior_stats": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "raw_bits": 0,
+    "syntax": null,
+    "upper_paid_bits": 0,
+    "wire_bytes": 0,
+    "wire_hex": "",
+    "work": {
+      "calls": 106173,
+      "chart_states": 106173,
+      "compiled": 753,
+      "compiled_edges": 819,
+      "deferred_chart": 0,
+      "geometric_spelling_cache": 1,
+      "peak_states": 1,
+      "pending_nodes": 0,
+      "point_eval": 1506,
+      "polynomial_terms": 819,
+      "pruned_initial": 1506,
+      "raw_compare_bytes": 374616,
+      "rectangle_eval": 1506,
+      "seconds": 2.1843145380007627,
+      "work": 480789
+    }
+  },
+  "proposal": {
+    "candidates": 210,
+    "literal_candidates": 753,
+    "literal_stats": {
+      "complete": true,
+      "literal_proposals": 904,
+      "work": 904
+    },
+    "seconds": 2.016023298998334,
+    "stats": {
+      "complete": true,
+      "syntax_branches": 103391,
+      "syntax_states": 103532,
+      "transforms": 15819,
+      "work": 222742
+    }
+  },
+  "reused": {
+    "complete": true,
+    "fresh_paid_bits": 50.85816231503446,
+    "fresh_raw_bits": 170.85816231503446,
+    "paid_bits": 237.32645776889922,
+    "posterior_stats": [
+      12.967503471304664,
+      15.897615772091799,
+      18.774546459160906,
+      62.3149836457113
+    ],
+    "raw_bits": 357.3264577688992,
+    "syntax": "((('ref', 0), ('ref', 1), ('op', 0, (0,))), 16, 9, 4)",
+    "upper_paid_bits": 237.32645776889922,
+    "wire_bytes": 15,
+    "wire_hex": "4c4d47310294030100010102000100",
+    "work": {
+      "calls": 29610,
+      "chart_states": 984130,
+      "compiled": 210,
+      "compiled_edges": 23050,
+      "deferred_chart": 0,
+      "geometric_spelling_cache": 1258,
+      "improvements": 3,
+      "latent_length_branches": 978564,
+      "peak_states": 1112,
+      "pending_nodes": 0,
+      "point_eval": 231,
+      "polynomial_terms": 59627,
+      "pruned": 50,
+      "pruned_initial": 223,
+      "raw_compare_bytes": 1334872,
+      "rectangle_eval": 317,
+      "seconds": 28.03337215099964,
+      "singleton": 1,
+      "spelling_products": 8706,
+      "split": 43,
+      "strict_prefix_queries": 147505,
+      "work": 3445071
+    }
+  },
+  "scope": "manufactured raw-only opaque variables; one fresh constructed control, not corpus or language quality",
+  "train_bytes": 141,
+  "train_docs": 8,
+  "untied": {
+    "complete": true,
+    "fresh_paid_bits": 1.438702452876612,
+    "fresh_raw_bits": 73.43870245287661,
+    "paid_bits": 84.98788194642839,
+    "posterior_stats": [
+      55.878971144102564,
+      20.63948969996103,
+      14.443246532764862,
+      70.67778232313258
+    ],
+    "raw_bits": 156.9878819464284,
+    "syntax": "((('ref', 0),), 16, 4, 3)",
+    "upper_paid_bits": 84.98788194642839,
+    "wire_bytes": 9,
+    "wire_hex": "4c4d47310243010100",
+    "work": {
+      "calls": 564,
+      "chart_states": 7946,
+      "compiled": 4,
+      "compiled_edges": 4526,
+      "deferred_chart": 0,
+      "geometric_spelling_cache": 1258,
+      "improvements": 2,
+      "latent_length_branches": 45403,
+      "peak_states": 20,
+      "pending_nodes": 0,
+      "point_eval": 8,
+      "polynomial_terms": 5856,
+      "pruned": 222,
+      "rectangle_eval": 438,
+      "seconds": 6.339349375000893,
+      "singleton": 1,
+      "spelling_products": 8706,
+      "split": 215,
+      "strict_prefix_queries": 7132,
+      "work": 60481
+    }
+  }
+}
