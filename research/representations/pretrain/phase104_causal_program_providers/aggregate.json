@@ -1,0 +1,1154 @@
+{
+  "scope": "public aggregate only; no raw, source word IDs, model checkpoint or binary state ledger",
+  "source_bytes": 5464305,
+  "source_sha": "a1ffdd70f3efe4fa0c354111eff8667a724749f4cf03f0b80e756a7110c3e489",
+  "validation": {
+    "bytes": 248514,
+    "docs": 324,
+    "raw_sha": "e53169dbab737318930a4bb0394d39280ce62ae7fc5a5b0b179fb245d2f4d9c0",
+    "start": 517446,
+    "retrieved_prefix_bytes": 774042,
+    "freeze_sha": "add7ec3ee4cee10b5b6a9ebab278669834661eb00a6a57f968af1c5764acc106"
+  },
+  "frozen_models": {
+    "FNG2": {
+      "path": "phase96_smoothed_selected.bin",
+      "selection": "original source frozen context law",
+      "bytes": 108344,
+      "sha": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970"
+    },
+    "NCL2": {
+      "path": "phase100_effective_em_offer.bin",
+      "selection": "source-only actual paid Q refinement; excluded from earlier phase101 freeze",
+      "bytes": 108360,
+      "sha": "c45558084c4570d907893183b34d0fca3e78ef201da53963986a0f1540f8929d"
+    },
+    "DPR1": {
+      "path": "training_phase102_key0_em_proposal.bin",
+      "selection": "source-only actual paid causal prior-observed provider and true posterior Q",
+      "bytes": 108356,
+      "sha": "058491966ca06fa6c505be79d9d0e0926d4da3f9cda83378fe3b352ff4a92876"
+    },
+    "DPC1": {
+      "path": "phase103_root_joint_em.bin",
+      "selection": "source-only proper joint static Q and dynamic provider all-source actual paid score",
+      "bytes": 108372,
+      "sha": "4cab681bffe02418f5ac52d3ea8ff333fd3aaa3a249a944a9c52be94c12bd211"
+    },
+    "MKN1": {
+      "path": "phase99_mkn_true_selected.bin",
+      "selection": "same previously frozen genuine selected-cont MKN",
+      "bytes": 104174,
+      "sha": "e67a84372284e19adac6704d2195c1975cf28116077b0372a822faf951cbcbe7"
+    },
+    "WB1": {
+      "path": "phase99_mkn_selected.bin",
+      "selection": "same previously frozen strongest actual WB under code cap",
+      "bytes": 106171,
+      "sha": "0d9c420fdb25d7c242d01e5f9fec944cabe270f5fb823be5666295ba9d8a2efb"
+    },
+    "Transformer2": {
+      "path": "phase99_transformer_2pass.bin",
+      "selection": "same actual two-pass source fp16 model",
+      "bytes": 99724,
+      "sha": "85c63af5591135c54d38b4c84cc92571ccdd048d424fab98a595ed95cdd1d8da"
+    }
+  },
+  "validation_models": {
+    "FNG2": {
+      "raw_NLL": [
+        372909.9388217926,
+        372910.8868274689
+      ],
+      "bpb": [
+        1.500559078449474,
+        1.5005628931467396
+      ],
+      "paid_bpb": [
+        4.988298199786702,
+        4.988302014483968
+      ],
+      "code_bytes": 108344,
+      "score_s": 0.8158144330081996
+    },
+    "NCL2": {
+      "raw_NLL": [
+        372284.08090156474,
+        372285.028907241
+      ],
+      "bpb": [
+        1.498040677392681,
+        1.4980444920899467
+      ],
+      "paid_bpb": [
+        4.986294860255619,
+        4.986298674952884
+      ],
+      "code_bytes": 108360,
+      "score_s": 0.8128469950024737
+    },
+    "DPR1": {
+      "raw_NLL": [
+        370972.72945686197,
+        370973.67746253824
+      ],
+      "bpb": [
+        1.4927639064876101,
+        1.4927677211848758
+      ],
+      "paid_bpb": [
+        4.98088932396912,
+        4.980893138666386
+      ],
+      "code_bytes": 108356,
+      "score_s": 0.5120359430002281
+    },
+    "DPC1": {
+      "raw_NLL": [
+        370889.6635662515,
+        370890.6115719278
+      ],
+      "bpb": [
+        1.4924296561411088,
+        1.4924334708383744
+      ],
+      "paid_bpb": [
+        4.981070135148328,
+        4.981073949845594
+      ],
+      "code_bytes": 108372,
+      "score_s": 1.370602504000999
+    },
+    "MKN1": {
+      "raw_NLL": [
+        407597.1775355339,
+        407597.269323349
+      ],
+      "bpb": [
+        1.6401376885629537,
+        1.6401380579096108
+      ],
+      "paid_bpb": [
+        4.993638899762323,
+        4.9936392691089795
+      ],
+      "code_bytes": 104174,
+      "score_s": 1.1519094499963103
+    },
+    "WB1": {
+      "raw_NLL": [
+        385865.62338614464,
+        385865.7418868542
+      ],
+      "bpb": [
+        1.5526916929675778,
+        1.552692169804736
+      ],
+      "paid_bpb": [
+        4.970479020844478,
+        4.970479497681636
+      ],
+      "code_bytes": 106171,
+      "score_s": 0.9534319200029131
+    },
+    "Transformer2": {
+      "raw_NLL": 627710.5055765305,
+      "bpb": 2.5258557086382676,
+      "paid_bpb": 5.7361054329998735,
+      "code_bytes": 99724,
+      "score_s": 7.4451995359995635
+    }
+  },
+  "source_provider_summary": {
+    "scope": "FIT-only two structurally derived causal provider key representations, no validation, prior fully observed prefix only; exact C,E and weighted disjoint opportunity lower W",
+    "source_sha": "a1ffdd70f3efe4fa0c354111eff8667a724749f4cf03f0b80e756a7110c3e489",
+    "base_sha": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970",
+    "stats": {
+      "relative": [
+        [
+          9223372036854775808,
+          -63
+        ],
+        [
+          9223372036854775808,
+          -63
+        ]
+      ],
+      "paid": [
+        [
+          9223372036854775808,
+          -63
+        ],
+        [
+          9223372036854775808,
+          -63
+        ]
+      ],
+      "docs": 6533,
+      "events": 5464305,
+      "programs": 2,
+      "available": 3313371,
+      "complete": 1138520,
+      "strict": 957,
+      "named": 109066424,
+      "lookups": 264181,
+      "seconds": 3.972178409
+    },
+    "programs": {
+      "0": {
+        "expected": [
+          [
+            16323962448244972278,
+            -46
+          ],
+          [
+            16323962448245886818,
+            -46
+          ]
+        ],
+        "compatible": [
+          [
+            9481978230877896215,
+            -44
+          ],
+          [
+            9481978230877896407,
+            -44
+          ]
+        ],
+        "nonoverlap": [
+          [
+            16482754458612636794,
+            -46
+          ],
+          [
+            16482754458612637073,
+            -46
+          ]
+        ],
+        "available": 1477282,
+        "complete": 538922,
+        "strict": 521,
+        "bytes": 5318134
+      },
+      "1": {
+        "expected": [
+          [
+            9632690826145406193,
+            -45
+          ],
+          [
+            9632690826146066629,
+            -45
+          ]
+        ],
+        "compatible": [
+          [
+            10549263298426655053,
+            -44
+          ],
+          [
+            10549263298426655240,
+            -44
+          ]
+        ],
+        "nonoverlap": [
+          [
+            9761651461054809986,
+            -45
+          ],
+          [
+            9761651461054810132,
+            -45
+          ]
+        ],
+        "available": 1836089,
+        "complete": 599598,
+        "strict": 436,
+        "bytes": 6633633
+      }
+    },
+    "elapsed_s": 4.330978276004316,
+    "peak_rss_kib": 149800
+  },
+  "source_stronger_providers": {
+    "scope": "FIT-only actual directed causal provider raw score and full physical fee, no validation",
+    "rows": [
+      {
+        "path": "phase102_root_provider_key0_rate16.bin",
+        "programs": {
+          "0": 1
+        },
+        "den": 16,
+        "code_bytes": 108356,
+        "raw_gain": [
+          24416.519431269637,
+          24416.51943126964
+        ],
+        "paid_gain": [
+          24320.519431269637,
+          24320.51943126964
+        ],
+        "stats": {
+          "relative": [
+            [
+              13220689930203030604,
+              24353
+            ],
+            [
+              13220689930207078213,
+              24353
+            ]
+          ],
+          "paid": [
+            [
+              13220689930203030604,
+              24257
+            ],
+            [
+              13220689930207078213,
+              24257
+            ]
+          ],
+          "docs": 6533,
+          "events": 5464305,
+          "programs": 1,
+          "available": 1477282,
+          "complete": 538922,
+          "strict": 521,
+          "named": 108901928,
+          "lookups": 245300,
+          "seconds": 4.321557135
+        },
+        "sha": "30cb5a1d1ae99f5523ecd986125e05aa0e5e0e529c09cb27dbe2e6782253d198"
+      },
+      {
+        "path": "phase102_root_provider_key1_rate32.bin",
+        "programs": {
+          "1": 1
+        },
+        "den": 32,
+        "code_bytes": 108356,
+        "raw_gain": [
+          13774.65094272927,
+          13774.65094272927
+        ],
+        "paid_gain": [
+          13678.65094272927,
+          13678.65094272927
+        ],
+        "stats": {
+          "relative": [
+            [
+              14482482547062407740,
+              13711
+            ],
+            [
+              14482482547067989928,
+              13711
+            ]
+          ],
+          "paid": [
+            [
+              14482482547062407740,
+              13615
+            ],
+            [
+              14482482547067989928,
+              13615
+            ]
+          ],
+          "docs": 6533,
+          "events": 5464305,
+          "programs": 1,
+          "available": 1836089,
+          "complete": 599598,
+          "strict": 436,
+          "named": 108901928,
+          "lookups": 264181,
+          "seconds": 4.559260071
+        },
+        "sha": "bc5a5ede692081ca88fc3c5d5b65e5bef4de12eb5795d4658a024d057741d5e6"
+      }
+    ],
+    "unresolved": [],
+    "best": "phase102_root_provider_key0_rate16.bin",
+    "elapsed_s": 9.324438638999709
+  },
+  "source_true_Q_posterior": {
+    "scope": "FIT only actual decoded causal provider CP, exact aggregate all-use posterior launch/boost/normalization exposure, no raw ledger/test",
+    "source_sha": "a1ffdd70f3efe4fa0c354111eff8667a724749f4cf03f0b80e756a7110c3e489",
+    "cp_sha": "30cb5a1d1ae99f5523ecd986125e05aa0e5e0e529c09cb27dbe2e6782253d198",
+    "stats": {
+      "launches": [
+        [
+          11888656598118088554,
+          -41
+        ],
+        [
+          11888656598123081795,
+          -41
+        ]
+      ],
+      "shadow": [
+        [
+          11826878433683609618,
+          -41
+        ],
+        [
+          11826878433688498748,
+          -41
+        ]
+      ],
+      "docs": 6533,
+      "events": 5464305,
+      "programs": 1,
+      "named": 108901928,
+      "seconds": 7.626364949
+    },
+    "programs": {
+      "0": {
+        "boosts": [
+          [
+            15815210095239254623,
+            -49
+          ],
+          [
+            15815210095239586442,
+            -49
+          ]
+        ],
+        "exposure": [
+          [
+            14724946615171096351,
+            -46
+          ],
+          [
+            14724946615171956086,
+            -46
+          ]
+        ]
+      }
+    },
+    "elapsed_s": 7.877428467007121,
+    "peak_rss_kib": 149848
+  },
+  "source_true_Q": {
+    "den": 52,
+    "programs": {
+      "0": 7
+    },
+    "old_effective": "1/16",
+    "new_effective": "7/52",
+    "fee_bytes": 12,
+    "fee_delta_bytes": 0,
+    "paid_aux_lower_bits": 9356.488249839027,
+    "paid_surrogate_upper_bits": 9356.508494662983,
+    "surrogate_gap_bits": 0.020244823955798835,
+    "continuous_targets": [
+      "1/18446744073709551615",
+      "1/16",
+      "623598584562129670718727986719067833223/4631941746639924421099766201317230278768",
+      "18446744073709551615"
+    ],
+    "rectangles": 100,
+    "pruned_rectangles": 99,
+    "actual_ratios": 5,
+    "seconds": 0.04696032700303476,
+    "scope": "global conservative lower surrogate enclosure over actual uint64 numerator/denominator rectangles, not raw/Q global; whole actual replay authority",
+    "sha256": "058491966ca06fa6c505be79d9d0e0926d4da3f9cda83378fe3b352ff4a92876",
+    "source_sha": "a1ffdd70f3efe4fa0c354111eff8667a724749f4cf03f0b80e756a7110c3e489",
+    "old_cp_sha": "30cb5a1d1ae99f5523ecd986125e05aa0e5e0e529c09cb27dbe2e6782253d198"
+  },
+  "source_provider_em": {
+    "scope": "FIT-only actual directed causal provider raw score and full physical fee, no validation",
+    "rows": [
+      {
+        "path": "training_phase102_key0_em_proposal.bin",
+        "programs": {
+          "0": 7
+        },
+        "den": 52,
+        "code_bytes": 108356,
+        "raw_gain": [
+          46725.583932591406,
+          46725.583932591406
+        ],
+        "paid_gain": [
+          46629.583932591406,
+          46629.583932591406
+        ],
+        "stats": {
+          "relative": [
+            [
+              13825185025962258267,
+              46662
+            ],
+            [
+              13825185025969667032,
+              46662
+            ]
+          ],
+          "paid": [
+            [
+              13825185025962258267,
+              46566
+            ],
+            [
+              13825185025969667032,
+              46566
+            ]
+          ],
+          "docs": 6533,
+          "events": 5464305,
+          "programs": 1,
+          "available": 1477282,
+          "complete": 538922,
+          "strict": 521,
+          "named": 108901928,
+          "lookups": 245300,
+          "seconds": 3.836569074
+        },
+        "sha": "058491966ca06fa6c505be79d9d0e0926d4da3f9cda83378fe3b352ff4a92876"
+      }
+    ],
+    "unresolved": [],
+    "best": "training_phase102_key0_em_proposal.bin",
+    "elapsed_s": 4.175353950995486
+  },
+  "source_joint_initial": {
+    "scope": "FIT only proper jointly normalized static NCL2 and causal DPR1, frozen component-selected source parameters, exact marginal/censor and whole code fee, no validation",
+    "static_sha": "c45558084c4570d907893183b34d0fca3e78ef201da53963986a0f1540f8929d",
+    "provider_sha": "30cb5a1d1ae99f5523ecd986125e05aa0e5e0e529c09cb27dbe2e6782253d198",
+    "code_bytes": 108372,
+    "cp_sha": "60db8060893fb1f65d9b699192e803f9dda4b1eaa44f3beafeb26ed5ceecfa5a",
+    "source_sha": "a1ffdd70f3efe4fa0c354111eff8667a724749f4cf03f0b80e756a7110c3e489",
+    "raw_gain": [
+      30975.83449982849,
+      30975.83449982849
+    ],
+    "paid_gain": [
+      30751.83449982849,
+      30751.83449982849
+    ],
+    "stats": {
+      "relative": [
+        [
+          16447473925784475170,
+          30912
+        ],
+        [
+          16447473925802250401,
+          30912
+        ]
+      ],
+      "paid": [
+        [
+          16447473925784475170,
+          30688
+        ],
+        [
+          16447473925802250401,
+          30688
+        ]
+      ],
+      "docs": 6533,
+      "events": 5464305,
+      "static_words": 1,
+      "dynamic_programs": 1,
+      "static_terms": 3818,
+      "dynamic_terms": 539443,
+      "strict_terms": 7054,
+      "named": 216992344,
+      "seconds": 4.937792513
+    },
+    "elapsed_s": 6.120359456006554,
+    "peak_rss_kib": 260676
+  },
+  "source_joint_em": {
+    "scope": "FIT only proper jointly normalized static NCL2 and causal DPR1, frozen component-selected source parameters, exact marginal/censor and whole code fee, no validation",
+    "static_sha": "c45558084c4570d907893183b34d0fca3e78ef201da53963986a0f1540f8929d",
+    "provider_sha": "058491966ca06fa6c505be79d9d0e0926d4da3f9cda83378fe3b352ff4a92876",
+    "code_bytes": 108372,
+    "cp_sha": "4cab681bffe02418f5ac52d3ea8ff333fd3aaa3a249a944a9c52be94c12bd211",
+    "source_sha": "a1ffdd70f3efe4fa0c354111eff8667a724749f4cf03f0b80e756a7110c3e489",
+    "raw_gain": [
+      47640.64105078534,
+      47640.64105078535
+    ],
+    "paid_gain": [
+      47416.64105078534,
+      47416.64105078535
+    ],
+    "stats": {
+      "relative": [
+        [
+          14383522000483484089,
+          47577
+        ],
+        [
+          14383522000500993334,
+          47577
+        ]
+      ],
+      "paid": [
+        [
+          14383522000483484089,
+          47353
+        ],
+        [
+          14383522000500993334,
+          47353
+        ]
+      ],
+      "docs": 6533,
+      "events": 5464305,
+      "static_words": 1,
+      "dynamic_programs": 1,
+      "static_terms": 3818,
+      "dynamic_terms": 539443,
+      "strict_terms": 7054,
+      "named": 216992344,
+      "seconds": 7.159676694
+    },
+    "elapsed_s": 8.397580324002774,
+    "peak_rss_kib": 260744
+  },
+  "online_phase101": {
+    "scope": "descriptive same previously tested frozen 328-document raw teacher replay and independent reset free greedy bytes; different sequences not quality or LLM tokens; auto cache selection and interval route for NCL, explicit refusal; no test selection",
+    "raw_sha": "0086d4b5d1aad9ca4eb8e7bb345af58d1b47db2bf2ca52d0abcb98e83fb8c872",
+    "raw_bytes": 248839,
+    "docs": 328,
+    "generation_limit": 124498,
+    "models": {
+      "FNG2": {
+        "physical_bytes": 108344,
+        "preparation_s": 0.4501454600103898,
+        "teacher": {
+          "product": [
+            [
+              13388310390975438069,
+              -369058
+            ],
+            [
+              13388310390976082670,
+              -369058
+            ]
+          ],
+          "requested": 248839,
+          "bytes": 248839,
+          "product_bytes": 248839,
+          "docs": 328,
+          "attempted": 0,
+          "resolved": 0,
+          "correct": 0,
+          "mode": 0,
+          "reason": 0,
+          "route": 2,
+          "named": 254215,
+          "base_named": 3121696,
+          "seconds": 0.25705395,
+          "map_seconds": 0.0,
+          "observe_seconds": 0.1955095519999994,
+          "product_seconds": 0.032812462999908754,
+          "full_seconds": 0.2574710579938255,
+          "complete": true
+        },
+        "teacher_NLL_display": [
+          368994.46239229356,
+          368994.46239229356
+        ],
+        "teacher_model_stats": {
+          "bytes": 248839,
+          "lookups": 455638,
+          "failures": 206799,
+          "exact_word": 248839,
+          "wide_interval": 0,
+          "memo_hits": 0,
+          "map_exact_words": 0,
+          "map_big": 0
+        },
+        "generation": {
+          "product": [
+            [
+              14623709647467586902,
+              -85990
+            ],
+            [
+              14623709647467957098,
+              -85990
+            ]
+          ],
+          "requested": 124498,
+          "bytes": 124498,
+          "product_bytes": 124498,
+          "docs": 0,
+          "attempted": 124498,
+          "resolved": 124498,
+          "correct": 0,
+          "mode": 2,
+          "reason": 0,
+          "route": 2,
+          "named": 127242,
+          "base_named": 3121696,
+          "seconds": 0.100519395,
+          "map_seconds": 0.022440542999998248,
+          "observe_seconds": 0.04515572400000127,
+          "product_seconds": 0.01105963300000213,
+          "full_seconds": 0.10087562000262551,
+          "complete": true
+        },
+        "generation_sha": "e82f3108f5e9d4d1b1cc48905d338c61fd59d279e5782b1ac5f56c55257dbf25",
+        "generation_bytes": 124498,
+        "generation_bytes_per_s": 1234173.331442817,
+        "full_seconds": 0.8135512770095374
+      },
+      "NCL1": {
+        "physical_bytes": 108360,
+        "preparation_s": 0.46358715000678785,
+        "teacher": {
+          "product": [
+            [
+              12015808509963069777,
+              -368741
+            ],
+            [
+              12015808510315019948,
+              -368741
+            ]
+          ],
+          "requested": 248839,
+          "bytes": 248839,
+          "product_bytes": 248839,
+          "docs": 328,
+          "attempted": 0,
+          "resolved": 0,
+          "correct": 0,
+          "mode": 0,
+          "reason": 0,
+          "route": 0,
+          "named": 1690047,
+          "base_named": 3121696,
+          "seconds": 0.780993284,
+          "map_seconds": 0.0,
+          "observe_seconds": 0.7297970419999673,
+          "product_seconds": 0.027070034999945747,
+          "full_seconds": 0.781234363996191,
+          "complete": true
+        },
+        "teacher_NLL_display": [
+          368677.6184324705,
+          368677.61843247054
+        ],
+        "teacher_model_stats": {
+          "route": 0,
+          "bytes": 248839,
+          "state": 156,
+          "leaf": 157,
+          "nodes": 3,
+          "words": 1,
+          "duration": 2,
+          "pending": 1,
+          "shadow": 1,
+          "cache_route": 1,
+          "cache_cells": 44559,
+          "cache_hits": 499235,
+          "cache_misses": 12896,
+          "potential_edges": 12895,
+          "queries": 248839,
+          "greedy": 0,
+          "unresolved": 0,
+          "samples": 0,
+          "exact_bits": 0,
+          "named": 1438416,
+          "base_named": 3121696,
+          "prepare": 0.000248981,
+          "query_seconds": 0.4361240930000034,
+          "update_seconds": 0.7107110310000133,
+          "map_seconds": 0.0,
+          "sample_seconds": 0.0
+        },
+        "generation": {
+          "product": [
+            [
+              9576861592888943321,
+              -85994
+            ],
+            [
+              9576861615370534216,
+              -85994
+            ]
+          ],
+          "requested": 124498,
+          "bytes": 124498,
+          "product_bytes": 124498,
+          "docs": 0,
+          "attempted": 124498,
+          "resolved": 124498,
+          "correct": 0,
+          "mode": 2,
+          "reason": 0,
+          "route": 0,
+          "named": 1563074,
+          "base_named": 3121696,
+          "seconds": 0.556468737,
+          "map_seconds": 0.3911645990000016,
+          "observe_seconds": 0.12662495800000279,
+          "product_seconds": 0.01535105900000653,
+          "full_seconds": 0.5566340830118861,
+          "complete": true
+        },
+        "generation_sha": "e82f3108f5e9d4d1b1cc48905d338c61fd59d279e5782b1ac5f56c55257dbf25",
+        "generation_bytes": 124498,
+        "generation_bytes_per_s": 223662.1935300026,
+        "full_seconds": 1.8041488300077617
+      },
+      "NCL2": {
+        "physical_bytes": 108363,
+        "preparation_s": 0.516234827999142,
+        "teacher": {
+          "product": [
+            [
+              12418874756649414673,
+              -368670
+            ],
+            [
+              12418874757095513162,
+              -368670
+            ]
+          ],
+          "requested": 248839,
+          "bytes": 248839,
+          "product_bytes": 248839,
+          "docs": 328,
+          "attempted": 0,
+          "resolved": 0,
+          "correct": 0,
+          "mode": 0,
+          "reason": 0,
+          "route": 0,
+          "named": 2640783,
+          "base_named": 3121696,
+          "seconds": 1.037479472,
+          "map_seconds": 0.0,
+          "observe_seconds": 0.9829706070000089,
+          "product_seconds": 0.024803034999937613,
+          "full_seconds": 1.0378551979956683,
+          "complete": true
+        },
+        "teacher_NLL_display": [
+          368606.5708317366,
+          368606.57083173667
+        ],
+        "teacher_model_stats": {
+          "route": 0,
+          "bytes": 248839,
+          "state": 156,
+          "leaf": 157,
+          "nodes": 5,
+          "words": 2,
+          "duration": 2,
+          "pending": 1,
+          "shadow": 0,
+          "cache_route": 1,
+          "cache_cells": 74265,
+          "cache_hits": 773715,
+          "cache_misses": 13919,
+          "potential_edges": 26800,
+          "queries": 248839,
+          "greedy": 0,
+          "unresolved": 0,
+          "samples": 0,
+          "exact_bits": 0,
+          "named": 2389152,
+          "base_named": 3121696,
+          "prepare": 0.000326387,
+          "query_seconds": 0.6590319009999973,
+          "update_seconds": 0.9631671559999897,
+          "map_seconds": 0.0,
+          "sample_seconds": 0.0
+        },
+        "generation": {
+          "product": [
+            [
+              16467375191661164645,
+              -86004
+            ],
+            [
+              16467375239150847643,
+              -86004
+            ]
+          ],
+          "requested": 124498,
+          "bytes": 124498,
+          "product_bytes": 124498,
+          "docs": 0,
+          "attempted": 124498,
+          "resolved": 124498,
+          "correct": 0,
+          "mode": 2,
+          "reason": 0,
+          "route": 0,
+          "named": 2513810,
+          "base_named": 3121696,
+          "seconds": 0.557123319,
+          "map_seconds": 0.4284641860000051,
+          "observe_seconds": 0.09779158500000715,
+          "product_seconds": 0.010898827000000567,
+          "full_seconds": 0.5578826760029187,
+          "complete": true
+        },
+        "generation_sha": "e82f3108f5e9d4d1b1cc48905d338c61fd59d279e5782b1ac5f56c55257dbf25",
+        "generation_bytes": 124498,
+        "generation_bytes_per_s": 223161.61686897164,
+        "full_seconds": 2.1149424290051684
+      }
+    },
+    "elapsed_s": 4.744938064002781,
+    "peak_rss_kib": 50368,
+    "note": "Actual NCL route selected dense potential cache under default cache_bytes=0; all generated output SHA identical, no quality gain. No LLM tokens."
+  },
+  "online_phase104": {
+    "scope": "descriptive already frozen phase104 raw teacher replay, reset free greedy same requested bytes; actual interval provider, automatic cache, no raw history, explicit refusal, byte rate not LLM tokens/quality; no test selection",
+    "raw_sha": "e53169dbab737318930a4bb0394d39280ce62ae7fc5a5b0b179fb245d2f4d9c0",
+    "raw_bytes": 248514,
+    "docs": 324,
+    "generation_limit": 124498,
+    "models": {
+      "FNG2": {
+        "physical_bytes": 108344,
+        "preparation_s": 0.43361777899554,
+        "teacher": {
+          "product": [
+            [
+              13757128491663045358,
+              -372974
+            ],
+            [
+              13757128491663708164,
+              -372974
+            ]
+          ],
+          "requested": 248514,
+          "bytes": 248514,
+          "product_bytes": 248514,
+          "docs": 324,
+          "attempted": 0,
+          "resolved": 0,
+          "correct": 0,
+          "mode": 0,
+          "reason": 0,
+          "route": 2,
+          "named": 253858,
+          "base_named": 3121696,
+          "seconds": 0.21454289,
+          "map_seconds": 0.0,
+          "observe_seconds": 0.1708850920000007,
+          "product_seconds": 0.023669521999942426,
+          "full_seconds": 0.21475530399766285,
+          "complete": true
+        },
+        "teacher_NLL_display": [
+          372910.4231868276,
+          372910.4231868276
+        ],
+        "teacher_model_stats": {
+          "bytes": 248514,
+          "lookups": 455999,
+          "failures": 207485,
+          "exact_word": 248514,
+          "wide_interval": 0,
+          "memo_hits": 0,
+          "map_exact_words": 0,
+          "map_big": 0
+        },
+        "teacher_provider_stats": null,
+        "generation": {
+          "product": [
+            [
+              14623709647467586902,
+              -85990
+            ],
+            [
+              14623709647467957098,
+              -85990
+            ]
+          ],
+          "requested": 124498,
+          "bytes": 124498,
+          "product_bytes": 124498,
+          "docs": 0,
+          "attempted": 124498,
+          "resolved": 124498,
+          "correct": 0,
+          "mode": 2,
+          "reason": 0,
+          "route": 2,
+          "named": 127242,
+          "base_named": 3121696,
+          "seconds": 0.07990168,
+          "map_seconds": 0.015577278999992544,
+          "observe_seconds": 0.03485164300000232,
+          "product_seconds": 0.011410571000001153,
+          "full_seconds": 0.08014148600341287,
+          "complete": true
+        },
+        "generation_sha": "e82f3108f5e9d4d1b1cc48905d338c61fd59d279e5782b1ac5f56c55257dbf25",
+        "generation_bytes": 124498,
+        "generation_bytes_per_s": 1553477.5583609492,
+        "generation_provider_stats": null,
+        "full_seconds": 0.7306151049997425
+      },
+      "DPR1": {
+        "physical_bytes": 108356,
+        "preparation_s": 0.30992327599960845,
+        "teacher": {
+          "product": [
+            [
+              15905704793250172238,
+              -371037
+            ],
+            [
+              15905704793480208387,
+              -371037
+            ]
+          ],
+          "requested": 248514,
+          "bytes": 248514,
+          "product_bytes": 248514,
+          "docs": 324,
+          "attempted": 0,
+          "resolved": 0,
+          "correct": 0,
+          "mode": 0,
+          "reason": 0,
+          "route": 3,
+          "named": 723654,
+          "base_named": 3121696,
+          "seconds": 0.672762844,
+          "map_seconds": 0.0,
+          "observe_seconds": 0.6312243630000038,
+          "product_seconds": 0.024867297999931866,
+          "full_seconds": 0.6729738560097758,
+          "complete": true
+        },
+        "teacher_NLL_display": [
+          370973.213821897,
+          370973.213821897
+        ],
+        "teacher_model_stats": {
+          "route": 3,
+          "bytes": 248514,
+          "state": 156,
+          "leaf": 157,
+          "nodes": 14582,
+          "words": 11294,
+          "duration": 1,
+          "pending": 0,
+          "shadow": 0,
+          "cache_route": 3,
+          "cache_cells": 262144,
+          "cache_hits": 155623,
+          "cache_misses": 77023,
+          "potential_edges": 77023,
+          "queries": 248514,
+          "greedy": 0,
+          "unresolved": 0,
+          "samples": 0,
+          "exact_bits": 0,
+          "named": 10958140,
+          "base_named": 3121696,
+          "prepare": 0.003113524,
+          "query_seconds": 0.307893169999955,
+          "update_seconds": 0.6166454119999876,
+          "map_seconds": 0.0,
+          "sample_seconds": 0.0
+        },
+        "teacher_provider_stats": {
+          "suffix_nodes": 14582,
+          "recipe_words": 11294,
+          "original_bytes": 48528,
+          "maxword": 15,
+          "key_slots": 14853,
+          "programs": 1,
+          "active": 2,
+          "peak_active": 8,
+          "launches": 248514,
+          "offers": 61629,
+          "tracker_updates": 1157692,
+          "retired": 247913,
+          "pending": 0,
+          "peak_pending": 5,
+          "merged": 9232,
+          "cache_entries": 77023,
+          "cache_capacity": 262144,
+          "provider_named": 458084,
+          "cache_named": 10485760,
+          "named": 10958140,
+          "prepare": 0.0,
+          "tracker_seconds": 0.06642080700000269
+        },
+        "generation": {
+          "product": [
+            [
+              12204431819203215110,
+              -73674
+            ],
+            [
+              12204431860735887817,
+              -73674
+            ]
+          ],
+          "requested": 124498,
+          "bytes": 124498,
+          "product_bytes": 124498,
+          "docs": 0,
+          "attempted": 124498,
+          "resolved": 124498,
+          "correct": 0,
+          "mode": 2,
+          "reason": 0,
+          "route": 3,
+          "named": 11082798,
+          "base_named": 3121696,
+          "seconds": 0.501835687,
+          "map_seconds": 0.35200396600000095,
+          "observe_seconds": 0.12297881400000045,
+          "product_seconds": 0.009890779000004077,
+          "full_seconds": 0.5019859589956468,
+          "complete": true
+        },
+        "generation_sha": "e82f3108f5e9d4d1b1cc48905d338c61fd59d279e5782b1ac5f56c55257dbf25",
+        "generation_bytes": 124498,
+        "generation_bytes_per_s": 248010.92096099773,
+        "generation_provider_stats": {
+          "suffix_nodes": 14582,
+          "recipe_words": 11294,
+          "original_bytes": 48528,
+          "maxword": 15,
+          "key_slots": 14853,
+          "programs": 1,
+          "active": 6,
+          "peak_active": 8,
+          "launches": 373012,
+          "offers": 186000,
+          "tracker_updates": 1765277,
+          "retired": 372405,
+          "pending": 3,
+          "peak_pending": 5,
+          "merged": 51518,
+          "cache_entries": 77068,
+          "cache_capacity": 262144,
+          "provider_named": 458084,
+          "cache_named": 10485760,
+          "named": 10958140,
+          "prepare": 0.0,
+          "tracker_seconds": 0.07968370100002704
+        },
+        "full_seconds": 1.4871921869926155
+      }
+    },
+    "elapsed_s": 2.2222409620007966,
+    "peak_rss_kib": 60948
+  }
+}
