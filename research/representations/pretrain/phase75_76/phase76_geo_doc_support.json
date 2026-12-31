@@ -1,0 +1,29 @@
+{
+  "scope": "all source substring classes and observed doc support; shortest/longest reps only, no latent mapping selected",
+  "input": {
+    "valid_classes": 25280,
+    "valid_substrings": 350404,
+    "shared_classes": 11861,
+    "shared_substrings": 73400,
+    "states": 55501,
+    "transitions": 64312,
+    "groups": 3017,
+    "representatives": 21117
+  },
+  "output": {
+    "valid_classes": 21872,
+    "valid_substrings": 284364,
+    "shared_classes": 12597,
+    "shared_substrings": 99264,
+    "states": 68260,
+    "transitions": 74991,
+    "groups": 2237,
+    "representatives": 23615
+  },
+  "shared_groups": 342,
+  "offered_cross_pairs": 108094,
+  "max_input_reps": 86,
+  "max_output_reps": 84,
+  "seconds": 1.034706678998191,
+  "peak_rss_kib": 95660
+}

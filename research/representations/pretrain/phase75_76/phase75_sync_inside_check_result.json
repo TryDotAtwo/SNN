@@ -1,0 +1,1 @@
+{"status":"PASS","exact_queries":3322,"seconds":0.3490049789979821,"stats":{"input":30,"derivations":145,"exact":2477,"prefix":2854,"output_match_steps":37972,"macro_checks":106,"input_nodes":30,"exact_queries":2477,"prefix_queries":2824,"named_bytes":611356}}

@@ -1,0 +1,52 @@
+{
+  "scope": "source only complete offered known-child decomposition, min exact output encoding per chosen child subset; inverse unambiguous latent child candidates, conservative greedy code cover not global; no test",
+  "source_sha": "fed9490c3d7ad2d460178d72c20955f791661824bdb71b533d6ab26fc19447fc",
+  "source_records": 8365,
+  "initial_proposals": {
+    "child_occurrences": 24560,
+    "source_rows_started": 8365,
+    "source_rows_completed": 8365,
+    "decompositions": 34642,
+    "complete": true,
+    "proposed_rules": 2111
+  },
+  "initial": {
+    "macros": 83,
+    "literal_observed": 102,
+    "latent_literals": 0,
+    "covered": 8263,
+    "heap_checks": 2242,
+    "rule_bytes": 8456
+  },
+  "inverse": {
+    "unary_rules": 69,
+    "attempts": 577185,
+    "known_consistent": 2736,
+    "known_conflict": 561,
+    "latent_distinct": 355,
+    "latent_unambiguous": 257,
+    "latent_conflict": 98,
+    "max_witnesses": 37,
+    "complete": true
+  },
+  "expanded_proposals": {
+    "child_occurrences": 44720,
+    "source_rows_started": 8365,
+    "decompositions": 88430,
+    "source_rows_completed": 8365,
+    "complete": true,
+    "proposed_rules": 10927
+  },
+  "expanded": {
+    "macros": 24,
+    "literal_observed": 12,
+    "latent_literals": 26,
+    "covered": 8353,
+    "heap_checks": 10342,
+    "rule_bytes": 3905
+  },
+  "seconds": 23.668413163999503,
+  "budget": 268.4463383838384,
+  "memory": 3151013888,
+  "peak_rss_kib": 89476
+}

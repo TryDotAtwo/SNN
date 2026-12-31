@@ -1,0 +1,137 @@
+{
+  "scope": "actual explicit/standard compressed same-law payload code alone exceeds maximum attainable source raw gain; no claim about all possible codes; no heldout",
+  "base_code_bytes": 17,
+  "base_raw_NLL_upper_bits": 58148.37679536734,
+  "base_raw_NLL_upper_exact": "62436344162897/1073741824",
+  "max_total_model_bytes": 7285.547099420917,
+  "arms": {
+    "known": {
+      "bytes": 75022,
+      "sha": "92a10e79428a06508e1968104737bc8641de4b6a1b374943cc10936036383657",
+      "actual_fee_bits": 600040,
+      "safe_excluded": true,
+      "standard_codecs": {
+        "zlib": {
+          "payload_bytes": 12419,
+          "sha": "db57a8de1b5385e02c8830094bf1fe58433c9e1e5127f84afa15092f217754a5",
+          "payload_fee_lower_bits": 99216,
+          "definitely_excluded": true,
+          "compress_seconds": 0.010113465999893378,
+          "decompress_seconds": 0.00026162099675275385
+        },
+        "bz2": {
+          "payload_bytes": 9310,
+          "sha": "d02016c09d23674b45f69cad490be522a22e958b8283e105879de6a1eab54d6c",
+          "payload_fee_lower_bits": 74344,
+          "definitely_excluded": true,
+          "compress_seconds": 0.03287843499856535,
+          "decompress_seconds": 0.0020774189979420044
+        },
+        "lzma": {
+          "payload_bytes": 10972,
+          "sha": "22f370d5f197f8669de910c82b7125508748984eda926e5f7568338882da478c",
+          "payload_fee_lower_bits": 87640,
+          "definitely_excluded": true,
+          "compress_seconds": 0.20073968799988506,
+          "decompress_seconds": 0.0006127410015324131
+        }
+      }
+    },
+    "anti": {
+      "bytes": 65603,
+      "sha": "656f4e94153bc0d250ac3c4d3bbf59721c798bebecef4ccf59be12a9c15a7317",
+      "actual_fee_bits": 524688,
+      "safe_excluded": true,
+      "standard_codecs": {
+        "zlib": {
+          "payload_bytes": 11885,
+          "sha": "7ce0b4395558ff10c6a0f72242d93a981e7dad66ebe8ff5c2dfdb04a392efd2a",
+          "payload_fee_lower_bits": 94944,
+          "definitely_excluded": true,
+          "compress_seconds": 0.0032172880019061267,
+          "decompress_seconds": 0.00021905399626120925
+        },
+        "bz2": {
+          "payload_bytes": 9446,
+          "sha": "980ea7db1cd80d5200266c932348bf7dccf9917e7280841e4658de5c79a2f82a",
+          "payload_fee_lower_bits": 75432,
+          "definitely_excluded": true,
+          "compress_seconds": 0.022123378999822307,
+          "decompress_seconds": 0.003022322001925204
+        },
+        "lzma": {
+          "payload_bytes": 10648,
+          "sha": "a38a5e11be331acd9dbf45fe52eb85234682d6490d93ebf482de440445aba075",
+          "payload_fee_lower_bits": 85048,
+          "definitely_excluded": true,
+          "compress_seconds": 0.08354110200161813,
+          "decompress_seconds": 0.0005574349997914396
+        }
+      }
+    },
+    "expanded": {
+      "bytes": 65603,
+      "sha": "656f4e94153bc0d250ac3c4d3bbf59721c798bebecef4ccf59be12a9c15a7317",
+      "actual_fee_bits": 524688,
+      "safe_excluded": true,
+      "standard_codecs": {
+        "zlib": {
+          "payload_bytes": 11885,
+          "sha": "7ce0b4395558ff10c6a0f72242d93a981e7dad66ebe8ff5c2dfdb04a392efd2a",
+          "payload_fee_lower_bits": 94944,
+          "definitely_excluded": true,
+          "compress_seconds": 0.0017411410008207895,
+          "decompress_seconds": 0.0002454229979775846
+        },
+        "bz2": {
+          "payload_bytes": 9446,
+          "sha": "980ea7db1cd80d5200266c932348bf7dccf9917e7280841e4658de5c79a2f82a",
+          "payload_fee_lower_bits": 75432,
+          "definitely_excluded": true,
+          "compress_seconds": 0.022268916996836197,
+          "decompress_seconds": 0.003923689997463953
+        },
+        "lzma": {
+          "payload_bytes": 10648,
+          "sha": "a38a5e11be331acd9dbf45fe52eb85234682d6490d93ebf482de440445aba075",
+          "payload_fee_lower_bits": 85048,
+          "definitely_excluded": true,
+          "compress_seconds": 0.06917490100022405,
+          "decompress_seconds": 0.0009697959976620041
+        }
+      }
+    },
+    "recursive": {
+      "bytes": 24326,
+      "sha": "0ba81eb420c98be67b22f1af5021f490b21b8a0ddf195bd140cf86cfc586b7a3",
+      "actual_fee_bits": 194472,
+      "safe_excluded": true,
+      "standard_codecs": {
+        "zlib": {
+          "payload_bytes": 8984,
+          "sha": "31d965f195ac59320406e73a0dd976ecf4c9e0870f8aa9312aaaca9ef007e8f7",
+          "payload_fee_lower_bits": 71736,
+          "definitely_excluded": true,
+          "compress_seconds": 0.0008664100023452193,
+          "decompress_seconds": 0.00015415500092785805
+        },
+        "bz2": {
+          "payload_bytes": 8606,
+          "sha": "cd09509408a63b5570dbb02c93bb51d58ea85a8e56c76b7fadd748c4aedbd5ab",
+          "payload_fee_lower_bits": 68712,
+          "definitely_excluded": true,
+          "compress_seconds": 0.008717225995496847,
+          "decompress_seconds": 0.005140703004144598
+        },
+        "lzma": {
+          "payload_bytes": 8464,
+          "sha": "7078e56786246304b20d3b77104203a9d480ce9301cf504681405e8ca63fc3e3",
+          "payload_fee_lower_bits": 67576,
+          "definitely_excluded": true,
+          "compress_seconds": 0.025356135003676172,
+          "decompress_seconds": 0.001315256995439995
+        }
+      }
+    }
+  }
+}

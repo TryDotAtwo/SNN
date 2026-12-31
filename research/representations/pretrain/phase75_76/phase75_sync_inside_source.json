@@ -1,0 +1,50 @@
+{
+  "scope": "actual source causal weighted derivation normalized output law, no test; unresolved explicitly",
+  "arms": {
+    "initial": {
+      "active": 8365,
+      "matched": 8365,
+      "positive": 8365,
+      "matched_mass": 2204.1279896770266,
+      "unresolved": 0,
+      "input": 14339,
+      "macro_checks": 102364,
+      "derivations": 56325,
+      "exact": 19859,
+      "output_match_steps": 216399,
+      "input_nodes": 14339,
+      "exact_queries": 19859,
+      "prefix_queries": 0,
+      "named_bytes": 11287228,
+      "semantic_only_bytes": 8474,
+      "rules": 185,
+      "sha": "ea9d480acf861e7c9f0175b3bb43d0c3dc863521abe9f729d9abdb541fbe32d9",
+      "ns_sha": "bdefd557dc33e11de72c3b22978fbb3a63d67412b0e078871f23832c524c2252",
+      "seconds": 3.3564379000017652,
+      "peak_rss_kib": 85892
+    },
+    "inverse": {
+      "active": 8365,
+      "matched": 8365,
+      "positive": 8365,
+      "matched_mass": 2239.7439754689753,
+      "unresolved": 0,
+      "input": 14332,
+      "macro_checks": 37764,
+      "derivations": 30705,
+      "exact": 11055,
+      "output_match_steps": 62137,
+      "input_nodes": 14332,
+      "exact_queries": 11055,
+      "prefix_queries": 0,
+      "named_bytes": 7535521,
+      "semantic_only_bytes": 3922,
+      "rules": 62,
+      "sha": "c67e1f05e7c9bd6fbf15483a0262342c15bfd489b6e4fe0bfd52a74531b60186",
+      "ns_sha": "7337fd05e929c125b0f89ab5a8b82d3bd1701c097931a735c0da703479acc20c",
+      "seconds": 1.5945818420004798,
+      "peak_rss_kib": 99588
+    }
+  },
+  "seconds": 5.00023856000189
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "actual source code-paid typed guard score, not independent heldout",
+  "old": {
+    "arm": "weighted_inverse",
+    "gate": [
+      1,
+      16383
+    ],
+    "bytes": 3942,
+    "paid_exact": [
+      "471526299227231/4294967296",
+      "14735196850851/134217728"
+    ],
+    "paid_gain": [
+      109785.77174880332,
+      109785.77174880356
+    ],
+    "raw_gain_before_fee": [
+      141169.77174880332,
+      141169.77174880356
+    ],
+    "sha": "76c74c44f393659deccca04fa25b128d590166d4665999d2d8c2d2215e613d6d"
+  },
+  "bytes": 4172,
+  "sha": "799382b50d238f4d0843dccadde55f4b0031ec18b22e47c4db014f543d28b0d4",
+  "paid_gain": [
+    113783.7074895131,
+    113783.70748951333
+  ],
+  "paid_exact": [
+    "488697302485089/4294967296",
+    "244348651242545/2147483648"
+  ],
+  "raw_gain_before_fee": [
+    147007.7074895131,
+    147007.70748951333
+  ],
+  "accepted": true,
+  "prepare_seconds": 35.09852323099767,
+  "seconds": 54.376848091000284
+}

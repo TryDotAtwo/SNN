@@ -1,0 +1,52 @@
+{
+  "scope": "local translation support equivalence proposal, one source code-benefit max per shared group; not true alignments, actual code cover, no test",
+  "source_sha": "9aac9bbbb9dc39b739da6ddd39bfc5e251b1ace76d7e06b47de2386bd7c991e5",
+  "records": 792,
+  "atoms": {
+    "pairs": 108094,
+    "positive_proposals": 104949,
+    "selected_groups": 326,
+    "shared_groups": 342,
+    "distinct_atoms": 326,
+    "input": {
+      "valid_classes": 25280,
+      "valid_substrings": 350404,
+      "shared_classes": 11861,
+      "shared_substrings": 73400,
+      "states": 55501,
+      "transitions": 64312,
+      "groups": 3017,
+      "representatives": 21117
+    },
+    "output": {
+      "valid_classes": 21872,
+      "valid_substrings": 284364,
+      "shared_classes": 12597,
+      "shared_substrings": 99264,
+      "states": 68260,
+      "transitions": 74991,
+      "groups": 2237,
+      "representatives": 23615
+    }
+  },
+  "decomposition": {
+    "all_possible_decompositions": 10776094,
+    "offered_decompositions": 8518,
+    "rows": 786,
+    "full_menu": false,
+    "complete_rows": true,
+    "measured_candidate_cap": 1389391,
+    "proposed_rules": 8339
+  },
+  "selected": {
+    "macros": 46,
+    "literal_observed": 652,
+    "latent_literals": 66,
+    "covered": 134,
+    "heap_checks": 94,
+    "rule_bytes": 69018
+  },
+  "seconds": 1.8104473929997766,
+  "budget": 268.4463383838384,
+  "peak_rss_kib": 95072
+}

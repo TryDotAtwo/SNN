@@ -1,0 +1,46 @@
+{
+  "scope": "real source causal parse all nonempty LF captures, exact consensus; no test",
+  "arms": {
+    "initial": {
+      "active": 794,
+      "matched": 794,
+      "parse_calls": 13781,
+      "macro_checks": 38447,
+      "rule_matches": 12752,
+      "retained": 13781,
+      "named_bytes": 5281764,
+      "ambiguous_launches": 7571,
+      "unresolved": 0,
+      "semantic_only_bytes": 8467,
+      "rules": 185,
+      "sha": "ad60c61f3b2d10d653b799d915e3405649cdae6306ec31e1155410b7ad91a5dd",
+      "ns_sha": "9e91cc1be86a90682cfd107b2917e618a47fda1aba314402eb60c2f74b7814bf",
+      "seconds": 1.0555907450034283,
+      "peak_rss_kib": 66400
+    },
+    "inverse": {
+      "active": 95,
+      "matched": 95,
+      "parse_calls": 13417,
+      "macro_checks": 15876,
+      "rule_matches": 11681,
+      "retained": 13417,
+      "named_bytes": 8749296,
+      "ambiguous_launches": 8270,
+      "unresolved": 0,
+      "semantic_only_bytes": 3915,
+      "rules": 62,
+      "sha": "f53b5741bac9d5616f2ba6743349b6b296efacfa3fc6f9771a25375fce30b8e1",
+      "ns_sha": "5b591bfda089c263d46971e9e57feb0bcd8c00d99a744dddbd38b3920e63d649",
+      "seconds": 0.6996530019969214,
+      "peak_rss_kib": 74208
+    },
+    "literal": {
+      "semantic_only_bytes": 1400678,
+      "rules": 8365,
+      "sha": "7474caa8ca478adecd5d3af86ed9e0ec84ecfc43aec9a9aa7eaac63dc7fe1df4",
+      "not_scored_yet": true
+    }
+  },
+  "seconds": 2.8817041020010947
+}

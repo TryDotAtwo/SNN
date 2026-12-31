@@ -1,0 +1,14 @@
+{
+  "scope": "official SCAN MCD1 train only",
+  "raw_sha": "fed9490c3d7ad2d460178d72c20955f791661824bdb71b533d6ab26fc19447fc",
+  "bytes": 1393375,
+  "records": 8365,
+  "min_input": 9,
+  "max_input": 57,
+  "max_output": 479,
+  "official_tasks_sha": "d824c7d9e9149ba497e25f701981dac79954e04bf670d22e5c209f076ac6c89f",
+  "official_splits_sha": "e8fff9d88699abd1b88e8eeb44d199bc9706fb21dd9887c3a928dcb11f140785",
+  "source_url": "https://raw.githubusercontent.com/brendenlake/SCAN/master/tasks.txt",
+  "split_url": "https://storage.googleapis.com/cfq_dataset/scan-splits.tar.gz",
+  "index_convention": "zero-based official JSON indices"
+}

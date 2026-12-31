@@ -1,0 +1,30 @@
+{
+  "scope": "source-only simultaneous monotone deletion of all rules absent from every matching derivation; no future equivalence",
+  "source_sha": "fed9490c3d7ad2d460178d72c20955f791661824bdb71b533d6ab26fc19447fc",
+  "baseline": {
+    "arm": "weighted_inverse",
+    "gate": [
+      1,
+      16383
+    ],
+    "bytes": 3942,
+    "paid_exact": [
+      "471526299227231/4294967296",
+      "14735196850851/134217728"
+    ],
+    "paid_gain": [
+      109785.77174880332,
+      109785.77174880356
+    ],
+    "raw_gain_before_fee": [
+      141169.77174880332,
+      141169.77174880356
+    ],
+    "sha": "76c74c44f393659deccca04fa25b128d590166d4665999d2d8c2d2215e613d6d"
+  },
+  "used": 62,
+  "dead": 0,
+  "dead_rule_indices": [],
+  "proof": true,
+  "seconds": 3.6115136799999163
+}

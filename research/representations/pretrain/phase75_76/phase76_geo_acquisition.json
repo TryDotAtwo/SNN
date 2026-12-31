@@ -1,0 +1,68 @@
+{
+  "scope": "source-only maximum-common-affix paired anti-unification and known child factoring, finite proposals no test, code cover heuristic",
+  "source_sha": "9aac9bbbb9dc39b739da6ddd39bfc5e251b1ace76d7e06b47de2386bd7c991e5",
+  "records": 792,
+  "distinct": 786,
+  "anti_candidates": {
+    "pairs_started": 308505,
+    "witness_pairs": 295489,
+    "complete": true,
+    "proposed_rules": 6933,
+    "latent_candidate_pairs": 49146
+  },
+  "anti_selected": {
+    "macros": 2,
+    "literal_observed": 3,
+    "latent_literals": 783,
+    "covered": 783,
+    "rule_bytes": 65567,
+    "heap_checks": 6933
+  },
+  "inverse": {
+    "unary_rules": 2,
+    "attempts": 1572,
+    "known_consistent": 0,
+    "known_conflict": 0,
+    "latent_distinct": 783,
+    "latent_unambiguous": 783,
+    "latent_conflict": 0,
+    "max_witnesses": 1,
+    "complete": true
+  },
+  "unique_latent": 783,
+  "ambiguous_latent": 0,
+  "known_proposals": {
+    "child_occurrences": 0,
+    "source_rows_started": 786,
+    "source_rows_completed": 786,
+    "complete": true,
+    "proposed_rules": 0
+  },
+  "known_selected": {
+    "macros": 0,
+    "literal_observed": 786,
+    "latent_literals": 0,
+    "covered": 0,
+    "heap_checks": 0,
+    "rule_bytes": 74986
+  },
+  "expanded_proposals": {
+    "child_occurrences": 790,
+    "source_rows_started": 786,
+    "decompositions": 790,
+    "source_rows_completed": 786,
+    "complete": true,
+    "proposed_rules": 5
+  },
+  "expanded_selected": {
+    "macros": 2,
+    "literal_observed": 3,
+    "latent_literals": 783,
+    "covered": 783,
+    "heap_checks": 3,
+    "rule_bytes": 65567
+  },
+  "budget": 268.4463383838384,
+  "seconds": 11.157687376995455,
+  "peak_rss_kib": 81304
+}

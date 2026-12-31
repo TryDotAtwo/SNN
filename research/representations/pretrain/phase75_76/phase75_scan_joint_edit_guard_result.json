@@ -1,0 +1,46 @@
+{
+  "scope": "joint exact learned source guard and source-selected low-bit rule deletion, actual separate full paid score; no independent test",
+  "source_sha": "fed9490c3d7ad2d460178d72c20955f791661824bdb71b533d6ab26fc19447fc",
+  "bytes": 4138,
+  "sha": "ca5fe225b41821a0870cbbef51bd0ca1c181650aa0a740d9fe7b9024ab4d7b92",
+  "guard_rows": 22,
+  "paid_gain": [
+    117739.63090850879,
+    117739.63090850902
+  ],
+  "paid_exact": [
+    "126421966048789/1073741824",
+    "505687864195157/4294967296"
+  ],
+  "raw_gain_before_fee": [
+    150691.63090850879,
+    150691.63090850902
+  ],
+  "vs_tied": [
+    3751.5993203490507,
+    3751.5993203495163
+  ],
+  "meta": {
+    "active": 8365,
+    "matched": 8365,
+    "matched_mass": 5013.433333333333,
+    "unresolved": 0,
+    "typed_calls": {
+      "input": 9432,
+      "exact": 8398
+    },
+    "typed_named_bytes": 6816682,
+    "input": 14332,
+    "macro_checks": 32420,
+    "derivations": 26021,
+    "exact": 10933,
+    "output_match_steps": 110560,
+    "input_nodes": 14332,
+    "exact_queries": 10933,
+    "prefix_queries": 0,
+    "named_bytes": 6959777
+  },
+  "ledger_seconds": 2.0832176209951285,
+  "prepare_seconds": 28.370747552005923,
+  "seconds": 50.710578396996425
+}
