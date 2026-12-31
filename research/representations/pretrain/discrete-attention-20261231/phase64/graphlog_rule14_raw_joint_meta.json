@@ -1,0 +1,10 @@
+{
+  "scope": "one complete raw stream, entire full query serialized; no separate answer labels/field metadata or TEST access",
+  "world": 14,
+  "member": "comp_r10_n100_ov/train/rule_14/train.jsonl",
+  "member_sha": "fb23a7e24fe4d066d2467f38809211e34d86b56efdc23e573710965cb8dd904f",
+  "retained_records": 2060,
+  "raw_bytes": 435266,
+  "next_frame_bytes": 88,
+  "raw_sha": "be9ca50a25a1bd80c5f682caad2045b70516594247925c59e7a9f11e75cc28b0"
+}

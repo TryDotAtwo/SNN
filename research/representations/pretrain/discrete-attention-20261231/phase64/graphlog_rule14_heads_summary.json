@@ -1,0 +1,28 @@
+{
+  "scope": "raw-only literal continuation matches as fitting proposals, no supplied output or position; proper full likelihood separate",
+  "contexts": 2060,
+  "depth": {
+    "6": 126,
+    "4": 498,
+    "7": 150,
+    "3": 543,
+    "2": 421,
+    "9": 50,
+    "5": 152,
+    "8": 120
+  },
+  "symbols": 20,
+  "matched": 2060,
+  "distinct_descriptors": 140,
+  "selected_suffix_hex": "5d5d",
+  "source_context_bytes": 88,
+  "unweighted_bytes": 300,
+  "unweighted_seconds": 26.491850143000192,
+  "weighted_bytes": 343,
+  "weighted_seconds": 83.8935812339987,
+  "seconds": 110.67299133799679,
+  "raw_sha": "be9ca50a25a1bd80c5f682caad2045b70516594247925c59e7a9f11e75cc28b0",
+  "unweighted_strict_surrogate_moves": 18,
+  "weighted_strict_surrogate_moves": 29,
+  "provenance": "Original full head-fit JSON overwritten by subsequent support driver prefix collision; summary from originally emitted log and observed aggregate, actual head CPs unchanged. No fit rerun."
+}

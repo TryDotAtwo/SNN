@@ -1,0 +1,856 @@
+{
+  "scope": "fresh raw inferred targets conditional proposal only, whole raw acceptance required",
+  "raw_sha": "be9ca50a25a1bd80c5f682caad2045b70516594247925c59e7a9f11e75cc28b0",
+  "rows": [
+    {
+      "kind": "all stored pair outcomes",
+      "bytes": 494,
+      "mask_pairs": 25,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-21471963/16384",
+        "-85882811/65536"
+      ],
+      "display": [
+        -1310.5446166992188,
+        -1310.4676971435547
+      ],
+      "mean_success": 0.6805664014893306,
+      "proposal": null
+    },
+    {
+      "kind": "argmax stored outcome",
+      "bytes": 469,
+      "mask_pairs": 25,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-48844589/32768",
+        "-195369337/131072"
+      ],
+      "display": [
+        -1490.6185607910156,
+        -1490.5497512817383
+      ],
+      "mean_success": 0.5320770575453337,
+      "proposal": null
+    },
+    {
+      "kind": "observed direct support",
+      "bytes": 470,
+      "mask_pairs": 25,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-193233287/131072",
+        "-48306079/32768"
+      ],
+      "display": [
+        -1474.2529830932617,
+        -1474.1845397949219
+      ],
+      "mean_success": 0.5327040157382851,
+      "proposal": null
+    },
+    {
+      "kind": "all stored pair outcomes",
+      "bytes": 351,
+      "mask_pairs": 0,
+      "default": 1,
+      "paid_vs_WCA": [
+        "-64",
+        "-64"
+      ],
+      "display": [
+        -64.0,
+        -64.0
+      ],
+      "mean_success": 1.0,
+      "proposal": null
+    },
+    {
+      "kind": "argmax stored outcome",
+      "bytes": 469,
+      "mask_pairs": 25,
+      "default": 1,
+      "paid_vs_WCA": [
+        "-44177251/32768",
+        "-44174665/32768"
+      ],
+      "display": [
+        -1348.1827087402344,
+        -1348.1037902832031
+      ],
+      "mean_success": 0.7942278535047247,
+      "proposal": null
+    },
+    {
+      "kind": "observed direct support",
+      "bytes": 470,
+      "mask_pairs": 25,
+      "default": 1,
+      "paid_vs_WCA": [
+        "-43645759/32768",
+        "-174572745/131072"
+      ],
+      "display": [
+        -1331.9628601074219,
+        -1331.8843460083008
+      ],
+      "mean_success": 0.7950712520614618,
+      "proposal": null
+    },
+    {
+      "kind": "witness union allow only",
+      "bytes": 591,
+      "mask_pairs": 48,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-225377813/131072",
+        "-112683879/65536"
+      ],
+      "display": [
+        -1719.4962539672852,
+        -1719.4195404052734
+      ],
+      "mean_success": 0.5848859729319409,
+      "proposal": {
+        "allowed_cells": 60,
+        "actual_bytes": 591
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 356,
+      "mask_pairs": 1,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-19045701/4096",
+        "-609454053/131072"
+      ],
+      "display": [
+        -4649.829345703125,
+        -4649.765419006348
+      ],
+      "mean_success": 0.03143779396267178,
+      "proposal": {
+        "allowed_cells": 1,
+        "actual_bytes": 356
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 361,
+      "mask_pairs": 2,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-289647991/65536",
+        "-579287603/131072"
+      ],
+      "display": [
+        -4419.677597045898,
+        -4419.613670349121
+      ],
+      "mean_success": 0.06269634336273658,
+      "proposal": {
+        "allowed_cells": 2,
+        "actual_bytes": 361
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 375,
+      "mask_pairs": 5,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-259756229/65536",
+        "-64938003/16384"
+      ],
+      "display": [
+        -3963.5655059814453,
+        -3963.5011596679688
+      ],
+      "mean_success": 0.12793209266470776,
+      "proposal": {
+        "allowed_cells": 5,
+        "actual_bytes": 375
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 384,
+      "mask_pairs": 7,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-243449785/65536",
+        "-243445537/65536"
+      ],
+      "display": [
+        -3714.7489166259766,
+        -3714.684097290039
+      ],
+      "mean_success": 0.16538091913616634,
+      "proposal": {
+        "allowed_cells": 7,
+        "actual_bytes": 384
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 389,
+      "mask_pairs": 8,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-108104235/32768",
+        "-432408401/131072"
+      ],
+      "display": [
+        -3299.0794372558594,
+        -3299.014289855957
+      ],
+      "mean_success": 0.22322687010158349,
+      "proposal": {
+        "allowed_cells": 8,
+        "actual_bytes": 389
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 399,
+      "mask_pairs": 10,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-205743287/65536",
+        "-411477985/131072"
+      ],
+      "display": [
+        -3139.3934173583984,
+        -3139.3278884887695
+      ],
+      "mean_success": 0.2683161920594143,
+      "proposal": {
+        "allowed_cells": 10,
+        "actual_bytes": 399
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 404,
+      "mask_pairs": 11,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-186726911/65536",
+        "-373445189/131072"
+      ],
+      "display": [
+        -2849.226547241211,
+        -2849.1606826782227
+      ],
+      "mean_success": 0.30607067214471445,
+      "proposal": {
+        "allowed_cells": 11,
+        "actual_bytes": 404
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 414,
+      "mask_pairs": 13,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-34829463/16384",
+        "-69656751/32768"
+      ],
+      "display": [
+        -2125.8217163085938,
+        -2125.755340576172
+      ],
+      "mean_success": 0.39843347316414407,
+      "proposal": {
+        "allowed_cells": 13,
+        "actual_bytes": 414
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 419,
+      "mask_pairs": 14,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-234453865/131072",
+        "-234445097/131072"
+      ],
+      "display": [
+        -1788.7410354614258,
+        -1788.6741409301758
+      ],
+      "mean_success": 0.44319899518444944,
+      "proposal": {
+        "allowed_cells": 14,
+        "actual_bytes": 419
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 423,
+      "mask_pairs": 15,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-90209999/65536",
+        "-45102781/32768"
+      ],
+      "display": [
+        -1376.495346069336,
+        -1376.4276428222656
+      ],
+      "mean_success": 0.48172570932182984,
+      "proposal": {
+        "allowed_cells": 15,
+        "actual_bytes": 423
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 427,
+      "mask_pairs": 16,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-36400511/32768",
+        "-145593157/131072"
+      ],
+      "display": [
+        -1110.8554382324219,
+        -1110.7876358032227
+      ],
+      "mean_success": 0.5163557588079428,
+      "proposal": {
+        "allowed_cells": 16,
+        "actual_bytes": 427
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 431,
+      "mask_pairs": 17,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-51879165/65536",
+        "-51874703/65536"
+      ],
+      "display": [
+        -791.6132354736328,
+        -791.5451507568359
+      ],
+      "mean_success": 0.5565303545648276,
+      "proposal": {
+        "allowed_cells": 17,
+        "actual_bytes": 431
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 435,
+      "mask_pairs": 18,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-98887351/131072",
+        "-98878427/131072"
+      ],
+      "display": [
+        -754.4506149291992,
+        -754.3825302124023
+      ],
+      "mean_success": 0.5639650850089291,
+      "proposal": {
+        "allowed_cells": 18,
+        "actual_bytes": 435
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 445,
+      "mask_pairs": 20,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-24768777/32768",
+        "-99066131/131072"
+      ],
+      "display": [
+        -755.8830871582031,
+        -755.8145980834961
+      ],
+      "mean_success": 0.56701142472858,
+      "proposal": {
+        "allowed_cells": 20,
+        "actual_bytes": 445
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 450,
+      "mask_pairs": 21,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-98476605/131072",
+        "-98467621/131072"
+      ],
+      "display": [
+        -751.3168716430664,
+        -751.2483291625977
+      ],
+      "mean_success": 0.5690917307782899,
+      "proposal": {
+        "allowed_cells": 21,
+        "actual_bytes": 450
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 455,
+      "mask_pairs": 22,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-100221053/131072",
+        "-100212055/131072"
+      ],
+      "display": [
+        -764.6259536743164,
+        -764.5573043823242
+      ],
+      "mean_success": 0.5703385082645616,
+      "proposal": {
+        "allowed_cells": 22,
+        "actual_bytes": 455
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 461,
+      "mask_pairs": 23,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-26099417/32768",
+        "-104388655/131072"
+      ],
+      "display": [
+        -796.4909973144531,
+        -796.422233581543
+      ],
+      "mean_success": 0.5718659495211666,
+      "proposal": {
+        "allowed_cells": 24,
+        "actual_bytes": 461
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 466,
+      "mask_pairs": 24,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-107091215/131072",
+        "-13385269/16384"
+      ],
+      "display": [
+        -817.041130065918,
+        -816.9719848632812
+      ],
+      "mean_success": 0.5724552755725025,
+      "proposal": {
+        "allowed_cells": 25,
+        "actual_bytes": 466
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 471,
+      "mask_pairs": 25,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-26953377/32768",
+        "-107804429/131072"
+      ],
+      "display": [
+        -822.5517883300781,
+        -822.4825210571289
+      ],
+      "mean_success": 0.5734917641108569,
+      "proposal": {
+        "allowed_cells": 26,
+        "actual_bytes": 471
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 476,
+      "mask_pairs": 26,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-27887641/32768",
+        "-27885367/32768"
+      ],
+      "display": [
+        -851.0632629394531,
+        -850.9938659667969
+      ],
+      "mean_success": 0.5738570670285784,
+      "proposal": {
+        "allowed_cells": 27,
+        "actual_bytes": 476
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 481,
+      "mask_pairs": 27,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-115497991/131072",
+        "-57744385/65536"
+      ],
+      "display": [
+        -881.1797409057617,
+        -881.1093902587891
+      ],
+      "mean_success": 0.5741684800902606,
+      "proposal": {
+        "allowed_cells": 28,
+        "actual_bytes": 481
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 485,
+      "mask_pairs": 28,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-59283373/65536",
+        "-59278749/65536"
+      ],
+      "display": [
+        -904.5924835205078,
+        -904.5219268798828
+      ],
+      "mean_success": 0.5744418021670863,
+      "proposal": {
+        "allowed_cells": 29,
+        "actual_bytes": 485
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 495,
+      "mask_pairs": 30,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-64235735/65536",
+        "-64231075/65536"
+      ],
+      "display": [
+        -980.1595306396484,
+        -980.0884246826172
+      ],
+      "mean_success": 0.5745462405857522,
+      "proposal": {
+        "allowed_cells": 31,
+        "actual_bytes": 495
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 505,
+      "mask_pairs": 32,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-138104979/131072",
+        "-138095475/131072"
+      ],
+      "display": [
+        -1053.657371520996,
+        -1053.584861755371
+      ],
+      "mean_success": 0.5746990571249894,
+      "proposal": {
+        "allowed_cells": 33,
+        "actual_bytes": 505
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 511,
+      "mask_pairs": 33,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-72331575/65536",
+        "-144653229/131072"
+      ],
+      "display": [
+        -1103.6922454833984,
+        -1103.616554260254
+      ],
+      "mean_success": 0.5783934953070322,
+      "proposal": {
+        "allowed_cells": 36,
+        "actual_bytes": 511
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 512,
+      "mask_pairs": 33,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-142519235/131072",
+        "-142509375/131072"
+      ],
+      "display": [
+        -1087.3354721069336,
+        -1087.2602462768555
+      ],
+      "mean_success": 0.5790303998643364,
+      "proposal": {
+        "allowed_cells": 37,
+        "actual_bytes": 512
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 521,
+      "mask_pairs": 35,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-37908091/32768",
+        "-37905619/32768"
+      ],
+      "display": [
+        -1156.8631286621094,
+        -1156.7876892089844
+      ],
+      "mean_success": 0.5790885081222809,
+      "proposal": {
+        "allowed_cells": 39,
+        "actual_bytes": 521
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 526,
+      "mask_pairs": 36,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-156596219/131072",
+        "-156586331/131072"
+      ],
+      "display": [
+        -1194.7343368530273,
+        -1194.6588973999023
+      ],
+      "mean_success": 0.5791444110732146,
+      "proposal": {
+        "allowed_cells": 40,
+        "actual_bytes": 526
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 531,
+      "mask_pairs": 37,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-40358335/32768",
+        "-40355857/32768"
+      ],
+      "display": [
+        -1231.6386413574219,
+        -1231.5630187988281
+      ],
+      "mean_success": 0.5792215562993381,
+      "proposal": {
+        "allowed_cells": 41,
+        "actual_bytes": 531
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 540,
+      "mask_pairs": 39,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-170758163/131072",
+        "-85374107/65536"
+      ],
+      "display": [
+        -1302.781394958496,
+        -1302.7054901123047
+      ],
+      "mean_success": 0.5792425459796142,
+      "proposal": {
+        "allowed_cells": 43,
+        "actual_bytes": 540
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 545,
+      "mask_pairs": 40,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-175942467/131072",
+        "-43983117/32768"
+      ],
+      "display": [
+        -1342.3344955444336,
+        -1342.2582092285156
+      ],
+      "mean_success": 0.5792642439040974,
+      "proposal": {
+        "allowed_cells": 45,
+        "actual_bytes": 545
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 560,
+      "mask_pairs": 43,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-95981513/65536",
+        "-95976509/65536"
+      ],
+      "display": [
+        -1464.5616607666016,
+        -1464.4853057861328
+      ],
+      "mean_success": 0.5800517304447598,
+      "proposal": {
+        "allowed_cells": 48,
+        "actual_bytes": 560
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 570,
+      "mask_pairs": 45,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-202434175/131072",
+        "-1581437/1024"
+      ],
+      "display": [
+        -1544.4501876831055,
+        -1544.3720703125
+      ],
+      "mean_success": 0.5800723636460824,
+      "proposal": {
+        "allowed_cells": 50,
+        "actual_bytes": 570
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 572,
+      "mask_pairs": 45,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-204695703/131072",
+        "-204685453/131072"
+      ],
+      "display": [
+        -1561.7042770385742,
+        -1561.626075744629
+      ],
+      "mean_success": 0.5809119749120292,
+      "proposal": {
+        "allowed_cells": 52,
+        "actual_bytes": 572
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 583,
+      "mask_pairs": 47,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-216204379/131072",
+        "-216194125/131072"
+      ],
+      "display": [
+        -1649.5085067749023,
+        -1649.430274963379
+      ],
+      "mean_success": 0.5809205778269343,
+      "proposal": {
+        "allowed_cells": 55,
+        "actual_bytes": 583
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 584,
+      "mask_pairs": 47,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-217249117/131072",
+        "-217238903/131072"
+      ],
+      "display": [
+        -1657.4792251586914,
+        -1657.4012985229492
+      ],
+      "mean_success": 0.5812217187129641,
+      "proposal": {
+        "allowed_cells": 56,
+        "actual_bytes": 584
+      }
+    },
+    {
+      "kind": "ranked cumulative witness restriction",
+      "bytes": 590,
+      "mask_pairs": 48,
+      "default": 0,
+      "paid_vs_WCA": [
+        "-224340035/131072",
+        "-224329969/131072"
+      ],
+      "display": [
+        -1711.5786361694336,
+        -1711.501838684082
+      ],
+      "mean_success": 0.5848614760804726,
+      "proposal": {
+        "allowed_cells": 59,
+        "actual_bytes": 590
+      }
+    }
+  ],
+  "completed": 44,
+  "witness": {
+    "complete": true,
+    "descriptors": 140,
+    "distinct_supports": 113,
+    "union_cells": 60,
+    "work": {
+      "hits": 3546,
+      "default_pair_tests": 29874,
+      "products": 437460
+    },
+    "scope": "max-weight witness group proposals, not full success mass or optimal code support"
+  },
+  "best": {
+    "kind": "all stored pair outcomes",
+    "bytes": 351,
+    "mask_pairs": 0,
+    "default": 1,
+    "paid_vs_WCA": [
+      "-64",
+      "-64"
+    ],
+    "display": [
+      -64.0,
+      -64.0
+    ],
+    "mean_success": 1.0,
+    "proposal": null
+  },
+  "seconds": 15.800542616001621,
+  "witness_seconds": 13.382384176002233,
+  "budget": 47.8057
+}

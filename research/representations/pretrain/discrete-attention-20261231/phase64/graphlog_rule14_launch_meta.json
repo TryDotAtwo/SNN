@@ -1,0 +1,80 @@
+{
+  "scope": "FIT raw matching evaluator, no label boundaries; proper active position mixture",
+  "raw_sha": "be9ca50a25a1bd80c5f682caad2045b70516594247925c59e7a9f11e75cc28b0",
+  "contexts": 2060,
+  "unique_onsets": 2060,
+  "selected_suffix_hex": "5d5d",
+  "symbols": 20,
+  "arms": {
+    "prior": {
+      "head_bytes": 202,
+      "checkpoint_bytes_gate1": 321,
+      "delta_bytes_gate1": 304,
+      "table_bytes": 100952,
+      "active": 2060,
+      "nonempty_matches": 2060,
+      "events": 2060,
+      "table_sha": "bf9670bbfe4228d8bc7e81580517213fe6f6767a0495b60ee7e5dccc90f779cb"
+    },
+    "rowless": {
+      "head_bytes": 202,
+      "checkpoint_bytes_gate1": 321,
+      "delta_bytes_gate1": 304,
+      "table_bytes": 100952,
+      "active": 2060,
+      "nonempty_matches": 2060,
+      "events": 2060,
+      "table_sha": "bf9670bbfe4228d8bc7e81580517213fe6f6767a0495b60ee7e5dccc90f779cb"
+    },
+    "unweighted": {
+      "head_bytes": 300,
+      "checkpoint_bytes_gate1": 419,
+      "delta_bytes_gate1": 402,
+      "table_bytes": 100952,
+      "active": 2060,
+      "nonempty_matches": 2060,
+      "events": 2060,
+      "table_sha": "a04cc0aee69d64d3e35b842e805820a85bc4092c75db5027ed5f0ecd63c4d9ee"
+    },
+    "weighted": {
+      "head_bytes": 343,
+      "checkpoint_bytes_gate1": 462,
+      "delta_bytes_gate1": 445,
+      "table_bytes": 100952,
+      "active": 2060,
+      "nonempty_matches": 2060,
+      "events": 2060,
+      "table_sha": "8aad1856c591158d0e64e724875311320ae8f6a8ad6fb639ef68fd14394da0fd"
+    },
+    "bag": {
+      "head_bytes": 3070,
+      "checkpoint_bytes_gate1": 3189,
+      "delta_bytes_gate1": 3172,
+      "table_bytes": 100952,
+      "active": 2060,
+      "nonempty_matches": 2060,
+      "events": 2060,
+      "table_sha": "a368a0167b9f3d14750b0e14321c39417b5184133ba2105799fe4f79e3f4dcfb"
+    },
+    "lookup": {
+      "head_bytes": 8916,
+      "checkpoint_bytes_gate1": 9035,
+      "delta_bytes_gate1": 9018,
+      "table_bytes": 100952,
+      "active": 2060,
+      "nonempty_matches": 2060,
+      "events": 2060,
+      "table_sha": "eb64635afcc382944e0965e547ed98536ea608fd6cce663bd8c012046732c8d6"
+    },
+    "weighted_success": {
+      "head_bytes": 450,
+      "checkpoint_bytes_gate1": 569,
+      "delta_bytes_gate1": 552,
+      "table_bytes": 100952,
+      "active": 2060,
+      "nonempty_matches": 2060,
+      "events": 2060,
+      "table_sha": "fc67d570287a117f051d40f78d2618197f4001d3046714893bf062b81ba2120c"
+    }
+  }
+}
