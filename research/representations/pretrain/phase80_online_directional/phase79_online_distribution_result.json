@@ -1,0 +1,42 @@
+{
+  "scope": "already-scored TEST actual native full next-byte greedy decision then observed true byte, not generated text or LLM tokens",
+  "bytes": 241408,
+  "total": 241408,
+  "budget_s": 178.608440257005,
+  "prepare_s": 0.0006060849991627038,
+  "seconds": 18.42671791199973,
+  "decision_and_observe_per_s": 13100.976590236496,
+  "correct_unique_top": 134039,
+  "unresolved_overlap": 8,
+  "complete_log_mass": [
+    -554567.315156828,
+    -554567.315156828
+  ],
+  "prefix_log_mass": [
+    -554566.3602658483,
+    -554566.3602658483
+  ],
+  "stats": {
+    "bytes": 241408,
+    "queries": 241408,
+    "ambiguous": 8,
+    "peak_copy": 15,
+    "S_payload": 131583731,
+    "S_nodes": 2442932,
+    "S_ring": 272,
+    "S_index_queries": 3786450,
+    "S_scan_queries": 0,
+    "S_scan_bytes": 0,
+    "S_updates": 4103800,
+    "S_drops": 0,
+    "ppm_used": 357315,
+    "ppm_dropped": 0,
+    "context_queries": 4027857,
+    "context_scans": 0,
+    "context_scan_upper": 0,
+    "occ_named": 16256,
+    "occ_peak": 17024,
+    "failed": 0
+  },
+  "rss_kib": 156184
+}

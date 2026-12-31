@@ -1,0 +1,249 @@
+{
+  "scope": "root already-exposed FIT book only, exact full raw source score over seven source-proposed sparse asymmetric maps, fixed learned suffix/outer gate/ticket; no holdout evaluation",
+  "reference": [
+    5818.394117973722,
+    5818.394117973722
+  ],
+  "rows": [
+    {
+      "count": 1,
+      "code_bytes": 34,
+      "paid_gain_vs_uniform_original": [
+        5792.3656115512695,
+        5792.3656115512695
+      ],
+      "paid_gain_vs_equality": [
+        -26.028506422452665,
+        -26.028506422452665
+      ],
+      "exact_relative": [
+        [
+          11883647760203588520,
+          5729
+        ],
+        [
+          11883647760205488845,
+          5729
+        ]
+      ],
+      "stats": {
+        "candidates": 1,
+        "positions": 248996,
+        "uniform_records": 1724369,
+        "context_runs": 1093870,
+        "pair_runs": 1335064,
+        "products": 1584073,
+        "propagations": 1973378,
+        "wide_ratios": 0,
+        "named": 784,
+        "seconds": 0.287932111
+      }
+    },
+    {
+      "count": 2,
+      "code_bytes": 36,
+      "paid_gain_vs_uniform_original": [
+        5799.485097177368,
+        5799.4850971773685
+      ],
+      "paid_gain_vs_equality": [
+        -18.909020796354525,
+        -18.909020796353616
+      ],
+      "exact_relative": [
+        [
+          12909770685778064642,
+          5736
+        ],
+        [
+          12909770685780128343,
+          5736
+        ]
+      ],
+      "stats": {
+        "candidates": 1,
+        "positions": 248996,
+        "uniform_records": 1724369,
+        "context_runs": 1094100,
+        "pair_runs": 1335064,
+        "products": 1584073,
+        "propagations": 1973378,
+        "wide_ratios": 0,
+        "named": 784,
+        "seconds": 0.289144348
+      }
+    },
+    {
+      "count": 3,
+      "code_bytes": 38,
+      "paid_gain_vs_uniform_original": [
+        5796.173128317625,
+        5796.173128317625
+      ],
+      "paid_gain_vs_equality": [
+        -22.220989656097117,
+        -22.220989656097117
+      ],
+      "exact_relative": [
+        [
+          10399358344716075871,
+          5733
+        ],
+        [
+          10399358344717738483,
+          5733
+        ]
+      ],
+      "stats": {
+        "candidates": 1,
+        "positions": 248996,
+        "uniform_records": 1724369,
+        "context_runs": 1094113,
+        "pair_runs": 1335064,
+        "products": 1584073,
+        "propagations": 1973378,
+        "wide_ratios": 0,
+        "named": 784,
+        "seconds": 0.270574993
+      }
+    },
+    {
+      "count": 4,
+      "code_bytes": 40,
+      "paid_gain_vs_uniform_original": [
+        5788.394532694143,
+        5788.394532694143
+      ],
+      "paid_gain_vs_equality": [
+        -29.99958527957915,
+        -29.99958527957915
+      ],
+      "exact_relative": [
+        [
+          12124278452340575473,
+          5725
+        ],
+        [
+          12124278452342513355,
+          5725
+        ]
+      ],
+      "stats": {
+        "candidates": 1,
+        "positions": 248996,
+        "uniform_records": 1724369,
+        "context_runs": 1094119,
+        "pair_runs": 1335064,
+        "products": 1584073,
+        "propagations": 1973378,
+        "wide_ratios": 0,
+        "named": 784,
+        "seconds": 0.28050712
+      }
+    },
+    {
+      "count": 5,
+      "code_bytes": 42,
+      "paid_gain_vs_uniform_original": [
+        5774.706676316525,
+        5774.706676316525
+      ],
+      "paid_gain_vs_equality": [
+        -43.68744165719727,
+        -43.68744165719727
+      ],
+      "exact_relative": [
+        [
+          15052911050175801517,
+          5711
+        ],
+        [
+          15052911050178208000,
+          5711
+        ]
+      ],
+      "stats": {
+        "candidates": 1,
+        "positions": 248996,
+        "uniform_records": 1724369,
+        "context_runs": 1094155,
+        "pair_runs": 1335064,
+        "products": 1584073,
+        "propagations": 1973378,
+        "wide_ratios": 0,
+        "named": 784,
+        "seconds": 0.268377144
+      }
+    },
+    {
+      "count": 6,
+      "code_bytes": 44,
+      "paid_gain_vs_uniform_original": [
+        5764.651737989266,
+        5764.651737989267
+      ],
+      "paid_gain_vs_equality": [
+        -53.74237998445642,
+        -53.74237998445551
+      ],
+      "exact_relative": [
+        [
+          14490467958841510114,
+          5701
+        ],
+        [
+          14490467958843826927,
+          5701
+        ]
+      ],
+      "stats": {
+        "candidates": 1,
+        "positions": 248996,
+        "uniform_records": 1724369,
+        "context_runs": 1094158,
+        "pair_runs": 1335064,
+        "products": 1584073,
+        "propagations": 1973378,
+        "wide_ratios": 0,
+        "named": 784,
+        "seconds": 0.277064786
+      }
+    },
+    {
+      "count": 7,
+      "code_bytes": 46,
+      "paid_gain_vs_uniform_original": [
+        5759.657423684682,
+        5759.657423684683
+      ],
+      "paid_gain_vs_equality": [
+        -58.736694289040315,
+        -58.736694289039406
+      ],
+      "exact_relative": [
+        [
+          14547687915719588876,
+          5696
+        ],
+        [
+          14547687915721914370,
+          5696
+        ]
+      ],
+      "stats": {
+        "candidates": 1,
+        "positions": 248996,
+        "uniform_records": 1724369,
+        "context_runs": 1094159,
+        "pair_runs": 1335064,
+        "products": 1584073,
+        "propagations": 1973378,
+        "wide_ratios": 0,
+        "named": 784,
+        "seconds": 0.377147399
+      }
+    }
+  ],
+  "seconds": 6.56768069100508,
+  "rss_kib": 112428
+}

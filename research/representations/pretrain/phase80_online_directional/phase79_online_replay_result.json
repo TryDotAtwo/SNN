@@ -1,0 +1,45 @@
+{
+  "scope": "actual frozen online byte-by-byte replay of already-scored book; not fresh test or generation",
+  "bytes": 241408,
+  "total": 241408,
+  "budget_s": 178.608440257005,
+  "prepare_s": 0.001906534998852294,
+  "seconds": 4.1148613080004,
+  "byte_per_s": 58667.34792024163,
+  "complete_log_mass": [
+    -554567.315156828,
+    -554567.315156828
+  ],
+  "prefix_log_mass": [
+    -554566.3602658483,
+    -554566.3602658483
+  ],
+  "stats": {
+    "bytes": 241408,
+    "queries": 0,
+    "ambiguous": 0,
+    "peak_copy": 15,
+    "S_payload": 131583731,
+    "S_nodes": 2442932,
+    "S_ring": 272,
+    "S_index_queries": 1893225,
+    "S_scan_queries": 0,
+    "S_scan_bytes": 0,
+    "S_updates": 4103800,
+    "S_drops": 0,
+    "ppm_used": 357315,
+    "ppm_dropped": 0,
+    "context_queries": 2134632,
+    "context_scans": 0,
+    "context_scan_upper": 0,
+    "occ_named": 16256,
+    "occ_peak": 17024,
+    "failed": 0
+  },
+  "rss_kib": 156300,
+  "offline_log_mass_display": [
+    -554566.3602658482,
+    -554566.3602658482
+  ],
+  "display_agreement": 1.1641532182693481e-10
+}
