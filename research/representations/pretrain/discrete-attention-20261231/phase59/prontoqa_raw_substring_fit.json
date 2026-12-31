@@ -1,0 +1,39 @@
+{
+  "rows": 1000,
+  "classes": 2,
+  "support": [
+    {
+      "states": 485484,
+      "masks": 29723,
+      "seconds": 1.9347095800039824
+    },
+    {
+      "states": 53990,
+      "masks": 990,
+      "seconds": 2.0354409020001185
+    }
+  ],
+  "features": 30713,
+  "rounds": 1,
+  "exact_checks": 30514,
+  "unresolved": 0,
+  "local_no_improvement": true,
+  "accepted": 0,
+  "bytes": 21,
+  "baseline_bytes": 21,
+  "baseline_NLL": [
+    997.374267578125,
+    997.435302734375
+  ],
+  "final_NLL": [
+    997.374267578125,
+    997.435302734375
+  ],
+  "paid_gain": [
+    -0.06103515625,
+    0.06103515625
+  ],
+  "seconds": 4.292341129003034,
+  "peak_RSS_KiB": 271064,
+  "history": []
+}

@@ -1,0 +1,22 @@
+{
+  "scope": "TRAIN only, input cap by raw bytes, separate opaque answers, no proof/CoT fields",
+  "generated": {
+    "1": 500,
+    "2": 500
+  },
+  "retained": {
+    "1": 500,
+    "2": 500
+  },
+  "source_query_bytes": 320299,
+  "input_sha256": "95ec8ddb6400bdbb4bf16f2a6e4f788a724d7d1e5af29c15c84ab7e2a320d789",
+  "answer_sha256": "921928cb41f36a89cd6bcc29b11c4ead6de830f7599a3268e97116db85f13363",
+  "generator_output_sha256": {
+    "1": "d243bc2e2f0830a3225972d9643dd9240cded91c9b27f7457ccda6b1a1b3bc02",
+    "2": "fb7f784f3d3a91344ee3b11d61988224aadb923f9eca078a29a785a63fe0d546"
+  },
+  "seeds": {
+    "1": 738281082,
+    "2": 3664230358
+  }
+}

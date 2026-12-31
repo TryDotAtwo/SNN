@@ -1,0 +1,9 @@
+{
+  "scope": "TRAIN-only exact outward posterior tangent upper, QCC shared in both joint arms; not answer fit",
+  "fixedpoint_bits": 30,
+  "raw_gain_upper_nats": "159380601709975/668672720896",
+  "raw_gain_upper_bits": "450936176511683847704435124432239732226524871485103511980457438125/1311350189118077734350281911833544956742938451717308025904562176",
+  "raw_gain_upper_bits_display": 343.87166773121976,
+  "minimum_incremental_graph_cp_bytes": 45,
+  "OFF_bytes": 20
+}

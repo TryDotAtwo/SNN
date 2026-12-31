@@ -1,0 +1,113 @@
+{
+  "fit_scope": "1000 parent-authorized TRAIN rows only, exact RAW decoded source/query and finite answer labels; no TEST",
+  "input_sha256": "95ec8ddb6400bdbb4bf16f2a6e4f788a724d7d1e5af29c15c84ab7e2a320d789",
+  "answer_sha256": "921928cb41f36a89cd6bcc29b11c4ead6de830f7599a3268e97116db85f13363",
+  "seconds_cap": 129.031,
+  "half_available_memory_AS_bytes": 3950352384,
+  "RLIMIT_AS": [
+    3950352384,
+    3950352384
+  ],
+  "memory_preflight_RSS_bytes": 28352512,
+  "partition_state_cap": 29667,
+  "partition_record_planning_bytes": 132200,
+  "group_cap": 29667,
+  "box_cache_cap": 5871257,
+  "box_cache_record_planning_bytes": 668,
+  "source_state_cost_seconds": 0.0014134137931034482,
+  "row_mode": "exact complete canonical row tiers; partial group/partition on actual cap",
+  "node_cap": "deadline only; no fixed feature cutoff",
+  "vertices": "all possible box corners while deadline; class count actual",
+  "load_seconds": 0.29026214700570563,
+  "status": "unresolved valid upper",
+  "search": {
+    "scope": "all strict-refinement raw signature blocks in disclosed feature menu; exact decoded accepts, upper includes unfinished size/row search",
+    "status": "unresolved valid upper",
+    "features": 30514,
+    "feature_menu": "all distinct raw substring presence supports",
+    "sam": [
+      {
+        "channel": 0,
+        "sam_states": 485484,
+        "masks": 29723
+      },
+      {
+        "channel": 1,
+        "sam_states": 53990,
+        "masks": 990
+      }
+    ],
+    "index_nodes": 61027,
+    "finest_atoms": 1000,
+    "kmax_from_cost": 38,
+    "classes": 2,
+    "rows": 1000,
+    "baseline_bytes": 21,
+    "bytes": 21,
+    "paid_gain_bits": [
+      "0",
+      "0"
+    ],
+    "global_upper_bits": "3528939/4096",
+    "seconds": 129.5275404099957,
+    "history": [],
+    "targets": [
+      {
+        "target": 1,
+        "popped": 10,
+        "complete_frontier": true,
+        "pending": 0,
+        "remaining_upper_ticks": 0
+      },
+      {
+        "target": 2,
+        "popped": 395880,
+        "complete_frontier": true,
+        "pending": 0,
+        "remaining_upper_ticks": 0
+      },
+      {
+        "target": 3,
+        "popped": 1714376,
+        "complete_frontier": false,
+        "pending": 1232857,
+        "remaining_upper_ticks": 6861270
+      }
+    ],
+    "search": {
+      "bounds": 3720403,
+      "peak_queue": 1232857,
+      "popped": 2110266,
+      "excluded_clusters": 377280,
+      "partition_dominance": 100
+    },
+    "row_search": {},
+    "bound_work": {
+      "vertices": 4776900,
+      "box_cache_hits": 6398193,
+      "box_cache_entries": 1683646
+    },
+    "scope_note": "duplicate FIT masks and redundant feature partitions represented by cheaper observed-equivalent raw feature; unseen laws may differ"
+  },
+  "baseline_bytes": 21,
+  "baseline_paid_NLL": [
+    "1222011893/1048576",
+    "1222012893/1048576"
+  ],
+  "bytes": 21,
+  "paid_NLL": [
+    "1222011893/1048576",
+    "1222012893/1048576"
+  ],
+  "raw_NLL": [
+    "1045851125/1048576",
+    "1045852125/1048576"
+  ],
+  "delta_vs_reported_OFF1_paid_bits": [
+    6.557756697082596,
+    6.558710371399002
+  ],
+  "checkpoint_sha256": "1041888e404e28d6cf836b06372cf351b7bfff8642d8864d72deff5083e6bd2c",
+  "seconds": 129.8197184640012,
+  "peak_RSS_KiB": 1400636
+}

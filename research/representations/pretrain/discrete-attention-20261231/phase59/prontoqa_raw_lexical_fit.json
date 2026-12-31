@@ -1,0 +1,27 @@
+{
+  "scope": "conditional raw lexical train only",
+  "rows": 1000,
+  "classes": 2,
+  "features": 912,
+  "baseline_bytes": 21,
+  "bytes": 21,
+  "accepted": 0,
+  "exact_checks": 3648,
+  "rounds": 1,
+  "unresolved_signs": 0,
+  "seconds": 8.25747464599408,
+  "baseline_NLL": [
+    997.374267578125,
+    997.435302734375
+  ],
+  "final_NLL": [
+    997.374267578125,
+    997.435302734375
+  ],
+  "paid_gain": [
+    -0.06103515625,
+    0.06103515625
+  ],
+  "history": [],
+  "peak_RSS_KiB": 53484
+}

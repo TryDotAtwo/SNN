@@ -1,0 +1,27 @@
+{
+  "scope": "new independent source/query only validation of frozen QCT1 and QCC1, not semantic answer TEST, no gold labels/CoT read by learner or evaluator; no post-validation adaptation of these CP",
+  "generator": "066f73fc70bfaa92ed2476fd3c41b4951ad6e63a",
+  "cli_hops": [
+    3,
+    4
+  ],
+  "trials_per_hop": 500,
+  "ordering": "random",
+  "ontology": "fictional",
+  "fewshots": 0,
+  "seed": {
+    "3": 2945913170,
+    "4": 3681536935
+  },
+  "frozen": {
+    "prontoqa_query_context_fit.bin": "563e0006ba2e150c742848f4ae1f1cc89e411bd82f953854a2cbd02fd6c4de90",
+    "prontoqa_query_context_copy_fit.bin": "3874c549e0a477465693663716ea82b2f036fbb0727fcb5206cf27564ee2f1b5",
+    "raw_query_validate_frozen.py": "da5f4b4c15ca6ff81a33d208a3cf027e5ec60b53dc23fe03112568508015bc06",
+    "raw_query_context.py": "05bb2bcff287ff94a4e6d95eb0f0f330dcefd255f3eae9b59b4fc731aef2f6d1",
+    "raw_query_context_copy.py": "bac83be7375968dbd48e33691bac7abcbc6710d360f1e0078f45f93bf7519ace",
+    "raw_query_copy.py": "8b462cf71cf51ee0af1361cf8232e4ce9caec630b32d0d40ed885380fbc219be",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879"
+  },
+  "admission": "all generated complete frames subject only to earlier 435294 source+query raw byte cap, deterministic round-robin across hops; if >cap, maximal whole frame prefix",
+  "criterion": "exact raw query including STOP NLL comparison, actual incremental wire9B, replay wall times; no semantic/general LM claim"
+}

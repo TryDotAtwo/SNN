@@ -1,0 +1,9 @@
+{
+  "scope": "input-only independent validation, no output answers/proofs extracted",
+  "retained": {
+    "3": 500,
+    "4": 500
+  },
+  "decoded_bytes": 399601,
+  "input_sha256": "8471fa8072ffc8a02f1f67f6dd6d4caa55e2216fcad20b85ae48cf5b23d2d3ab"
+}

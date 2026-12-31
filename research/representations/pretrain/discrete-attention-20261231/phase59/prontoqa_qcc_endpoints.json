@@ -1,0 +1,12 @@
+{
+  "scope": "input-only first/last segmentation posterior, no-copy failure, same-spelling diagonal; no end labels",
+  "rows": 1000,
+  "model_bytes": 1116,
+  "mean_diag": 0.7467565110444915,
+  "mean_any_copy": 0.9791486889659642,
+  "mean_multi_copy": 0.23239248439212049,
+  "outer_terms": 424076,
+  "max_integer_bits": 1173,
+  "seconds": 11.613968058001774,
+  "peak_RSS_KiB": 26416
+}

@@ -1,0 +1,23 @@
+{
+  "scope": "proper source-free raw query prediction including STOP; actual suffix tree code no source or answer labels",
+  "rows": 1000,
+  "input_bytes": 31723,
+  "model_bytes": 1107,
+  "states": 57746,
+  "near_tie_choices": 0,
+  "raw_NLL": [
+    41246.20241641998,
+    41246.23317193985
+  ],
+  "paid_NLL": [
+    50102.20241641998,
+    50102.23317193985
+  ],
+  "fit_interval": [
+    41246.20224571228,
+    41246.23334264755
+  ],
+  "prep_seconds": 0.5178033529955428,
+  "total_seconds": 1.1411053420015378,
+  "peak_RSS_KiB": 57876
+}

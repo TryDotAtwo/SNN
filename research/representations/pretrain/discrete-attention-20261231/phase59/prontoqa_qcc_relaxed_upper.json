@@ -1,0 +1,40 @@
+{
+  "scope": "TRAIN only: exact continuous arbitrary per-input graph hit interval, shared binary readout all precisions and no raw reserve (stronger)",
+  "rows": 1000,
+  "orientation": [
+    {
+      "orientation": 1,
+      "reference": [
+        "1/1048576",
+        "687323/1048576"
+      ],
+      "ref_NLL": [
+        "54134925/65536",
+        "54137469/65536"
+      ],
+      "max_tangent_nats_upper": "33113/1048576",
+      "relaxed_NLL_lower": "4231091068745929727354476098374946589851212150329075703134299375/5122461676242491149805788718099784987277103327020734476189696",
+      "relaxed_NLL_lower_display": 825.9878425971136,
+      "numerical_proposal_success": true
+    },
+    {
+      "orientation": -1,
+      "reference": [
+        "1048575/1048576",
+        "436553/1048576"
+      ],
+      "ref_NLL": [
+        "6951513/8192",
+        "13903659/16384"
+      ],
+      "max_tangent_nats_upper": "789/1048576",
+      "relaxed_NLL_lower": "4346778977179520242379301646963771594188850268336869029165228819/5122461676242491149805788718099784987277103327020734476189696",
+      "relaxed_NLL_lower_display": 848.5722787033203,
+      "numerical_proposal_success": true
+    }
+  ],
+  "min_relaxed_NLL_lower": "4231091068745929727354476098374946589851212150329075703134299375/5122461676242491149805788718099784987277103327020734476189696",
+  "min_relaxed_NLL_lower_display": 825.9878425971136,
+  "min_graph_paid_NLL_lower_display": 1185.9878425971137,
+  "OFF_paid_NLL_display": 1158.84356274166
+}

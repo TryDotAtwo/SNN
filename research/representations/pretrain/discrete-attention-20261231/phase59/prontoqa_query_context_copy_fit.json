@@ -1,0 +1,60 @@
+{
+  "scope": "actual source/query raw byte conditional training, QCT1 frozen proper context baseline, no answer labels",
+  "rows": 1000,
+  "query_bytes": 31723,
+  "base_bytes": 1107,
+  "bytes": 1116,
+  "K": 19,
+  "row": [
+    121,
+    7
+  ],
+  "base_NLL": [
+    41246.17712402344,
+    41246.25588989258
+  ],
+  "final_NLL": [
+    31116.721252441406,
+    31116.798431396484
+  ],
+  "paid_gain": [
+    10057.4189453125,
+    10057.495178222656
+  ],
+  "K_offered": 42,
+  "K_ranked": 1,
+  "exact_checks": 28,
+  "iterations": 2,
+  "seconds": 16.655251378004323,
+  "history": [
+    {
+      "kind": "birth",
+      "K": 19,
+      "row": [
+        15,
+        1
+      ],
+      "gain": [
+        10052.479705810547,
+        10052.55630493164
+      ],
+      "seconds": 4.271101004000229
+    },
+    {
+      "kind": "EM",
+      "K": 19,
+      "row": [
+        121,
+        7
+      ],
+      "gain": [
+        4.900482177734375,
+        4.977630615234375
+      ],
+      "seconds": 8.066818494000472
+    }
+  ],
+  "prep_seconds": 0.6779939700063551,
+  "total_seconds": 17.333423719006532,
+  "peak_RSS_KiB": 68248
+}

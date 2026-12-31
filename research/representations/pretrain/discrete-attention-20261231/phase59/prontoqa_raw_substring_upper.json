@@ -1,0 +1,14 @@
+{
+  "scope": "absolute continuous likelihood upper for single binary substring predicate, minimum physical RSS1 wire",
+  "n": 30514,
+  "possible": 0,
+  "positive_upper": 0,
+  "uncertain_upper": 0,
+  "max_upper_bits": -33.250579833984375,
+  "max_upper_interval_given_candidate": [
+    -33.311614990234375,
+    -33.250579833984375
+  ],
+  "seconds": 5.624133363002329,
+  "peak_RSS_KiB": 270824
+}

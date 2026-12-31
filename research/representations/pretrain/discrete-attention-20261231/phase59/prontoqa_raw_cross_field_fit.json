@@ -1,0 +1,15 @@
+{
+  "scope": "raw cross-field equality TRAIN baseline (arbitrary lengths and all input-derived thresholds, one predicate)",
+  "rows": 1000,
+  "feature_keys": 62,
+  "distinct_nontrivial_masks": 1525,
+  "continuous_upper_positive_or_unresolved": 0,
+  "max_upper_bits": -11.2371826171875,
+  "exact_paid_candidates": 0,
+  "best_gain": null,
+  "best_feature": null,
+  "bytes": 21,
+  "baseline_bytes": 21,
+  "seconds": 0.8128959609966842,
+  "peak_RSS_KiB": 28812
+}

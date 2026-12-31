@@ -1,0 +1,352 @@
+{
+  "bounds": {
+    "node_bounds": 290,
+    "exact_factor_leaf_checks": 740,
+    "table_bits": 7
+  },
+  "xor": {
+    "search": {
+      "scope": "all strict-refinement raw signature blocks in disclosed feature menu; exact decoded accepts, upper includes unfinished size/row search",
+      "status": "certified optimum value",
+      "features": 4,
+      "feature_menu": "all distinct raw substring presence supports",
+      "sam": [
+        {
+          "channel": 0,
+          "sam_states": 768,
+          "masks": 2
+        },
+        {
+          "channel": 1,
+          "sam_states": 766,
+          "masks": 2
+        }
+      ],
+      "index_nodes": 7,
+      "finest_atoms": 4,
+      "kmax_from_cost": 4,
+      "classes": 2,
+      "rows": 256,
+      "baseline_bytes": 14,
+      "bytes": 37,
+      "paid_gain_bits": [
+        "144495/2048",
+        "9031/128"
+      ],
+      "global_upper_bits": "9031/128",
+      "seconds": 0.081977743000607,
+      "history": [
+        {
+          "features": 2,
+          "bytes": 37,
+          "paid_gain": [
+            "144495/2048",
+            "9031/128"
+          ],
+          "atoms": 4,
+          "search": {
+            "complete": true,
+            "atoms": 4,
+            "search": [
+              {
+                "states": 58,
+                "transitions": 121,
+                "complete": true,
+                "status": "all signature partitions; unknown rows complete only when row tiers finish",
+                "used_row_profiles": 8
+              }
+            ]
+          },
+          "seconds": 0.08082897999702254
+        }
+      ],
+      "targets": [
+        {
+          "target": 1,
+          "popped": 0,
+          "complete_frontier": true,
+          "pending": 0,
+          "remaining_upper_ticks": 0
+        },
+        {
+          "target": 2,
+          "popped": 14,
+          "complete_frontier": true,
+          "pending": 0,
+          "remaining_upper_ticks": 0
+        },
+        {
+          "target": 3,
+          "popped": 16,
+          "complete_frontier": true,
+          "pending": 0,
+          "remaining_upper_ticks": 0
+        },
+        {
+          "target": 4,
+          "popped": 9,
+          "complete_frontier": true,
+          "pending": 0,
+          "remaining_upper_ticks": 0
+        }
+      ],
+      "search": {
+        "bounds": 57,
+        "excluded_clusters": 18,
+        "peak_queue": 3,
+        "popped": 39,
+        "partition_dominance": 4,
+        "row_block_fits": 1,
+        "redundant_feature": 4
+      },
+      "row_search": {
+        "row_tiers": 32,
+        "row_fits": 8,
+        "row_cache_hits": 81,
+        "whole_decoded_replays": 1
+      },
+      "bound_work": {
+        "vertices": 42,
+        "box_cache_hits": 56,
+        "box_cache_entries": 28
+      },
+      "scope_note": "duplicate FIT masks and redundant feature partitions represented by cheaper observed-equivalent raw feature; unseen laws may differ"
+    },
+    "checkpoint_hex": "524250310201308101013181010200015f01015f04000108ff0101080102010801030108ff",
+    "unbounded_additive_dual_zero": true,
+    "additive_features": 8
+  },
+  "parity": {
+    "search": {
+      "scope": "all strict-refinement raw signature blocks in disclosed feature menu; exact decoded accepts, upper includes unfinished size/row search",
+      "status": "certified optimum value",
+      "features": 3,
+      "feature_menu": "explicit",
+      "sam": [],
+      "index_nodes": 5,
+      "finest_atoms": 8,
+      "kmax_from_cost": 3,
+      "classes": 2,
+      "rows": 512,
+      "baseline_bytes": 14,
+      "bytes": 49,
+      "paid_gain_bits": [
+        "469215/2048",
+        "14663/64"
+      ],
+      "global_upper_bits": "14663/64",
+      "seconds": 0.566441376999137,
+      "history": [
+        {
+          "features": 3,
+          "bytes": 49,
+          "paid_gain": [
+            "469215/2048",
+            "14663/64"
+          ],
+          "atoms": 8,
+          "search": {
+            "complete": true,
+            "atoms": 8,
+            "search": [
+              {
+                "states": 1355,
+                "transitions": 7101,
+                "complete": true,
+                "status": "all signature partitions; unknown rows complete only when row tiers finish",
+                "used_row_profiles": 24
+              }
+            ]
+          },
+          "seconds": 0.5661199169990141
+        }
+      ],
+      "targets": [
+        {
+          "target": 1,
+          "popped": 0,
+          "complete_frontier": true,
+          "pending": 0,
+          "remaining_upper_ticks": 0
+        },
+        {
+          "target": 2,
+          "popped": 8,
+          "complete_frontier": true,
+          "pending": 0,
+          "remaining_upper_ticks": 0
+        },
+        {
+          "target": 3,
+          "popped": 8,
+          "complete_frontier": true,
+          "pending": 0,
+          "remaining_upper_ticks": 0
+        }
+      ],
+      "search": {
+        "bounds": 29,
+        "excluded_clusters": 13,
+        "peak_queue": 2,
+        "popped": 16,
+        "row_block_fits": 1
+      },
+      "row_search": {
+        "row_tiers": 100,
+        "row_fits": 24,
+        "row_cache_hits": 5909,
+        "whole_decoded_replays": 1
+      },
+      "bound_work": {
+        "vertices": 50,
+        "box_cache_hits": 18,
+        "box_cache_entries": 21
+      },
+      "scope_note": "duplicate FIT masks and redundant feature partitions represented by cheaper observed-equivalent raw feature; unseen laws may differ"
+    },
+    "checkpoint_hex": "524244310201308102013181020300017800017901017a02000108010108ff080003010302030303040305030603070369",
+    "matched_inline_bytes": 56,
+    "matched_inline_gain_bits": [
+      "354527/2048",
+      "11079/64"
+    ],
+    "inline_subsets": 256
+  },
+  "suppressor": {
+    "fit": {
+      "status": "unresolved global additive optimum",
+      "scope": "full raw observed RAL feature library, fixed encoded prior, integer coefficient cap; exact offered direction accepts",
+      "features": 8,
+      "coefficient_cap": 63,
+      "paid_gain_bits": [
+        "917503/2048",
+        "917505/2048"
+      ],
+      "global_upper_bits": "2205278277976365/4398046511104",
+      "wire_bytes": 22,
+      "baseline_bytes": 14,
+      "proposal": {
+        "fp_evaluations": 60,
+        "status": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+        "scope": "full feature L1 proposal; no FP certificate"
+      },
+      "dual": [
+        {
+          "status": "exact rational variational upper",
+          "anchor_KL_upper": "0",
+          "nonzero_gradients": 6,
+          "linear_fee_endpoints": 32,
+          "anchor_denominator_bits": 10,
+          "scope": "all observed RAL feature/output weights within declared coefficient cap; no prior-code change"
+        },
+        {
+          "status": "exact rational variational upper",
+          "anchor_KL_upper": "2205252927602989/4398046511104",
+          "nonzero_gradients": 16,
+          "linear_fee_endpoints": 32,
+          "anchor_denominator_bits": 25,
+          "scope": "all observed RAL feature/output weights within declared coefficient cap; no prior-code change"
+        }
+      ],
+      "directions": [
+        {
+          "proposal": {
+            "visited_prefixes": 2,
+            "total_prefixes": 2,
+            "unit": false,
+            "fp_rank_best": 446.558712009182
+          },
+          "exact": {
+            "exact_scores": 10,
+            "status": "complete direction",
+            "direction_coefficients": 2,
+            "groups": 2,
+            "multiplier_max": 63,
+            "chosen": 63,
+            "max_observed_shift": 63,
+            "tiers": 1
+          }
+        },
+        {
+          "proposal": {
+            "visited_prefixes": 2,
+            "total_prefixes": 2,
+            "unit": true,
+            "fp_rank_best": 148.4991996307678
+          },
+          "exact": {
+            "exact_scores": 10,
+            "status": "complete direction",
+            "direction_coefficients": 2,
+            "groups": 2,
+            "multiplier_max": 63,
+            "chosen": 63,
+            "max_observed_shift": 63,
+            "tiers": 1
+          }
+        }
+      ],
+      "seconds": 0.33790172699809773,
+      "decoded_replays": 2
+    },
+    "checkpoint_hex": "52414c31020130810201318102020278017d0679007d",
+    "all_single_coordinate_signed_lines": 32,
+    "each_line_max_exact_scores": 11,
+    "best_single_paid_gain": "0 (OFF)"
+  },
+  "budget": {
+    "scope": "all strict-refinement raw signature blocks in disclosed feature menu; exact decoded accepts, upper includes unfinished size/row search",
+    "status": "unresolved valid upper",
+    "features": 4,
+    "feature_menu": "all distinct raw substring presence supports",
+    "sam": [
+      {
+        "channel": 0,
+        "sam_states": 768,
+        "masks": 2
+      },
+      {
+        "channel": 1,
+        "sam_states": 766,
+        "masks": 2
+      }
+    ],
+    "index_nodes": 7,
+    "finest_atoms": 4,
+    "kmax_from_cost": 4,
+    "classes": 2,
+    "rows": 256,
+    "baseline_bytes": 14,
+    "bytes": 14,
+    "paid_gain_bits": [
+      "0",
+      "0"
+    ],
+    "global_upper_bits": "3073/16",
+    "seconds": 0.004016298000351526,
+    "history": [],
+    "targets": [
+      {
+        "target": 1,
+        "popped": 1,
+        "complete_frontier": false,
+        "pending": 2,
+        "remaining_upper_ticks": 786688
+      }
+    ],
+    "search": {
+      "bounds": 3,
+      "peak_queue": 2,
+      "popped": 1
+    },
+    "row_search": {},
+    "bound_work": {
+      "cheap_box_only": 3,
+      "box_cache_entries": 0
+    },
+    "scope_note": "duplicate FIT masks and redundant feature partitions represented by cheaper observed-equivalent raw feature; unseen laws may differ"
+  },
+  "scope": "constructed only; no data/model quality result",
+  "seconds": 15.277026032999856,
+  "peak_KiB": 65220
+}
