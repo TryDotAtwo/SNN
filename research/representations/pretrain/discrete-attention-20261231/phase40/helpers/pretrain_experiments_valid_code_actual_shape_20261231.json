@@ -1,0 +1,86 @@
+{
+  "class_cp_sha": "c71086190f0a4c71c424c2299085e2031e9bb9d81530ce7b62ef5b3736e3f8c3",
+  "old_cp_bytes": 3865,
+  "class_vocabulary": 691,
+  "max_len": 9,
+  "length_hist": {
+    "1": 10,
+    "2": 91,
+    "3": 281,
+    "4": 185,
+    "5": 78,
+    "6": 36,
+    "7": 8,
+    "9": 2
+  },
+  "validity_dfa_bytes": 150,
+  "validity_rows": 9,
+  "actual_grammar_arcs": 65,
+  "shapes": [
+    {
+      "max_context": 1,
+      "suffix_keys": 12,
+      "states": 26,
+      "edges": 244,
+      "symbolic_row_keys": 12
+    },
+    {
+      "max_context": 2,
+      "suffix_keys": 114,
+      "states": 227,
+      "edges": 2355,
+      "symbolic_row_keys": 114
+    },
+    {
+      "max_context": 3,
+      "suffix_keys": 534,
+      "states": 1065,
+      "edges": 11154,
+      "symbolic_row_keys": 534
+    },
+    {
+      "max_context": 4,
+      "suffix_keys": 813,
+      "states": 1622,
+      "edges": 17002,
+      "symbolic_row_keys": 813
+    },
+    {
+      "max_context": 5,
+      "suffix_keys": 940,
+      "states": 1876,
+      "edges": 19669,
+      "symbolic_row_keys": 940
+    },
+    {
+      "max_context": 6,
+      "suffix_keys": 992,
+      "states": 1980,
+      "edges": 20761,
+      "symbolic_row_keys": 992
+    },
+    {
+      "max_context": 7,
+      "suffix_keys": 1005,
+      "states": 2006,
+      "edges": 21034,
+      "symbolic_row_keys": 1005
+    },
+    {
+      "max_context": 8,
+      "suffix_keys": 1009,
+      "states": 2014,
+      "edges": 21118,
+      "symbolic_row_keys": 1009
+    },
+    {
+      "max_context": 9,
+      "suffix_keys": 1011,
+      "states": 2018,
+      "edges": 21160,
+      "symbolic_row_keys": 1011
+    }
+  ],
+  "seconds": 0.151699048,
+  "peak_kib": 26432
+}

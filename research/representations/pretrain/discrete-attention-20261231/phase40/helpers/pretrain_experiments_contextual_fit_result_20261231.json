@@ -1,0 +1,267 @@
+{
+ "scope": "old4844 FIT answer-only, no diagnostic or generalization",
+ "acquired_ops": {
+  "arithmetic_ids": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "arithmetic_names": [
+   "add",
+   "sub",
+   "mul",
+   "div"
+  ],
+  "grammar_bytes": 1267,
+  "precedence_bytes": 54
+ },
+ "membership": {
+  "official_train_rows": 7473,
+  "eligible": 4844,
+  "distinct_normalized_questions": 4844,
+  "repeated_normalized_groups": 0,
+  "repeated_normalized_rows": 0
+ },
+ "classes": 691,
+ "raw_features": 24760,
+ "original_total_cap": 321.9534518579999,
+ "logging_crash_charge": 12.0,
+ "total_cap": 309.9534518579999,
+ "free_reserve": 90.0,
+ "wire_cap": 300554,
+ "base": {
+  "status": "complete",
+  "initial_bytes": 236,
+  "initial_nll": 29743.52002420883,
+  "bytes": 316,
+  "sha": "c8e11ea1b8d41411f3c57fe4fc86797ad092b81f7288419d22976f561b5c3b9d",
+  "nll": 28305.41410069023,
+  "rows": 14,
+  "accepted": 5,
+  "offer_suffix": 1011,
+  "counts": {
+   "suffix": 1011,
+   "mle_not_admitted": 125339,
+   "exact_candidates": 10,
+   "suffix_accepted": 5,
+   "feature_menu": 124338,
+   "feature": 124338
+  },
+  "exact_paid_sign": 1,
+  "wall": 4.137157854001998
+ },
+ "control_matrix": {
+  "done": 4844,
+  "groups": {
+   "literal": 691,
+   "copy": 11,
+   "native": 0
+  },
+  "wall": 0.014164763000735547,
+  "stats": {
+   "semantic_dag_nodes": 0,
+   "rendered_values": 0
+  },
+  "hit_cells": {
+   "literal": 4844,
+   "copy": 277,
+   "native": 0
+  },
+  "providers_with_hit": {
+   "literal": 691,
+   "copy": 6,
+   "native": 0
+  }
+ },
+ "control_menu": {
+  "providers_done": 702,
+  "total": 702,
+  "proposals": 2676,
+  "gates_considered": 210460,
+  "initial_upper_heuristic_screened": 208481,
+  "wall": 0.544217642996955
+ },
+ "literal_copy": {
+  "menu": 2676,
+  "processed": 2676,
+  "accepted": 1,
+  "nll": 28254.2409875274,
+  "bytes": 349,
+  "wall": 0.5550222460005898,
+  "exact_paid_sign": 1,
+  "counts": {
+   "proposals": 2676,
+   "exact_adjacent": 8,
+   "exact_candidate": 1,
+   "accepted": 1,
+   "surrogate_score_not_admitted": 2106,
+   "surrogate_upper_not_admitted": 569
+  }
+ },
+ "role_prep": {
+  "features": 1244,
+  "max_operands": 15,
+  "score_cells": 291265,
+  "array_bytes": 8864520,
+  "wall": 9.022974040002737
+ },
+ "role_fit": [
+  {
+   "op": -1,
+   "proposals": [
+    {
+     "features": 1244,
+     "proposals": 17417,
+     "gate_calls": 17417,
+     "heuristic_screen": 0
+    }
+   ],
+   "exact_sign": -1,
+   "accepted": false,
+   "fee": 4,
+   "ticket": 2,
+   "gross": 9.365016965792165,
+   "paid": -12.815692812126084,
+   "wall": 6.096527215999231
+  },
+  {
+   "op": 0,
+   "proposals": [
+    {
+     "features": 1244,
+     "proposals": 17417,
+     "gate_calls": 17417,
+     "heuristic_screen": 0
+    },
+    {
+     "features": 1244,
+     "proposals": 17417,
+     "gate_calls": 17417,
+     "heuristic_screen": 0
+    }
+   ],
+   "exact_sign": -1,
+   "accepted": false,
+   "fee": 6,
+   "ticket": 4,
+   "gross": 24.347530595005082,
+   "paid": -8.92353407187229,
+   "wall": 13.018186608998803
+  },
+  {
+   "op": 1,
+   "proposals": [
+    {
+     "features": 1244,
+     "proposals": 17417,
+     "gate_calls": 3,
+     "heuristic_screen": 17414
+    },
+    {
+     "features": 1244,
+     "proposals": 17417,
+     "gate_calls": 5,
+     "heuristic_screen": 17412
+    }
+   ],
+   "exact_sign": -1,
+   "accepted": false,
+   "fee": 6,
+   "ticket": 1,
+   "gross": -9.781798176423763,
+   "paid": -43.052862843301135,
+   "wall": 0.7866964360000566
+  },
+  {
+   "op": 3,
+   "proposals": [
+    {
+     "features": 1244,
+     "proposals": 17417,
+     "gate_calls": 17417,
+     "heuristic_screen": 0
+    },
+    {
+     "features": 1244,
+     "proposals": 17417,
+     "gate_calls": 17417,
+     "heuristic_screen": 0
+    }
+   ],
+   "exact_sign": 1,
+   "accepted": true,
+   "fee": 6,
+   "ticket": 3,
+   "gross": 34.75983510969672,
+   "paid": 1.4887704428193516,
+   "wall": 13.032203147002292
+  },
+  {
+   "op": 4,
+   "proposals": [
+    {
+     "features": 1244,
+     "proposals": 17417,
+     "gate_calls": 1,
+     "heuristic_screen": 17416
+    },
+    {
+     "features": 1244,
+     "proposals": 17417,
+     "gate_calls": 1,
+     "heuristic_screen": 17416
+    }
+   ],
+   "exact_sign": -1,
+   "accepted": false,
+   "fee": 6,
+   "ticket": 1,
+   "gross": -11.062682058010978,
+   "paid": -44.33374672488835,
+   "wall": 1.171594362000178
+  }
+ ],
+ "role_forecast": {
+  "remaining": 204.83336112100005,
+  "copy_scan_seconds": 6.096527215999231,
+  "minimum_extrapolated": 48.77221772799385
+ },
+ "train": {
+  "control": {
+   "bytes": 349,
+   "sha": "0b53c308c02b4910d43934a0f84d76e039566ac57110f031bd35cd71545cb798",
+   "nll": 28254.2409875274,
+   "roles": 0
+  },
+  "joint": {
+   "bytes": 355,
+   "sha": "32b4a0edc01f77445e5fbed6b0a699040720310d42cbb7591858dd615ca8d0eb",
+   "nll": 28219.481152417702,
+   "roles": 1
+  },
+  "base": {
+   "bytes": 342,
+   "sha": "21dd84844a265181681c35e1fff919ee7f6327ee937f3ea4f4b6cf32dc90092e",
+   "nll": 28305.41410069023,
+   "roles": 0
+  }
+ },
+ "status": "complete FIT only; no independent quality",
+ "free": {
+  "done": 4844,
+  "correct": {
+   "control": 102,
+   "joint": 101,
+   "base": 102
+  },
+  "paired": {
+   "joint_gain": 0,
+   "joint_loss": 1,
+   "different": 22
+  },
+  "base_modes": 1
+ },
+ "wall": 49.70892810700025,
+ "peak_rss_kib": 196976
+}

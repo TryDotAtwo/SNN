@@ -1,0 +1,1 @@
+{"cp_sha": "e239704e015ef24492aec0c2103995bc7cb1aeb0e9830a6a990fb9bdae878b5f", "plan_sha": "2d9f23b164e83936523502b7753eda7622bfef14c0f8618bcf728f9f29bdf823", "plan_bytes": 518961, "context_states": 701, "controller_states": 8, "output_classes": 605, "horizon": 65792, "counter_width": 4, "dense_count_bytes": 5765024, "fast_exact_u64": true}

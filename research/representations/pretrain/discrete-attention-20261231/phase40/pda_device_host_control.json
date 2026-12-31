@@ -1,0 +1,1 @@
+{"prefix": 256, "generated": 1024, "counter_bytes": 4, "dense_count_bytes": 5765024, "final_q": 417, "final_s": 3, "exact_factor_state_checks": 1280, "all_256_normalizations": 1280, "raw_output_sha": "c28995e609fe6b8ef7cb08800f3404a60c242e25efc3878148e3f7898251c3e8", "scope": "host scalar exact device ABI, no GPU execution"}

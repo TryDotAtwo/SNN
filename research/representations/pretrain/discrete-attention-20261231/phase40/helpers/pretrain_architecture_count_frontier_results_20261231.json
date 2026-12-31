@@ -1,0 +1,24 @@
+{
+  "checks": 151,
+  "random_cases": 128,
+  "synthetic_changed_labels": 1455,
+  "semantic_count_reads": 1870,
+  "rising_factors": 5102,
+  "recomputed": 2150,
+  "actual_PDA1": {
+    "checkpoint_bytes": 7608,
+    "checkpoint_sha": "e239704e015ef24492aec0c2103995bc7cb1aeb0e9830a6a990fb9bdae878b5f",
+    "events": 128,
+    "states": 8,
+    "actual_context_keys": 33,
+    "actual_count_records": 166,
+    "graph_recomputed": 11,
+    "graph_changed_labels": 10,
+    "graph_count_delta_cells": 24,
+    "graph_rising_factors": 40,
+    "concentration_recomputed": 0,
+    "concentration_rising_factors": 4,
+    "no_corpus": true
+  },
+  "maxrss_kib": 36100
+}
