@@ -1,0 +1,15 @@
+from pathlib import Path
+import json,hashlib
+from fractions import Fraction as F
+from learned_joint_encoding import Joint
+from nested_semantic_heads import Model
+from nested_expr_parser import Parser
+from semantic_prompt_packet import Trie
+sha=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
+J=json.load(open('learned_joint_phase66_score.json'));assert J['byte_equal']and F(J['best']['paid_exact'][0])>0
+B='nested_raw_ppm_base.bin';d=json.load(open('nested_raw_ppm_result.json'))['base'];M={'joint':dict(path='learned_joint_phase66.bin',sha=sha('learned_joint_phase66.bin')),'fixed_dsl':dict(path='nested_phase65_nested.bin',sha=sha('nested_phase65_nested.bin'))}
+m=Joint.read(Path(M['joint']['path']).read_bytes());h=Model.read(Path(M['fixed_dsl']['path']).read_bytes());assert (m.base,m.parser,m.words(),m.gate)==(h.base,h.parser,h.words(),h.gate);P=Parser.read(m.parser);assert Trie(m.words()).prefix_free;marks=(P.grammar.opener,P.grammar.closer,P.suffix);assert all(len(x)==1 for x in marks)and all(x not in w for x in marks for w in m.words());
+paths=['learned_monoid_encoding.py','learned_monoid_phase66_fit.py','learned_monoid_phase66_result.json','learned_order_encoding.py','learned_order_phase66_fit.py','learned_order_phase66_result.json','learned_isotone_encoding.py','learned_isotone_phase66_fit.py','learned_constraint_phase66.py','learned_constraint_phase66_result.json','learned_constraint_phase66_private.json','learned_quantile_encoding.py','learned_quantile_phase66_fit.py','learned_quantile_phase66_result.json','learned_joint_encoding.py','learned_joint_phase66_fit.py','learned_joint_phase66_fit.json','learned_joint_phase66_score.json','learned_joint_phase66_eval.py','learned_joint_phase66_freeze.py','prereg_learning_placeholder.md','nested_listops_generate.py','nested_raw_fit_expression_hashes.json','nested_expr_parser.py','nested_semantic_heads.py','nested_reduction_program.py','nested_fold_control.py','semantic_shared_renewal_io.py','raw_semantic_gate_select_world.py','raw_semantic_gate_hint_world14.py','raw_semantic_prompt_affine_assay.py','semantic_prompt_affine.py','semantic_prompt_packet.py','raw_record_schema.py','raw_lexical_odds.py','raw_semantic_launch_world.py','causal_schema_rpr.py','binary_composition_learning.py','big_factor_log_intervals.py','libsemantic_shared_renewal_io.so','semantic_prompt_affine']
+paths[paths.index('prereg_learning_placeholder.md')]='prereg_joint_phase66_test.md';cap=83.846*1000/373
+R=dict(scope='new untouched independent primary after freeze; no old expression reuse',test_not_generated=True,seed_domain='test-phase66-opaque-v1',models=M,baseline=dict(path=B,sha=sha(B),depth=d['depth'],capacity=d['capacity']),source_sha={p:sha(p)for p in paths},native_seconds=cap,prompt_seconds=cap,native_memory=4175235072,fit_selected=J['best'],candidate_prefix_free=True,zero_additional_activation_guard=True)
+Path('learned_joint_phase66_frozen.json').write_text(json.dumps(R,indent=2));print('frozen',sha('learned_joint_phase66_frozen.json'),len(R['source_sha']))

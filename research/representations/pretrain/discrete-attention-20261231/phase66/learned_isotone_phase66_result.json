@@ -1,0 +1,88 @@
+{
+  "scope": "FIT-only ordinal monotone hypothesis, source coordinate menu only. Midpoint proposal minimax absolute rank, not measured probabilities or test. No actual model code/raw score yet.",
+  "candidates": [
+    {
+      "coordinate": {
+        "unit": 3,
+        "shift": 9
+      },
+      "operations": [
+        {
+          "index": 0,
+          "observations": 24,
+          "consistent": true,
+          "bytes": 200
+        }
+      ],
+      "arms": {
+        "lower": {
+          "known": 373,
+          "correct": 263,
+          "wrong": 110
+        },
+        "upper": {
+          "known": 373,
+          "correct": 263,
+          "wrong": 110
+        },
+        "midfloor": {
+          "known": 373,
+          "correct": 289,
+          "wrong": 84
+        },
+        "midceil": {
+          "known": 373,
+          "correct": 289,
+          "wrong": 84
+        },
+        "unique": {
+          "known": 117,
+          "correct": 117,
+          "wrong": 0
+        }
+      }
+    },
+    {
+      "coordinate": {
+        "unit": 7,
+        "shift": 0
+      },
+      "operations": [
+        {
+          "index": 0,
+          "observations": 24,
+          "consistent": true,
+          "bytes": 200
+        }
+      ],
+      "arms": {
+        "lower": {
+          "known": 373,
+          "correct": 263,
+          "wrong": 110
+        },
+        "upper": {
+          "known": 373,
+          "correct": 263,
+          "wrong": 110
+        },
+        "midfloor": {
+          "known": 373,
+          "correct": 289,
+          "wrong": 84
+        },
+        "midceil": {
+          "known": 373,
+          "correct": 289,
+          "wrong": 84
+        },
+        "unique": {
+          "known": 117,
+          "correct": 117,
+          "wrong": 0
+        }
+      }
+    }
+  ],
+  "seconds": 4.702681408998615
+}

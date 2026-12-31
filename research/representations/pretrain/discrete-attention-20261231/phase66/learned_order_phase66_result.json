@@ -1,0 +1,71 @@
+{
+  "scope": "raw FIT-only learned selective order/group coordinate candidate; no supplied operator meanings or numeric atom interpretation, no TEST",
+  "rows": [
+    {
+      "index": 0,
+      "order": {
+        "status": "certified nonselective observation",
+        "seconds": 1.7240017768926919e-06
+      }
+    },
+    {
+      "index": 1,
+      "order": {
+        "status": "certified nonselective observation",
+        "seconds": 6.330010364763439e-07
+      }
+    },
+    {
+      "index": 2,
+      "order": {
+        "status": "exact selective order hypothesis",
+        "bytes": 26,
+        "pairs": 38,
+        "seconds": 0.0005330010026227683,
+        "extensions": 20,
+        "dp_states": 18
+      }
+    },
+    {
+      "index": 3,
+      "order": {
+        "status": "exact selective order hypothesis",
+        "bytes": 24,
+        "pairs": 22,
+        "seconds": 0.00016573399625485763,
+        "extensions": 2520,
+        "dp_states": 86
+      }
+    }
+  ],
+  "group_coordinate_offers": 40,
+  "max_shared_compatible_ops": 2,
+  "maximal_coordinate_count": 2,
+  "best": [
+    {
+      "group_index": 1,
+      "unit": 3,
+      "shift": 9,
+      "orders": {
+        "2": 1,
+        "3": 0
+      },
+      "known": 90,
+      "correct": 90,
+      "wrong": 0
+    },
+    {
+      "group_index": 1,
+      "unit": 7,
+      "shift": 0,
+      "orders": {
+        "2": 0,
+        "3": 1
+      },
+      "known": 90,
+      "correct": 90,
+      "wrong": 0
+    }
+  ],
+  "seconds": 0.2452311329980148
+}

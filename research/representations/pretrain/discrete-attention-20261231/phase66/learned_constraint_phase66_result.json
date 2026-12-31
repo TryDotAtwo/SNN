@@ -1,0 +1,57 @@
+{
+  "scope": "FIT-only sound latent-domain inference under actual learned group/order plus declared monotone unknown. Local support relaxation, no heldout or arithmetic labels.",
+  "status": "complete fixed point",
+  "coordinate": {
+    "unit": 3,
+    "shift": 9
+  },
+  "unknown_index": 0,
+  "nodes": 26515,
+  "root_records": 373,
+  "initial_distinct_profiles": 24,
+  "inferred_distinct_profiles": 322,
+  "rounds": [
+    {
+      "round": 1,
+      "domains_changed": 26064,
+      "new_profiles": 56,
+      "profiles": 80,
+      "singleton_nodes": 17323,
+      "seconds": 3.529160711004806
+    },
+    {
+      "round": 2,
+      "domains_changed": 6732,
+      "new_profiles": 173,
+      "profiles": 253,
+      "singleton_nodes": 17958,
+      "seconds": 7.473073672001192
+    },
+    {
+      "round": 3,
+      "domains_changed": 2569,
+      "new_profiles": 66,
+      "profiles": 319,
+      "singleton_nodes": 18138,
+      "seconds": 13.805380124002113
+    },
+    {
+      "round": 4,
+      "domains_changed": 47,
+      "new_profiles": 3,
+      "profiles": 322,
+      "singleton_nodes": 18143,
+      "seconds": 23.841330649003794
+    },
+    {
+      "round": 5,
+      "domains_changed": 0,
+      "new_profiles": 0,
+      "profiles": 322,
+      "singleton_nodes": 18143,
+      "seconds": 38.15897042099823
+    }
+  ],
+  "seconds": 38.15905045700492,
+  "logical_domains": 45088
+}

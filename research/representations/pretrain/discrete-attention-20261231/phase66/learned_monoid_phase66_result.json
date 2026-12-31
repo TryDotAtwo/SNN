@@ -1,0 +1,113 @@
+{
+  "scope": "FIT-only unknown operation quotient route, raw-seen opaque symbols, no numeral meanings or TEST; algebraic representation bytes only not full raw code",
+  "rows": [
+    {
+      "operator_index": 0,
+      "shallow": 24,
+      "group": {
+        "status": "certified abelian group collision",
+        "collision": [
+          0,
+          1
+        ],
+        "torsion": [],
+        "free": 0,
+        "seconds": 0.014727610003319569
+      },
+      "monoid": {
+        "status": "certified collision",
+        "rules": 34,
+        "checks": 49,
+        "seconds": 0.01841948999935994
+      }
+    },
+    {
+      "operator_index": 1,
+      "shallow": 24,
+      "group": {
+        "status": "finite-group partial embedding",
+        "torsion": [
+          10
+        ],
+        "free": 0,
+        "moduli": [
+          10
+        ],
+        "cardinality": 10,
+        "total": true,
+        "bytes": 17,
+        "seconds": 0.012724103005893994
+      },
+      "monoid": {
+        "status": "complete exact congruence",
+        "rules": 98,
+        "checks": 4777,
+        "bytes": 882,
+        "seconds": 1.723518446997332
+      }
+    },
+    {
+      "operator_index": 2,
+      "shallow": 24,
+      "group": {
+        "status": "certified abelian group collision",
+        "collision": [
+          0,
+          1
+        ],
+        "torsion": [],
+        "free": 0,
+        "seconds": 0.010216009999567177
+      },
+      "monoid": {
+        "status": "complete exact congruence",
+        "rules": 83,
+        "checks": 3427,
+        "bytes": 836,
+        "seconds": 0.945890930997848
+      }
+    },
+    {
+      "operator_index": 3,
+      "shallow": 18,
+      "group": {
+        "status": "certified abelian group collision",
+        "collision": [
+          0,
+          1
+        ],
+        "torsion": [],
+        "free": 0,
+        "seconds": 0.0051536050013965
+      },
+      "monoid": {
+        "status": "complete exact congruence",
+        "rules": 53,
+        "checks": 1396,
+        "bytes": 514,
+        "seconds": 0.2723178390006069
+      }
+    }
+  ],
+  "arms": {
+    "group": {
+      "known": 25,
+      "correct": 25,
+      "wrong": 0,
+      "head_bytes": 17
+    },
+    "monoid": {
+      "known": 80,
+      "correct": 80,
+      "wrong": 0,
+      "head_bytes": 2232
+    },
+    "mixed": {
+      "known": 80,
+      "correct": 80,
+      "wrong": 0,
+      "head_bytes": 1367
+    }
+  },
+  "seconds": 23.845402227001614
+}

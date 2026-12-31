@@ -1,0 +1,21 @@
+{
+  "scope": "all source distinct quantile feature pairs, exact convex affine floor feasibility; finite representative gauges, not all rational code optimality",
+  "profiles": 322,
+  "features": 32,
+  "checks": 528,
+  "feasible": 1,
+  "status": "complete offered pair menu",
+  "seconds": 0.0801767689990811,
+  "best": [
+    {
+      "bytes": 15,
+      "p1": "1/2",
+      "upper1": false,
+      "p2": "5/9",
+      "upper2": false,
+      "w": "1/2",
+      "bias": "1/2",
+      "cp": "4e5145310a000202000a0902020202"
+    }
+  ]
+}

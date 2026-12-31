@@ -1,0 +1,85 @@
+{
+  "scope": "new untouched independent primary after freeze; no old expression reuse",
+  "test_not_generated": true,
+  "seed_domain": "test-phase66-opaque-v1",
+  "models": {
+    "joint": {
+      "path": "learned_joint_phase66.bin",
+      "sha": "db699b13369c0995994e783a0af58e0357ec42f37cd0b2419765e2eec4444587"
+    },
+    "fixed_dsl": {
+      "path": "nested_phase65_nested.bin",
+      "sha": "43b565d93835d01e69d93d250bf37af673b24af89d70fd706049dc26ac7a0ca2"
+    }
+  },
+  "baseline": {
+    "path": "nested_raw_ppm_base.bin",
+    "sha": "5d5b24c358b88d03375edc438dfb735b2a50dd24ff19884781fd6014d3d0ce84",
+    "depth": 3,
+    "capacity": 52220544
+  },
+  "source_sha": {
+    "learned_monoid_encoding.py": "38be6c17a366b173486c8810daeaaf90718d20a34f1110241a36ce6c16a4abfa",
+    "learned_monoid_phase66_fit.py": "88e06d46a6c136a6e61ffa116b1e8331bf6fe22421ebe69fd9558790728ded36",
+    "learned_monoid_phase66_result.json": "e9332849fa38ff65d2242a0313ed5dcaf7e28a58924010a19926608ccff93737",
+    "learned_order_encoding.py": "020ac32332f67fca5f4515962073ba4756e1ea1418f2e8b90450c2c33e7c6934",
+    "learned_order_phase66_fit.py": "bedfa54a56b22a8dc47b23b69241496118ba7aef7b68fbd61253daee587f4f2b",
+    "learned_order_phase66_result.json": "3781d181e1c59edd73788cdbfb8f2fbef364b08da6bbb9a7623bf9e0f9930ce3",
+    "learned_isotone_encoding.py": "c2ff29bc4cea4c905566a4c14bae1746d0a14b9876bf86fc8b379f67c12cbdd0",
+    "learned_isotone_phase66_fit.py": "2329797634d283827cead54df593fb257adb4e349009b5290b8ba61defcc1e60",
+    "learned_constraint_phase66.py": "c24c057b439542b12a4acdcde835c6c0d5e7b84ddcaf2471fa32fbb77e410022",
+    "learned_constraint_phase66_result.json": "11d9e92e7ff77c96702c4e0f12aebcaeacd6b0b7c1dfde0d91e62a33198f1bd1",
+    "learned_constraint_phase66_private.json": "17641effaaefc684fb610d98db8654406c50e95186ebac1477d8ec6f78fee722",
+    "learned_quantile_encoding.py": "b9b5529cbb028703206dd8fea3fcd8a139540e16002708c9028234b787d5ce9a",
+    "learned_quantile_phase66_fit.py": "d4ed7864e81d8b8767f844e10964c4e1230086a6241f002f075d64903b8445ca",
+    "learned_quantile_phase66_result.json": "6e642a196c31873a1f756aae3a7e58db1503aec4c27a66a08a45bcb2b03a9342",
+    "learned_joint_encoding.py": "9af9e36d53f1eed93af572bf6187db461a9fb52c8e3c7d05d55734cfdc66f9f9",
+    "learned_joint_phase66_fit.py": "810f464cacf89ff154622062052b7b56bd6211b5db86612a5e44a33a00190220",
+    "learned_joint_phase66_fit.json": "201f7ff19cf77a0a05cc460b25ef7984019f5672c1a236bbbd43b81b9719db52",
+    "learned_joint_phase66_score.json": "f4fd14c1b0f0435edabf10faf36e9bc6ae6c368adece945ca52f04588073b872",
+    "learned_joint_phase66_eval.py": "0c513f7cfd8264b5b4632f00dd749c346c9fe8fe280446ee4ecd4f8d3e03c2b9",
+    "learned_joint_phase66_freeze.py": "5ff4ddbf1e6c30a9d0266d2ac88467bbec6de32b858d7c83abf18ff88080c575",
+    "prereg_joint_phase66_test.md": "b85ae0136e43acec873c593502f874d9267c949bec65bc85b6beb8f11cebb142",
+    "nested_listops_generate.py": "9ada583fffdc23058126e473ec68e6443117e690157b804dfabb1327a53e9c59",
+    "nested_raw_fit_expression_hashes.json": "337b9efd0ff87f1d5d2e96c8eec6d9bc66cdd449e4ce2b6b43da8f5130deb33a",
+    "nested_expr_parser.py": "9a4f5f16ecc1b82ab24bc35dc809f9bd5d813568c77328f2384f2906c352d272",
+    "nested_semantic_heads.py": "bc6b4471001d295b0c803b8b991718f860a4a6c24d8279a74fe4ad15691f88b5",
+    "nested_reduction_program.py": "7d3a9ae4c16b7cf39980a533fb0892379ce82ee9985c4fe147013a5ce6b623a1",
+    "nested_fold_control.py": "71a2a99d5191962eeed8f95222e453f3921a5e53ca5519310f82b5139691778e",
+    "semantic_shared_renewal_io.py": "e1dd1546a72e1c29ce269cbd3e0714021319b124f651ab54c36a47911adf402a",
+    "raw_semantic_gate_select_world.py": "b556f134cf8dfeef18535dc4e46f9e31c9be17ea6b612cd1533247c064107775",
+    "raw_semantic_gate_hint_world14.py": "67a527d6dfda31bd4906f7d6868db544f179ba1803f723a1af91956f0c2b60ed",
+    "raw_semantic_prompt_affine_assay.py": "52dd8f25336a8de66a748c70a2f5664b4e4c6bd99131e81fb298d1491696d075",
+    "semantic_prompt_affine.py": "920cb98d5ba713aa96dbc09c175da1622065f63ac6f812ec282d72bfbd9ddcf2",
+    "semantic_prompt_packet.py": "0c815f1f022610474b80c2d7523e867a134e234a09fa6c348cddfc3f45d5c326",
+    "raw_record_schema.py": "3be54a13cf946e309aa2793a046a20b5482338ba1d5a28c872ab0017cef233fd",
+    "raw_lexical_odds.py": "eec26802d2b60dcb8816e6e4f722f80b7bc68a45a5c998cf03ba65f952b134fb",
+    "raw_semantic_launch_world.py": "cb6690c2971e4bf27fe1821a42743d285176100762d6497dc21df3d7a32c6576",
+    "causal_schema_rpr.py": "d3a62daf31bc6b9cf13a5428227c1f183e454e424de5c035e875456e15036bf6",
+    "binary_composition_learning.py": "73035fe3b36aa78a40bf3103c6490c717f6372bfdce6d415afc8046adb8545cc",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "libsemantic_shared_renewal_io.so": "62d509357dd80a012421eb28d806458034f6381ff53f8dc7a35c2fff7cdf8b80",
+    "semantic_prompt_affine": "152f8e11bea8b62b42dcf281782e67ac4654cdaeb108ac60d30d1d9baf465a90"
+  },
+  "native_seconds": 224.7882037533512,
+  "prompt_seconds": 224.7882037533512,
+  "native_memory": 4175235072,
+  "fit_selected": {
+    "gate": [
+      1,
+      127
+    ],
+    "joint_bytes": 100,
+    "delta_bytes": 17,
+    "paid_exact": [
+      "1857591508115/2147483648",
+      "464397877029/536870912"
+    ],
+    "paid_gain": [
+      865.0084529607557,
+      865.0084529612213
+    ]
+  },
+  "candidate_prefix_free": true,
+  "zero_additional_activation_guard": true
+}

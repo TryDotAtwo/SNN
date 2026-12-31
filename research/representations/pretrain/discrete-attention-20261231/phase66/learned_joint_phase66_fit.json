@@ -1,0 +1,22 @@
+{
+  "contexts": 373,
+  "deterministic": 373,
+  "correct": 373,
+  "bytes": 100,
+  "learned_ranks": [
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "scope": "FIT-only frozen-source inferred general algebraic routes; no known reducer library or supplied numeric labels",
+  "active": 373,
+  "matched": 373,
+  "events": 373
+}
