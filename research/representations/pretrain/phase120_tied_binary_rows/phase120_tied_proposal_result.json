@@ -1,0 +1,108 @@
+{
+  "scope": "ordered source hierarchy proposal, exact directed shared center finite offers, physical tree DP; not all intervals/global raw optimum",
+  "hierarchy_nodes": 9049,
+  "source_rows": 4525,
+  "pruned_nodes": 8364,
+  "beneficial_nodes": 640,
+  "unique_offers": 12474,
+  "route": "unconstrained finite tree optimum fits cap",
+  "states": 0,
+  "selected_groups": [
+    [
+      3,
+      3,
+      43,
+      110
+    ],
+    [
+      4,
+      4,
+      32,
+      105
+    ],
+    [
+      5,
+      5,
+      1,
+      4
+    ],
+    [
+      6,
+      6,
+      23,
+      112
+    ],
+    [
+      7,
+      8,
+      7,
+      44
+    ],
+    [
+      13,
+      13,
+      7,
+      109
+    ],
+    [
+      14,
+      15,
+      1,
+      21
+    ],
+    [
+      16,
+      17,
+      3,
+      97
+    ],
+    [
+      18,
+      19,
+      1,
+      49
+    ],
+    [
+      20,
+      22,
+      1,
+      81
+    ],
+    [
+      23,
+      25,
+      1,
+      127
+    ],
+    [
+      26,
+      32,
+      46,
+      14407
+    ],
+    [
+      33,
+      40,
+      16,
+      16181
+    ],
+    [
+      41,
+      70,
+      3,
+      11068
+    ],
+    [
+      71,
+      4526,
+      1,
+      14169
+    ]
+  ],
+  "source_q_lower": 64972.47354590168,
+  "paid_q_lower": 64388.47354590168,
+  "model_bytes": 108038,
+  "all_in_seconds": 67.23300374599057,
+  "source_sha": "e2db43446580f2b3080b98bd9567eb072df24ecc843131acf85a78a45fc626c4",
+  "candidate_sha": "194b4e968786f3300041bb27cde002e77de5046814b260c1e42c213665e74072"
+}

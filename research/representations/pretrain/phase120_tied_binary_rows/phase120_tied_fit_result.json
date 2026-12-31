@@ -1,0 +1,66 @@
+{
+  "scope": "actual whole source replay of grouped binary-row code, no test tuning; compare physical paid vs uniform APR and sparse HPX",
+  "source_sha": "e2db43446580f2b3080b98bd9567eb072df24ecc843131acf85a78a45fc626c4",
+  "source_bytes": 10928419,
+  "source_docs": 12533,
+  "candidate_bytes": 108038,
+  "extension_bytes": 73,
+  "candidate_sha": "194b4e968786f3300041bb27cde002e77de5046814b260c1e42c213665e74072",
+  "raw_gain_base_bits": [
+    741189.1541858508,
+    741189.1541858508
+  ],
+  "paid_gain_base_bits": [
+    740365.1541858508,
+    740365.1541858508
+  ],
+  "incremental_paid_gain_bits": {
+    "APR": [
+      121084.92844395072,
+      121084.92844395072
+    ],
+    "HPX": [
+      48493.73494717479,
+      48493.73494717479
+    ]
+  },
+  "strict": {
+    "APR": true,
+    "HPX": true
+  },
+  "native": {
+    "relative": [
+      [
+        10263708114591844402,
+        741126
+      ],
+      [
+        10263708114633829678,
+        741126
+      ]
+    ],
+    "paid": [
+      [
+        10263708114591844402,
+        740302
+      ],
+      [
+        10263708114633829678,
+        740302
+      ]
+    ],
+    "docs": 12533,
+    "events": 10928419,
+    "span_events": 3083363,
+    "offered_lengths": 728459851,
+    "matched_lengths": 8461217,
+    "strict_lengths": 1680866,
+    "run_builds": 2537,
+    "run_terms": 42836,
+    "cache_hits": 2154987,
+    "cache_bytes": 7029608,
+    "named": 115866336,
+    "seconds": 12.31521781
+  },
+  "all_in_seconds": 12.695861927000806
+}
