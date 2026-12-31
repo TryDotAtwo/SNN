@@ -1,0 +1,41 @@
+{
+  "train_sha": "6c8adaf2f318a29dca90ca62caf34ad6801ea9e26826038b4aa6f4d2b51e2878",
+  "docs": 30,
+  "nbytes": 149052,
+  "sep": 44,
+  "rawrows": 4839,
+  "base_bytes": 84623,
+  "base_sha": "12a7872f09d88ab9637b0a79f22729b85e2f1dbdecdc6ae3480afd6fc8128d1b",
+  "nstructtypes": 9,
+  "field_stats": {
+    "fields": 27989,
+    "wb_nll": 90775.19289333135,
+    "open_hist_nll": 106331.57320748971,
+    "unique_train_field_spellings": 3571,
+    "peak_stored_key_target_pairs": 3826
+  },
+  "lex": {
+    "considered": 10960,
+    "could_pay": 2482,
+    "rows": 11,
+    "gain": 8869.744221196856,
+    "net": 8492.672154972246,
+    "bytes": 68,
+    "sha": "7abc5ddc257455ccf4b7958c2785ea2375bc08cf889208f39ed4208e9e0100e5",
+    "keyed_rows": 0
+  },
+  "both": {
+    "considered": 14358,
+    "could_pay": 2739,
+    "rows": 14,
+    "gain": 9691.4987863781,
+    "net": 9148.071396819103,
+    "bytes": 98,
+    "sha": "a042cb36f5e239fb6d41aa333f8f3ad6af5dad90ee35b2a7a2dcceba629c614d",
+    "keyed_rows": 6
+  },
+  "load_build_base_s": 17.81108384800018,
+  "collect_s": 2.6611050050000813,
+  "fit_two_heads_s": 1.1606529900000169,
+  "maxrss_KiB": 57224
+}

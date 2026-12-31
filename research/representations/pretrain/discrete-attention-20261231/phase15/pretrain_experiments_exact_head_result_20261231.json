@@ -1,0 +1,829 @@
+{
+  "source": {
+    "url": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+    "raw_bytes": 807197,
+    "sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+    "train": {
+      "range": [
+        0,
+        262144
+      ],
+      "sha256": "f01c088414f6bdaaeb06c122fdf0084adfc44b0c1b4a73f90b9f5d0d7f6fc6da"
+    },
+    "gap": 65536,
+    "dev": {
+      "range": [
+        327680,
+        393216
+      ],
+      "sha256": "1fd763dd88854f238c9c0157745bb7b1ed6ce9546fd681dc042185cc853894eb"
+    }
+  },
+  "protocol": {
+    "DOC": 256,
+    "BDOC": 16,
+    "seed": 0,
+    "cap": 9330,
+    "requested_total_wall": 90,
+    "requested_common_warmup": 45,
+    "actual_common_warmup": 45.95693974899996,
+    "requested_remaining": 44.04306025100004,
+    "actual_total_ste": 90.9467947979997,
+    "actual_total_head": 90.87561348100007
+  },
+  "fit": [
+    {
+      "type": "STE",
+      "mode": "warmup",
+      "wall": 45.95693974899996,
+      "updates": 261,
+      "total_updates": 261,
+      "gradient_bytes": 1069056,
+      "total_gradient_bytes": 1069056,
+      "epoch_counter": 4,
+      "position": 80,
+      "train_bits": 961774.3799472222,
+      "train_bpb": 3.6688780973328483,
+      "rss_kb": 108256,
+      "wire": 9048,
+      "hidden": 38,
+      "parameters": 17220,
+      "master_Adam_bytes": 206640,
+      "head_exp": 3,
+      "sha256": "05730a979f6c6c4d3fe40dd64e7120e8e5cf7769434cfa1233bc8d859e3fc59e"
+    },
+    {
+      "type": "STE",
+      "mode": "continue",
+      "wall": 44.98985504899974,
+      "updates": 394,
+      "total_updates": 655,
+      "gradient_bytes": 1613824,
+      "total_gradient_bytes": 2682880,
+      "epoch_counter": 10,
+      "position": 240,
+      "train_bits": 829437.4588670119,
+      "train_bpb": 3.164052806346939,
+      "rss_kb": 108524,
+      "wire": 9048,
+      "hidden": 38,
+      "parameters": 17220,
+      "master_Adam_bytes": 206640,
+      "head_exp": 2,
+      "sha256": "0f8a811c99fe3a57b20064aa08a4c17f71cd9782caeeb222d8914506f51194ae"
+    },
+    {
+      "type": "HEAD",
+      "wall": 44.918673732000116,
+      "trace_sec": 0.8171953519999988,
+      "prep_sec": 1.172514762999981,
+      "initial_train_bits": 961774.3799472222,
+      "train_bits": 882056.8258843578,
+      "train_bpb": 3.3647797618269264,
+      "sweeps": 15,
+      "counters": {
+        "groups": 125013850,
+        "candidates": 741990,
+        "interval_excluded": 691463,
+        "interval_unique": 49380,
+        "coordinates": 49466,
+        "accepted": 10543,
+        "exact_pairs": 1061
+      },
+      "compare_counts": {
+        "dot_fp32_exact": 1536,
+        "compare_powers2": 1061,
+        "compare_ns": 4195654
+      },
+      "log_cache_entries": 1954,
+      "scale10": 11,
+      "state_feature_bytes": 10223616,
+      "node_feature_bytes": 58351488,
+      "rss_kb": 204340,
+      "wire": 9048,
+      "hidden": 38,
+      "head_exp": 3,
+      "sha256": "07a23563c273e5f72591b6311892cfa5453f6cfaaebfb0f3f86b802f9458f03f"
+    },
+    {
+      "type": "FIT",
+      "alphabet": [
+        10,
+        13,
+        32,
+        33,
+        35,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52,
+        54,
+        56,
+        57,
+        58,
+        59,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        91,
+        93,
+        95,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        128,
+        152,
+        153,
+        156,
+        157,
+        226
+      ],
+      "hidden": 22,
+      "parameters": 8971,
+      "wire": 9105,
+      "cap": 9330,
+      "best_train_nll_bits": 738693.331018133,
+      "best_train_bpb": 2.817891429970295,
+      "updates": 2722,
+      "epochs": 42,
+      "gradient_bytes": 11149312,
+      "time": 90.21867346199951,
+      "peak_rss_kb": 34344,
+      "sha256": "892a5ff36092f3e7ea51d50620b8448492be0232f01de49cee0fd250bb0dd10f",
+      "trace": [
+        {
+          "epoch": 0,
+          "updates": 0,
+          "nll_bits": 1676361.1092137794,
+          "best": 1676361.1092137794,
+          "sec": 0.27794661600000836
+        },
+        {
+          "epoch": 1,
+          "updates": 64,
+          "nll_bits": 1276731.080222484,
+          "best": 1276731.080222484,
+          "sec": 2.448272115999771
+        },
+        {
+          "epoch": 2,
+          "updates": 128,
+          "nll_bits": 1204740.2139589055,
+          "best": 1204740.2139589055,
+          "sec": 4.611120238999774
+        },
+        {
+          "epoch": 3,
+          "updates": 192,
+          "nll_bits": 1179869.0617799927,
+          "best": 1179869.0617799927,
+          "sec": 6.678729200999896
+        },
+        {
+          "epoch": 4,
+          "updates": 256,
+          "nll_bits": 1143678.1316781726,
+          "best": 1143678.1316781726,
+          "sec": 8.759080224999707
+        },
+        {
+          "epoch": 5,
+          "updates": 320,
+          "nll_bits": 1101657.6907023813,
+          "best": 1101657.6907023813,
+          "sec": 10.821964582999954
+        },
+        {
+          "epoch": 6,
+          "updates": 384,
+          "nll_bits": 1054935.0314812723,
+          "best": 1054935.0314812723,
+          "sec": 12.90148833899957
+        },
+        {
+          "epoch": 7,
+          "updates": 448,
+          "nll_bits": 1008503.5697449865,
+          "best": 1008503.5697449865,
+          "sec": 15.002807137000218
+        },
+        {
+          "epoch": 8,
+          "updates": 512,
+          "nll_bits": 969736.3346581998,
+          "best": 969736.3346581998,
+          "sec": 17.07499370100004
+        },
+        {
+          "epoch": 9,
+          "updates": 576,
+          "nll_bits": 940496.6297831496,
+          "best": 940496.6297831496,
+          "sec": 19.14013427100008
+        },
+        {
+          "epoch": 10,
+          "updates": 640,
+          "nll_bits": 917890.3595541414,
+          "best": 917890.3595541414,
+          "sec": 21.197483075000036
+        },
+        {
+          "epoch": 11,
+          "updates": 704,
+          "nll_bits": 899934.6607470543,
+          "best": 899934.6607470543,
+          "sec": 23.335553040999457
+        },
+        {
+          "epoch": 12,
+          "updates": 768,
+          "nll_bits": 885405.8718260196,
+          "best": 885405.8718260196,
+          "sec": 25.469205660999705
+        },
+        {
+          "epoch": 13,
+          "updates": 832,
+          "nll_bits": 873334.927344327,
+          "best": 873334.927344327,
+          "sec": 27.564416797999456
+        },
+        {
+          "epoch": 14,
+          "updates": 896,
+          "nll_bits": 863003.6341663914,
+          "best": 863003.6341663914,
+          "sec": 29.676663142000052
+        },
+        {
+          "epoch": 15,
+          "updates": 960,
+          "nll_bits": 853763.3412090818,
+          "best": 853763.3412090818,
+          "sec": 31.727534829999513
+        },
+        {
+          "epoch": 16,
+          "updates": 1024,
+          "nll_bits": 845519.8879955662,
+          "best": 845519.8879955662,
+          "sec": 33.95520131399962
+        },
+        {
+          "epoch": 17,
+          "updates": 1088,
+          "nll_bits": 837646.8308518621,
+          "best": 837646.8308518621,
+          "sec": 36.14924485399979
+        },
+        {
+          "epoch": 18,
+          "updates": 1152,
+          "nll_bits": 830580.1892446368,
+          "best": 830580.1892446368,
+          "sec": 38.19533600600016
+        },
+        {
+          "epoch": 19,
+          "updates": 1216,
+          "nll_bits": 823895.7148968441,
+          "best": 823895.7148968441,
+          "sec": 40.34056096999984
+        },
+        {
+          "epoch": 20,
+          "updates": 1280,
+          "nll_bits": 817492.417519751,
+          "best": 817492.417519751,
+          "sec": 42.37437357799945
+        },
+        {
+          "epoch": 21,
+          "updates": 1344,
+          "nll_bits": 811417.749985899,
+          "best": 811417.749985899,
+          "sec": 44.416360273999544
+        },
+        {
+          "epoch": 22,
+          "updates": 1408,
+          "nll_bits": 805547.3153354618,
+          "best": 805547.3153354618,
+          "sec": 46.539010625000174
+        },
+        {
+          "epoch": 23,
+          "updates": 1472,
+          "nll_bits": 800200.5800308678,
+          "best": 800200.5800308678,
+          "sec": 48.65318637900009
+        },
+        {
+          "epoch": 24,
+          "updates": 1536,
+          "nll_bits": 795303.2676937132,
+          "best": 795303.2676937132,
+          "sec": 50.83614572899978
+        },
+        {
+          "epoch": 25,
+          "updates": 1600,
+          "nll_bits": 790622.8303154286,
+          "best": 790622.8303154286,
+          "sec": 52.871655874000226
+        },
+        {
+          "epoch": 26,
+          "updates": 1664,
+          "nll_bits": 786228.7346924825,
+          "best": 786228.7346924825,
+          "sec": 54.88006582299977
+        },
+        {
+          "epoch": 27,
+          "updates": 1728,
+          "nll_bits": 782247.4848916142,
+          "best": 782247.4848916142,
+          "sec": 56.90965682599972
+        },
+        {
+          "epoch": 28,
+          "updates": 1792,
+          "nll_bits": 778362.7897099114,
+          "best": 778362.7897099114,
+          "sec": 58.90521244599995
+        },
+        {
+          "epoch": 29,
+          "updates": 1856,
+          "nll_bits": 774740.9350386483,
+          "best": 774740.9350386483,
+          "sec": 60.956450882999434
+        },
+        {
+          "epoch": 30,
+          "updates": 1920,
+          "nll_bits": 771153.1060152869,
+          "best": 771153.1060152869,
+          "sec": 63.03958185500005
+        },
+        {
+          "epoch": 31,
+          "updates": 1984,
+          "nll_bits": 767954.4582103614,
+          "best": 767954.4582103614,
+          "sec": 65.12976560400011
+        },
+        {
+          "epoch": 32,
+          "updates": 2048,
+          "nll_bits": 764705.6739886472,
+          "best": 764705.6739886472,
+          "sec": 67.2448058369996
+        },
+        {
+          "epoch": 33,
+          "updates": 2112,
+          "nll_bits": 761646.317304654,
+          "best": 761646.317304654,
+          "sec": 69.38917914399963
+        },
+        {
+          "epoch": 34,
+          "updates": 2176,
+          "nll_bits": 758845.9454429405,
+          "best": 758845.9454429405,
+          "sec": 71.44634957199969
+        },
+        {
+          "epoch": 35,
+          "updates": 2240,
+          "nll_bits": 756112.4619308385,
+          "best": 756112.4619308385,
+          "sec": 73.61164466199943
+        },
+        {
+          "epoch": 36,
+          "updates": 2304,
+          "nll_bits": 753481.1524935132,
+          "best": 753481.1524935132,
+          "sec": 76.193953599
+        },
+        {
+          "epoch": 37,
+          "updates": 2368,
+          "nll_bits": 750902.0175286422,
+          "best": 750902.0175286422,
+          "sec": 78.367618709
+        },
+        {
+          "epoch": 38,
+          "updates": 2432,
+          "nll_bits": 748662.6895818436,
+          "best": 748662.6895818436,
+          "sec": 80.62576911699989
+        },
+        {
+          "epoch": 39,
+          "updates": 2496,
+          "nll_bits": 746220.0933435693,
+          "best": 746220.0933435693,
+          "sec": 82.64565239099966
+        },
+        {
+          "epoch": 40,
+          "updates": 2560,
+          "nll_bits": 744027.2427404006,
+          "best": 744027.2427404006,
+          "sec": 84.7503982940002
+        },
+        {
+          "epoch": 41,
+          "updates": 2624,
+          "nll_bits": 741877.8109559732,
+          "best": 741877.8109559732,
+          "sec": 86.86049466800023
+        },
+        {
+          "epoch": 42,
+          "updates": 2688,
+          "nll_bits": 739730.4048819318,
+          "best": 739730.4048819318,
+          "sec": 89.03585800399969
+        },
+        {
+          "epoch": 42,
+          "updates": 2722,
+          "nll_bits": 738693.331018133,
+          "best": 738693.331018133,
+          "sec": 90.21848150100004
+        }
+      ]
+    }
+  ],
+  "head_trace": [
+    {
+      "kind": "sweep",
+      "wall": 3.953574285999821,
+      "sweeps": 1,
+      "accepted": 2684,
+      "train_bits": 901718.2693361118,
+      "counts": {
+        "groups": 7278105,
+        "candidates": 47970,
+        "interval_excluded": 44701,
+        "interval_unique": 3192,
+        "coordinates": 3198,
+        "accepted": 2684,
+        "exact_pairs": 71
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 6.778108508000059,
+      "sweeps": 2,
+      "accepted": 1563,
+      "train_bits": 894438.3424989815,
+      "counts": {
+        "groups": 14968850,
+        "candidates": 95940,
+        "interval_excluded": 89403,
+        "interval_unique": 6385,
+        "coordinates": 6396,
+        "accepted": 4247,
+        "exact_pairs": 141
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 9.497352605999822,
+      "sweeps": 3,
+      "accepted": 1185,
+      "train_bits": 890438.9890731372,
+      "counts": {
+        "groups": 22801550,
+        "candidates": 143910,
+        "interval_excluded": 134105,
+        "interval_unique": 9578,
+        "coordinates": 9594,
+        "accepted": 5432,
+        "exact_pairs": 211
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 12.328828148999946,
+      "sweeps": 4,
+      "accepted": 918,
+      "train_bits": 888098.3514836485,
+      "counts": {
+        "groups": 30749364,
+        "candidates": 191880,
+        "interval_excluded": 178807,
+        "interval_unique": 12771,
+        "coordinates": 12792,
+        "accepted": 6350,
+        "exact_pairs": 281
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 15.027844910000113,
+      "sweeps": 5,
+      "accepted": 778,
+      "train_bits": 886437.5432178181,
+      "counts": {
+        "groups": 38770529,
+        "candidates": 239850,
+        "interval_excluded": 223509,
+        "interval_unique": 15964,
+        "coordinates": 15990,
+        "accepted": 7128,
+        "exact_pairs": 351
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 17.721608939999896,
+      "sweeps": 6,
+      "accepted": 631,
+      "train_bits": 885347.3895482521,
+      "counts": {
+        "groups": 46838299,
+        "candidates": 287820,
+        "interval_excluded": 268211,
+        "interval_unique": 19157,
+        "coordinates": 19188,
+        "accepted": 7759,
+        "exact_pairs": 421
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 20.405023474000245,
+      "sweeps": 7,
+      "accepted": 520,
+      "train_bits": 884558.5166641634,
+      "counts": {
+        "groups": 54934282,
+        "candidates": 335790,
+        "interval_excluded": 312912,
+        "interval_unique": 22349,
+        "coordinates": 22386,
+        "accepted": 8279,
+        "exact_pairs": 492
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 23.093558424000094,
+      "sweeps": 8,
+      "accepted": 470,
+      "train_bits": 883896.0254249764,
+      "counts": {
+        "groups": 63051676,
+        "candidates": 383760,
+        "interval_excluded": 357613,
+        "interval_unique": 25541,
+        "coordinates": 25584,
+        "accepted": 8749,
+        "exact_pairs": 563
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 25.76533778000021,
+      "sweeps": 9,
+      "accepted": 424,
+      "train_bits": 883453.8986069674,
+      "counts": {
+        "groups": 71180947,
+        "candidates": 431730,
+        "interval_excluded": 402314,
+        "interval_unique": 28733,
+        "coordinates": 28782,
+        "accepted": 9173,
+        "exact_pairs": 634
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 28.476600448000227,
+      "sweeps": 10,
+      "accepted": 329,
+      "train_bits": 883101.6469831268,
+      "counts": {
+        "groups": 79317821,
+        "candidates": 479700,
+        "interval_excluded": 447015,
+        "interval_unique": 31925,
+        "coordinates": 31980,
+        "accepted": 9502,
+        "exact_pairs": 705
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 31.275343367999994,
+      "sweeps": 11,
+      "accepted": 303,
+      "train_bits": 882803.7082347443,
+      "counts": {
+        "groups": 87454371,
+        "candidates": 527670,
+        "interval_excluded": 491716,
+        "interval_unique": 35117,
+        "coordinates": 35178,
+        "accepted": 9805,
+        "exact_pairs": 776
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 34.09053190600025,
+      "sweeps": 12,
+      "accepted": 238,
+      "train_bits": 882474.7563041406,
+      "counts": {
+        "groups": 95601426,
+        "candidates": 575640,
+        "interval_excluded": 536417,
+        "interval_unique": 38309,
+        "coordinates": 38376,
+        "accepted": 10043,
+        "exact_pairs": 847
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 36.78383401200017,
+      "sweeps": 13,
+      "accepted": 190,
+      "train_bits": 882311.4971523029,
+      "counts": {
+        "groups": 103756477,
+        "candidates": 623610,
+        "interval_excluded": 581118,
+        "interval_unique": 41501,
+        "coordinates": 41574,
+        "accepted": 10233,
+        "exact_pairs": 918
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 39.465311853,
+      "sweeps": 14,
+      "accepted": 139,
+      "train_bits": 882185.3682075839,
+      "counts": {
+        "groups": 111917464,
+        "candidates": 671580,
+        "interval_excluded": 625819,
+        "interval_unique": 44693,
+        "coordinates": 44772,
+        "accepted": 10372,
+        "exact_pairs": 989
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 42.24850438900012,
+      "sweeps": 15,
+      "accepted": 107,
+      "train_bits": 882110.1331041938,
+      "counts": {
+        "groups": 120077214,
+        "candidates": 719550,
+        "interval_excluded": 670520,
+        "interval_unique": 47885,
+        "coordinates": 47970,
+        "accepted": 10479,
+        "exact_pairs": 1060
+      }
+    },
+    {
+      "kind": "sweep",
+      "wall": 44.04452118900008,
+      "sweeps": 15,
+      "accepted": 64,
+      "train_bits": 882056.8258843578,
+      "counts": {
+        "groups": 125013850,
+        "candidates": 741990,
+        "interval_excluded": 691463,
+        "interval_unique": 49380,
+        "coordinates": 49466,
+        "accepted": 10543,
+        "exact_pairs": 1061
+      }
+    }
+  ],
+  "dev": [
+    {
+      "type": "EVAL",
+      "size": 65536,
+      "bits": 239469.2869321091,
+      "bpb": 3.6540113362443405,
+      "wire": 9048,
+      "sha256": "05730a979f6c6c4d3fe40dd64e7120e8e5cf7769434cfa1233bc8d859e3fc59e",
+      "sec": 0.6743129810001847,
+      "rss_kb": 43568
+    },
+    {
+      "type": "EVAL",
+      "size": 65536,
+      "bits": 207071.23253242328,
+      "bpb": 3.1596562581241345,
+      "wire": 9048,
+      "sha256": "0f8a811c99fe3a57b20064aa08a4c17f71cd9782caeeb222d8914506f51194ae",
+      "sec": 1.0573418799995125,
+      "rss_kb": 43564
+    },
+    {
+      "type": "EVAL",
+      "size": 65536,
+      "bits": 219405.51583764906,
+      "bpb": 3.34786248531569,
+      "wire": 9048,
+      "sha256": "07a23563c273e5f72591b6311892cfa5453f6cfaaebfb0f3f86b802f9458f03f",
+      "sec": 0.963346816000012,
+      "rss_kb": 43568
+    },
+    {
+      "type": "EVAL",
+      "size": 65536,
+      "wire": 9105,
+      "nll_bits": 185749.01486731254,
+      "bpb": 2.8343050364274984,
+      "sec": 0.11349462499947549,
+      "rss": 23376,
+      "sha256": "892a5ff36092f3e7ea51d50620b8448492be0232f01de49cee0fd250bb0dd10f"
+    }
+  ],
+  "checks": {
+    "coord_controls": 100,
+    "binary_cells": 205,
+    "normalized_tree": true,
+    "finite_grad": true,
+    "streaming_raw_normalizations": 256,
+    "streaming_teacher_bits": 966.8555858564039,
+    "fullscore_bits": 966.855585856404,
+    "free_greedy_bytes": 32,
+    "free_sample_bytes": 32
+  }
+}

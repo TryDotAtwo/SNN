@@ -1,0 +1,38 @@
+{
+  "src": "6c8adaf2f318a29dca90ca62caf34ad6801ea9e26826038b4aa6f4d2b51e2878",
+  "base_sha": "12a7872f09d88ab9637b0a79f22729b85e2f1dbdecdc6ae3480afd6fc8128d1b",
+  "base_len": 84623,
+  "docs": 30,
+  "raw_bytes": 149052,
+  "stats": {
+    "fields": 27989,
+    "wb_nll": 90775.19289333135,
+    "open_hist_nll": 90795.98730874812,
+    "unique_train_field_spellings": 3571,
+    "peak_stored_key_target_pairs": 3826
+  },
+  "control": {
+    "considered": 10960,
+    "could_pay": 2241,
+    "rows": 12,
+    "gain": 7503.061415360328,
+    "net": 7087.173107024361,
+    "bytes": 75,
+    "sha": "0ec196b3cfa0c461cb4e2072653a3498a052cbc77e61fde90eaaa14f2106df0e",
+    "keyed_rows": 0
+  },
+  "keyed": {
+    "considered": 14358,
+    "could_pay": 2456,
+    "rows": 13,
+    "gain": 8250.599233390967,
+    "net": 7745.988085943327,
+    "bytes": 91,
+    "sha": "4d86736e7224a45fc9d6a0a18c854e96aef7ac983ec745f9e8761905c6f51789",
+    "keyed_rows": 5
+  },
+  "build_s": 15.819364460000088,
+  "construct_s": 5.656389620000027,
+  "solve_s": 1.976226749000034,
+  "rss_KiB": 57244
+}
