@@ -1,0 +1,1657 @@
+{
+  "logs_complete": false,
+  "note": "Tool outputs for some of the 38 pair rows were truncated; complete authoritative ALIAS_FINAL aggregate retained. No reserve.",
+  "final": {
+    "best": {
+      "alias_available_starts": 28,
+      "alias_cp_b64": "QVNBMQhYFQNzIF8FX1RoZSA=",
+      "alias_gain": 67.29945264996668,
+      "alias_gate": 88,
+      "alias_mode": "alias count",
+      "alias_stop": 21,
+      "best_control_mode": "direct all counts",
+      "code_wire": 17,
+      "control_available_starts": 39,
+      "control_cp_b64": "QVNBMQRTHgNzIF8FX1RoZSA=",
+      "control_gain": 48.01159971588922,
+      "control_gate": 83,
+      "control_stop": 30,
+      "hit_ops": 186982,
+      "key_lengths": [
+        3,
+        5
+      ],
+      "modes": {
+        "alias count": [
+          67.29945264996668,
+          88,
+          21,
+          83.9337224972942
+        ],
+        "alias latest": [
+          27.293405500738164,
+          52,
+          24,
+          41.61715014336055
+        ],
+        "direct all counts": [
+          48.01159971588922,
+          83,
+          30,
+          69.74602096849954
+        ],
+        "direct all latest": [
+          31.13501678320494,
+          54,
+          29,
+          50.407753347371695
+        ],
+        "direct longest counts": [
+          42.61603749182098,
+          73,
+          31,
+          64.15183103427067
+        ],
+        "direct longest latest": [
+          37.14590604218235,
+          64,
+          32,
+          58.76589688751652
+        ],
+        "global count": [
+          31.678532895665413,
+          29,
+          14,
+          45.54006224690832
+        ],
+        "global latest": [
+          5.693011166651818e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          42.76392233148608,
+          90,
+          22,
+          55.516282448834005
+        ],
+        "own latest": [
+          29.85960421574757,
+          78,
+          26,
+          42.62928410512012
+        ]
+      },
+      "net_gain_vs_off": -26.968563906185878,
+      "pair": [
+        "73205f",
+        "5f54686520"
+      ],
+      "paired_advantage": 19.287852934077463,
+      "replay_alias_gain": 67.29945264996674,
+      "replay_control_gain": 48.01159971588928,
+      "support_witness": 3,
+      "upper_proposal": 19.29767938787524
+    },
+    "considered": 38,
+    "fit_sec": 100.06239662400003,
+    "kind": "ALIAS_FINAL",
+    "partial": {
+      "hit_ops": 291931,
+      "partial_modes": [
+        [
+          25.147889299181976,
+          27,
+          25,
+          48.80522197402777
+        ],
+        [
+          7.068615170188016e-13,
+          0,
+          0,
+          0
+        ],
+        [
+          40.413884905784094,
+          54,
+          34,
+          68.11373803790073
+        ],
+        [
+          30.94078970727428,
+          35,
+          31,
+          53.10892467946749
+        ],
+        [
+          44.99713334376809,
+          71,
+          41,
+          80.3125480222946
+        ],
+        [
+          38.60124789584946,
+          33,
+          28,
+          66.13252286996013
+        ]
+      ],
+      "query_occs": 73,
+      "wire": 19
+    },
+    "peak_RSS_KiB": 701916,
+    "preflight": {
+      "cue_occurrences": 332011,
+      "max_delay": 4059,
+      "max_key_bytes": 34,
+      "max_new_payload": 36,
+      "mean_witness_delay": 707.555203769834,
+      "new_support_starts": 27163,
+      "pair_updates": 677695,
+      "preflight_s": 21.190651886001433,
+      "repeat_cues": 33365,
+      "sam_states": 98926,
+      "unique_pair_proposals": 489722
+    },
+    "remaining": 489684
+  },
+  "selected_visible_rows": [
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6374696f6e206f66",
+        "5d0d0a0d0a427574"
+      ],
+      "key_lengths": [
+        8,
+        8
+      ],
+      "support_witness": 1,
+      "code_wire": 25,
+      "alias_mode": "alias latest",
+      "alias_gain": 24.5270691947429,
+      "alias_gate": 82,
+      "alias_stop": 11,
+      "best_control_mode": "global count",
+      "control_gain": 19.9588520857672,
+      "control_gate": 76,
+      "control_stop": 22,
+      "paired_advantage": 4.568217108975698,
+      "net_gain_vs_off": -114.10236691724617,
+      "upper_proposal": 20.439504839608567,
+      "hit_ops": 139588,
+      "modes": {
+        "global count": [
+          19.9588520857672,
+          76,
+          22,
+          26.46658199446336
+        ],
+        "global latest": [
+          -4.9470627247472214e-14,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          0.11372720676090448,
+          167,
+          197,
+          1.002031376633821
+        ],
+        "own latest": [
+          0.11372720676090448,
+          167,
+          197,
+          1.002031376633821
+        ],
+        "direct all counts": [
+          -4.9470627247472214e-14,
+          0,
+          0,
+          2.1894719292802076
+        ],
+        "direct longest counts": [
+          -4.9470627247472214e-14,
+          0,
+          0,
+          1.0020313766337607
+        ],
+        "direct all latest": [
+          0.005041604564415818,
+          5,
+          165,
+          2.4918882152255293
+        ],
+        "direct longest latest": [
+          -4.9470627247472214e-14,
+          0,
+          0,
+          1.0020313766337607
+        ],
+        "alias count": [
+          23.8339220141896,
+          82,
+          11,
+          25.843541218011186
+        ],
+        "alias latest": [
+          24.5270691947429,
+          82,
+          11,
+          26.53668839857101
+        ]
+      },
+      "wall": 2.236198600001444
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "0a0d0a427574",
+        "6c656374696f6e206f66"
+      ],
+      "key_lengths": [
+        6,
+        10
+      ],
+      "support_witness": 1,
+      "code_wire": 25,
+      "alias_mode": "alias latest",
+      "alias_gain": 24.669846954810488,
+      "alias_gate": 89,
+      "alias_stop": 9,
+      "best_control_mode": "global count",
+      "control_gain": 19.918797033104262,
+      "control_gate": 75,
+      "control_stop": 22,
+      "paired_advantage": 4.751049921706226,
+      "net_gain_vs_off": -113.95958915717858,
+      "upper_proposal": 20.439504839608567,
+      "hit_ops": 146893,
+      "modes": {
+        "global count": [
+          19.918797033104262,
+          75,
+          22,
+          26.46658199446336
+        ],
+        "global latest": [
+          1.4062644278223225e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          1.4062644278223225e-13,
+          0,
+          0,
+          0.005900590043097953
+        ],
+        "own latest": [
+          1.4062644278223225e-13,
+          0,
+          0,
+          0.005900590043097953
+        ],
+        "direct all counts": [
+          1.4062644278223225e-13,
+          0,
+          0,
+          1.34079534558276
+        ],
+        "direct longest counts": [
+          1.4062644278223225e-13,
+          0,
+          0,
+          0.10454686101478824
+        ],
+        "direct all latest": [
+          1.4062644278223225e-13,
+          0,
+          0,
+          1.9407079013144206
+        ],
+        "direct longest latest": [
+          1.4062644278223225e-13,
+          0,
+          0,
+          0.8120657600861718
+        ],
+        "alias count": [
+          23.976699774256275,
+          89,
+          9,
+          25.84354121801119
+        ],
+        "alias latest": [
+          24.669846954810488,
+          89,
+          9,
+          26.536688398571012
+        ]
+      },
+      "wall": 2.929987069001072
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "0a0d0a427574",
+        "6374696f6e206f66"
+      ],
+      "key_lengths": [
+        6,
+        8
+      ],
+      "support_witness": 1,
+      "code_wire": 23,
+      "alias_mode": "alias latest",
+      "alias_gain": 24.22035175472629,
+      "alias_gate": 62,
+      "alias_stop": 11,
+      "best_control_mode": "global count",
+      "control_gain": 19.37428026452653,
+      "control_gate": 62,
+      "control_stop": 22,
+      "paired_advantage": 4.846071490199762,
+      "net_gain_vs_off": -103.31872946830364,
+      "upper_proposal": 20.36873576872036,
+      "hit_ops": 166955,
+      "modes": {
+        "global count": [
+          19.37428026452653,
+          62,
+          22,
+          26.46658199446336
+        ],
+        "global latest": [
+          1.4242404998421322e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          0.11372720676109643,
+          167,
+          197,
+          1.0020313766338218
+        ],
+        "own latest": [
+          0.11372720676109643,
+          167,
+          197,
+          1.0020313766338218
+        ],
+        "direct all counts": [
+          1.4242404998421322e-13,
+          0,
+          0,
+          2.1894719292802076
+        ],
+        "direct longest counts": [
+          1.4242404998421322e-13,
+          0,
+          0,
+          1.0020313766337607
+        ],
+        "direct all latest": [
+          1.4242404998421322e-13,
+          0,
+          0,
+          2.6072521151144534
+        ],
+        "direct longest latest": [
+          1.4242404998421322e-13,
+          0,
+          0,
+          1.81255985751423
+        ],
+        "alias count": [
+          23.45435039098082,
+          58,
+          10,
+          25.84354121801119
+        ],
+        "alias latest": [
+          24.22035175472629,
+          62,
+          11,
+          26.536688398571012
+        ]
+      },
+      "wall": 3.789119170000049
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6c656374696f6e206f66",
+        "0a427574"
+      ],
+      "key_lengths": [
+        10,
+        4
+      ],
+      "support_witness": 1,
+      "code_wire": 23,
+      "alias_mode": "alias latest",
+      "alias_gain": 24.078334021052367,
+      "alias_gate": 54,
+      "alias_stop": 9,
+      "best_control_mode": "global count",
+      "control_gain": 24.62632474637962,
+      "control_gate": 79,
+      "control_stop": 24,
+      "paired_advantage": -0.5479907253272529,
+      "net_gain_vs_off": -103.46074720197757,
+      "upper_proposal": 20.299742897233408,
+      "hit_ops": 170748,
+      "modes": {
+        "global count": [
+          24.62632474637962,
+          79,
+          24,
+          33.06802852613359
+        ],
+        "global latest": [
+          1.7909886898190276e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          0.11452000250872321,
+          255,
+          255,
+          0.14160827656993957
+        ],
+        "own latest": [
+          0.11452000250872321,
+          255,
+          255,
+          0.14160827656993957
+        ],
+        "direct all counts": [
+          1.7909886898190276e-13,
+          0,
+          0,
+          1.34079534558276
+        ],
+        "direct longest counts": [
+          1.7909886898190276e-13,
+          0,
+          0,
+          0.2655749381669856
+        ],
+        "direct all latest": [
+          1.7909886898190276e-13,
+          0,
+          0,
+          3.0978802651102555
+        ],
+        "direct longest latest": [
+          1.7909886898190276e-13,
+          0,
+          0,
+          2.682037390745357
+        ],
+        "alias count": [
+          23.385186840503735,
+          54,
+          9,
+          25.84354121801112
+        ],
+        "alias latest": [
+          24.078334021052367,
+          54,
+          9,
+          26.53668839857094
+        ]
+      },
+      "wall": 4.925147220001236
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6374696f6e206f66",
+        "0a427574"
+      ],
+      "key_lengths": [
+        8,
+        4
+      ],
+      "support_witness": 1,
+      "code_wire": 21,
+      "alias_mode": "alias latest",
+      "alias_gain": 23.802666426089974,
+      "alias_gate": 42,
+      "alias_stop": 10,
+      "best_control_mode": "global count",
+      "control_gain": 24.033910907612913,
+      "control_gate": 69,
+      "control_stop": 24,
+      "paired_advantage": -0.23124448152293908,
+      "net_gain_vs_off": -92.64605990798084,
+      "upper_proposal": 20.26555153248513,
+      "hit_ops": 190810,
+      "modes": {
+        "global count": [
+          24.033910907612913,
+          69,
+          24,
+          33.06802852613359
+        ],
+        "global latest": [
+          1.8089647618388372e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          0.13291038071639646,
+          255,
+          255,
+          1.0020313766337692
+        ],
+        "own latest": [
+          0.13291038071639646,
+          255,
+          255,
+          1.0020313766337692
+        ],
+        "direct all counts": [
+          1.8089647618388372e-13,
+          0,
+          0,
+          2.1894719292802076
+        ],
+        "direct longest counts": [
+          1.8089647618388372e-13,
+          0,
+          0,
+          1.2666508808157348
+        ],
+        "direct all latest": [
+          1.8089647618388372e-13,
+          0,
+          0,
+          3.769077631724908
+        ],
+        "direct longest latest": [
+          1.8089647618388372e-13,
+          0,
+          0,
+          3.68406876737912
+        ],
+        "alias count": [
+          23.06214435020182,
+          40,
+          10,
+          25.84354121801112
+        ],
+        "alias latest": [
+          23.802666426089974,
+          42,
+          10,
+          26.53668839857094
+        ]
+      },
+      "wall": 6.047121866000452
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "5f54686520",
+        "0a486973205f"
+      ],
+      "key_lengths": [
+        5,
+        6
+      ],
+      "support_witness": 2,
+      "code_wire": 20,
+      "alias_mode": "alias count",
+      "alias_gain": 43.87697974152887,
+      "alias_gate": 146,
+      "alias_stop": 18,
+      "best_control_mode": "direct longest latest",
+      "control_gain": 34.562073502051966,
+      "control_gate": 118,
+      "control_stop": 29,
+      "paired_advantage": 9.314906239476905,
+      "net_gain_vs_off": -67.02656914806238,
+      "upper_proposal": 20.23377274677286,
+      "hit_ops": 116416,
+      "modes": {
+        "global count": [
+          26.580933460414723,
+          63,
+          14,
+          33.801991031360835
+        ],
+        "global latest": [
+          6.398180596445226e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          18.12785650149473,
+          155,
+          23,
+          21.391650417736855
+        ],
+        "own latest": [
+          19.082286960290094,
+          157,
+          24,
+          22.37947539813608
+        ],
+        "direct all counts": [
+          33.84512493068395,
+          143,
+          31,
+          42.70803004363314
+        ],
+        "direct longest counts": [
+          31.941670314297447,
+          112,
+          28,
+          40.87554984843796
+        ],
+        "direct all latest": [
+          29.50118075272329,
+          102,
+          26,
+          37.961542068176215
+        ],
+        "direct longest latest": [
+          34.562073502051966,
+          118,
+          29,
+          43.73702543169876
+        ],
+        "alias count": [
+          43.87697974152887,
+          146,
+          18,
+          48.54014364101773
+        ],
+        "alias latest": [
+          43.66168544394129,
+          147,
+          19,
+          48.37173940062095
+        ]
+      },
+      "wall": 6.8169407160003175
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "696f6e206f66",
+        "0a0d0a427574"
+      ],
+      "key_lengths": [
+        6,
+        6
+      ],
+      "support_witness": 1,
+      "code_wire": 21,
+      "alias_mode": "alias latest",
+      "alias_gain": 21.76526294627789,
+      "alias_gate": 6,
+      "alias_stop": 10,
+      "best_control_mode": "global count",
+      "control_gain": 28.592712135306677,
+      "control_gate": 29,
+      "control_stop": 24,
+      "paired_advantage": -6.827449189028787,
+      "net_gain_vs_off": -94.68346338779293,
+      "upper_proposal": 18.971630491496253,
+      "hit_ops": 455825,
+      "modes": {
+        "global count": [
+          28.592712135306677,
+          29,
+          24,
+          49.776129595658425
+        ],
+        "global latest": [
+          6.335418301084417e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          6.335418301084417e-13,
+          0,
+          0,
+          3.8987770715393935
+        ],
+        "own latest": [
+          6.335418301084417e-13,
+          0,
+          0,
+          2.788915082882968
+        ],
+        "direct all counts": [
+          6.335418301084417e-13,
+          0,
+          0,
+          8.663592994222691
+        ],
+        "direct longest counts": [
+          6.335418301084417e-13,
+          0,
+          0,
+          3.859486656140689
+        ],
+        "direct all latest": [
+          0.31765764401076796,
+          14,
+          252,
+          9.395398090295835
+        ],
+        "direct longest latest": [
+          6.335418301084417e-13,
+          0,
+          0,
+          3.8404734138581587
+        ],
+        "alias count": [
+          20.21945485555359,
+          6,
+          10,
+          25.924929596035955
+        ],
+        "alias latest": [
+          21.76526294627789,
+          6,
+          10,
+          26.536688398571716
+        ]
+      },
+      "wall": 55.769180489000064
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6f6e206f66",
+        "427574"
+      ],
+      "key_lengths": [
+        5,
+        3
+      ],
+      "support_witness": 1,
+      "code_wire": 17,
+      "alias_mode": "alias latest",
+      "alias_gain": 21.5371245939911,
+      "alias_gate": 5,
+      "alias_stop": 10,
+      "best_control_mode": "global count",
+      "control_gain": 31.585649503232144,
+      "control_gate": 27,
+      "control_stop": 25,
+      "paired_advantage": -10.048524909241046,
+      "net_gain_vs_off": -72.73089196216146,
+      "upper_proposal": 18.95336514351896,
+      "hit_ops": 527008,
+      "modes": {
+        "global count": [
+          31.585649503232144,
+          27,
+          25,
+          56.73251160243629
+        ],
+        "global latest": [
+          6.960252686705193e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          0.5919244952403844,
+          59,
+          255,
+          6.694010573841827
+        ],
+        "own latest": [
+          1.064431162921611,
+          39,
+          255,
+          7.367598388671815
+        ],
+        "direct all counts": [
+          6.960252686705193e-13,
+          0,
+          0,
+          8.681422715667724
+        ],
+        "direct longest counts": [
+          6.960252686705193e-13,
+          0,
+          0,
+          4.53107406140155
+        ],
+        "direct all latest": [
+          0.05779002973354219,
+          4,
+          255,
+          10.518362849528872
+        ],
+        "direct longest latest": [
+          6.960252686705193e-13,
+          0,
+          0,
+          5.153000257029463
+        ],
+        "alias count": [
+          19.94157478527609,
+          5,
+          10,
+          26.56464494980232
+        ],
+        "alias latest": [
+          21.5371245939911,
+          5,
+          10,
+          29.158257842433024
+        ]
+      },
+      "wall": 60.85483680300058
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6f6e206f66",
+        "0a0d0a427574"
+      ],
+      "key_lengths": [
+        5,
+        6
+      ],
+      "support_witness": 1,
+      "code_wire": 20,
+      "alias_mode": "alias latest",
+      "alias_gain": 21.718608881865066,
+      "alias_gate": 6,
+      "alias_stop": 10,
+      "best_control_mode": "global count",
+      "control_gain": 27.949861813833756,
+      "control_gate": 25,
+      "control_stop": 23,
+      "paired_advantage": -6.23125293196869,
+      "net_gain_vs_off": -89.18494000772618,
+      "upper_proposal": 18.92804733553467,
+      "hit_ops": 494897,
+      "modes": {
+        "global count": [
+          27.949861813833756,
+          25,
+          23,
+          49.776129595658475
+        ],
+        "global latest": [
+          6.978102991272994e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          0.8178440506050195,
+          77,
+          255,
+          6.694010573841767
+        ],
+        "own latest": [
+          1.1934043326423562,
+          46,
+          255,
+          7.367598388671782
+        ],
+        "direct all counts": [
+          6.978102991272994e-13,
+          0,
+          0,
+          8.681422715667724
+        ],
+        "direct longest counts": [
+          6.978102991272994e-13,
+          0,
+          0,
+          4.357149942025455
+        ],
+        "direct all latest": [
+          0.22898388562985422,
+          11,
+          255,
+          9.395398090295789
+        ],
+        "direct longest latest": [
+          6.978102991272994e-13,
+          0,
+          0,
+          4.225305080244266
+        ],
+        "alias count": [
+          20.12549868969646,
+          6,
+          10,
+          26.23120814031618
+        ],
+        "alias latest": [
+          21.718608881865066,
+          6,
+          10,
+          28.426320442800115
+        ]
+      },
+      "wall": 64.69770486700145
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "696f6e206f66",
+        "5d0d0a0d0a427574"
+      ],
+      "key_lengths": [
+        6,
+        8
+      ],
+      "support_witness": 1,
+      "code_wire": 23,
+      "alias_mode": "alias latest",
+      "alias_gain": 21.810317629953072,
+      "alias_gate": 6,
+      "alias_stop": 10,
+      "best_control_mode": "global count",
+      "control_gain": 28.82947503120829,
+      "control_gate": 31,
+      "control_stop": 25,
+      "paired_advantage": -7.019157401255217,
+      "net_gain_vs_off": -105.72876359307686,
+      "upper_proposal": 18.913448536113517,
+      "hit_ops": 438821,
+      "modes": {
+        "global count": [
+          28.82947503120829,
+          31,
+          25,
+          49.776129595658425
+        ],
+        "global latest": [
+          6.301088123494836e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          6.301088123494836e-13,
+          0,
+          0,
+          3.8987770715393837
+        ],
+        "own latest": [
+          6.301088123494836e-13,
+          0,
+          0,
+          2.7889150828829594
+        ],
+        "direct all counts": [
+          6.301088123494836e-13,
+          0,
+          0,
+          8.663592994222682
+        ],
+        "direct longest counts": [
+          6.301088123494836e-13,
+          0,
+          0,
+          3.85948665614068
+        ],
+        "direct all latest": [
+          0.4043489082038894,
+          17,
+          255,
+          9.29438792231517
+        ],
+        "direct longest latest": [
+          6.301088123494836e-13,
+          0,
+          0,
+          3.6539627032208655
+        ],
+        "alias count": [
+          20.268665153439454,
+          7,
+          10,
+          25.924929596035945
+        ],
+        "alias latest": [
+          21.810317629953072,
+          6,
+          10,
+          26.53668839857171
+        ]
+      },
+      "wall": 68.13742904799983
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6f6e206f66",
+        "5d0d0a0d0a427574"
+      ],
+      "key_lengths": [
+        5,
+        8
+      ],
+      "support_witness": 1,
+      "code_wire": 22,
+      "alias_mode": "alias latest",
+      "alias_gain": 21.76366356554025,
+      "alias_gate": 6,
+      "alias_stop": 10,
+      "best_control_mode": "global count",
+      "control_gain": 28.1473928949538,
+      "control_gate": 26,
+      "control_stop": 24,
+      "paired_advantage": -6.383729329413551,
+      "net_gain_vs_off": -100.23024021301012,
+      "upper_proposal": 18.86259011888003,
+      "hit_ops": 477897,
+      "modes": {
+        "global count": [
+          28.1473928949538,
+          26,
+          24,
+          49.776129595658475
+        ],
+        "global latest": [
+          6.943512605162017e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          0.8178440506050162,
+          77,
+          255,
+          6.694010573841765
+        ],
+        "own latest": [
+          1.1934043326423527,
+          46,
+          255,
+          7.367598388671782
+        ],
+        "direct all counts": [
+          6.943512605162017e-13,
+          0,
+          0,
+          8.681422715667724
+        ],
+        "direct longest counts": [
+          6.943512605162017e-13,
+          0,
+          0,
+          4.357149942025454
+        ],
+        "direct all latest": [
+          0.2950785176775571,
+          13,
+          255,
+          9.294387922315133
+        ],
+        "direct longest latest": [
+          6.943512605162017e-13,
+          0,
+          0,
+          4.038794369606975
+        ],
+        "alias count": [
+          20.1716231342454,
+          6,
+          10,
+          26.23120814031618
+        ],
+        "alias latest": [
+          21.76366356554025,
+          6,
+          10,
+          28.426320442800115
+        ]
+      },
+      "wall": 71.83908899500057
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6e206f66",
+        "0a427574"
+      ],
+      "key_lengths": [
+        4,
+        4
+      ],
+      "support_witness": 1,
+      "code_wire": 17,
+      "alias_mode": "alias latest",
+      "alias_gain": 21.460968587164995,
+      "alias_gate": 4,
+      "alias_stop": 10,
+      "best_control_mode": "global count",
+      "control_gain": 31.64628325727795,
+      "control_gate": 28,
+      "control_stop": 28,
+      "paired_advantage": -10.185314670112955,
+      "net_gain_vs_off": -72.80704796898756,
+      "upper_proposal": 18.855726673955044,
+      "hit_ops": 584527,
+      "modes": {
+        "global count": [
+          31.64628325727795,
+          28,
+          28,
+          60.60012560810649
+        ],
+        "global latest": [
+          6.926252106576047e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          1.7795651385240732,
+          117,
+          255,
+          8.825891109713876
+        ],
+        "own latest": [
+          2.033513642096929,
+          69,
+          255,
+          9.289125889639005
+        ],
+        "direct all counts": [
+          6.926252106576047e-13,
+          0,
+          0,
+          12.3051019602175
+        ],
+        "direct longest counts": [
+          6.926252106576047e-13,
+          0,
+          0,
+          7.118850510189295
+        ],
+        "direct all latest": [
+          0.22279749737929228,
+          10,
+          255,
+          13.7585137160903
+        ],
+        "direct longest latest": [
+          6.926252106576047e-13,
+          0,
+          0,
+          9.117177901393609
+        ],
+        "alias count": [
+          19.835921250051133,
+          4,
+          10,
+          28.000140506272604
+        ],
+        "alias latest": [
+          21.460968587164995,
+          4,
+          10,
+          31.218072196981883
+        ]
+      },
+      "wall": 77.73209021900038
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6e206f66",
+        "427574"
+      ],
+      "key_lengths": [
+        4,
+        3
+      ],
+      "support_witness": 1,
+      "code_wire": 16,
+      "alias_mode": "alias latest",
+      "alias_gain": 21.364826619373336,
+      "alias_gate": 4,
+      "alias_stop": 11,
+      "best_control_mode": "global count",
+      "control_gain": 31.167363781209335,
+      "control_gate": 26,
+      "control_stop": 28,
+      "paired_advantage": -9.802537161836,
+      "net_gain_vs_off": -67.35801249229966,
+      "upper_proposal": 18.83809909887173,
+      "hit_ops": 603424,
+      "modes": {
+        "global count": [
+          31.167363781209335,
+          26,
+          28,
+          60.99632902646251
+        ],
+        "global latest": [
+          6.924049007761557e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          1.3230463685632265,
+          94,
+          255,
+          8.825891109713906
+        ],
+        "own latest": [
+          1.7902534164974762,
+          59,
+          255,
+          9.453637324662639
+        ],
+        "direct all counts": [
+          6.924049007761557e-13,
+          0,
+          0,
+          12.3051019602175
+        ],
+        "direct longest counts": [
+          6.924049007761557e-13,
+          0,
+          0,
+          7.118850510189295
+        ],
+        "direct all latest": [
+          0.08386514302713594,
+          5,
+          255,
+          13.7585137160903
+        ],
+        "direct longest latest": [
+          6.924049007761557e-13,
+          0,
+          0,
+          9.117177901393609
+        ],
+        "alias count": [
+          19.734673055270807,
+          4,
+          10,
+          27.839218202178746
+        ],
+        "alias latest": [
+          21.364826619373336,
+          4,
+          11,
+          32.0924174233412
+        ]
+      },
+      "wall": 84.66405589900023
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6e206f66",
+        "0a0d0a427574"
+      ],
+      "key_lengths": [
+        4,
+        6
+      ],
+      "support_witness": 1,
+      "code_wire": 19,
+      "alias_mode": "alias latest",
+      "alias_gain": 21.51311516161469,
+      "alias_gate": 5,
+      "alias_stop": 11,
+      "best_control_mode": "global count",
+      "control_gain": 27.522230575349994,
+      "control_gate": 23,
+      "control_stop": 26,
+      "paired_advantage": -6.009115413735305,
+      "net_gain_vs_off": -83.845256283497,
+      "upper_proposal": 18.78000772730173,
+      "hit_ops": 571156,
+      "modes": {
+        "global count": [
+          27.522230575349994,
+          23,
+          26,
+          53.994326336152035
+        ],
+        "global latest": [
+          6.961553729312175e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          1.7174522269260242,
+          115,
+          255,
+          8.825891109713845
+        ],
+        "own latest": [
+          1.9967420530245286,
+          67,
+          255,
+          9.153418203112146
+        ],
+        "direct all counts": [
+          6.961553729312175e-13,
+          0,
+          0,
+          12.3051019602175
+        ],
+        "direct longest counts": [
+          6.961553729312175e-13,
+          0,
+          0,
+          6.90349190740235
+        ],
+        "direct all latest": [
+          0.288433914714705,
+          12,
+          255,
+          12.615871233674788
+        ],
+        "direct longest latest": [
+          0.0013807442800869126,
+          2,
+          255,
+          7.755617446778063
+        ],
+        "alias count": [
+          19.894745685315616,
+          5,
+          11,
+          28.38989249637125
+        ],
+        "alias latest": [
+          21.51311516161469,
+          5,
+          11,
+          31.218072196981847
+        ]
+      },
+      "wall": 90.37449438400108
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "323a",
+        "30315d"
+      ],
+      "key_lengths": [
+        2,
+        3
+      ],
+      "support_witness": 1,
+      "code_wire": 14,
+      "alias_mode": "alias count",
+      "alias_gain": 22.771756727064414,
+      "alias_gate": 128,
+      "alias_stop": 13,
+      "best_control_mode": "global count",
+      "control_gain": 21.346177122444367,
+      "control_gate": 65,
+      "control_stop": 13,
+      "paired_advantage": 1.4255796046200473,
+      "net_gain_vs_off": -54.860727495649456,
+      "upper_proposal": 18.713623855991145,
+      "hit_ops": 62897,
+      "modes": {
+        "global count": [
+          21.346177122444367,
+          65,
+          13,
+          25.827288706305573
+        ],
+        "global latest": [
+          4.368727601899467e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          4.3776093860965606e-13,
+          109,
+          0,
+          1.8185453143359564e-13
+        ],
+        "own latest": [
+          4.3776093860965606e-13,
+          109,
+          0,
+          1.8185453143359564e-13
+        ],
+        "direct all counts": [
+          13.538002120756424,
+          48,
+          16,
+          16.359111314178932
+        ],
+        "direct longest counts": [
+          13.538002120756424,
+          48,
+          16,
+          16.359111314178932
+        ],
+        "direct all latest": [
+          14.002784142856932,
+          38,
+          13,
+          16.835419548551254
+        ],
+        "direct longest latest": [
+          14.002784142856932,
+          38,
+          13,
+          16.835419548551254
+        ],
+        "alias count": [
+          22.771756727064414,
+          128,
+          13,
+          24.158051088151755
+        ],
+        "alias latest": [
+          22.771756727064414,
+          128,
+          13,
+          24.158051088151755
+        ]
+      },
+      "wall": 90.58162868799991
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "6e206f66",
+        "5d0d0a0d0a427574"
+      ],
+      "key_lengths": [
+        4,
+        8
+      ],
+      "support_witness": 1,
+      "code_wire": 21,
+      "alias_mode": "alias latest",
+      "alias_gain": 21.55039572133631,
+      "alias_gate": 5,
+      "alias_stop": 11,
+      "best_control_mode": "global count",
+      "control_gain": 27.703057757574364,
+      "control_gate": 24,
+      "control_stop": 26,
+      "paired_advantage": -6.152662036238052,
+      "net_gain_vs_off": -94.8983306127345,
+      "upper_proposal": 18.704315721868905,
+      "hit_ops": 554159,
+      "modes": {
+        "global count": [
+          27.703057757574364,
+          24,
+          26,
+          53.994326336152035
+        ],
+        "global latest": [
+          6.917300933440007e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          1.7174522269260197,
+          115,
+          255,
+          8.825891109713844
+        ],
+        "own latest": [
+          1.9967420530245241,
+          67,
+          255,
+          9.153418203112135
+        ],
+        "direct all counts": [
+          6.917300933440007e-13,
+          0,
+          0,
+          12.30510196021749
+        ],
+        "direct longest counts": [
+          6.917300933440007e-13,
+          0,
+          0,
+          6.903491907402349
+        ],
+        "direct all latest": [
+          0.36540351402266996,
+          15,
+          255,
+          12.504499539404012
+        ],
+        "direct longest latest": [
+          0.019821418431568063,
+          9,
+          255,
+          7.569106736140769
+        ],
+        "alias count": [
+          19.932608225059184,
+          5,
+          11,
+          28.38989249637125
+        ],
+        "alias latest": [
+          21.55039572133631,
+          5,
+          11,
+          31.218072196981847
+        ]
+      },
+      "wall": 95.9539686700009
+    },
+    {
+      "kind": "PAIR",
+      "pair": [
+        "54686520",
+        "486973205f"
+      ],
+      "key_lengths": [
+        4,
+        5
+      ],
+      "support_witness": 3,
+      "code_wire": 18,
+      "alias_mode": "alias count",
+      "alias_gain": 65.90466341014599,
+      "alias_gate": 59,
+      "alias_stop": 29,
+      "best_control_mode": "direct all counts",
+      "control_gain": 44.67685916794265,
+      "control_gate": 69,
+      "control_stop": 41,
+      "paired_advantage": 21.227804242203334,
+      "net_gain_vs_off": -33.90853059048614,
+      "upper_proposal": 18.674125498854615,
+      "hit_ops": 291446,
+      "modes": {
+        "global count": [
+          25.03935844939272,
+          26,
+          25,
+          48.80522197402777
+        ],
+        "global latest": [
+          7.075241813866247e-13,
+          0,
+          0,
+          0
+        ],
+        "own count": [
+          40.4138849057841,
+          54,
+          34,
+          68.11373803790073
+        ],
+        "own latest": [
+          30.94078970727428,
+          35,
+          31,
+          53.10892467946749
+        ],
+        "direct all counts": [
+          44.67685916794265,
+          69,
+          41,
+          80.3125480222946
+        ],
+        "direct longest counts": [
+          38.46324222283002,
+          33,
+          28,
+          66.13252286996013
+        ],
+        "direct all latest": [
+          31.949013280328487,
+          28,
+          27,
+          57.71726210508697
+        ],
+        "direct longest latest": [
+          38.68237938009898,
+          29,
+          27,
+          65.24499431885795
+        ],
+        "alias count": [
+          65.90466341014599,
+          59,
+          29,
+          96.57856766775993
+        ],
+        "alias latest": [
+          55.31059359764525,
+          41,
+          27,
+          80.818781785537
+        ]
+      },
+      "wall": 98.52432699700148
+    }
+  ]
+}

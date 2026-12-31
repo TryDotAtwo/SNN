@@ -1,0 +1,1806 @@
+[
+  {
+    "phase": "control_prepare",
+    "verified_role_wires": 44,
+    "wall_s": 26.2118963110006
+  },
+  {
+    "phase": "copy",
+    "model": {
+      "raw": 432337.91545325174,
+      "net": 432027.38551636087,
+      "bytes": 56,
+      "sha": "9db2bf344e62a9e176b45e22c5662495bcdd389c97c5f1c595e8a7755bd710b7",
+      "decoded_bytes": 67,
+      "providers": [
+        {
+          "role": 1,
+          "source": 0,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 207,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 2,
+          "source": 1,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 82,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 3,
+          "source": 1,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 206,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 4,
+          "source": 2,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 206,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        }
+      ],
+      "meta": {
+        "encoding": "gzip-L",
+        "wire_bytes": 56,
+        "raw_literal_bytes": 67,
+        "raw_forest_bytes": 68,
+        "map_roots": 0,
+        "map_entries": [],
+        "states": 0,
+        "roots": 0,
+        "edges": 0
+      },
+      "detail": {}
+    },
+    "info": {},
+    "wire_note": "/agent_notes/pretrain_native_shared_normalizer_20261231_copy.hex"
+  },
+  {
+    "phase": "independent_strong",
+    "model": {
+      "raw": 592144.1248823092,
+      "net": 499145.9539609425,
+      "bytes": 16771,
+      "sha": "f7afb8ca44d1a0190b6d0a2d3e8f2daaf3287ae5c8c6c53ca5535791ae358e4c",
+      "decoded_bytes": 76905,
+      "providers": [
+        {
+          "role": 1,
+          "source": 0,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 207,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 2,
+          "source": 1,
+          "kind": 1,
+          "map": 0,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 248,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 3,
+          "source": 1,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 206,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 4,
+          "source": 3,
+          "kind": 1,
+          "map": 1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 247,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        }
+      ],
+      "meta": {
+        "encoding": "gzip-T",
+        "wire_bytes": 16771,
+        "raw_literal_bytes": 378312,
+        "raw_forest_bytes": 76905,
+        "map_roots": 2,
+        "map_entries": [
+          9661,
+          9652
+        ],
+        "states": 859,
+        "roots": 2,
+        "edges": 10103
+      },
+      "detail": {}
+    },
+    "info": {
+      "total_layouts": 26180,
+      "numeric_ready": 11849,
+      "tested": 238,
+      "trail": [
+        {
+          "net": 474232.03419732413,
+          "bytes": 16469,
+          "accepted": false,
+          "certificate": {
+            "method": "integer_log_bound",
+            "count": 0,
+            "lo_bits": 0,
+            "hi_bits": 0,
+            "bits": 0,
+            "log_net": 0
+          },
+          "options": [
+            [
+              "incumbent",
+              0
+            ],
+            [
+              "token:all",
+              1
+            ],
+            [
+              "incumbent",
+              1
+            ],
+            [
+              "incumbent",
+              2
+            ]
+          ]
+        },
+        {
+          "net": 499145.9539609425,
+          "bytes": 16771,
+          "accepted": true,
+          "certificate": {
+            "method": "integer_log_bound",
+            "count": 15952,
+            "lo_bits": 33322,
+            "hi_bits": 49274,
+            "bits": 2416,
+            "log_net": 24913.919763617378
+          },
+          "options": [
+            [
+              "incumbent",
+              0
+            ],
+            [
+              "token:all",
+              1
+            ],
+            [
+              "incumbent",
+              1
+            ],
+            [
+              "token:all",
+              3
+            ]
+          ]
+        }
+      ],
+      "pool_sizes": {
+        "1": 7,
+        "2": 10,
+        "3": 17,
+        "4": 22
+      },
+      "core_sizes": {
+        "1": 2,
+        "2": 2,
+        "3": 4,
+        "4": 5
+      },
+      "tested_core": 80,
+      "wall_s": 90.01837643500039,
+      "complete": false
+    },
+    "wire_note": "/agent_notes/pretrain_native_shared_normalizer_20261231_independent_strong.hex"
+  },
+  {
+    "phase": "independent_edits",
+    "model": {
+      "raw": 611063.0787669122,
+      "net": 516783.9718558707,
+      "bytes": 17002,
+      "sha": "065fdc21c6b597a28b0bf905d28d386bdecbe2d82cd3066bdd72200ae56a49f1",
+      "decoded_bytes": 77271,
+      "providers": [
+        {
+          "role": 1,
+          "source": 0,
+          "kind": 1,
+          "map": -1,
+          "adapter": 2,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 208,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 2,
+          "source": 1,
+          "kind": 1,
+          "map": 0,
+          "adapter": 3,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 255,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 3,
+          "source": 1,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 206,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 4,
+          "source": 3,
+          "kind": 1,
+          "map": 1,
+          "adapter": 4,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 255,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        }
+      ],
+      "meta": {
+        "encoding": "gzip-T",
+        "wire_bytes": 17002,
+        "raw_literal_bytes": 378567,
+        "raw_forest_bytes": 77271,
+        "map_roots": 5,
+        "map_entries": [
+          9661,
+          9652,
+          1,
+          2,
+          12
+        ],
+        "states": 892,
+        "roots": 5,
+        "edges": 10148
+      },
+      "detail": {
+        "1": {
+          "raw": 124905.22515454792,
+          "active": 15952,
+          "hits": 12947,
+          "gate": 208
+        },
+        "2": {
+          "raw": 182786.45668677025,
+          "active": 15952,
+          "hits": 15902,
+          "gate": 255
+        },
+        "3": {
+          "raw": 119620.66308504465,
+          "active": 15952,
+          "hits": 12833,
+          "gate": 206
+        },
+        "4": {
+          "raw": 183750.73384054936,
+          "active": 15952,
+          "hits": 15893,
+          "gate": 255
+        }
+      }
+    },
+    "info": {
+      "trail": [
+        {
+          "type": "token",
+          "map_id": 0,
+          "users": [
+            2
+          ],
+          "candidate_keys": 9681,
+          "evaluated": 9681,
+          "affected_event_replays": 10819,
+          "rank_candidates": 9658,
+          "batches": [
+            {
+              "name": "proxy",
+              "edits": 9639,
+              "raw": 461824.2429953842,
+              "net": 370151.3694832481,
+              "bytes": 16532,
+              "accepted": false
+            },
+            {
+              "name": "raw",
+              "edits": 20,
+              "raw": 592747.5337202968,
+              "net": 493660.7579648915,
+              "bytes": 17869,
+              "accepted": false
+            }
+          ],
+          "complete_proposals": true
+        },
+        {
+          "type": "token",
+          "map_id": 1,
+          "users": [
+            4
+          ],
+          "candidate_keys": 9682,
+          "evaluated": 9682,
+          "affected_event_replays": 10948,
+          "rank_candidates": 9655,
+          "batches": [
+            {
+              "name": "proxy",
+              "edits": 9626,
+              "raw": 461970.175322022,
+              "net": 368905.4622713215,
+              "bytes": 16783,
+              "accepted": false
+            },
+            {
+              "name": "raw",
+              "edits": 30,
+              "raw": 593906.895150566,
+              "net": 493372.82808215154,
+              "bytes": 18130,
+              "accepted": false
+            }
+          ],
+          "complete_proposals": true
+        },
+        {
+          "type": "adapter",
+          "role": 1,
+          "map_id": 2,
+          "users": [
+            1
+          ],
+          "candidate_keys": 78,
+          "evaluated": 78,
+          "affected_event_replays": 359,
+          "rank_candidates": 78,
+          "batches": [
+            {
+              "name": "proxy",
+              "edits": 1,
+              "raw": 592613.3912238975,
+              "net": 499360.14214008464,
+              "bytes": 16817,
+              "accepted": true,
+              "certificate": {
+                "method": "directed_dyadic",
+                "precision": 16,
+                "count": 15952,
+                "bits": 328,
+                "lower_mantissa": 49239,
+                "lower_exp": 661,
+                "upper_mantissa": 52915,
+                "upper_exp": 662,
+                "log_net": 241.91406636557736
+              }
+            },
+            {
+              "name": "raw",
+              "edits": 54,
+              "raw": 593463.4129567859,
+              "net": 496123.36809639167,
+              "bytes": 17554,
+              "accepted": false
+            }
+          ],
+          "complete_proposals": true,
+          "birth_accepted": true,
+          "birth_exact": {
+            "method": "directed_dyadic",
+            "precision": 16,
+            "count": 15952,
+            "bits": 368,
+            "lower_mantissa": 49239,
+            "lower_exp": 661,
+            "upper_mantissa": 52915,
+            "upper_exp": 662,
+            "log_net": 214.18817914317952
+          }
+        },
+        {
+          "type": "adapter",
+          "role": 2,
+          "map_id": 3,
+          "users": [
+            2
+          ],
+          "candidate_keys": 5,
+          "evaluated": 5,
+          "affected_event_replays": 464,
+          "rank_candidates": 5,
+          "batches": [
+            {
+              "name": "proxy",
+              "edits": 2,
+              "raw": 601252.0536728421,
+              "net": 507677.1842972495,
+              "bytes": 16875,
+              "accepted": true,
+              "certificate": {
+                "method": "integer_log_bound",
+                "count": 15952,
+                "lo_bits": 11621,
+                "hi_bits": 27523,
+                "bits": 424,
+                "log_net": 8344.768044387687
+              }
+            },
+            {
+              "name": "raw",
+              "edits": 4,
+              "raw": 601356.2899025893,
+              "net": 507648.3362683292,
+              "bytes": 16899,
+              "accepted": false
+            }
+          ],
+          "complete_proposals": true,
+          "birth_accepted": true,
+          "birth_exact": {
+            "method": "integer_log_bound",
+            "count": 15952,
+            "lo_bits": 11621,
+            "hi_bits": 27523,
+            "bits": 464,
+            "log_net": 8317.04215716529
+          }
+        },
+        {
+          "type": "adapter",
+          "role": 3,
+          "map_id": 4,
+          "users": [
+            3
+          ],
+          "candidate_keys": 11,
+          "evaluated": 11,
+          "affected_event_replays": 22,
+          "rank_candidates": 11,
+          "batches": [
+            {
+              "name": "raw",
+              "edits": 11,
+              "raw": 601688.7312960539,
+              "net": 507370.808142901,
+              "bytes": 17009,
+              "accepted": false
+            }
+          ],
+          "complete_proposals": true,
+          "birth_accepted": false,
+          "birth_exact": null
+        },
+        {
+          "type": "adapter",
+          "role": 4,
+          "map_id": 4,
+          "users": [
+            4
+          ],
+          "candidate_keys": 14,
+          "evaluated": 14,
+          "affected_event_replays": 529,
+          "rank_candidates": 14,
+          "batches": [
+            {
+              "name": "proxy",
+              "edits": 4,
+              "raw": 610562.5949516047,
+              "net": 516682.74081656575,
+              "bytes": 16930,
+              "accepted": true,
+              "certificate": {
+                "method": "integer_log_bound",
+                "count": 15952,
+                "lo_bits": 12419,
+                "hi_bits": 28371,
+                "bits": 400,
+                "log_net": 9033.282406538707
+              }
+            },
+            {
+              "name": "raw",
+              "edits": 12,
+              "raw": 611063.0787669122,
+              "net": 516783.9718558707,
+              "bytes": 17002,
+              "accepted": true,
+              "certificate": {
+                "method": "integer_log_bound",
+                "count": 19,
+                "lo_bits": 714,
+                "hi_bits": 733,
+                "bits": 576,
+                "log_net": 101.2310393047157
+              }
+            }
+          ],
+          "complete_proposals": true,
+          "birth_accepted": true,
+          "birth_exact": {
+            "method": "integer_log_bound",
+            "count": 15952,
+            "lo_bits": 13146,
+            "hi_bits": 29098,
+            "bits": 1016,
+            "log_net": 9106.787558621023
+          }
+        }
+      ],
+      "wall_s": 35.275568327000656,
+      "complete": true
+    },
+    "wire_note": "/agent_notes/pretrain_native_shared_normalizer_20261231_independent_edits.hex"
+  },
+  {
+    "phase": "independent_topology",
+    "model": {
+      "raw": 609521.9453885639,
+      "net": 555850.1729034462,
+      "bytes": 9679,
+      "sha": "07d92bfb1835870468d5e5b72097ba193eec5e80d3846b7d74368c03ee0693ff",
+      "decoded_bytes": 25403,
+      "providers": [
+        {
+          "role": 1,
+          "source": 0,
+          "kind": 1,
+          "map": -1,
+          "adapter": 2,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 208,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 2,
+          "source": 1,
+          "kind": 1,
+          "map": 0,
+          "adapter": 3,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 255,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 3,
+          "source": 1,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 206,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 4,
+          "source": 3,
+          "kind": 1,
+          "map": 1,
+          "adapter": 4,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 253,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        }
+      ],
+      "meta": {
+        "old_states": 892,
+        "new_states": 293,
+        "old_edges": 10148,
+        "new_edges": 2763,
+        "old_roots": 5,
+        "verified_pairs": 19328,
+        "overlap": true,
+        "wall_s": 0.5318034800002351,
+        "complete": true,
+        "pair_checks": 114050,
+        "unions": 599,
+        "observed_lexemes": 16355,
+        "newly_accepted_observed_lexemes": [
+          52,
+          52,
+          0,
+          0,
+          0
+        ],
+        "score_wall_s": 1.6564886680007476
+      },
+      "detail": {
+        "1": {
+          "raw": 124905.22515454792,
+          "active": 15952,
+          "hits": 12947,
+          "gate": 208
+        },
+        "2": {
+          "raw": 183163.842828668,
+          "active": 15952,
+          "hits": 15915,
+          "gate": 255
+        },
+        "3": {
+          "raw": 119620.66308504465,
+          "active": 15952,
+          "hits": 12833,
+          "gate": 206
+        },
+        "4": {
+          "raw": 181832.2143203033,
+          "active": 15952,
+          "hits": 15736,
+          "gate": 253
+        }
+      }
+    },
+    "info": {
+      "trail": [
+        {
+          "model": {
+            "raw": 609521.9453885639,
+            "net": 555850.1729034462,
+            "bytes": 9679,
+            "sha": "07d92bfb1835870468d5e5b72097ba193eec5e80d3846b7d74368c03ee0693ff",
+            "decoded_bytes": 25403,
+            "providers": [
+              {
+                "role": 1,
+                "source": 0,
+                "kind": 1,
+                "map": -1,
+                "adapter": 2,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 208,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 2,
+                "source": 1,
+                "kind": 1,
+                "map": 0,
+                "adapter": 3,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 255,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 3,
+                "source": 1,
+                "kind": 0,
+                "map": -1,
+                "adapter": -1,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 206,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 4,
+                "source": 3,
+                "kind": 1,
+                "map": 1,
+                "adapter": 4,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 253,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              }
+            ],
+            "meta": {
+              "old_states": 892,
+              "new_states": 293,
+              "old_edges": 10148,
+              "new_edges": 2763,
+              "old_roots": 5,
+              "verified_pairs": 19328,
+              "overlap": true,
+              "wall_s": 0.5318034800002351,
+              "complete": true,
+              "pair_checks": 114050,
+              "unions": 599,
+              "observed_lexemes": 16355,
+              "newly_accepted_observed_lexemes": [
+                52,
+                52,
+                0,
+                0,
+                0
+              ],
+              "score_wall_s": 1.6564886680007476
+            },
+            "detail": {
+              "1": {
+                "raw": 124905.22515454792,
+                "active": 15952,
+                "hits": 12947,
+                "gate": 208
+              },
+              "2": {
+                "raw": 183163.842828668,
+                "active": 15952,
+                "hits": 15915,
+                "gate": 255
+              },
+              "3": {
+                "raw": 119620.66308504465,
+                "active": 15952,
+                "hits": 12833,
+                "gate": 206
+              },
+              "4": {
+                "raw": 181832.2143203033,
+                "active": 15952,
+                "hits": 15736,
+                "gate": 253
+              }
+            }
+          },
+          "accepted": true,
+          "certificate": {
+            "method": "integer_log_bound",
+            "count": 15967,
+            "lo_bits": -17888,
+            "hi_bits": -1921,
+            "bits": -58584,
+            "log_net": 39066.20104757739
+          }
+        },
+        {
+          "model": {
+            "raw": 307382.8091424257,
+            "net": 255080.69548609448,
+            "bytes": 9432,
+            "sha": "03ca0410b513497cfd55309c16dc1a1dcf404102a7a1e4b76cf7adb202bc3ee3",
+            "decoded_bytes": 25093,
+            "providers": [
+              {
+                "role": 1,
+                "source": 0,
+                "kind": 1,
+                "map": -1,
+                "adapter": 2,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 207,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 2,
+                "source": 1,
+                "kind": 1,
+                "map": 0,
+                "adapter": 3,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 83,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 3,
+                "source": 1,
+                "kind": 0,
+                "map": -1,
+                "adapter": -1,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 206,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 4,
+                "source": 3,
+                "kind": 1,
+                "map": 1,
+                "adapter": 4,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 53,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              }
+            ],
+            "meta": {
+              "old_states": 892,
+              "new_states": 219,
+              "old_edges": 10148,
+              "new_edges": 2764,
+              "old_roots": 5,
+              "verified_pairs": 19328,
+              "overlap": false,
+              "wall_s": 0.3098473150002974,
+              "complete": true,
+              "pair_checks": 85951,
+              "unions": 673,
+              "observed_lexemes": 16355,
+              "newly_accepted_observed_lexemes": [
+                621,
+                509,
+                48,
+                215,
+                1437
+              ],
+              "score_wall_s": 1.5461129019986402
+            },
+            "detail": {
+              "1": {
+                "raw": 124545.30316143196,
+                "active": 15952,
+                "hits": 12925,
+                "gate": 207
+              },
+              "2": {
+                "raw": 39853.49669358488,
+                "active": 15952,
+                "hits": 5200,
+                "gate": 83
+              },
+              "3": {
+                "raw": 119620.66308504465,
+                "active": 15952,
+                "hits": 12833,
+                "gate": 206
+              },
+              "4": {
+                "raw": 23363.346202364275,
+                "active": 15952,
+                "hits": 3400,
+                "gate": 53
+              }
+            }
+          },
+          "accepted": false
+        }
+      ]
+    },
+    "wire_note": "/agent_notes/pretrain_native_shared_normalizer_20261231_independent_topology.hex"
+  },
+  {
+    "phase": "shared_edits",
+    "model": {
+      "raw": 612722.040090384,
+      "net": 520572.2813180226,
+      "bytes": 16618,
+      "sha": "120dc0576c05a59e3af6371215cb1e3b4b50690b8cf285ba0fe442f18d019ef2",
+      "decoded_bytes": 76743,
+      "providers": [
+        {
+          "role": 1,
+          "source": 0,
+          "kind": 1,
+          "map": -1,
+          "adapter": 1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 208,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 2,
+          "source": 1,
+          "kind": 1,
+          "map": 0,
+          "adapter": 2,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 255,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 3,
+          "source": 1,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 206,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 4,
+          "source": 3,
+          "kind": 1,
+          "map": 0,
+          "adapter": 3,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 255,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        }
+      ],
+      "meta": {
+        "encoding": "gzip-T",
+        "wire_bytes": 16618,
+        "raw_literal_bytes": 189885,
+        "raw_forest_bytes": 76743,
+        "map_roots": 4,
+        "map_entries": [
+          9691,
+          1,
+          3,
+          4
+        ],
+        "states": 875,
+        "roots": 4,
+        "edges": 10072
+      },
+      "detail": {
+        "1": {
+          "raw": 124905.22515454792,
+          "active": 15952,
+          "hits": 12947,
+          "gate": 208
+        },
+        "2": {
+          "raw": 183523.5527039183,
+          "active": 15952,
+          "hits": 15929,
+          "gate": 255
+        },
+        "3": {
+          "raw": 119620.66308504465,
+          "active": 15952,
+          "hits": 12833,
+          "gate": 206
+        },
+        "4": {
+          "raw": 184672.59914687305,
+          "active": 15952,
+          "hits": 15924,
+          "gate": 255
+        }
+      }
+    },
+    "info": {
+      "trail": [
+        {
+          "type": "token",
+          "map_id": 0,
+          "users": [
+            2,
+            4
+          ],
+          "candidate_keys": 9691,
+          "evaluated": 9691,
+          "affected_event_replays": 21767,
+          "rank_candidates": 9594,
+          "batches": [
+            {
+              "name": "proxy",
+              "edits": 9568,
+              "raw": 339363.3280031868,
+              "net": 335625.87840560754,
+              "bytes": 674,
+              "accepted": false
+            },
+            {
+              "name": "raw",
+              "edits": 30,
+              "raw": 594510.3039885552,
+              "net": 503197.8670103103,
+              "bytes": 16467,
+              "accepted": true,
+              "certificate": {
+                "method": "integer_log_bound",
+                "count": 15976,
+                "lo_bits": 2876,
+                "hi_bits": 18852,
+                "bits": -32,
+                "log_net": 2388.3598160267297
+              }
+            }
+          ],
+          "complete_proposals": true
+        },
+        {
+          "type": "adapter",
+          "role": 1,
+          "map_id": 1,
+          "users": [
+            1
+          ],
+          "candidate_keys": 78,
+          "evaluated": 78,
+          "affected_event_replays": 359,
+          "rank_candidates": 78,
+          "batches": [
+            {
+              "name": "proxy",
+              "edits": 1,
+              "raw": 594979.5703301451,
+              "net": 503406.5100120096,
+              "bytes": 16514,
+              "accepted": true,
+              "certificate": {
+                "method": "directed_dyadic",
+                "precision": 16,
+                "count": 15952,
+                "bits": 336,
+                "lower_mantissa": 49239,
+                "lower_exp": 661,
+                "upper_mantissa": 52915,
+                "upper_exp": 662,
+                "log_net": 236.36888892109778
+              }
+            },
+            {
+              "name": "raw",
+              "edits": 54,
+              "raw": 595829.5920630334,
+              "net": 500236.2780976502,
+              "bytes": 17239,
+              "accepted": false
+            }
+          ],
+          "complete_proposals": true,
+          "birth_accepted": true,
+          "birth_exact": {
+            "method": "directed_dyadic",
+            "precision": 16,
+            "count": 15952,
+            "bits": 376,
+            "lower_mantissa": 49239,
+            "lower_exp": 661,
+            "upper_mantissa": 52915,
+            "upper_exp": 662,
+            "log_net": 208.64300169869995
+          }
+        },
+        {
+          "type": "adapter",
+          "role": 2,
+          "map_id": 2,
+          "users": [
+            2
+          ],
+          "candidate_keys": 3,
+          "evaluated": 3,
+          "affected_event_replays": 453,
+          "rank_candidates": 3,
+          "batches": [
+            {
+              "name": "proxy",
+              "edits": 2,
+              "raw": 603715.7999043867,
+              "net": 511749.0319876932,
+              "bytes": 16585,
+              "accepted": true,
+              "certificate": {
+                "method": "integer_log_bound",
+                "count": 15952,
+                "lo_bits": 11759,
+                "hi_bits": 27686,
+                "bits": 528,
+                "log_net": 8370.247862906312
+              }
+            },
+            {
+              "name": "raw",
+              "edits": 3,
+              "raw": 603751.9199582485,
+              "net": 511751.8809768881,
+              "bytes": 16591,
+              "accepted": true,
+              "certificate": {
+                "method": "integer_log_bound",
+                "count": 2,
+                "lo_bits": 51,
+                "hi_bits": 53,
+                "bits": 48,
+                "log_net": 2.848989194874413
+              }
+            }
+          ],
+          "complete_proposals": true,
+          "birth_accepted": true,
+          "birth_exact": {
+            "method": "integer_log_bound",
+            "count": 15952,
+            "lo_bits": 11810,
+            "hi_bits": 27739,
+            "bits": 616,
+            "log_net": 8345.370964878786
+          }
+        },
+        {
+          "type": "adapter",
+          "role": 3,
+          "map_id": 3,
+          "users": [
+            3
+          ],
+          "candidate_keys": 11,
+          "evaluated": 11,
+          "affected_event_replays": 22,
+          "rank_candidates": 11,
+          "batches": [
+            {
+              "name": "raw",
+              "edits": 11,
+              "raw": 604188.5975814604,
+              "net": 511401.14340298384,
+              "bytes": 16733,
+              "accepted": false
+            }
+          ],
+          "complete_proposals": true,
+          "birth_accepted": false,
+          "birth_exact": null
+        },
+        {
+          "type": "adapter",
+          "role": 4,
+          "map_id": 3,
+          "users": [
+            4
+          ],
+          "candidate_keys": 4,
+          "evaluated": 4,
+          "affected_event_replays": 459,
+          "rank_candidates": 4,
+          "batches": [
+            {
+              "name": "proxy",
+              "edits": 3,
+              "raw": 612685.9200365222,
+              "net": 520441.8932476047,
+              "bytes": 16635,
+              "accepted": true,
+              "certificate": {
+                "method": "integer_log_bound",
+                "count": 15952,
+                "lo_bits": 12041,
+                "hi_bits": 27963,
+                "bits": 304,
+                "log_net": 8723.283335382279
+              }
+            },
+            {
+              "name": "raw",
+              "edits": 4,
+              "raw": 612722.040090384,
+              "net": 520572.2813180226,
+              "bytes": 16618,
+              "accepted": true,
+              "certificate": {
+                "method": "integer_log_bound",
+                "count": 2,
+                "lo_bits": 51,
+                "hi_bits": 53,
+                "bits": -136,
+                "log_net": 130.38807041790434
+              }
+            }
+          ],
+          "complete_proposals": true,
+          "birth_accepted": true,
+          "birth_exact": {
+            "method": "integer_log_bound",
+            "count": 15952,
+            "lo_bits": 12092,
+            "hi_bits": 28016,
+            "bits": 216,
+            "log_net": 8820.400341133305
+          }
+        }
+      ],
+      "wall_s": 33.3394033329987,
+      "complete": true
+    },
+    "wire_note": "/agent_notes/pretrain_native_shared_normalizer_20261231_shared_edits.hex"
+  },
+  {
+    "phase": "shared_topology",
+    "model": {
+      "raw": 610403.4843821464,
+      "net": 558317.6326461498,
+      "bytes": 9393,
+      "sha": "63ff831b6e9e4be5c254123dd8e375f6f5007b8b90777d10fc7ca4e83eaafda5",
+      "decoded_bytes": 24774,
+      "providers": [
+        {
+          "role": 1,
+          "source": 0,
+          "kind": 1,
+          "map": -1,
+          "adapter": 1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 208,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 2,
+          "source": 1,
+          "kind": 1,
+          "map": 0,
+          "adapter": 2,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 255,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 3,
+          "source": 1,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 206,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 4,
+          "source": 3,
+          "kind": 1,
+          "map": 0,
+          "adapter": 3,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 253,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        }
+      ],
+      "meta": {
+        "old_states": 875,
+        "new_states": 277,
+        "old_edges": 10072,
+        "new_edges": 2684,
+        "old_roots": 4,
+        "verified_pairs": 9699,
+        "overlap": true,
+        "wall_s": 0.2525089699993259,
+        "complete": true,
+        "pair_checks": 112248,
+        "unions": 598,
+        "observed_lexemes": 16355,
+        "newly_accepted_observed_lexemes": [
+          38,
+          0,
+          0,
+          0
+        ],
+        "score_wall_s": 0.7171815380006592
+      },
+      "detail": {
+        "1": {
+          "raw": 124905.22515454792,
+          "active": 15952,
+          "hits": 12947,
+          "gate": 208
+        },
+        "2": {
+          "raw": 183509.53383306513,
+          "active": 15952,
+          "hits": 15928,
+          "gate": 255
+        },
+        "3": {
+          "raw": 119620.66308504465,
+          "active": 15952,
+          "hits": 12833,
+          "gate": 206
+        },
+        "4": {
+          "raw": 182368.0623094887,
+          "active": 15952,
+          "hits": 15754,
+          "gate": 253
+        }
+      }
+    },
+    "info": {
+      "trail": [
+        {
+          "model": {
+            "raw": 610403.4843821464,
+            "net": 558317.6326461498,
+            "bytes": 9393,
+            "sha": "63ff831b6e9e4be5c254123dd8e375f6f5007b8b90777d10fc7ca4e83eaafda5",
+            "decoded_bytes": 24774,
+            "providers": [
+              {
+                "role": 1,
+                "source": 0,
+                "kind": 1,
+                "map": -1,
+                "adapter": 1,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 208,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 2,
+                "source": 1,
+                "kind": 1,
+                "map": 0,
+                "adapter": 2,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 255,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 3,
+                "source": 1,
+                "kind": 0,
+                "map": -1,
+                "adapter": -1,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 206,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 4,
+                "source": 3,
+                "kind": 1,
+                "map": 0,
+                "adapter": 3,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 253,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              }
+            ],
+            "meta": {
+              "old_states": 875,
+              "new_states": 277,
+              "old_edges": 10072,
+              "new_edges": 2684,
+              "old_roots": 4,
+              "verified_pairs": 9699,
+              "overlap": true,
+              "wall_s": 0.2525089699993259,
+              "complete": true,
+              "pair_checks": 112248,
+              "unions": 598,
+              "observed_lexemes": 16355,
+              "newly_accepted_observed_lexemes": [
+                38,
+                0,
+                0,
+                0
+              ],
+              "score_wall_s": 0.7171815380006592
+            },
+            "detail": {
+              "1": {
+                "raw": 124905.22515454792,
+                "active": 15952,
+                "hits": 12947,
+                "gate": 208
+              },
+              "2": {
+                "raw": 183509.53383306513,
+                "active": 15952,
+                "hits": 15928,
+                "gate": 255
+              },
+              "3": {
+                "raw": 119620.66308504465,
+                "active": 15952,
+                "hits": 12833,
+                "gate": 206
+              },
+              "4": {
+                "raw": 182368.0623094887,
+                "active": 15952,
+                "hits": 15754,
+                "gate": 253
+              }
+            }
+          },
+          "accepted": true,
+          "certificate": {
+            "method": "integer_log_bound",
+            "count": 15953,
+            "lo_bits": -19020,
+            "hi_bits": -3067,
+            "bits": -57800,
+            "log_net": 37745.35132812911
+          }
+        },
+        {
+          "model": {
+            "raw": 527757.7152918342,
+            "net": 476897.34777106764,
+            "bytes": 9172,
+            "sha": "e70ab1aa149ad837199670ad2c288ee1c61e9d37144507d73bd1bd2fafac7f5b",
+            "decoded_bytes": 24449,
+            "providers": [
+              {
+                "role": 1,
+                "source": 0,
+                "kind": 1,
+                "map": -1,
+                "adapter": 1,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 208,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 2,
+                "source": 1,
+                "kind": 1,
+                "map": 0,
+                "adapter": 2,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 226,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 3,
+                "source": 1,
+                "kind": 0,
+                "map": -1,
+                "adapter": -1,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 206,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              },
+              {
+                "role": 4,
+                "source": 3,
+                "kind": 1,
+                "map": 0,
+                "adapter": 3,
+                "fallback": -1,
+                "mode": 0,
+                "gate": 204,
+                "pre": "",
+                "sep": "20",
+                "post": "",
+                "side": 0,
+                "start": 0,
+                "length": 0
+              }
+            ],
+            "meta": {
+              "old_states": 875,
+              "new_states": 208,
+              "old_edges": 10072,
+              "new_edges": 2680,
+              "old_roots": 4,
+              "verified_pairs": 9699,
+              "overlap": false,
+              "wall_s": 0.0959937980005634,
+              "complete": true,
+              "pair_checks": 85909,
+              "unions": 667,
+              "observed_lexemes": 16355,
+              "newly_accepted_observed_lexemes": [
+                497,
+                0,
+                0,
+                0
+              ],
+              "score_wall_s": 0.7469661360009923
+            },
+            "detail": {
+              "1": {
+                "raw": 124905.22515454792,
+                "active": 15952,
+                "hits": 12947,
+                "gate": 208
+              },
+              "2": {
+                "raw": 149695.29219432687,
+                "active": 15952,
+                "hits": 14097,
+                "gate": 226
+              },
+              "3": {
+                "raw": 119620.66308504465,
+                "active": 15952,
+                "hits": 12833,
+                "gate": 206
+              },
+              "4": {
+                "raw": 133536.53485791467,
+                "active": 15952,
+                "hits": 12750,
+                "gate": 204
+              }
+            }
+          },
+          "accepted": false
+        }
+      ]
+    },
+    "wire_note": "/agent_notes/pretrain_native_shared_normalizer_20261231_shared_topology.hex"
+  },
+  {
+    "phase": "end",
+    "shared_better": true,
+    "shared_vs_independent": {
+      "method": "integer_log_bound",
+      "count": 31,
+      "lo_bits": 1255,
+      "hi_bits": 1286,
+      "bits": -2288,
+      "log_net": 2467.4597427036206
+    },
+    "against_off": {
+      "copy": {
+        "positive": true,
+        "method": "integer_log_bound",
+        "count": 63808,
+        "lo_bits": 591127,
+        "hi_bits": 654935,
+        "bits": 448,
+        "log_net": 432027.38551636244
+      },
+      "independent": {
+        "positive": true,
+        "method": "integer_log_bound",
+        "count": 63808,
+        "lo_bits": 846425,
+        "hi_bits": 910196,
+        "bits": 77432,
+        "log_net": 555850.1729034482
+      },
+      "shared": {
+        "positive": true,
+        "method": "integer_log_bound",
+        "count": 63808,
+        "lo_bits": 847691,
+        "hi_bits": 911475,
+        "bits": 75144,
+        "log_net": 558317.6326461518
+      }
+    },
+    "elapsed": 204.79435154800012
+  }
+]

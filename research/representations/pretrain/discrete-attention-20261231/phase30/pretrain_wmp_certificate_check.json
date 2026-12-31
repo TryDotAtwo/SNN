@@ -1,0 +1,11 @@
+{
+  "box_uppers": 468,
+  "constant_zero_base": true,
+  "global_both_optima": 80,
+  "grouped_rows_saved": 181,
+  "honest_cutoffs": 72,
+  "partition_pointwise": 2532,
+  "relative_scores": 2532,
+  "rounding_certificates": 80,
+  "vertex_envelopes": 156
+}

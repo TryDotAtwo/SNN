@@ -1,0 +1,202 @@
+{
+  "anchor": {
+    "bound_groups": 20,
+    "denominator_buckets": 788,
+    "dyadic_precision": 26,
+    "grouping": "winner",
+    "max_mean_factor_bits": 28,
+    "rounded_groups": 20,
+    "rounding_root_independent_bound_bits": "197/32768"
+  },
+  "cap_bytes": 149,
+  "capped": {
+    "best_score_factors": {
+      "exponent_bits": 0,
+      "factor_count": 0,
+      "max_factor_bits": 0
+    },
+    "certified": false,
+    "code_bytes": 149,
+    "feasible": true,
+    "gap_bits": {
+      "lower": "848.301726",
+      "precision": 14,
+      "upper": "848.301727"
+    },
+    "priced_gain_bits": {
+      "lower": "0.000000",
+      "precision": 0,
+      "upper": "0.000000"
+    },
+    "raw_gain_bits": {
+      "lower": "0.000000",
+      "precision": 0,
+      "upper": "0.000000"
+    },
+    "tickets": [
+      18,
+      32,
+      11,
+      88,
+      15,
+      11,
+      12,
+      9,
+      16,
+      7,
+      7,
+      9,
+      3,
+      3,
+      4,
+      3,
+      1,
+      3,
+      3,
+      1
+    ],
+    "upper_gain_bits": {
+      "lower": "848.301726",
+      "precision": 14,
+      "upper": "848.301727"
+    },
+    "upper_score_factors": {
+      "exponent_bits": 10,
+      "factor_count": 2,
+      "max_factor_bits": 34
+    }
+  },
+  "comparator": {
+    "compare_bigint": 20702,
+    "compare_bigint_max_bits": 36147,
+    "compare_bitinterval": 2491,
+    "compare_decimalinterval": 69167,
+    "compare_ns": 13561735051,
+    "compare_powers2": 4349
+  },
+  "compiler": {
+    "baseline_factors": 1626,
+    "export_rows": 821,
+    "gate_groups": 1,
+    "max_number_bits": 1773,
+    "primitive_int_bits": 7143070,
+    "relative_rows": 788,
+    "stored_int_bits": 7124700,
+    "total_weight": 898,
+    "varying_weight": 898
+  },
+  "full": {
+    "best_score_factors": {
+      "exponent_bits": 0,
+      "factor_count": 0,
+      "max_factor_bits": 0
+    },
+    "certified": false,
+    "code_bytes": 149,
+    "feasible": true,
+    "gap_bits": {
+      "lower": "848.301726",
+      "precision": 14,
+      "upper": "848.301727"
+    },
+    "priced_gain_bits": {
+      "lower": "0.000000",
+      "precision": 0,
+      "upper": "0.000000"
+    },
+    "raw_gain_bits": {
+      "lower": "0.000000",
+      "precision": 0,
+      "upper": "0.000000"
+    },
+    "tickets": [
+      18,
+      32,
+      11,
+      88,
+      15,
+      11,
+      12,
+      9,
+      16,
+      7,
+      7,
+      9,
+      3,
+      3,
+      4,
+      3,
+      1,
+      3,
+      3,
+      1
+    ],
+    "upper_gain_bits": {
+      "lower": "848.301726",
+      "precision": 14,
+      "upper": "848.301727"
+    },
+    "upper_score_factors": {
+      "exponent_bits": 10,
+      "factor_count": 2,
+      "max_factor_bits": 34
+    }
+  },
+  "full_wall_sec": 60.192768837001495,
+  "ln_cache_entries": 21092,
+  "matrix_sha256": "029a2e079cc944da349f622de63dbfabc63a5eba7a3feea8bcf4724b5eec8013",
+  "meta": {
+    "arm": "tied",
+    "exact_source_sha": "999cab1e8c710ee1d95d8e8484fef784c248737df29a4fbc4f1d33c68d9c63c1",
+    "module_sha": "a01f81e07af1b506bfd586fd7e1f24cbdce9d7d4b3dcdac954cd64ff984d0517",
+    "scope": "derived FIT rational target probabilities only; no heldout, no raw source records"
+  },
+  "old_code_bytes": 149,
+  "old_raw_nll_bits": {
+    "lower": "13299.002534",
+    "precision": 16,
+    "upper": "13299.002535"
+  },
+  "old_tickets": [
+    18,
+    32,
+    11,
+    88,
+    15,
+    11,
+    12,
+    9,
+    16,
+    7,
+    7,
+    9,
+    3,
+    3,
+    4,
+    3,
+    1,
+    3,
+    3,
+    1
+  ],
+  "peak_rss_kb": 44332,
+  "search": {
+    "actual_scores": 1051,
+    "actual_seen": 1052,
+    "boxes": 2101,
+    "linear_calls": 334345,
+    "max_atomic_ms": 119,
+    "peak_queue": 1041,
+    "vertex_complete": 100,
+    "vertex_pair_cap_per_box": 3200,
+    "vertex_pairs": 15364,
+    "vertex_scores": 25129,
+    "vertex_simple": 2001
+  },
+  "stop": "wall_check",
+  "timing": {
+    "anchor_sec": 0.04138473200146109,
+    "compile_sec": 0.16802077800093684,
+    "through_search_sec": 60.11321223900086
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "format": "GBG1 gzip base64 ordered chunks, concatenate then decode",
+  "bytes": 646618,
+  "sha256": "df0ad6b1fd97118dcac35203f0f302bb30a42b5b44cf5bf5c6444d7fbd3a5dd2",
+  "base64_chars": 862160,
+  "parts": [
+    "pretrain_native_shared_normalizer_base_20261231_part1.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part2.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part3.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part4.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part5.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part6.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part7.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part8.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part9.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part10.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part11.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part12.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part13.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part14.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part15.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part16.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part17.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part18.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part19.b64",
+    "pretrain_native_shared_normalizer_base_20261231_part20.b64"
+  ]
+}

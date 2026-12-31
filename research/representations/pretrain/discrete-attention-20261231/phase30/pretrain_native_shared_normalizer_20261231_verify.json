@@ -1,0 +1,85 @@
+{
+  "arms": {
+    "independent_topology": {
+      "raw_gain": 609521.9453885659,
+      "net": 555850.1729034482,
+      "sites_exact": 63808,
+      "full_law_checks": 1,
+      "next_law_normalized": true,
+      "free_greedy_role_matches": [
+        12947,
+        13166,
+        9830,
+        10050
+      ],
+      "free_joint_exact": 9823,
+      "free_unresolved_rows": 0,
+      "direct": {
+        "init_s": 0.005762914999650093,
+        "mode_s": 0.5243123569998716,
+        "total_s": 0.5300752719995216,
+        "invocations": 63808,
+        "cache_calls": null,
+        "cache_unique": null,
+        "cache_proxy_bytes": 0
+      },
+      "cached": {
+        "init_s": 0.008337813000252936,
+        "mode_s": 0.7721650209987274,
+        "total_s": 0.7805028339989803,
+        "invocations": 63808,
+        "cache_calls": 292970,
+        "cache_unique": 117956,
+        "cache_proxy_bytes": 12808433
+      },
+      "wire_bytes": 9679,
+      "sha": "07d92bfb1835870468d5e5b72097ba193eec5e80d3846b7d74368c03ee0693ff"
+    },
+    "shared_topology": {
+      "raw_gain": 610403.4843821484,
+      "net": 558317.6326461518,
+      "sites_exact": 63808,
+      "full_law_checks": 1,
+      "next_law_normalized": true,
+      "free_greedy_role_matches": [
+        12947,
+        13176,
+        9830,
+        10059
+      ],
+      "free_joint_exact": 9830,
+      "free_unresolved_rows": 0,
+      "direct": {
+        "init_s": 0.007860427000196069,
+        "mode_s": 0.5662801350008522,
+        "total_s": 0.5741405620010482,
+        "invocations": 63808,
+        "cache_calls": null,
+        "cache_unique": null,
+        "cache_proxy_bytes": 0
+      },
+      "cached": {
+        "init_s": 0.009516812999208923,
+        "mode_s": 0.7455206089998683,
+        "total_s": 0.7550374219990772,
+        "invocations": 63808,
+        "cache_calls": 293279,
+        "cache_unique": 106505,
+        "cache_proxy_bytes": 11317089
+      },
+      "wire_bytes": 9393,
+      "sha": "63ff831b6e9e4be5c254123dd8e375f6f5007b8b90777d10fc7ca4e83eaafda5"
+    }
+  },
+  "initial_shared_vs_strong_independent_exact_factors_equal": true,
+  "initial_raw_compare": false,
+  "initial_raw_certificate": {
+    "method": "integer_log_bound",
+    "count": 0,
+    "lo_bits": 0,
+    "hi_bits": 0,
+    "bits": 0,
+    "log_net": 0
+  },
+  "base_sha": "df0ad6b1fd97118dcac35203f0f302bb30a42b5b44cf5bf5c6444d7fbd3a5dd2"
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "one previously authorized small FIT preflight group, no reserved data or fitted accuracy claim",
+  "arms": [
+    {
+      "arm": "independent_refined",
+      "cp_len": 8783,
+      "cp_sha": "3f4391e0dce9058f1b29f26d20b63aa7c1e15a2485468ab6b300ada4fec29a44",
+      "exact_branch_checks": 512,
+      "positive_joint": true
+    },
+    {
+      "arm": "tied_refined",
+      "cp_len": 8785,
+      "cp_sha": "4b0ebea05a39c467027856664ab70c4a7d1397c28cfb44401573e36677cc1e38",
+      "exact_branch_checks": 512,
+      "positive_joint": true
+    }
+  ],
+  "seconds": 8.254824454999834
+}

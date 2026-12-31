@@ -1,0 +1,180 @@
+{
+  "anchor": {
+    "bound_groups": 50,
+    "denominator_buckets": 2387,
+    "dyadic_precision": 28,
+    "exact_groups": 3,
+    "grouping": "winner",
+    "max_mean_factor_bits": 40,
+    "rounded_groups": 47,
+    "rounding_root_independent_bound_bits": "4381/524288"
+  },
+  "cap_bytes": 147,
+  "capped": {
+    "best_score_factors": {
+      "exponent_bits": 0,
+      "factor_count": 0,
+      "max_factor_bits": 0
+    },
+    "certified": false,
+    "code_bytes": 147,
+    "feasible": true,
+    "gap_bits": {
+      "lower": "5174.644460",
+      "precision": 15,
+      "upper": "5174.644461"
+    },
+    "priced_gain_bits": {
+      "lower": "0.000000",
+      "precision": 0,
+      "upper": "0.000000"
+    },
+    "raw_gain_bits": {
+      "lower": "0.000000",
+      "precision": 0,
+      "upper": "0.000000"
+    },
+    "tickets": [
+      21,
+      83,
+      35,
+      52,
+      10,
+      2,
+      7,
+      15,
+      14,
+      7,
+      2,
+      4,
+      4
+    ],
+    "upper_gain_bits": {
+      "lower": "5174.644460",
+      "precision": 15,
+      "upper": "5174.644461"
+    },
+    "upper_score_factors": {
+      "exponent_bits": 9,
+      "factor_count": 2,
+      "max_factor_bits": 203
+    }
+  },
+  "comparator": {
+    "compare_bigint": 272,
+    "compare_bigint_max_bits": 1699798,
+    "compare_bitinterval": 1009,
+    "compare_decimalinterval": 7111,
+    "compare_ns": 48848797224,
+    "compare_powers2": 413
+  },
+  "compiler": {
+    "baseline_factors": 4729,
+    "export_rows": 2504,
+    "gate_groups": 6,
+    "max_number_bits": 506,
+    "primitive_int_bits": 2333274,
+    "relative_rows": 2387,
+    "stored_int_bits": 2284289,
+    "total_weight": 3592,
+    "varying_weight": 3592
+  },
+  "full": {
+    "best_score_factors": {
+      "exponent_bits": 0,
+      "factor_count": 0,
+      "max_factor_bits": 0
+    },
+    "certified": false,
+    "code_bytes": 147,
+    "feasible": true,
+    "gap_bits": {
+      "lower": "5174.644460",
+      "precision": 15,
+      "upper": "5174.644461"
+    },
+    "priced_gain_bits": {
+      "lower": "0.000000",
+      "precision": 0,
+      "upper": "0.000000"
+    },
+    "raw_gain_bits": {
+      "lower": "0.000000",
+      "precision": 0,
+      "upper": "0.000000"
+    },
+    "tickets": [
+      21,
+      83,
+      35,
+      52,
+      10,
+      2,
+      7,
+      15,
+      14,
+      7,
+      2,
+      4,
+      4
+    ],
+    "upper_gain_bits": {
+      "lower": "5174.644460",
+      "precision": 15,
+      "upper": "5174.644461"
+    },
+    "upper_score_factors": {
+      "exponent_bits": 9,
+      "factor_count": 2,
+      "max_factor_bits": 203
+    }
+  },
+  "full_wall_sec": 60.44914051500018,
+  "ln_cache_entries": 11165,
+  "matrix_sha256": "1dd03a468e375b2cd49240c2719fc0d846928156da015d5e452a68a33d748d01",
+  "meta": {
+    "arm": "independent",
+    "exact_source_sha": "999cab1e8c710ee1d95d8e8484fef784c248737df29a4fbc4f1d33c68d9c63c1",
+    "module_sha": "9646fea6acc38df711c9757ad88666e9eb24170ce2d0ab9e4ff8ebbe3082f138",
+    "scope": "derived FIT rational target probabilities only; no heldout, no raw source records"
+  },
+  "old_code_bytes": 147,
+  "old_raw_nll_bits": {
+    "lower": "18853.833258",
+    "precision": 15,
+    "upper": "18853.833259"
+  },
+  "old_tickets": [
+    21,
+    83,
+    35,
+    52,
+    10,
+    2,
+    7,
+    15,
+    14,
+    7,
+    2,
+    4,
+    4
+  ],
+  "peak_rss_kb": 42368,
+  "search": {
+    "actual_scores": 143,
+    "actual_seen": 144,
+    "boxes": 261,
+    "linear_calls": 102629,
+    "max_atomic_ms": 787,
+    "peak_queue": 131,
+    "vertex_pair_cap_per_box": 5187,
+    "vertex_scores": 2291,
+    "vertex_simple": 261
+  },
+  "stop": "wall_check",
+  "timing": {
+    "anchor_sec": 0.12869645400132868,
+    "compile_sec": 0.39145474399992963,
+    "through_search_sec": 60.273411857999236
+  }
+}
