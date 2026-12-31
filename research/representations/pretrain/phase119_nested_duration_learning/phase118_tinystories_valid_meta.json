@@ -1,0 +1,14 @@
+{
+  "scope": "first complete stories after first delimiter wholly at/after every previously retrieved byte; source frozen before access; original body bytes, independent histories",
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStories-valid.txt",
+  "skip": 1553750,
+  "start": 1553963,
+  "limit": 248996,
+  "bytes": 246807,
+  "docs": 268,
+  "sha": "c92d8061248f8a1b6050519222bea5404a79d196f788c85a2853a010ec1c0522",
+  "retrieved_prefix_bytes": 1822033,
+  "freeze_sha": "3508103af4302fdfc0da4189de3cc7f7a8c2c6580c8bf7c8b2478cda5d21b9bb",
+  "seconds": 7.871636590003618
+}

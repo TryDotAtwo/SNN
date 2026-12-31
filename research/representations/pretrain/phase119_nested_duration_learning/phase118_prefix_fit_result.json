@@ -1,0 +1,60 @@
+{
+  "scope": "expanded nested raw FIT, one arbitrary causal return-span all-prefix direct comparator with transferred incumbent source rate; exact directed full score, no test access/global optimality",
+  "source_sha": "e2db43446580f2b3080b98bd9567eb072df24ecc843131acf85a78a45fc626c4",
+  "source_bytes": 10928419,
+  "source_docs": 12533,
+  "inc_bytes": 107956,
+  "candidate_bytes": 107965,
+  "extension_bytes": 9,
+  "candidate_sha": "4cc2a4702e6659c09ec4dfca8c7b51ecfccf6c69dbd68b75c33f5b7a1291e856",
+  "rate": [
+    2,
+    67
+  ],
+  "raw_gain_base_bits": [
+    619520.2257419,
+    619520.2257419
+  ],
+  "paid_gain_base_bits": [
+    619280.2257419,
+    619280.2257419
+  ],
+  "incremental_paid_gain_bits": [
+    16236.895305370912,
+    16236.895305370912
+  ],
+  "selected": true,
+  "native": {
+    "relative": [
+      [
+        10785612422741449336,
+        619457
+      ],
+      [
+        10785612422766207179,
+        619457
+      ]
+    ],
+    "paid": [
+      [
+        10785612422741449336,
+        619217
+      ],
+      [
+        10785612422766207179,
+        619217
+      ]
+    ],
+    "docs": 12533,
+    "events": 10928419,
+    "span_events": 3083363,
+    "offered_lengths": 728459851,
+    "matched_lengths": 8461217,
+    "strict_lengths": 1680866,
+    "named": 108833520,
+    "seconds": 9.975163392
+  },
+  "all_in_seconds": 10.455598433007253,
+  "selection_strict_dyadic_certified": true,
+  "source_correction": "Original display-only acceptance replaced by exact dyadic check; actual saved intervals certify margin without rerunning. Native added projected capacity/overflow guards; actual small ticket products fit."
+}

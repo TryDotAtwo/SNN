@@ -1,0 +1,56 @@
+{
+  "scope": "actual whole source replay of sparse reverse-hazard Q proposal; no validation tuning, no raw global optimum",
+  "source_sha": "e2db43446580f2b3080b98bd9567eb072df24ecc843131acf85a78a45fc626c4",
+  "source_bytes": 10928419,
+  "source_docs": 12533,
+  "inc_bytes": 107965,
+  "candidate_bytes": 108377,
+  "extension_bytes": 412,
+  "candidate_sha": "ae17288ee603ba2aada480c007d176cc60e7a97fdfffb3f717bfc68c48ff24d5",
+  "raw_gain_base_bits": [
+    695407.419238676,
+    695407.419238676
+  ],
+  "paid_gain_base_bits": [
+    691871.419238676,
+    691871.419238676
+  ],
+  "incremental_paid_gain_bits": [
+    72591.19349677593,
+    72591.19349677593
+  ],
+  "strict_selected": true,
+  "native": {
+    "relative": [
+      [
+        12333693269610421791,
+        695344
+      ],
+      [
+        12333693269646749712,
+        695344
+      ]
+    ],
+    "paid": [
+      [
+        12333693269610421791,
+        691808
+      ],
+      [
+        12333693269646749712,
+        691808
+      ]
+    ],
+    "docs": 12533,
+    "events": 10928419,
+    "span_events": 3083363,
+    "offered_lengths": 728459851,
+    "matched_lengths": 8461217,
+    "strict_lengths": 1680866,
+    "run_builds": 2157524,
+    "run_terms": 183312050,
+    "named": 108846048,
+    "seconds": 68.928865037
+  },
+  "all_in_seconds": 69.3369654900016
+}

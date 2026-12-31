@@ -1,0 +1,37 @@
+{
+  "scope": "uniform APR latent length posterior complete/censor expected stop/pass, source only",
+  "source_sha": "e2db43446580f2b3080b98bd9567eb072df24ecc843131acf85a78a45fc626c4",
+  "cp_sha": "4cc2a4702e6659c09ec4dfca8c7b51ecfccf6c69dbd68b75c33f5b7a1291e856",
+  "native": {
+    "relative": [
+      [
+        10785612422741449336,
+        619457
+      ],
+      [
+        10785612422766207179,
+        619457
+      ]
+    ],
+    "docs": 12533,
+    "events": 10928419,
+    "span_events": 3083363,
+    "named": 109702992,
+    "strict_ranges": 3625,
+    "seconds": 18.77378984
+  },
+  "meta": {
+    "stop_total": [
+      28156.753985016167,
+      28156.753985016636
+    ],
+    "launch_total": [
+      28156.75398501638,
+      28156.753985016418
+    ],
+    "rows": 4527,
+    "max_length": 4527
+  },
+  "all_in_seconds": 19.417782587988768,
+  "row_count": 4527
+}
