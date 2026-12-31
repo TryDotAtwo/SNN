@@ -1,0 +1,17 @@
+{
+  "scope": "independent official generator sample; opaque glyphs, no official score",
+  "mode": "fit",
+  "records": 11187,
+  "raw_bytes": 435216,
+  "raw_sha": "abbeca33914e209820db290ea34f0cf8676c90be6ffc95693dd034f45dd1f9fb",
+  "attempts": 11189,
+  "duplicates": 1,
+  "module_counts": {
+    "div": 2782,
+    "mul_div_multiple": 2800,
+    "add_sub_multiple": 2854,
+    "mixed": 2751
+  },
+  "source_commit": "427f45075f84b8b9774950196ad63867ca20ffb3",
+  "seed_domain": "fit"
+}

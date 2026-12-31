@@ -1,0 +1,70 @@
+{
+  "scope": "sufficient exact strict rational behavioral quotient; unresolved domain differences kept separate",
+  "input": 25,
+  "output": 4,
+  "class_sizes": [
+    4,
+    6,
+    6,
+    9
+  ],
+  "compared": {
+    "(42, 42)": {
+      "neutral": true,
+      "value_identity": true,
+      "strict_domain_certificate": true,
+      "left_domain": "1",
+      "right_domain": "1",
+      "delta": "0",
+      "reason": "strict identity"
+    },
+    "(42, 47)": {
+      "neutral": true,
+      "value_identity": true,
+      "strict_domain_certificate": true,
+      "left_domain": "z",
+      "right_domain": "z",
+      "delta": "0",
+      "reason": "strict identity"
+    },
+    "(43, 43)": {
+      "neutral": true,
+      "value_identity": true,
+      "strict_domain_certificate": true,
+      "left_domain": "1",
+      "right_domain": "1",
+      "delta": "0",
+      "reason": "strict identity"
+    },
+    "(43, 45)": {
+      "neutral": true,
+      "value_identity": true,
+      "strict_domain_certificate": true,
+      "left_domain": "1",
+      "right_domain": "1",
+      "delta": "0",
+      "reason": "strict identity"
+    },
+    "(45, 43)": {
+      "neutral": false,
+      "value_identity": false,
+      "strict_domain_certificate": true,
+      "left_domain": "1",
+      "right_domain": "1",
+      "delta": "2*z",
+      "reason": "nonidentity"
+    },
+    "(47, 47)": {
+      "neutral": false,
+      "value_identity": false,
+      "strict_domain_certificate": true,
+      "left_domain": "y*z",
+      "right_domain": "y*z",
+      "delta": "-x*z**2 + x",
+      "reason": "nonidentity"
+    }
+  },
+  "old_bytes": 404,
+  "new_bytes": 316,
+  "seconds": 0.08663304399669869
+}

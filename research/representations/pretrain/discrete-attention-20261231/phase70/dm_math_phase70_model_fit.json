@@ -1,0 +1,18 @@
+{
+  "single": {
+    "active": 11187,
+    "matched": 11187,
+    "max_word": 14,
+    "bytes": 304,
+    "seconds": 1.588473645002523
+  },
+  "consensus": {
+    "active": 11187,
+    "matched": 11187,
+    "max_word": 14,
+    "bytes": 419,
+    "seconds": 4.0606738420028705
+  },
+  "total_seconds": 5.662076136999531,
+  "strict_bracket_close": true
+}

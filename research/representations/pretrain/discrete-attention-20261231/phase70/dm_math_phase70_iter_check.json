@@ -1,0 +1,15 @@
+{
+  "selected": {
+    "active": 11187,
+    "matched": 11187,
+    "max_word": 14
+  },
+  "quotient": {
+    "active": 11187,
+    "matched": 11187,
+    "max_word": 14
+  },
+  "version_space_equal": true,
+  "deep_nesting_control": 5000,
+  "seconds": 4.072122583995224
+}
