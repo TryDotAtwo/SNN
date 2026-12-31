@@ -1,0 +1,53 @@
+{
+  "name": "Shakespeare",
+  "train_sha": "6ecb14ae69476c437037abfd1a16b348e2ff0dc994c04a08a5f9970a4492034f",
+  "stats": {
+    "seconds": 11.940625812000007,
+    "base": -148016.86316467752,
+    "base_bytes": 2351,
+    "base_suffix": {
+      "wire": 2351,
+      "cap": 2351,
+      "selected": 115,
+      "visited": 11918,
+      "maxdepth": 4,
+      "train_ll": -148016.86316467752,
+      "train_gain_over_unigram": 68124.67065470282
+    },
+    "seed_priced": -159500.82869107745,
+    "seed_gain": 4730.133321258298,
+    "seed_bytes": 2924,
+    "donor_priced": -160162.72135941696,
+    "donor_gain": 6990.54916615953,
+    "donor_bytes": 3451,
+    "selected": true,
+    "full_bytes": 2993,
+    "full_ll": -142065.53436293732,
+    "residual_positions": 106,
+    "whole_replay_proposals": 201,
+    "accepted": [
+      [
+        -158662.25045426466,
+        -142065.53436293732,
+        2993
+      ]
+    ],
+    "reason": "proposal_exhausted",
+    "states": 46
+  },
+  "control_stats": {
+    "wire": 2993,
+    "cap": 2993,
+    "selected": 154,
+    "visited": 11918,
+    "maxdepth": 6,
+    "train_ll": -140823.3569615368,
+    "train_gain_over_unigram": 75318.1768578435
+  },
+  "shas": {
+    "full": "bd5331ceba537e0ef8623c62501c46c4ee119b5497c6f09f5453188afdc857ad",
+    "base": "9f141b19a3472a56b80b633011b6e3749964cb7e2dca2dfd4aa8ad5e3fca0f1b",
+    "seed": "4a6254b5f02c75cd4577cf3a1de69318e28e141825d6e6547bd87e45b531f162",
+    "control": "d8a77d4402a7d65203f26ffd129963d3fa3e7564d4c7e94ca6ca273e729a4366"
+  }
+}

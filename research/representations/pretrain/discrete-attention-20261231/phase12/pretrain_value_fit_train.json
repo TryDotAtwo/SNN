@@ -1,0 +1,224 @@
+{
+  "train_source_sha": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+  "base_sha": "c4ba8535702c331ab7dbe202fe61b33a09fd5db6df72a1def867461e6d55573c",
+  "grammar_sha": "3d394007e7eb936612f29f12d1a24373f6523c152aba11d97b905ee4ec322b4f",
+  "docs": 7473,
+  "raw_bytes": 3910891,
+  "root_base_bytes": 870927,
+  "root_grammar_bytes": 1293,
+  "source_qualified_events": 18975,
+  "unique_event_values_summed_within_docs": 18558,
+  "producer_type_counts": {
+    "div:new-vs-both-operands": 3147,
+    "add:new-vs-both-operands": 4302,
+    "mul:new-vs-both-operands": 7295,
+    "sub:new-vs-both-operands": 3657,
+    "mul:equals-an-operand": 233,
+    "sub:equals-an-operand": 183,
+    "div:equals-an-operand": 126,
+    "rdiv:new-vs-both-operands": 29,
+    "add:equals-an-operand": 3
+  },
+  "arithmetic_baseline_nll": 4474421.321887832,
+  "wb_nll": 4693408.713270563,
+  "lex": {
+    "nodes": 117446,
+    "rows_at_nodes": 1381669,
+    "max_gap": 619,
+    "gain": 115079.29511007178,
+    "net": 112323.34192016543,
+    "wire_bytes": 497,
+    "rows": 209111
+  },
+  "full": {
+    "nodes": 117446,
+    "rows_at_nodes": 1381669,
+    "max_gap": 619,
+    "gain": 115293.57884816949,
+    "net": 112404.54139959563,
+    "wire_bytes": 521,
+    "rows": 209111
+  },
+  "lex_bounds": [
+    7,
+    5,
+    0
+  ],
+  "full_bounds": [
+    7,
+    5,
+    1
+  ],
+  "raw_gain_increment": 214.28373809771438,
+  "net_gain_increment": 81.19947943020088,
+  "doc_gain_win_loss_tie": [
+    2069,
+    1336,
+    4068
+  ],
+  "metrics": {
+    "all": [
+      209111,
+      115079.29511009797,
+      115293.57884820127,
+      165795,
+      163031,
+      83490,
+      83161,
+      114,
+      443
+    ],
+    "complete": [
+      201638,
+      86868.60012585568,
+      87082.88386395619,
+      158404,
+      155640,
+      76556,
+      76227,
+      114,
+      443
+    ],
+    "interior_numeric_run": [
+      201638,
+      86868.60012585568,
+      87082.88386395619,
+      158404,
+      155640,
+      76556,
+      76227,
+      114,
+      443
+    ],
+    "never_seen": [
+      54789,
+      -5056.4353490496005,
+      -4808.845476055915,
+      19188,
+      17665,
+      0,
+      0,
+      0,
+      0
+    ],
+    "repeat_latest_raw": [
+      36890,
+      26366.780437993573,
+      26485.17879453215,
+      34990,
+      34721,
+      30145,
+      30084,
+      11,
+      72
+    ],
+    "earlier_raw_not_latest": [
+      109959,
+      65558.25503689863,
+      65406.55054546315,
+      104226,
+      103254,
+      46411,
+      46143,
+      103,
+      371
+    ],
+    "prior_produced_not_latest_raw": [
+      25118,
+      30234.6933992744,
+      30618.106478078706,
+      24578,
+      24583,
+      13994,
+      14092,
+      103,
+      5
+    ],
+    "censored": [
+      7473,
+      28210.694984224898,
+      28210.694984224898,
+      7391,
+      7391,
+      6934,
+      6934,
+      0,
+      0
+    ],
+    "last_numeric_run": [
+      7473,
+      28210.694984224898,
+      28210.694984224898,
+      7391,
+      7391,
+      6934,
+      6934,
+      0,
+      0
+    ],
+    "producer_offer_differs_from_latest_raw": [
+      510,
+      273.23226200324757,
+      489.52368859321297,
+      500,
+      510,
+      146,
+      193,
+      103,
+      56
+    ],
+    "producer_offer_differs_from_lexical_chosen": [
+      333,
+      112.27252405934549,
+      293.4894847029358,
+      320,
+      333,
+      72,
+      114,
+      114,
+      72
+    ],
+    "live_producer_offer": [
+      1352,
+      784.2329726707748,
+      1022.4650905966807,
+      1339,
+      1352,
+      435,
+      477,
+      114,
+      72
+    ]
+  },
+  "metric_columns": [
+    "runs",
+    "lex_gain_nats",
+    "joint_gain_nats",
+    "lex_live_offers",
+    "joint_live_offers",
+    "lex_match",
+    "joint_match",
+    "joint_only_match",
+    "lex_only_match"
+  ],
+  "producer_ages": {
+    "0": 1352
+  },
+  "producer_rates": {
+    "62": 452,
+    "76": 83,
+    "77": 225,
+    "78": 62,
+    "87": 404,
+    "113": 98,
+    "146": 15,
+    "155": 13
+  },
+  "lex_sha": "5abce4000b99bf9a3b839b1ed0c2c9f780bdcd262aa9ad0062a5b6ebba58aaf9",
+  "joint_sha": "3cc2d9aed70f5527b7c910cd0bc477804adf0eb2fbaf513d067c80ef2090ff2a",
+  "build_seconds": 30.195951013000013,
+  "lex_fit_seconds": 8.01391455599969,
+  "full_fit_seconds": 8.695039197999904,
+  "full_seconds": 47.773011747000055,
+  "maxrss_kb": 208240
+}

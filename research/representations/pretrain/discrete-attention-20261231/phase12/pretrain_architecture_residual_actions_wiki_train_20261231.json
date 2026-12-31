@@ -1,0 +1,53 @@
+{
+  "name": "Wiki",
+  "train_sha": "e0404e5b3f3a0c963e5acf1c20711622a919ece654af2bfe23ff28fe05f9a1ef",
+  "stats": {
+    "seconds": 6.690691207999862,
+    "base": -152485.80152633955,
+    "base_bytes": 2527,
+    "base_suffix": {
+      "wire": 2527,
+      "cap": 2530,
+      "selected": 106,
+      "visited": 11630,
+      "maxdepth": 4,
+      "train_ll": -152485.80152633955,
+      "train_gain_over_unigram": 60137.86949294053
+    },
+    "seed_priced": -166965.44767446019,
+    "seed_gain": 2682.6780425436154,
+    "seed_bytes": 3095,
+    "donor_priced": -170014.00148074006,
+    "donor_gain": 3870.639803846134,
+    "donor_bytes": 3859,
+    "selected": false,
+    "full_bytes": 2527,
+    "full_ll": -152485.80152633955,
+    "residual_positions": 59,
+    "whole_replay_proposals": 313,
+    "accepted": [
+      [
+        -166599.50991922687,
+        -148949.2101134484,
+        3183
+      ]
+    ],
+    "reason": "proposal_exhausted",
+    "states": 44
+  },
+  "control_stats": {
+    "wire": 2527,
+    "cap": 2527,
+    "selected": 106,
+    "visited": 11630,
+    "maxdepth": 4,
+    "train_ll": -152485.80152633955,
+    "train_gain_over_unigram": 60137.86949294053
+  },
+  "shas": {
+    "full": "1b188f9117ef82aa4dc8df14dfb43868f5edc855653803791f2350734bd52750",
+    "base": "1b188f9117ef82aa4dc8df14dfb43868f5edc855653803791f2350734bd52750",
+    "seed": "1e9f1644df3aed0c2fb395f1ebfb77b19359fd65f9b6b15f608ae3e7b92d41b5",
+    "control": "1b188f9117ef82aa4dc8df14dfb43868f5edc855653803791f2350734bd52750"
+  }
+}

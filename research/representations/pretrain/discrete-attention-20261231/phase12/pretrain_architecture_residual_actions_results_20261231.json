@@ -1,0 +1,84 @@
+[
+  {
+    "source": "Shakespeare",
+    "eval_sha": "13bb7f5d29dcd4b0ef16cd06cd60ac4ad85fe987b42df0929e1b5a99de4bdd9d",
+    "n": 65536,
+    "scores": {
+      "full": {
+        "ll": -162971.76215741422,
+        "avg_bpb": 3.5876244059667535,
+        "all_normalized": true,
+        "max_total_mass_bits": 50,
+        "wire": 2993
+      },
+      "base": {
+        "ll": -168084.81918346905,
+        "avg_bpb": 3.7001821149400165,
+        "all_normalized": true,
+        "max_total_mass_bits": 17,
+        "wire": 2351
+      },
+      "seed": {
+        "ll": -163734.9606737271,
+        "avg_bpb": 3.6044252896749196,
+        "all_normalized": true,
+        "max_total_mass_bits": 50,
+        "wire": 2924
+      },
+      "control": {
+        "ll": -163570.27991677067,
+        "avg_bpb": 3.600800043834605,
+        "all_normalized": true,
+        "max_total_mass_bits": 17,
+        "wire": 2993
+      }
+    },
+    "independent_counters": {
+      "n": 65536,
+      "ll": -162971.762157415,
+      "suffix_ll": -168084.8191834698,
+      "d_truncated_ll": -162971.762157415,
+      "d": 4,
+      "states_differ": 0,
+      "residual_nat": 5113.057026054788
+    },
+    "previous_standalone_bpb": 3.6354208029506117
+  },
+  {
+    "source": "Wiki",
+    "eval_sha": "699a022d2d3cad9759c6552771a81581e9e4bc3780579e10f4621a69bcf21585",
+    "n": 65536,
+    "scores": {
+      "full": {
+        "ll": -154395.60354960483,
+        "avg_bpb": 3.3988307430431113,
+        "all_normalized": true,
+        "max_total_mass_bits": 17,
+        "wire": 2527
+      },
+      "base": {
+        "ll": -154395.60354960483,
+        "avg_bpb": 3.3988307430431113,
+        "all_normalized": true,
+        "max_total_mass_bits": 17,
+        "wire": 2527
+      },
+      "seed": {
+        "ll": -152287.6402289377,
+        "avg_bpb": 3.3524265037074437,
+        "all_normalized": true,
+        "max_total_mass_bits": 49,
+        "wire": 3095
+      },
+      "control": {
+        "ll": -154395.60354960483,
+        "avg_bpb": 3.3988307430431113,
+        "all_normalized": true,
+        "max_total_mass_bits": 17,
+        "wire": 2527
+      }
+    },
+    "independent_counters": null,
+    "previous_standalone_bpb": 3.452366688955195
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "file": "gsm_control.bin",
+    "gain": 174233.4699541889,
+    "base_nll": 4693408.713270563,
+    "activations": 65905,
+    "matches": 52093
+  },
+  {
+    "file": "gsm_native.bin",
+    "gain": 218650.10788920987,
+    "base_nll": 4693408.713270563,
+    "activations": 84795,
+    "matches": 64887
+  },
+  {
+    "file": "gsm_joint.bin",
+    "gain": 218987.39138273057,
+    "base_nll": 4693408.713270563,
+    "activations": 85217,
+    "matches": 65077
+  }
+]

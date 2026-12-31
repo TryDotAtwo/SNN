@@ -1,0 +1,157 @@
+{
+  "support": {
+    "all_keys": 5644,
+    "candidate_train_vectors": 41008,
+    "eligible_events": 2764,
+    "eligible_keys": 662,
+    "events": 10848,
+    "max_record_bytes": 101,
+    "numeric_groups": 57,
+    "numeric_history_events": 8168,
+    "numeric_ops": {
+      "add": 8,
+      "bit_length": 7,
+      "comb": 7,
+      "dec": 10,
+      "div": 1,
+      "factorial": 1,
+      "floordiv": 10,
+      "gcd": 2,
+      "inc": 19,
+      "isqrt": 12,
+      "lcm": 3,
+      "mod": 5,
+      "mul": 3,
+      "neg": 5,
+      "perm": 2,
+      "popcount": 9,
+      "pow": 17,
+      "sign": 4,
+      "square": 1,
+      "sub": 4
+    },
+    "numeric_rules": 130,
+    "paired_numeric_hit_union": 340,
+    "partial_final_events": 0,
+    "processed": 662,
+    "strict_absent_causal_prefix_union": 14,
+    "strict_hit_union": 274,
+    "strict_ops": {
+      "add": 6,
+      "bit_length": 5,
+      "comb": 6,
+      "dec": 8,
+      "floordiv": 2,
+      "gcd": 2,
+      "inc": 16,
+      "isqrt": 9,
+      "lcm": 2,
+      "mul": 2,
+      "neg": 4,
+      "perm": 1,
+      "popcount": 7,
+      "pow": 12,
+      "sign": 2,
+      "square": 1,
+      "sub": 2
+    },
+    "strict_scalar_groups": 44,
+    "strict_scalar_rules": 87,
+    "timed": false,
+    "wall_sec": 3.119682772000033
+  },
+  "fit": {
+    "docs": 47,
+    "bytes": 179685,
+    "sha": "1027f9fa3ad5c6c91131c926c676d064026fa403f17377b4260b5050af2da534"
+  },
+  "background": {
+    "background_wire": 307273,
+    "base_train_bits": 159109.53827601892,
+    "prep_sec": 1.709291765999751,
+    "contexts": [
+      1,
+      106,
+      2297,
+      10934,
+      22795
+    ],
+    "background_sha": "daf319841895ec35c41cae61d38ac371d9c65080dd190ad1d6e577db885a960e"
+  },
+  "router_upper": {
+    "actual_same_input_662key_quad_vs_trie": {
+      "quad_net": 2425.53876200007,
+      "quad_sec": 0.6616716180001276,
+      "trie_net": 2425.53876200007,
+      "trie_sec": 0.06344059399998514
+    },
+    "all_groups_any_perfect_event": {
+      "flat_optimistic_net_bits": 2059.8439906634007,
+      "front_key_bytes": 350,
+      "front_optimistic_net_bits": 2526.569328037126,
+      "front_selected_hash": "ad59d3ad533e979d88a4df5d455c6ebeb3732028c2e99c932449a158931dd873",
+      "front_selected_keys": 19,
+      "keys": 5644,
+      "total_unpriced_bits": 74923.5202901689,
+      "trie_sec": 0.8447582580001836,
+      "trie_sibling_visits": 307189
+    },
+    "all_groups_numeric_perfect_event": {
+      "flat_optimistic_net_bits": 1154.888821335791,
+      "front_key_bytes": 231,
+      "front_optimistic_net_bits": 1546.4034741557575,
+      "front_selected_hash": "02e89b75b3d633d37ac7d11e2a96804bdcc7a055d7bcc46dd1e1b9f46b43c760",
+      "front_selected_keys": 14,
+      "keys": 5644,
+      "total_unpriced_bits": 52657.23105745298,
+      "trie_sec": 0.5915356159998737,
+      "trie_sibling_visits": 307189
+    },
+    "base_loss_bits": 159109.53827601892,
+    "full_sec": 3.6418308370002705,
+    "interpretation": "Upper only: zero body/renderer/gate cost, perfect raw event predictions (including arbitrary history-dependent function). Positive does not supply executable arithmetic.",
+    "previously_eligible_groups_any_perfect_event": {
+      "flat_optimistic_net_bits": 1973.5288957511616,
+      "front_key_bytes": 297,
+      "front_optimistic_net_bits": 2425.53876200007,
+      "front_selected_hash": "964f8f4a9f8ab423997f37de8323af4bc1b13212adabbc4085e431e678b60377",
+      "front_selected_keys": 16,
+      "keys": 662,
+      "total_unpriced_bits": 20474.854739010516,
+      "trie_sec": 0.037130995000097755,
+      "trie_sibling_visits": 24858
+    }
+  },
+  "source": {
+    "commit": "60403a5409ff2c3f3b07dd2ca91a7a3e096839c7",
+    "files": [
+      [
+        "Lib/test/test_math.py",
+        122198,
+        "715ec001f8a8a0715441b0af1b502ad6b7f8a83eb71f1d9c4e17050beb7cfad8"
+      ],
+      [
+        "Lib/test/test_fractions.py",
+        70079,
+        "ce168917d0c469d952946810020352b6bc54cd51ecb9c306129e4c6e7055341b"
+      ],
+      [
+        "Doc/library/math.rst",
+        22979,
+        "4c58053ce718e9719cc5f20b062dcb068735ed526ccfaeb88843b891e129fb3b"
+      ],
+      [
+        "Doc/library/fractions.rst",
+        9283,
+        "a6e8b83e86e04f821549eb5ac9b1829dd88f8ba5528bd3e9345462e7724b2574"
+      ]
+    ],
+    "unavailable_before_content": "Lib/test/math_testcases.txt HTTP404"
+  },
+  "internal_reserved": {
+    "docs": 11,
+    "bytes": 44854,
+    "sha": "23a29e4ebd6ae8dac8cbe2c711cb240aaf3bc7925065bda021328eb0839b7e73",
+    "unopened": true
+  }
+}

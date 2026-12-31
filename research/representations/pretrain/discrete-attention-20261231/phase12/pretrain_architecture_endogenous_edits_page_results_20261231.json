@@ -1,0 +1,82 @@
+[
+  {
+    "source": "Shakespeare",
+    "observed_sha": "bb0fdae1503c07558f53e2e294236b118ffaccdb6d3c44a6c02fde136c525225",
+    "len": 4096,
+    "m": 46,
+    "nontrivial_neighbors": 529920,
+    "positive_train_edits": 1267,
+    "best_frozen_emission_gain": 12.748209743016481,
+    "best_coordinate": [
+      101,
+      27,
+      20
+    ],
+    "best_direct_error": 7.354117315117037e-12,
+    "pages": [
+      {
+        "index": {
+          "prepare": 0.7836459139998624,
+          "evaluate": 0.10766045200034569,
+          "triggers": 184083,
+          "rounds": 149,
+          "index_bytes": 7536640,
+          "common_value_bytes": 1507696
+        },
+        "gap": {
+          "prepare": 0.13027656399981424,
+          "evaluate": 0.1764383650001946,
+          "exogenous_lanes": 3242070,
+          "triggers": 184083,
+          "gapmap_bytes": 1507328,
+          "common_value_bytes": 1507696
+        },
+        "max_abs": 0,
+        "direct_best_abs": 7.354117315117037e-12,
+        "nonzero": 19725,
+        "page_best_gain": 12.748209743016481
+      }
+    ],
+    "peak_rss_kib": 127696
+  },
+  {
+    "source": "Wiki",
+    "observed_sha": "cb233fe13be067ccbb1651c58b40a505753b7a9996909c4bda2d6a6780d314b7",
+    "len": 4096,
+    "m": 44,
+    "nontrivial_neighbors": 484352,
+    "positive_train_edits": 856,
+    "best_frozen_emission_gain": 13.011606718309508,
+    "best_coordinate": [
+      104,
+      35,
+      37
+    ],
+    "best_direct_error": 3.410605131648481e-13,
+    "pages": [
+      {
+        "index": {
+          "prepare": 0.15770780100001502,
+          "evaluate": 0.02302227399968615,
+          "triggers": 174252,
+          "rounds": 206,
+          "index_bytes": 7208960,
+          "common_value_bytes": 1442144
+        },
+        "gap": {
+          "prepare": 0.027935070000239648,
+          "evaluate": 0.07996113799981686,
+          "exogenous_lanes": 2855845,
+          "triggers": 174252,
+          "gapmap_bytes": 1441792,
+          "common_value_bytes": 1442144
+        },
+        "max_abs": 0,
+        "direct_best_abs": 3.410605131648481e-13,
+        "nonzero": 15965,
+        "page_best_gain": 13.011606718309508
+      }
+    ],
+    "peak_rss_kib": 319244
+  }
+]

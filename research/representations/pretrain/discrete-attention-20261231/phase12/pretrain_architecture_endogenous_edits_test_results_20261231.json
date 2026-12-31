@@ -1,0 +1,6 @@
+{
+  "cases": 75,
+  "counterfactuals": 3080,
+  "trigger_visits": 1871,
+  "arithmetic": "integer-valued exactly representable loss"
+}

@@ -1,0 +1,7 @@
+{
+  "checked_action_observations": 24576,
+  "programs": 6,
+  "abs_diff_nat_max": 0.00023526987934,
+  "per_byte_diff_nat_max": 5.74389353858e-8,
+  "fp32": true
+}
