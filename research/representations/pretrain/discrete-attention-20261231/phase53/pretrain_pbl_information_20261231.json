@@ -1,0 +1,23 @@
+{
+  "cert_terms": 1,
+  "exact_expected_native_starts": "237361049113323885064611535539/1237940039285380274899124224",
+  "expected_native_starts": 191.7387285173716,
+  "hidden_fee_bits": 96,
+  "hidden_wire": "50424c310101030500000000",
+  "kl_interval": [
+    0.40787911851487585,
+    0.45408737148850503
+  ],
+  "latent_KL_interval": [
+    78.20622357282862,
+    87.06613524500135
+  ],
+  "latent_KL_ticks_scale": 1048576,
+  "latent_KL_upper_ticks": 91295460,
+  "semantic_TV_base_to_hidden": {
+    "0": "0",
+    "1": "45/128",
+    "2": "7227/16384"
+  },
+  "strictly_below_fee": true
+}

@@ -1,0 +1,72 @@
+{
+  "arms": {
+    "atom": {
+      "bytes": 0,
+      "paid_gain_bits": 0,
+      "raw_gain_bits": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "strict": false,
+      "wire": ""
+    },
+    "collapsed": {
+      "bytes": 0,
+      "paid_gain_bits": 0,
+      "raw_gain_bits": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "strict": false,
+      "wire": ""
+    },
+    "macro": {
+      "bytes": 0,
+      "paid_gain_bits": 0,
+      "raw_gain_bits": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "strict": false,
+      "wire": ""
+    },
+    "tickets": {
+      "bytes": 0,
+      "paid_gain_bits": 0,
+      "raw_gain_bits": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "strict": false,
+      "wire": ""
+    }
+  },
+  "atom_patterns": 66,
+  "code_cap": 18,
+  "completed": true,
+  "fit_base_nll_bits": 1098.998249745419,
+  "fit_bytes": 711,
+  "fit_docs": 16,
+  "fit_log": {
+    "body_patterns": 611,
+    "collapsed_codes": 0,
+    "complete_law_scores": 161,
+    "reverse_terms": 21,
+    "semantic_birth_classes": 19,
+    "semantic_choices": 4845,
+    "unreachable_patterns": 1229
+  },
+  "fit_raw_sha256": "960b2bee6691f6acaeb8a9eb3b18c99af90e12fce7b78ee957376f5ba2e1459e",
+  "patterns": 611,
+  "peak_RSS_KiB": 18176,
+  "raw_log": {
+    "backward_edges": 2327,
+    "constraint_classes": 2480,
+    "forward_edges": 372320,
+    "map_checks": 5270,
+    "raw_edges": 2327,
+    "raw_reverse_terms": 2943
+  },
+  "ticket_candidates": 104,
+  "times": {
+    "atom": 0.005437463994894642,
+    "collapsed": 0.012536112000816502,
+    "macro": 0.6192334470033529,
+    "prep": 0.07395877100498183,
+    "proposal": 0.09467844699975103,
+    "tickets": 0.6296053260011831,
+    "total": 1.4590021870026249
+  }
+}
