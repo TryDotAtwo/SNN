@@ -1,0 +1,36 @@
+{
+  "note": "Observed exact executable output, no real data.",
+  "result": {
+    "bench": {
+      "active_nonnegative_factors": 9,
+      "actual_emitted_raw_bytes": 1019666,
+      "actual_start_factor_visits": 2304,
+      "antecedent_ends": 511,
+      "draw_and_payload_copy_s": 0.009435566998945433,
+      "draws": 1000,
+      "dyadic_top_picker": true,
+      "factor_end_prefix_cells": 2304,
+      "mean_refine_bits": 0,
+      "positive_factor_start_records": 2304,
+      "second_pick_max_bits": 385,
+      "setup_s": 0.07530475900057354,
+      "split_summary_prep_s": 0.06986922299984144,
+      "top_max_ticket_or_refinement_bits": 768
+    },
+    "checks": {
+      "deterministic_joint_pairs": 10,
+      "stochastic_joint_pairs": 10,
+      "rational_bit_prefix_control": {
+        "bits": 12,
+        "exact_lower_counts": [
+          1365,
+          584,
+          2145
+        ],
+        "unresolved_cells": 2
+      },
+      "stochastic_mean_top_refine_bits": 2.71,
+      "stochastic_top_max_bits": 14
+    }
+  }
+}

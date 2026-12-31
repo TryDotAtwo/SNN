@@ -1,0 +1,57 @@
+{
+  "arithmetic": {
+    "directed_arithmetic_cells": 1000,
+    "huge_exponent_no_dense_shift": 1,
+    "rising_ratio_block_cells": 400
+  },
+  "proofs": {
+    "exact_greedy_tie_method": "exact",
+    "exact_projective_reset_after": {
+      "declared_p": 8,
+      "denominator_runs": 0,
+      "experts": 2,
+      "exponent_bits_max": 0,
+      "keep_external": true,
+      "local_count_symbols": 2,
+      "mantissa_max": 1,
+      "numerator_runs": 0,
+      "observations": 1024,
+      "retained_odds_observations": 0
+    },
+    "exact_projective_reset_before": {
+      "declared_p": 8,
+      "denominator_runs": 1,
+      "experts": 2,
+      "exponent_bits_max": 0,
+      "keep_external": true,
+      "local_count_symbols": 2,
+      "mantissa_max": 1,
+      "numerator_runs": 2,
+      "observations": 1024,
+      "retained_odds_observations": 1024
+    },
+    "huge_price_comparison_without_expansion": true,
+    "new_union_after_reset_refused": true,
+    "new_union_from_retained_runs": true,
+    "same_counts_distinct_greedy": true,
+    "same_final_counts_distinct_odds": [
+      "7/6",
+      "5/6"
+    ],
+    "strict_priced_tie_method": "adaptive"
+  },
+  "ratio": {
+    "fractional_box_vertex_controls": 4260
+  },
+  "stream": {
+    "causal_greedy_exact": 844,
+    "exact_run_and_interval_odds": 3052,
+    "fit_adaptive": 41,
+    "fit_bounded": 178,
+    "fit_grouped": 21,
+    "greedy_contrast": 714,
+    "greedy_grouped_contrast": 9,
+    "greedy_posterior_margin": 121,
+    "strict_priced_fit": 240
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "bench": {
+    "rare": {
+      "actual_eligible_pairs": 0,
+      "actual_eligible_span_bytes": 0,
+      "actual_pairs": 0,
+      "actual_span_bytes": 0,
+      "mode": "raw",
+      "query_s": 0.000010944999303319491,
+      "shape_prep_s": 0.0009935500002029585,
+      "summary_prep_s": 3.059994924115017e-7,
+      "total_s": 0.000047072999223018996,
+      "work_proxy": [
+        0,
+        1536,
+        22923
+      ]
+    },
+    "scope": "synthetic ordered span compiler exact timing, no language quality",
+    "segment_reference": {
+      "actual_pairs": 45756,
+      "actual_span_bytes": 2995685,
+      "mode": "segment",
+      "query_s": 0.692033420998996,
+      "summary_prep_s": 0.0022361179999279557,
+      "total_s": 0.6943281900003058
+    },
+    "selected": {
+      "actual_eligible_pairs": 45756,
+      "actual_eligible_span_bytes": 2995685,
+      "components": 9,
+      "factors": 10,
+      "fenwick_steps": 119544,
+      "mode": "split_endpoint",
+      "moment_factors": 20,
+      "query_s": 0.2279829979997885,
+      "reference_visits": 83358,
+      "shape_prep_s": 0.00527813600092486,
+      "summary_map_coordinates": 6174,
+      "summary_prep_s": 0.014820491998762009,
+      "sweep": 51,
+      "total_s": 0.24287413400088553,
+      "weight_visits": 6096,
+      "work_proxy": [
+        5991370,
+        1648752,
+        441342
+      ]
+    }
+  },
+  "tests": {
+    "raw_mass_moments": 6336,
+    "span_maps": 879,
+    "stochastic_moment_controls": 448,
+    "wall_s": 0.20117084699995758
+  }
+}

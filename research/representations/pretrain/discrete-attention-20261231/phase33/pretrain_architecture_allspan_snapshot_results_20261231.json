@@ -1,0 +1,13 @@
+{
+  "bench": {
+    "SAM_states": 1025,
+    "all_span_pairs": 524800,
+    "prefix_query_output_events": 896,
+    "prep_s": 0.23893679499997234,
+    "query_s": 0.6266762190007285,
+    "raw_bytes": 1024,
+    "scope": "synthetic fixed snapshot/all query vectors with common M; no dynamic pretrain throughput",
+    "shared_suffix_moment_scalar_row_ops": 9216
+  },
+  "exact_controls": 700
+}

@@ -1,0 +1,23 @@
+{
+  "cases": 80,
+  "forced_exact_backend_checks": 160,
+  "coefficient_checks": 65,
+  "cap_checks": 240,
+  "threshold_checks": 720,
+  "zero_likelihood_cases": 29,
+  "structural_control": {
+    "N": 20,
+    "binders": 4,
+    "occurrences": 12,
+    "observed_names": 5,
+    "groups": 5,
+    "direct_assignments": 116280,
+    "exact_dp_work": 61,
+    "dp_peak_records": 16,
+    "setup_and_quotient_s": 0.0008872960006556241,
+    "direct_after_setup_s": 1.0593205389996,
+    "answer": "843155030611/12281336419559203437281280",
+    "iid_shared": "1982119441/13039339291237416960000",
+    "iid_occurrence": "375832853915281/81495870570233856000000000000"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "models": [
+    {
+      "file": "warpeace_base_model.bin",
+      "bytes": 7385,
+      "sha": "4d93be6972d838a2b9451527bd2fe7cfebfc190fbfbefecc3362e9b6db35e580"
+    },
+    {
+      "file": "warpeace_combined_model.bin",
+      "bytes": 9330,
+      "sha": "a8b3582d208579ae17325616d289237654a3e2c7163d6442ac17b50149f7e2eb"
+    },
+    {
+      "file": "warpeace_bayes_simple.bin",
+      "bytes": 8,
+      "sha": "c14ea225eec1c9c469bf7f9dc355f99c5022f1761ebd6f74cee4fd09b7078f20"
+    },
+    {
+      "file": "warpeace_bayes_adapt.bin",
+      "bytes": 108,
+      "sha": "5737ad4f16ec28416d7a97cc89f3e420cad279e49b3a282de25b551ae646e64b"
+    },
+    {
+      "file": "warpeace_global.bin",
+      "bytes": 215,
+      "sha": "e343189adc50404af6cb165ead7f5d061abaca58f0282dcb915e888636b908bc"
+    },
+    {
+      "file": "warpeace_experts_direct.bin",
+      "bytes": 31,
+      "sha": "abf755c1e18295ad9ce4f2398529a10c9f476db847dcab6707324fcd53c50711"
+    },
+    {
+      "file": "warpeace_experts_global.bin",
+      "bytes": 38,
+      "sha": "bf48e4ad85e0dc1fa1fddc87b4f85b834fceb54f085e4bf33a5438cbab85007b"
+    },
+    {
+      "file": "warpeace_expert_global_refined_global.bin",
+      "bytes": 54,
+      "sha": "96f1c19c3b32c58f8f0891873b0acf3b6b7355e5c65c351eef8740ecbf54be0a"
+    },
+    {
+      "file": "warpeace_experts_direct_full.bin",
+      "bytes": 7424,
+      "sha": "e6a05b462e2628babd46fe4dfec443a2a31506fdf0de2d8d0e1fda6d9e70f133"
+    },
+    {
+      "file": "warpeace_experts_global_full.bin",
+      "bytes": 7431,
+      "sha": "9df2e9c06ef03c04db72b97d20509c4cd4d9a795908d55be0389996461725810"
+    },
+    {
+      "file": "warpeace_expert_global_refined_full.bin",
+      "bytes": 7447,
+      "sha": "45080b898419927b45c4837bbae358ed8629f720c91a85e8d660e10920937415"
+    }
+  ],
+  "scope": "All models fixed before new prospective [589824,655360) evaluation. Previous conditional excluded; no retraining after."
+}

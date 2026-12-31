@@ -1,0 +1,48 @@
+{
+  "arbitrary": {
+    "arbitrary_finite_marginals": 1276,
+    "dense_value_ops": 9855,
+    "exact_priced_arbitrary_grid_optima": 69,
+    "invalid_partition_candidates": 29,
+    "partition_value_ops": 136
+  },
+  "compressed_chain": {
+    "cpu_seconds_partition": 0.01735460400050215,
+    "cpu_seconds_scalar": 0.08033411399992474,
+    "grid": 256,
+    "partition": {
+      "active_candidates": 256,
+      "decoded_values": 256,
+      "elimination_cells": 26,
+      "encoded_values": 768,
+      "exact_priced_comparisons": 4,
+      "invalid_partition_candidates": 0,
+      "largest_distinct_classes": 4,
+      "leaf_cache_entries": 3,
+      "leaf_cache_hits": 37,
+      "objective_classes": 4,
+      "partition_pair_tests": 812,
+      "partition_value_ops": 242,
+      "peak_live_cells": 42,
+      "signature_cells": 256
+    },
+    "scalar": {
+      "active_candidates": 256,
+      "elimination_cells": 6656,
+      "exact_priced_comparisons": 4,
+      "invalid_partition_candidates": 0,
+      "leaf_values": 10240,
+      "objective_classes": 4,
+      "peak_live_cells": 42,
+      "scalar_value_ops": 26368,
+      "signature_cells": 256
+    },
+    "scope": "single manufactured finite graph, common source tables/schedule excluded",
+    "states": 7
+  },
+  "dense_support": {
+    "dense_grid": 33,
+    "dense_value_ops": 33,
+    "zero_partition_excluded": 1
+  }
+}

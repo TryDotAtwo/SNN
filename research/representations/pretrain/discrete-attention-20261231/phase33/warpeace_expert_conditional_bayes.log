@@ -1,0 +1,4 @@
+BASE 170534.687966073
+warpeace_bayes_simple.bin NLL 162625.063966686 extra_wire 16 exact_vs_incumbent 1 total_wall 0.13553373
+warpeace_bayes_adapt.bin NLL 161924.705220147 extra_wire 116 exact_vs_incumbent -1 total_wall 0.159968232
+FULL_RAW NLL 164958.861930127 extra_wire 1945 exact_vs_incumbent -1 total_wall 0.28769309

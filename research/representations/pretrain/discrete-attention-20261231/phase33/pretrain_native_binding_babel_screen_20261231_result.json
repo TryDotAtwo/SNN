@@ -1,0 +1,55 @@
+{
+  "source": "babel/babel v7.28.5 pin61647ae2397c82c3c71f077b5ab109106a5cac0f MIT",
+  "split_manifest_sha": "f0a3eab89650db8b1cc8060acfff2017669a38345da731ccac028052afd76573",
+  "fit_file_sha": "12a0ce609885a14f861c4d8c2add5ea6e5995b363ea1d1a592c807753eccd4a1",
+  "selected_pairs": 44,
+  "fit_components": 32,
+  "diagnostic_components": 10,
+  "diagnostic_pairs": 11,
+  "structural_screen": {
+    "affix_forms": 1,
+    "affix_shared_forms": 0,
+    "counts": {
+      "changed_affix_identities": 1,
+      "changed_fully_aligned_word_identities": 40,
+      "changed_fully_aligned_word_occurrences": 61,
+      "changed_repeated_identity_groups": 13,
+      "changed_repeated_occurrences": 34,
+      "docs_with_repeated_changed_group": 12,
+      "fully_aligned_word_identities": 212,
+      "mandatory_word_occurrences": 493,
+      "output_collision_groups": 5,
+      "pairs": 33,
+      "repeated_changed_subgroup_conflict": 6,
+      "repeated_group_literal_pair_in_other_docs": 9,
+      "repeated_group_no_literal_repeat_no_affix": 4,
+      "repeated_group_novel_source_identity": 1,
+      "repeated_group_shared_affix_distinct_identity": 0,
+      "repeated_group_source_identity_other_docs": 12,
+      "shape_edit_total": 828,
+      "shape_identical": 7,
+      "shape_identical_global_injection": 2,
+      "shape_identical_injection_changed": 2,
+      "shape_identical_injection_repeated_change": 0,
+      "source_bytes": 5540,
+      "source_identity_conflicts": 20,
+      "target_bytes": 7956,
+      "unique_min_alignments": 9,
+      "word_occurrences": 637
+    },
+    "repeated_no_literal_no_affix_docs": 3,
+    "top_form_supports": [
+      [
+        1,
+        1,
+        "strip",
+        "7377",
+        "746368"
+      ]
+    ],
+    "unique_changed_pairs": 21,
+    "unique_changed_source_identities": 17
+  },
+  "fit_performed": false,
+  "reserve_outputs_accessed": false
+}

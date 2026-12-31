@@ -1,0 +1,501 @@
+{
+  "direct": {
+    "P": [
+      [
+        7,
+        null
+      ],
+      [
+        1,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        9,
+        null
+      ],
+      [
+        3,
+        null
+      ]
+    ],
+    "k": [
+      28,
+      56,
+      103,
+      3,
+      66
+    ],
+    "wire": 31,
+    "bits": 660315.0588997095,
+    "sec": 1.5508055499994953
+  },
+  "final": {
+    "P": [
+      [
+        1,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        9,
+        null
+      ],
+      [
+        3,
+        null
+      ],
+      [
+        3,
+        -15
+      ],
+      [
+        5,
+        -15
+      ],
+      [
+        1,
+        -16
+      ],
+      [
+        7,
+        -16
+      ]
+    ],
+    "k": [
+      51,
+      55,
+      3,
+      33,
+      26,
+      40,
+      27,
+      21
+    ],
+    "wire": 54,
+    "bits": 659291.1819819796
+  },
+  "trail": [
+    {
+      "kind": "global memory program prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ],
+        [
+          3,
+          -15
+        ]
+      ],
+      "k": [
+        28,
+        56,
+        55,
+        3,
+        66,
+        48
+      ],
+      "cert": {
+        "old_bits": 660315.058899709,
+        "new_bits": 659654.1925763703,
+        "old_wire": 31,
+        "new_wire": 38,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 5.231761586,
+        "unique_experts": 6,
+        "cache_hits": 0,
+        "cache_miss": 6
+      }
+    },
+    {
+      "kind": "global memory program prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ],
+        [
+          3,
+          -15
+        ],
+        [
+          5,
+          -15
+        ]
+      ],
+      "k": [
+        28,
+        56,
+        55,
+        3,
+        33,
+        48,
+        33
+      ],
+      "cert": {
+        "old_bits": 659654.1925763708,
+        "new_bits": 659466.9825230016,
+        "old_wire": 38,
+        "new_wire": 45,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 5.961914318,
+        "unique_experts": 7,
+        "cache_hits": 6,
+        "cache_miss": 1
+      }
+    },
+    {
+      "kind": "global memory program prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ],
+        [
+          3,
+          -15
+        ],
+        [
+          5,
+          -15
+        ],
+        [
+          1,
+          -16
+        ]
+      ],
+      "k": [
+        28,
+        56,
+        55,
+        3,
+        33,
+        24,
+        33,
+        24
+      ],
+      "cert": {
+        "old_bits": 659466.982523002,
+        "new_bits": 659333.0372988422,
+        "old_wire": 45,
+        "new_wire": 52,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 7.561445308,
+        "unique_experts": 8,
+        "cache_hits": 7,
+        "cache_miss": 1
+      }
+    },
+    {
+      "kind": "global memory program prior",
+      "P": [
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ],
+        [
+          3,
+          -15
+        ],
+        [
+          5,
+          -15
+        ],
+        [
+          1,
+          -16
+        ],
+        [
+          7,
+          -16
+        ]
+      ],
+      "k": [
+        56,
+        55,
+        3,
+        33,
+        24,
+        33,
+        24,
+        28
+      ],
+      "cert": {
+        "old_bits": 659333.0372988428,
+        "new_bits": 659296.617845863,
+        "old_wire": 52,
+        "new_wire": 54,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 9.869037321,
+        "unique_experts": 9,
+        "cache_hits": 8,
+        "cache_miss": 1
+      }
+    },
+    {
+      "kind": "global memory program prior",
+      "P": [
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ],
+        [
+          3,
+          -15
+        ],
+        [
+          5,
+          -15
+        ],
+        [
+          1,
+          -16
+        ],
+        [
+          7,
+          -16
+        ]
+      ],
+      "k": [
+        56,
+        55,
+        3,
+        33,
+        24,
+        40,
+        24,
+        21
+      ],
+      "cert": {
+        "old_bits": 659296.6178458639,
+        "new_bits": 659292.5838848099,
+        "old_wire": 54,
+        "new_wire": 54,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 6.250232607,
+        "unique_experts": 8,
+        "cache_hits": 8,
+        "cache_miss": 0
+      }
+    },
+    {
+      "kind": "global memory program prior",
+      "P": [
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ],
+        [
+          3,
+          -15
+        ],
+        [
+          5,
+          -15
+        ],
+        [
+          1,
+          -16
+        ],
+        [
+          7,
+          -16
+        ]
+      ],
+      "k": [
+        51,
+        55,
+        3,
+        33,
+        24,
+        40,
+        29,
+        21
+      ],
+      "cert": {
+        "old_bits": 659292.5838848099,
+        "new_bits": 659291.3788366464,
+        "old_wire": 54,
+        "new_wire": 54,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 7.881248537,
+        "unique_experts": 8,
+        "cache_hits": 8,
+        "cache_miss": 0
+      }
+    },
+    {
+      "kind": "global memory program prior",
+      "P": [
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ],
+        [
+          3,
+          -15
+        ],
+        [
+          5,
+          -15
+        ],
+        [
+          1,
+          -16
+        ],
+        [
+          7,
+          -16
+        ]
+      ],
+      "k": [
+        51,
+        55,
+        3,
+        33,
+        26,
+        40,
+        27,
+        21
+      ],
+      "cert": {
+        "old_bits": 659291.3788366464,
+        "new_bits": 659291.1819819789,
+        "old_wire": 54,
+        "new_wire": 54,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 6.102097729,
+        "unique_experts": 8,
+        "cache_hits": 8,
+        "cache_miss": 0
+      }
+    }
+  ],
+  "seconds": 60.10188161200131,
+  "scope": "all direct exponent candidates, global candidates from paid direct \u03b1 support; FP transfer rank, GMP exact commit; no global library optimality",
+  "direct_vs_adapt": {
+    "old_bits": 662007.4066626271,
+    "new_bits": 660315.05889971,
+    "old_wire": 108,
+    "new_wire": 31,
+    "exact_cmp_new_vs_old": 1,
+    "seconds": 4.467266199,
+    "unique_experts": 6,
+    "cache_hits": 5,
+    "cache_miss": 1
+  },
+  "global_vs_adapt": {
+    "old_bits": 662007.4066626243,
+    "new_bits": 659291.1819819781,
+    "old_wire": 108,
+    "new_wire": 54,
+    "exact_cmp_new_vs_old": 1,
+    "seconds": 9.01706764,
+    "unique_experts": 9,
+    "cache_hits": 8,
+    "cache_miss": 1
+  }
+}

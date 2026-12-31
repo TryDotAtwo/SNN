@@ -1,0 +1,509 @@
+{
+  "direct": {
+    "P": [
+      [
+        7,
+        null
+      ],
+      [
+        1,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        9,
+        null
+      ],
+      [
+        3,
+        null
+      ]
+    ],
+    "k": [
+      28,
+      56,
+      103,
+      3,
+      66
+    ],
+    "wire": 31,
+    "bits": 660315.0588997095,
+    "sec": 86.93934097000056
+  },
+  "final": {
+    "P": [
+      [
+        7,
+        null
+      ],
+      [
+        1,
+        null
+      ],
+      [
+        5,
+        null
+      ],
+      [
+        9,
+        null
+      ],
+      [
+        3,
+        null
+      ],
+      [
+        3,
+        -15
+      ]
+    ],
+    "k": [
+      28,
+      56,
+      55,
+      3,
+      66,
+      48
+    ],
+    "wire": 38,
+    "bits": 659654.192576371
+  },
+  "trail": [
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          4,
+          null
+        ],
+        [
+          7,
+          null
+        ]
+      ],
+      "k": [
+        209,
+        47
+      ],
+      "cert": {
+        "old_bits": 663497.2775509239,
+        "new_bits": 661719.3299493132,
+        "old_wire": 11,
+        "new_wire": 16,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 2.799617422
+      }
+    },
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          4,
+          null
+        ],
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ]
+      ],
+      "k": [
+        141,
+        47,
+        68
+      ],
+      "cert": {
+        "old_bits": 661719.3299493132,
+        "new_bits": 660667.9754979669,
+        "old_wire": 16,
+        "new_wire": 21,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 5.605531086
+      }
+    },
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          4,
+          null
+        ],
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ]
+      ],
+      "k": [
+        72,
+        47,
+        68,
+        69
+      ],
+      "cert": {
+        "old_bits": 660667.9754979669,
+        "new_bits": 660454.0508850345,
+        "old_wire": 21,
+        "new_wire": 26,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 7.000683365
+      }
+    },
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          4,
+          null
+        ],
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ]
+      ],
+      "k": [
+        72,
+        44,
+        68,
+        69,
+        3
+      ],
+      "cert": {
+        "old_bits": 660454.0508850345,
+        "new_bits": 660374.6162357376,
+        "old_wire": 26,
+        "new_wire": 31,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 10.399089534
+      }
+    },
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ]
+      ],
+      "k": [
+        44,
+        68,
+        69,
+        3,
+        72
+      ],
+      "cert": {
+        "old_bits": 660374.6162357376,
+        "new_bits": 660344.614646128,
+        "old_wire": 31,
+        "new_wire": 31,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 13.204249963
+      }
+    },
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ]
+      ],
+      "k": [
+        25,
+        68,
+        88,
+        3,
+        72
+      ],
+      "cert": {
+        "old_bits": 660344.614646128,
+        "new_bits": 660323.3395848111,
+        "old_wire": 31,
+        "new_wire": 31,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 7.50908127
+      }
+    },
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ]
+      ],
+      "k": [
+        25,
+        54,
+        102,
+        3,
+        72
+      ],
+      "cert": {
+        "old_bits": 660323.3395848111,
+        "new_bits": 660315.9038295886,
+        "old_wire": 31,
+        "new_wire": 31,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 9.59394691
+      }
+    },
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ]
+      ],
+      "k": [
+        28,
+        54,
+        102,
+        3,
+        69
+      ],
+      "cert": {
+        "old_bits": 660315.9038295886,
+        "new_bits": 660315.183987877,
+        "old_wire": 31,
+        "new_wire": 31,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 9.592519333
+      }
+    },
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ]
+      ],
+      "k": [
+        28,
+        56,
+        102,
+        3,
+        67
+      ],
+      "cert": {
+        "old_bits": 660315.183987877,
+        "new_bits": 660315.0686461288,
+        "old_wire": 31,
+        "new_wire": 31,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 10.683938652
+      }
+    },
+    {
+      "kind": "direct concentration prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ]
+      ],
+      "k": [
+        28,
+        56,
+        103,
+        3,
+        66
+      ],
+      "cert": {
+        "old_bits": 660315.0686461288,
+        "new_bits": 660315.0588997091,
+        "old_wire": 31,
+        "new_wire": 31,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 7.152009528
+      }
+    },
+    {
+      "kind": "global memory program prior",
+      "P": [
+        [
+          7,
+          null
+        ],
+        [
+          1,
+          null
+        ],
+        [
+          5,
+          null
+        ],
+        [
+          9,
+          null
+        ],
+        [
+          3,
+          null
+        ],
+        [
+          3,
+          -15
+        ]
+      ],
+      "k": [
+        28,
+        56,
+        55,
+        3,
+        66,
+        48
+      ],
+      "cert": {
+        "old_bits": 660315.0588997091,
+        "new_bits": 659654.1925763703,
+        "old_wire": 31,
+        "new_wire": 38,
+        "exact_cmp_new_vs_old": 1,
+        "seconds": 8.187837435
+      }
+    }
+  ],
+  "seconds": 97.78606249599943,
+  "scope": "all direct exponent candidates, global candidates from paid direct \u03b1 support; FP transfer rank, GMP exact commit; no global library optimality",
+  "direct_vs_adapt": {
+    "old_bits": 662007.4066626267,
+    "new_bits": 660315.0588997091,
+    "old_wire": 108,
+    "new_wire": 31,
+    "exact_cmp_new_vs_old": 1,
+    "seconds": 4.137141831
+  },
+  "global_vs_adapt": {
+    "old_bits": 662007.4066626267,
+    "new_bits": 659654.1925763703,
+    "old_wire": 108,
+    "new_wire": 38,
+    "exact_cmp_new_vs_old": 1,
+    "seconds": 6.183933218
+  }
+}

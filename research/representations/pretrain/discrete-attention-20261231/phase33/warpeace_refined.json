@@ -1,0 +1,14 @@
+{
+  "K": 756,
+  "wire": 215,
+  "initial_wire": 215,
+  "key_members": 756,
+  "removed": [],
+  "query_members": 278,
+  "e": -15,
+  "trace": [],
+  "tried": 722,
+  "seconds": 11.185029754000425,
+  "sha": "e343189adc50404af6cb165ead7f5d061abaca58f0282dcb915e888636b908bc",
+  "scope": "exact accepted alternating one-key changes and full per-query/exponent proposal; no global optimum"
+}

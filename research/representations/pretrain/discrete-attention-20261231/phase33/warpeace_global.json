@@ -1,0 +1,17 @@
+{
+  "priced_proposal": 867.9101855190711,
+  "raw_gain": 1723.910185519071,
+  "exponent": -15,
+  "query_members": 278,
+  "wire": 215,
+  "cert": {
+    "old_bits": 662007.4066626268,
+    "new_bits": 660283.4964771076,
+    "changed_events": 117201,
+    "old_wire": 108,
+    "new_wire": 215,
+    "exact_cmp_new_vs_old": 1,
+    "seconds": 1.777895899
+  },
+  "wall": 3.275523124000756
+}

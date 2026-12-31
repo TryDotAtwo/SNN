@@ -1,0 +1,137 @@
+[
+  {
+    "bytes": 7424,
+    "exact_greedy_checks": 193,
+    "experts": 5,
+    "file": "warpeace_experts_direct_full.bin",
+    "full_law_checks": 5,
+    "new_compile_seconds": 0.06451691900110745,
+    "new_greedy_observe_seconds": 0.7540910780007835,
+    "new_ledger": {
+      "base_rows_cached": 8,
+      "exponent_bits_max": 8,
+      "mantissa_max": 64,
+      "max_declared_precision": 64,
+      "methods": {
+        "bounded": 183,
+        "exact_small": 10
+      },
+      "operation_ledger": {
+        "bitwork": 103002112,
+        "candidate_cells": 1413,
+        "dense_alphabet_cells": 49408,
+        "exact_expansions": 4,
+        "exact_unique_products": 16,
+        "largest_input_bits": 74,
+        "max_exact_ratio_bits": 3643,
+        "native_bounded_winner": 183,
+        "native_exact_small": 10,
+        "native_greedy_calls": 193,
+        "observations": 193,
+        "positive_additions": 7889,
+        "positive_products": 8629,
+        "rational_conversions": 8629
+      },
+      "run_rows": 0,
+      "source_bytes": 193,
+      "states_visited": 8
+    },
+    "old_compile_seconds": 0.08066434799911804,
+    "old_greedy_observe_seconds": 0.6187676320132596,
+    "old_max_projective_integer_bits": 4108,
+    "scope": "CP/source only; one manufactured byte stream; exact law probe cost excluded from greedy timing; no natural/holdout/GPU",
+    "sha256": "e6a05b462e2628babd46fe4dfec443a2a31506fdf0de2d8d0e1fda6d9e70f133",
+    "states": 756,
+    "synthetic_bytes": 192
+  },
+  {
+    "bytes": 7431,
+    "exact_greedy_checks": 193,
+    "experts": 6,
+    "file": "warpeace_experts_global_full.bin",
+    "full_law_checks": 5,
+    "new_compile_seconds": 0.051945848999821465,
+    "new_greedy_observe_seconds": 1.224120209002649,
+    "new_ledger": {
+      "base_rows_cached": 8,
+      "exponent_bits_max": 8,
+      "mantissa_max": 64,
+      "max_declared_precision": 64,
+      "methods": {
+        "bounded": 185,
+        "exact_small": 8
+      },
+      "operation_ledger": {
+        "bitwork": 139878400,
+        "candidate_cells": 1937,
+        "dense_alphabet_cells": 49408,
+        "exact_expansions": 4,
+        "exact_unique_products": 19,
+        "largest_input_bits": 83,
+        "max_exact_ratio_bits": 4813,
+        "native_bounded_winner": 185,
+        "native_exact_small": 8,
+        "native_greedy_calls": 193,
+        "observations": 193,
+        "positive_additions": 10762,
+        "positive_products": 11694,
+        "rational_conversions": 11694
+      },
+      "run_rows": 50,
+      "source_bytes": 193,
+      "states_visited": 8
+    },
+    "old_compile_seconds": 0.06489719099954527,
+    "old_greedy_observe_seconds": 0.9250624789856374,
+    "old_max_projective_integer_bits": 5904,
+    "scope": "CP/source only; one manufactured byte stream; exact law probe cost excluded from greedy timing; no natural/holdout/GPU",
+    "sha256": "9df2e9c06ef03c04db72b97d20509c4cd4d9a795908d55be0389996461725810",
+    "states": 756,
+    "synthetic_bytes": 192
+  },
+  {
+    "bytes": 7447,
+    "exact_greedy_checks": 193,
+    "experts": 8,
+    "file": "warpeace_expert_global_refined_full.bin",
+    "full_law_checks": 5,
+    "new_compile_seconds": 0.1116243439992104,
+    "new_greedy_observe_seconds": 1.3963803380211175,
+    "new_ledger": {
+      "base_rows_cached": 8,
+      "exponent_bits_max": 9,
+      "mantissa_max": 64,
+      "max_declared_precision": 64,
+      "methods": {
+        "bounded": 185,
+        "exact_small": 8
+      },
+      "operation_ledger": {
+        "bitwork": 159105024,
+        "candidate_cells": 1937,
+        "dense_alphabet_cells": 49408,
+        "exact_expansions": 4,
+        "exact_unique_products": 25,
+        "largest_input_bits": 90,
+        "max_exact_ratio_bits": 5604,
+        "native_bounded_winner": 185,
+        "native_exact_small": 8,
+        "native_greedy_calls": 193,
+        "observations": 193,
+        "positive_additions": 12066,
+        "positive_products": 13389,
+        "rational_conversions": 13389
+      },
+      "run_rows": 50,
+      "source_bytes": 193,
+      "states_visited": 8
+    },
+    "old_compile_seconds": 0.12833166499876825,
+    "old_greedy_observe_seconds": 1.8466011209875433,
+    "old_max_projective_integer_bits": 11242,
+    "scope": "CP/source only; one manufactured byte stream; exact law probe cost excluded from greedy timing; no natural/holdout/GPU",
+    "sha256": "45080b898419927b45c4837bbae358ed8629f720c91a85e8d660e10920937415",
+    "states": 756,
+    "synthetic_bytes": 192
+  }
+]

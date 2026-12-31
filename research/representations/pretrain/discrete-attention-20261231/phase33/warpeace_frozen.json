@@ -1,0 +1,50 @@
+{
+  "models": [
+    {
+      "file": "warpeace_base_model.bin",
+      "bytes": 7385,
+      "sha": "4d93be6972d838a2b9451527bd2fe7cfebfc190fbfbefecc3362e9b6db35e580"
+    },
+    {
+      "file": "warpeace_combined_model.bin",
+      "bytes": 9330,
+      "sha": "a8b3582d208579ae17325616d289237654a3e2c7163d6442ac17b50149f7e2eb"
+    },
+    {
+      "file": "warpeace_bayes_simple.bin",
+      "bytes": 8,
+      "sha": "c14ea225eec1c9c469bf7f9dc355f99c5022f1761ebd6f74cee4fd09b7078f20"
+    },
+    {
+      "file": "warpeace_bayes_adapt.bin",
+      "bytes": 108,
+      "sha": "5737ad4f16ec28416d7a97cc89f3e420cad279e49b3a282de25b551ae646e64b"
+    },
+    {
+      "file": "warpeace_additive.bin",
+      "bytes": 219,
+      "sha": "3a5e72d7ae728cdc01f7bc325fa5136e5183daa893b77e52adae7a8b57f3128c"
+    },
+    {
+      "file": "warpeace_global.bin",
+      "bytes": 215,
+      "sha": "e343189adc50404af6cb165ead7f5d061abaca58f0282dcb915e888636b908bc"
+    },
+    {
+      "file": "warpeace_refined.bin",
+      "bytes": 215,
+      "sha": "e343189adc50404af6cb165ead7f5d061abaca58f0282dcb915e888636b908bc"
+    },
+    {
+      "file": "warpeace_global_full.bin",
+      "bytes": 7608,
+      "sha": "86216716f0af1205c30e418d4f1d77a0bae621e1aa68d2ff9c1066c16dc080cd"
+    },
+    {
+      "file": "warpeace_additive_full.bin",
+      "bytes": 7612,
+      "sha": "8045251bac7ac21a2855ad94c04f8b7f8480cf4af4d153d60a0c43045f78f0e0"
+    }
+  ],
+  "scope": "New PG2600 first262144 base, next262144 memory FIT, all models frozen before extraction of next65536 conditional. Global key-set stronger than trained singleton, no paid coordinate key refinement. No postconditional edits."
+}

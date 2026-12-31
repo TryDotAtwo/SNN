@@ -1,0 +1,180 @@
+{
+  "chain": {
+    "cpu_seconds_compiled": 0.019659233001220855,
+    "cpu_seconds_scalar": 0.047289075000662706,
+    "grid": 33,
+    "refusal": {
+      "compile": {
+        "peak_live_cells": 58,
+        "refused_coeff_work": 1
+      },
+      "compile_refused": true,
+      "graphs": 1,
+      "grid": 33,
+      "max_bag": 4,
+      "method": "interval_replay",
+      "replay": {
+        "analysis": {
+          "coeff_work": 2013,
+          "path_elasticity_terms": 352,
+          "path_product_bounds": 1243,
+          "path_sum_bounds": 418
+        },
+        "elimination_cells": 418,
+        "numeric": {
+          "distinct_replays": 13,
+          "elimination_cells": 494,
+          "largest_value_bits": 259,
+          "leaf_denominator_powers": 52,
+          "leaf_polynomial_terms": 104,
+          "peak_live_cells": 60,
+          "scalar_adds": 494,
+          "scalar_muls": 1469
+        },
+        "path_intervals": 16,
+        "path_monotone": 4,
+        "path_splits": 7,
+        "peak_live_cells": 60,
+        "replay_grid_cells": 9
+      },
+      "scalar_scheduled_grid_ops": 5544,
+      "source_cells": 58
+    },
+    "same_normalizer_emit_exponent": 10,
+    "same_normalizer_transition_exponent": 9,
+    "scalar": {
+      "graphs": 1,
+      "grid": 33,
+      "max_bag": 4,
+      "method": "scalar",
+      "replay": {
+        "analysis": {},
+        "numeric": {
+          "distinct_replays": 33,
+          "elimination_cells": 1254,
+          "largest_value_bits": 467,
+          "leaf_denominator_powers": 132,
+          "leaf_polynomial_terms": 264,
+          "peak_live_cells": 60,
+          "scalar_adds": 1254,
+          "scalar_muls": 3729
+        },
+        "path_intervals": 2,
+        "replay_grid_cells": 33
+      },
+      "scalar_scheduled_grid_ops": 5544,
+      "source_cells": 58
+    },
+    "scope": "single manufactured finite graph; no data/model/GPU",
+    "selected": "1",
+    "selection_method": "symbolic",
+    "states": 10,
+    "symbolic_and_search": {
+      "compile": {
+        "add_terms": 322,
+        "coeff_work": 552,
+        "elimination_cells": 38,
+        "largest_coeff_bits": 12,
+        "largest_normalizer_multiplicity": 19,
+        "largest_normalizer_signatures": 2,
+        "largest_poly_degree": 22,
+        "largest_poly_terms": 20,
+        "mul_pairs": 230,
+        "peak_live_cells": 60,
+        "rat_cell_cache_hits": 30
+      },
+      "graphs": 1,
+      "grid": 33,
+      "max_bag": 4,
+      "method": "symbolic",
+      "optimization": {
+        "analysis": {
+          "add_terms": 132,
+          "coeff_work": 482,
+          "derivative_leaf_terms": 24,
+          "derivative_scale_terms": 24,
+          "elasticity_terms": 96,
+          "largest_coeff_bits": 14,
+          "largest_poly_degree": 23,
+          "largest_poly_terms": 24,
+          "mul_pairs": 206,
+          "refused_coeff_work": 600
+        },
+        "evaluated": 33,
+        "fallback_grid_cells": 33,
+        "grid": 33,
+        "intervals": 2,
+        "objective": {
+          "derivative_degree_bound": 23,
+          "distinct_dynamic_factors": 3,
+          "largest_abs_multiplicity": 10,
+          "polynomial_eval_terms": 792,
+          "score_calls": 33
+        },
+        "signed_derivative_degree": 23,
+        "symbolic_analysis_refused": 1
+      },
+      "scalar_scheduled_grid_ops": 5544,
+      "source_cells": 58
+    }
+  },
+  "denominator": {
+    "lcm_not_product": true,
+    "monotone_uncompiled_grid": 65,
+    "monotone_uncompiled_replays": 1,
+    "one_use_degree_obstruction": 13,
+    "uncompiled_ledger": {
+      "compile": {
+        "elimination_cells": 1,
+        "peak_live_cells": 26,
+        "refused_coeff_work": 2
+      },
+      "compile_refused": true,
+      "graphs": 1,
+      "grid": 65,
+      "max_bag": 13,
+      "method": "interval_replay",
+      "replay": {
+        "analysis": {
+          "coeff_work": 152,
+          "path_elasticity_terms": 112,
+          "path_product_bounds": 27,
+          "path_sum_bounds": 13
+        },
+        "elimination_cells": 13,
+        "numeric": {
+          "distinct_replays": 1,
+          "elimination_cells": 13,
+          "largest_value_bits": 400,
+          "leaf_denominator_powers": 13,
+          "leaf_polynomial_terms": 28,
+          "peak_live_cells": 27,
+          "scalar_adds": 13,
+          "scalar_muls": 27
+        },
+        "path_intervals": 1,
+        "path_monotone": 1,
+        "peak_live_cells": 27
+      },
+      "scalar_scheduled_grid_ops": 6045,
+      "source_cells": 26
+    }
+  },
+  "graph": {
+    "latent_graph_scores": 700,
+    "normalized_group_rows": 70,
+    "partition_grid_optima": 70,
+    "path_elasticity_enclosures": 700,
+    "uncompiled_interval_grid_optima": 70
+  },
+  "optimum": {
+    "budget_fallback_optima": 100,
+    "large_repeated_power_degree": 1,
+    "monotone_certificates": 111,
+    "multiroot_split": 1,
+    "one_root_certificates": 92,
+    "peak_evaluated": 8,
+    "valley_evaluated": 2,
+    "variable_price_grid_optima": 100
+  }
+}

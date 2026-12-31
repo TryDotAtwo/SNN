@@ -1,0 +1,81 @@
+{
+  "tests": {
+    "SAM_states": 540,
+    "archive_bytes": 384,
+    "combined_prefix_control_seconds": 0.2948732419990847,
+    "compiled_stats": {
+      "compiled_tensor_cells": 8640,
+      "direct_path_edges": 0,
+      "mode_arc_visits": 24090
+    },
+    "den_bits": 169,
+    "direct_seconds": 0.27126489900001616,
+    "direct_stats": {
+      "compiled_tensor_cells": 0,
+      "direct_path_edges": 4394,
+      "mode_arc_visits": 28756
+    },
+    "distinct_spans": 73258,
+    "exact_comparisons": 2484,
+    "plans": [
+      {
+        "B": [
+          0,
+          1,
+          2
+        ],
+        "direct_proxy": 1025935,
+        "expected_queries": 8,
+        "route": "tensor",
+        "tensor_cells": 8640,
+        "tensor_proxy": 33408
+      }
+    ],
+    "root_mass_num_bits": 191,
+    "tensor_seconds": 0.2357989150004869
+  },
+  "deterministic": {
+    "adaptive": {
+      "den_bits": 1,
+      "distinct_literals": 73346,
+      "num_bits": 528,
+      "plans": [
+        {
+          "direct_proxy": 880152,
+          "expected_queries": 4,
+          "route": "tensor",
+          "tensor_cells": 8368,
+          "tensor_proxy": 25808
+        }
+      ],
+      "prep": 0.4144270010001492,
+      "query": 0.007053938999888487,
+      "stats": {
+        "compiled_tensor_cells": 8368,
+        "direct_path_edges": 0,
+        "mode_arc_visits": 20028
+      }
+    },
+    "direct": {
+      "den_bits": 1,
+      "distinct_literals": 73346,
+      "num_bits": 528,
+      "plans": [
+        {
+          "direct_proxy": 880152,
+          "expected_queries": 4,
+          "route": "direct",
+          "tensor_cells": 8368,
+          "tensor_proxy": 25808
+        }
+      ],
+      "prep": 15.45300502200007,
+      "query": 17.551630124999065,
+      "stats": {
+        "compiled_tensor_cells": 0,
+        "direct_path_edges": 148747,
+        "mode_arc_visits": 446349
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "candidate_cells": 1413,
+    "compile_seconds": 0.1886587659992074,
+    "exact_projective_state_equal_after_each": 193,
+    "file": "warpeace_experts_direct_full.bin",
+    "greedy_observe_seconds": 0.07817367999268754,
+    "max_projective_bits": 4108,
+    "native_vector_checks": 4,
+    "scope": "same manufactured192B, matched exact sparse three-coefficient comparator; no real data",
+    "sha256": "e6a05b462e2628babd46fe4dfec443a2a31506fdf0de2d8d0e1fda6d9e70f133"
+  },
+  {
+    "candidate_cells": 1937,
+    "compile_seconds": 0.1470855309999024,
+    "exact_projective_state_equal_after_each": 193,
+    "file": "warpeace_experts_global_full.bin",
+    "greedy_observe_seconds": 0.12594463299319614,
+    "max_projective_bits": 5904,
+    "native_vector_checks": 4,
+    "scope": "same manufactured192B, matched exact sparse three-coefficient comparator; no real data",
+    "sha256": "9df2e9c06ef03c04db72b97d20509c4cd4d9a795908d55be0389996461725810"
+  },
+  {
+    "candidate_cells": 1937,
+    "compile_seconds": 0.06295280999984243,
+    "exact_projective_state_equal_after_each": 193,
+    "file": "warpeace_expert_global_refined_full.bin",
+    "greedy_observe_seconds": 0.22508969699265435,
+    "max_projective_bits": 11242,
+    "native_vector_checks": 4,
+    "scope": "same manufactured192B, matched exact sparse three-coefficient comparator; no real data",
+    "sha256": "45080b898419927b45c4837bbae358ed8629f720c91a85e8d660e10920937415"
+  }
+]

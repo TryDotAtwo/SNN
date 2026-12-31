@@ -1,0 +1,86 @@
+{
+  "bench": {
+    "dense_other": {
+      "actual_pairs": 45756,
+      "mode": "direct",
+      "query_s": 0.3863413570015837
+    },
+    "dense_selected": {
+      "active_query_weight_spread_bits": 379,
+      "actual_eligible_pairs": 45756,
+      "components": 3,
+      "direct_work_proxy": 640584,
+      "endpoint_work_proxy": 54414,
+      "enumerate": 3,
+      "fenwick_steps": 48816,
+      "mode": "endpoint",
+      "phase_length_groups": 3,
+      "prep_s": 0.008780469999692286,
+      "query_s": 0.11188014800063684,
+      "reference_visits": 28179,
+      "shape_count_work": {
+        "fenwick_steps": 5550,
+        "reference_visits": 3131,
+        "sweep": 2,
+        "weight_visits": 508
+      },
+      "shape_prep_s": 0.0028796970000257716,
+      "stored_factor_coordinates": 699,
+      "sweep": 15,
+      "weight_visits": 6960
+    },
+    "rare_selected": {
+      "actual_eligible_pairs": 0,
+      "actual_pairs": 0,
+      "direct_work_proxy": 0,
+      "endpoint_work_proxy": 3315,
+      "mode": "direct",
+      "query_s": 0.000005583000529441051,
+      "shape_count_work": {
+        "empty": 1,
+        "fenwick_steps": 0,
+        "reference_visits": 0,
+        "weight_visits": 0
+      },
+      "shape_prep_s": 0.0004165380014455877
+    },
+    "scope": "synthetic exact compiler cost, not natural quality"
+  },
+  "controls": {
+    "cycle_factor_checks": 2,
+    "rational_mass_and_moment_controls": 22752,
+    "tied": {
+      "adjacent_signs": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "expected_tied_feature": "3/2",
+      "new_coefficient": 0,
+      "new_true_product": "1/32",
+      "old_coefficient": 0,
+      "old_true_product": "1/32",
+      "scope": "tiny exact latent capture learning correctness; not natural quality"
+    },
+    "wall_s": 0.7304447979986435,
+    "displaced_initial": {
+      "old_coefficient": -3,
+      "new_coefficient": 0,
+      "expected_tied_feature": "10/9",
+      "old_true_product": "64/59049",
+      "new_true_product": "1/32",
+      "adjacent_signs": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "scope": "tiny exact latent capture learning correctness; not natural quality"
+    }
+  }
+}

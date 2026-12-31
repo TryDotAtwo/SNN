@@ -1,0 +1,24 @@
+{
+  "K": 756,
+  "T": 262144,
+  "range": [
+    -43,
+    62
+  ],
+  "cap": 1937,
+  "base_bits": 730098.8782803691,
+  "simple": {
+    "e": 4,
+    "loss": 663497.2775509236,
+    "wire": 8
+  },
+  "adapt": {
+    "e": 4,
+    "loss": 662007.4066626264,
+    "wire": 108,
+    "overrides": 25,
+    "price": 662871.4066626264
+  },
+  "fit_sec": 1.5147784529999626,
+  "scope": "all integer dyadic exponents allowed by 128-bit resource bound; float rank only, exact certificate to follow"
+}

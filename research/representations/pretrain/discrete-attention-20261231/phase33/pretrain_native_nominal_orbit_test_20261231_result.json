@@ -1,0 +1,26 @@
+{
+  "controls": 25,
+  "cap_controls": 25,
+  "posterior_edit_controls": 11,
+  "mean_colors": 3.8,
+  "benchmark": {
+    "atoms": 34,
+    "colors": 3,
+    "quotient": {
+      "prep_s": 0.00015529200027231127,
+      "run_s": 0.0016234590002568439,
+      "peak_retained_frontier": 9,
+      "state_visits": 15,
+      "state_cache": 15,
+      "allocations": 47
+    },
+    "direct": {
+      "prep_s": 0.00009610699999029748,
+      "run_s": 0.25522504999935336,
+      "peak": 799,
+      "state_visits": 1296,
+      "allocations": 18749
+    },
+    "accept": "1/32"
+  }
+}

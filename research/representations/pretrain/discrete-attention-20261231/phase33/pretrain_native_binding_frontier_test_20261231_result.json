@@ -1,0 +1,20 @@
+{
+  "generic_DAG_cases": 45,
+  "cap_controls": 90,
+  "exact_tied_edit_controls": 90,
+  "posterior_single_edge_controls": 41,
+  "raw_prefix_STOP_consistency_controls": 54,
+  "structural_control": {
+    "binders": 9,
+    "names": 18,
+    "projected_full_s": 0.0007952380001370329,
+    "unprojected_full_s": 0.04077548699933686,
+    "projected_visits": 28,
+    "full_visits": 2045,
+    "projected_work": 54,
+    "full_work": 3066,
+    "projected_peak": 2,
+    "full_peak": 512,
+    "likelihood": "1/9033331507200"
+  }
+}

@@ -1,0 +1,270 @@
+[
+  {
+    "kind": "MOMENT_CHECK",
+    "abs_errors": [
+      6.661338147750939e-16,
+      2.6645352591003757e-15,
+      2.220446049250313e-15,
+      2.220446049250313e-15,
+      2.220446049250313e-16
+    ]
+  },
+  {
+    "kind": "SOURCE",
+    "raw_size": 717782,
+    "raw_sha256": "b167ce5e348bf805dfe4355dff2eae5c2e522b11cce003a6f98bb65a753bbc69",
+    "body_size": 698014,
+    "body_sha256": "4bc161f81a93d571ea07e732c6cc1526a3e291f9a6e2a678ceb1a382b653e741",
+    "base_sha256": "b47a6d01cf3c328fa33d024091a9a575a89efdf0a1b1718c2678d26345b06f8b",
+    "fit_sha256": "8797adef939418ee8e9181369ae1dcee4df7f1edef0fe501ad11050e8624bbd4",
+    "base_bytes": 262144,
+    "fit_bytes": 16384,
+    "url": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt"
+  },
+  {
+    "kind": "BASE",
+    "wire": 1710473,
+    "cp_sha256": "607cbb1b634ad8ec7991315174c324a7acf271c2ec291d75483c4a4dc4592e2f",
+    "blend": 57,
+    "contexts": 373440,
+    "depth": 97,
+    "stat_nats": 28657.24962798784,
+    "adaptive_nats": 40683.22353694715,
+    "mixed_nats": 24737.21160763847,
+    "max_context": 38,
+    "online_contexts_peak": 19754,
+    "wall": 11.653239023999049
+  },
+  {
+    "kind": "GRAPH",
+    "positive_any_length_edges": 61626,
+    "starts": 16384,
+    "all_span_old_matching_starts": 2262307,
+    "all_possible_start_positions": 33546240,
+    "direct_available_starts": 16167,
+    "wall": 19.477481148998777
+  },
+  {
+    "kind": "DIRECT",
+    "family": "direct",
+    "q": [
+      228,
+      23,
+      2,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "h": [
+      237,
+      0
+    ],
+    "loss": 24510.250138600815,
+    "wire": 9,
+    "cp_b64": "VVNBMRcCAgHt",
+    "cp_sha256": "eea4601cd98c9875ea032ed3c5ac68634a82b6c7fd5174e0bfebe1734f864f9d",
+    "iterations": 12,
+    "stop_reason": "wall",
+    "fit_sec": 30.12389026799974,
+    "last_posterior": {
+      "global_expected_bytes": 0,
+      "global_len_ge8": 0,
+      "global_native_events": 0,
+      "suffix_expected_bytes": 1807.1818865089358
+    }
+  },
+  {
+    "kind": "COMBINED",
+    "family": "combined",
+    "q": [
+      223,
+      9,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3
+    ],
+    "h": [
+      177,
+      236
+    ],
+    "loss": 24500.912513305673,
+    "wire": 23,
+    "cp_b64": "R1NBMQkCAgEBAQEBAQEBAQECAgMDsew=",
+    "cp_sha256": "90ffb33f3686927dd691fc5a459377669cfe939396ccaec1f66cb3f6d1e715e1",
+    "iterations": 14,
+    "stop_reason": "wall",
+    "fit_sec": 41.78143542900034,
+    "last_posterior": {
+      "global_expected_bytes": 911.2120105597884,
+      "global_len_ge8": 0.000048072946481908036,
+      "global_native_events": 841.5149300809883,
+      "suffix_expected_bytes": 1143.1896517403857
+    }
+  },
+  {
+    "kind": "MOMENT",
+    "baseline_loss": 24500.912513305673,
+    "queries_with_repeat_key": 16167,
+    "actual_feature_candidates": 481,
+    "terminal_latent_start_cells": 2711,
+    "global_posterior": {
+      "global_expected_bytes": 905.6272244206544,
+      "global_len_ge8": 0.00002454335130400259,
+      "global_native_events": 842.3885947098406,
+      "suffix_expected_bytes": 1144.1751751121278
+    },
+    "content_tangent_paid_candidates": 1,
+    "query_specific_dominates_both_slopes_and_price": 0,
+    "strongest_top10": [
+      {
+        "pattern_hex": "20",
+        "length": 1,
+        "query_sites": 10349,
+        "content_slope_nats": -57.974943888387585,
+        "unconditional_slope_nats": -61.47080389445205,
+        "gate_slope_nats": -95.7987997351844,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": 13.613524332551087,
+        "prior_q": 121.14518754812431,
+        "posterior_q": 37.50502350453162
+      },
+      {
+        "pattern_hex": "65",
+        "length": 1,
+        "query_sites": 5103,
+        "content_slope_nats": -7.695465278598679,
+        "unconditional_slope_nats": -14.166801034454837,
+        "gate_slope_nats": -52.69767353716186,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": -36.665954277237816,
+        "prior_q": 35.283956722180626,
+        "posterior_q": 24.181747127413107
+      },
+      {
+        "pattern_hex": "74",
+        "length": 1,
+        "query_sites": 3927,
+        "content_slope_nats": -5.9553038131132885,
+        "unconditional_slope_nats": -8.464577784062719,
+        "gate_slope_nats": -39.59873710793989,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": -38.40611574272321,
+        "prior_q": 19.23797583497089,
+        "posterior_q": 10.646288556805214
+      },
+      {
+        "pattern_hex": "61",
+        "length": 1,
+        "query_sites": 3178,
+        "content_slope_nats": -3.7871590126108305,
+        "unconditional_slope_nats": 0.24156658633122685,
+        "gate_slope_nats": -38.61846377708918,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": -40.57426054322567,
+        "prior_q": 13.15758148062172,
+        "posterior_q": 7.693865954070132
+      },
+      {
+        "pattern_hex": "6e",
+        "length": 1,
+        "query_sites": 2772,
+        "content_slope_nats": -2.7848787084217923,
+        "unconditional_slope_nats": -5.778870233072634,
+        "gate_slope_nats": -18.62273507822183,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": -41.576540847414705,
+        "prior_q": 12.12946925927096,
+        "posterior_q": 8.11173855715358
+      },
+      {
+        "pattern_hex": "68",
+        "length": 1,
+        "query_sites": 3232,
+        "content_slope_nats": -2.252022262595981,
+        "unconditional_slope_nats": -9.324963269905767,
+        "gate_slope_nats": -41.49635758941052,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": -42.10939729324052,
+        "prior_q": 12.309341129645237,
+        "posterior_q": 9.060359779426472
+      },
+      {
+        "pattern_hex": "6f",
+        "length": 1,
+        "query_sites": 3313,
+        "content_slope_nats": -2.15511775959668,
+        "unconditional_slope_nats": 0.2710395303066957,
+        "gate_slope_nats": -36.71464653742173,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": -42.20630179623982,
+        "prior_q": 16.68791263942409,
+        "posterior_q": 13.578734935122228
+      },
+      {
+        "pattern_hex": "69",
+        "length": 1,
+        "query_sites": 2294,
+        "content_slope_nats": -1.802194043865397,
+        "unconditional_slope_nats": 9.857350944119812,
+        "gate_slope_nats": -26.00336173857598,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": -42.5592255119711,
+        "prior_q": 7.770739572740663,
+        "posterior_q": 5.170723162936428
+      },
+      {
+        "pattern_hex": "6d",
+        "length": 1,
+        "query_sites": 1087,
+        "content_slope_nats": 1.7093830237903846,
+        "unconditional_slope_nats": 6.829567535826748,
+        "gate_slope_nats": -10.762834816806267,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": -42.65203653204611,
+        "prior_q": 2.8103167886527416,
+        "posterior_q": 5.276435200054911
+      },
+      {
+        "pattern_hex": "6c",
+        "length": 1,
+        "query_sites": 1257,
+        "content_slope_nats": -1.4739087325768787,
+        "unconditional_slope_nats": 8.194624683537373,
+        "gate_slope_nats": -17.705158271644425,
+        "wire_bytes": 8,
+        "one_step_EM_tangent_net": -42.88751082325962,
+        "prior_q": 4.344439967380495,
+        "posterior_q": 2.218039148168895
+      }
+    ],
+    "whole_moment_sec": 15.043078607999632,
+    "scope": "neutral EM gradient/one-coordinate tangent only, not full candidate marginal fit or universal impossibility",
+    "wall_total": 106.4314997549991,
+    "peak_RSS_KiB": 361604
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "matrix_cases": 160,
+  "possible_cases": 128,
+  "min_bound_cap_controls": 384,
+  "constraint_variant_controls": 128,
+  "unbounded_identification_controls": 640,
+  "cost_budget_identification_controls": 1280,
+  "physical_wire_minimum_controls": 256,
+  "slot_allocation_controls": 100,
+  "exact_injection_draw_sequences": 60
+}
