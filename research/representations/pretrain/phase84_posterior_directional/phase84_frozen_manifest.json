@@ -1,0 +1,21 @@
+{
+  "scope": "source and all comparator freezes before official body retrieval",
+  "utc": "2026-12-31T18:12:36Z",
+  "files": {
+    "phase84_rectangle_test.py": "8c035c1465d95b9123d33163ff344635f2974e26efa287f57e20a6aff5b68494",
+    "phase84_prereg.md": "b95e37e33606b0e8cb65946f56c201d2853c5cc6f85a122d097f70d68d4fc7af",
+    "phase84_rectangle_model.py": "915c93abcb3bdd347565b9e40037e095c8d321759193647022b0f5e0fed30aff",
+    "phase84_rectangle_proposal.py": "bcb64f1a7f4992dbb12e59b58b411a41a848dda2d73a052fb00e56c9eee1c703",
+    "phase84_rectangle_proposal.json": "4c31c586a7e75156cc4d27e059e85c76b54acbaf69d9f5e05096ba84637af153",
+    "phase84_rectangle_fit.py": "77d8c1288eb31048da198b14fea186981e2a11ffa823a008872b42dd8503d517",
+    "phase84_rectangle_fit_result.json": "1c0482febbbb67ec82f8e27440bff735c90e7baa9e554574f6885af520c7e5a9",
+    "phase84_preliminary_selected.bin": "34bbd8fc1af941ab482a62e604dad08261b5b9c3c3913435044ab5e1e768354c",
+    "phase83_split_fit_result.json": "8fb41be39001219bf6249022c8e329ad14198c552f6dd53cb76d92456d2588c7",
+    "phase83_source_lift_result.json": "d4fd40d815542dbccf3b96d620dd945698da1570d27e2476451421024bce1c1c",
+    "phase83_lift_matrix.npy": "61dcb026379cc40175b7f22ca8dca652d074ec82b891348888ca977542ee7183",
+    "phase79_context_attention_selected.bin": "12938dd3bfeebbfc90e3c86b77897c73fa5ef483c2cb0eef7cdf61c28282ac4e",
+    "phase79_pg244_ppm_copy.bin": "3aa8a0072a1229fab4ce598095e558fa5f576304d8c5ef6e13725aba1f748774",
+    "pretrain_exposure_ledger_phase81.json": "bbfb79aad421e16a3ba2ea8678d659ed810862217d0360d0de41b0fd53a4544f",
+    "libsemantic_context_multi.so": "67afc2ee21038fe6a5ebbdf7771b7d631bc644766052d19eaa85e8c185bf05f2"
+  }
+}

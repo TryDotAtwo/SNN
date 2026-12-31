@@ -1,0 +1,187 @@
+{
+  "scope": "metadata-only provenance index, mentions not always actual exposure; inspect per-source evidence before any fresh claim",
+  "known_exposure": {
+    "SCAN official tasks.txt universe": {
+      "status": "fully exposed; block fresh split",
+      "train_unique": 16990,
+      "test_unique": 3920,
+      "evidence": [
+        "phase52_README.md",
+        "PRIORITY_REPORT.md",
+        "prereg_phase75_unknown_grammar.md"
+      ]
+    },
+    "COGS": {
+      "status": "prior project exposure, do not claim fresh before canonical sample audit"
+    },
+    "GeoQuery WASP1.0 official split-880/run-0/fold-0": {
+      "status": "train only; test not materialized",
+      "source_sha": "9aac9bbbb9dc39b739da6ddd39bfc5e251b1ace76d7e06b47de2386bd7c991e5",
+      "archive_sha": "25e5665a07bcfaa3b86d1b0f2369b6cc33fe2999f6d64d59d8c7545ebdd8405d",
+      "records": 792,
+      "distinct": 786
+    },
+    "DeepMind Mathematics": {
+      "status": "generator reused; independent sample seeds and canonical expression identities required; opaque renaming is metamorphic not novel",
+      "previous_prompt_hash_artifacts": [
+        "dm_math_phase69_combined_prompt_hashes.json",
+        "dm_math_phase69_extra_prompt_hashes.json",
+        "dm_math_phase69_fit_prompt_hashes.json",
+        "dm_math_phase69_test_prompt_hashes.json",
+        "dm_math_phase70_extra_prompt_hashes.json",
+        "dm_math_phase70_fit_prompt_hashes.json",
+        "dm_math_phase70_test_prompt_hashes.json"
+      ]
+    },
+    "CLUTRR": {
+      "status": "official corpus previously consumed; generated built-in-template shifts include distinct seeds and prompt-ID exclusions; not claim new corpus"
+    },
+    "Phase73/74 mixed raw": {
+      "status": "all source/test exposures recorded in exact manifests",
+      "manifests": [
+        "mixed_frame_phase73_frozen.json",
+        "phase74_context_frozen.json"
+      ]
+    }
+  },
+  "gutenberg_mentions": {
+    "76": [
+      "phase57_README.md",
+      "prereg_pg345.md"
+    ],
+    "98": [
+      "README_phase74.md",
+      "phase74_context_test_meta.json"
+    ],
+    "174": [
+      "phase61_README.md",
+      "phase62_README.md"
+    ],
+    "345": [
+      "phase57_README.md",
+      "prereg_causal_copy_pg1727.md",
+      "prereg_pg345.md"
+    ],
+    "1184": [
+      "phase56_README.md",
+      "phase57_README.md",
+      "prereg_causal_copy_pg1727.md",
+      "prereg_pg1184.md",
+      "prereg_pg345.md"
+    ],
+    "1497": [
+      "phase61_README.md",
+      "prereg_causal_edit.md",
+      "prereg_ppm_copy.md"
+    ],
+    "1727": [
+      "phase60_README.md",
+      "phase61_README.md",
+      "phase62_README.md",
+      "prereg_awg_pg1727.md",
+      "prereg_causal_edit.md",
+      "prereg_causal_transform.md",
+      "prereg_ppm_copy.md",
+      "prereg_wgr_raw_pg1727.md"
+    ],
+    "2600": [
+      "mixed_frame_phase73_test_meta.json"
+    ]
+  },
+  "dataset_mentions": {
+    "CLUTRR": [
+      "README_phase71.md",
+      "README_phase72.md",
+      "clutrr_phase68_README.md",
+      "clutrr_phase72_fit_meta.json",
+      "mixed_frame_phase73_test_meta.json",
+      "phase58_README.md",
+      "phase74_context_test_meta.json",
+      "prereg_clutrr_phase68_test.md",
+      "prereg_clutrr_phase71.md",
+      "prereg_clutrr_phase72.md",
+      "prereg_clutrr_raw_phase68.md",
+      "prereg_context_router_phase74_test.md",
+      "prereg_graphlog_v11.md",
+      "prereg_mixed_frame_phase73_test.md"
+    ],
+    "GraphLog": [
+      "nested_phase65_README.md",
+      "phase58_README.md",
+      "phase61_README.md",
+      "phase62_README.md",
+      "phase63_README.md",
+      "phase64_README.md",
+      "prereg_graphlog_full_training.md",
+      "prereg_graphlog_raw_role.md",
+      "prereg_graphlog_raw_schema.md",
+      "prereg_graphlog_rule1_replication.md",
+      "prereg_graphlog_v11.md",
+      "prereg_prontoqa_raw_train.md",
+      "prereg_raw_semantic_rule13.md",
+      "prereg_raw_world14_scratch.md",
+      "prereg_wca_rule12.md"
+    ],
+    "SCAN": [
+      "README_phase71.md",
+      "README_phase73.md",
+      "clutrr_phase68_README.md",
+      "phase52_README.md",
+      "phase57_README.md",
+      "phase63_README.md",
+      "phase75_scan_fit.raw.meta.json",
+      "prereg_phase75_unknown_grammar.md",
+      "prereg_phase76_geo_program.md"
+    ],
+    "DeepMind Mathematics": [
+      "README_phase69.md",
+      "README_phase70.md",
+      "prereg_clutrr_raw_phase68.md",
+      "prereg_dm_math_phase69.md"
+    ],
+    "COGS": [
+      "prereg_phase76_geo_program.md"
+    ],
+    "GeoQuery": [
+      "prereg_phase76_geo_program.md"
+    ],
+    "CFQ": [
+      "prereg_phase75_unknown_grammar.md"
+    ]
+  },
+  "required_preflight": [
+    "Key by underlying dataset or official generator and edition, not split nickname.",
+    "Use evaluator-only canonical sample identity in addition to raw hash; check prior training and evaluation exposures.",
+    "Distinguish source re-evaluation, metamorphic rename, new sample of same distribution, new generator and new task.",
+    "For generated math, canonicalize expressions before opaque symbol bijection; never use old expected answers to fit.",
+    "Record source/test materialization separately and freeze model before test.",
+    "If exposure cannot be ruled out, do not advertise independent heldout."
+  ],
+  "previous_ledger_sha256": "bbfb79aad421e16a3ba2ea8678d659ed810862217d0360d0de41b0fd53a4544f",
+  "phase79_exposure": {
+    "Gutenberg 244": {
+      "status": "FIT, full raw body",
+      "bytes": 248996,
+      "sha256": "549cb2c72ef7d6b43f22837d485b7eb5256bc0b84e4fcb6f13dc1807b0e7bd61"
+    },
+    "Gutenberg 2097": {
+      "status": "TEST scored; now exposed; never fresh again",
+      "bytes": 241408,
+      "sha256": "d6ac1059a4175f9752fe9f44d9333b79999cf1deb429f13239526628dd5bf294"
+    }
+  },
+  "phase81_exposure": {
+    "Gutenberg 1228": {
+      "status": "cross-author TEST scored; prefix exposed; never fresh again",
+      "bytes": 248996,
+      "sha256": "97028b3198dc597e860dd901fbbab928cf7557d791621ce26b47124a3099e1c1"
+    }
+  },
+  "phase84_exposure": {
+    "Gutenberg 1342": {
+      "status": "frozen separate-author TEST scored, no longer fresh",
+      "bytes": 248996,
+      "sha256": "45136b5aad9acbc560b194b48ace2baf890e8b0554b84706e45eb1d39b766535"
+    }
+  }
+}

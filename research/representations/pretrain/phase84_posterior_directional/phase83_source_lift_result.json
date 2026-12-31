@@ -1,0 +1,98 @@
+{
+  "scope": "FIT only exact all-use current posterior R32 enclosures and exact grouped causal donor counts; FP midpoint derivative proposal, not exact acceptance",
+  "source_sha": "549cb2c72ef7d6b43f22837d485b7eb5256bc0b84e4fcb6f13dc1807b0e7bd61",
+  "model_sha": "12938dd3bfeebbfc90e3c86b77897c73fa5ef483c2cb0eef7cdf61c28282ac4e",
+  "posterior": {
+    "absolute": [
+      [
+        10955440734108999458,
+        -568949
+      ],
+      [
+        10955440734109654945,
+        -568949
+      ]
+    ],
+    "raw": [
+      [
+        13699885522929018179,
+        10535
+      ],
+      [
+        13699885522930214025,
+        10535
+      ]
+    ],
+    "relative_original": [
+      [
+        12120793680383903208,
+        5819
+      ],
+      [
+        12120793680385635203,
+        5819
+      ]
+    ],
+    "complete": [
+      [
+        14698278681600133526,
+        10534
+      ],
+      [
+        14698278681601666160,
+        10534
+      ]
+    ],
+    "censor": [
+      [
+        12701492364257670370,
+        10534
+      ],
+      [
+        12701492364258994773,
+        10534
+      ]
+    ],
+    "bytes": 248996,
+    "records": 1724369,
+    "channels": 1,
+    "old_runs": 1335064,
+    "terms": 1724382,
+    "wide_ratios": 0,
+    "named": 23903752,
+    "backward_seconds": 0.377506046,
+    "forward_seconds": 0.363872909,
+    "total_seconds": 0.741379023
+  },
+  "export": {
+    "bytes": 248996,
+    "records": 1724369,
+    "named": 81075400,
+    "counts": 0,
+    "arc_posterior": 0,
+    "seconds": 0.230290019
+  },
+  "lift": {
+    "positions": 248996,
+    "lengths": 16,
+    "rank_rows": 2259376,
+    "group_slots": 2504240,
+    "positive_visits": 18160950,
+    "den_updates": 3983784,
+    "strict_visits": 11553,
+    "named_peak": 48333572,
+    "seconds": 0.881553046
+  },
+  "resident_bound": 167753556,
+  "shape": [
+    256,
+    256
+  ],
+  "lambda_complete_entries": 1724369,
+  "nonzero": 7951,
+  "diagonal_sum": -0.0023719103112390333,
+  "maxdiag": 0.0017849381201164448,
+  "mindiag": -0.0013500088849615491,
+  "elapsed_s": 4.435687669996696,
+  "peak_rss_kib": 225980
+}

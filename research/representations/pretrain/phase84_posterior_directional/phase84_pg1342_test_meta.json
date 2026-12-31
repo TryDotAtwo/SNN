@@ -1,0 +1,9 @@
+{
+  "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+  "source": "Pride and Prejudice by Jane Austen",
+  "artifact_sha": "db9ada266958b1876bb95abedc2e9531813daafcb2ff9c6cf1218d1bfe856883",
+  "body_bytes": 752487,
+  "test_bytes": 248996,
+  "raw_sha": "45136b5aad9acbc560b194b48ace2baf890e8b0554b84706e45eb1d39b766535",
+  "scope": "frozen independent author test first body prefix"
+}
