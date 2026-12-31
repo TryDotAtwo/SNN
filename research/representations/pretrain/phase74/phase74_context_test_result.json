@@ -1,0 +1,367 @@
+{
+  "scope": "fresh continuous raw likelihood vs shared base, causal context routing vs frozen uniform, native conditional diagnostics only",
+  "meta": {
+    "scope": "new independently generated official arithmetic samples, official CLUTRR built-in template shift (AMT URL unavailable), different public-domain raw text; evaluator-only unannotated tape, all Phase73 prompt IDs excluded",
+    "raw_bytes": 341170,
+    "raw_sha": "a37f77a4a74dcef9dbaf77417750b8941c5d882e6e8ec35f9b43b9d113119780",
+    "domains": {
+      "arithmetic": {
+        "bytes": 85314,
+        "chunks": 2000,
+        "strata": {
+          "test": 1000,
+          "extra": 1000
+        }
+      },
+      "composition": {
+        "bytes": 85289,
+        "chunks": 1552,
+        "strata": {
+          "test": 776,
+          "extra": 776
+        }
+      },
+      "natural": {
+        "bytes": 85253,
+        "chunks": 714,
+        "strata": {
+          "default_template_length_2": 357,
+          "default_template_length_3": 357
+        }
+      },
+      "text": {
+        "bytes": 85314,
+        "chunks": 349,
+        "strata": {
+          "plain_public_domain": 349
+        }
+      }
+    },
+    "cap_per_domain": 85314,
+    "attempts": [
+      1000,
+      1000,
+      1000,
+      1000,
+      504,
+      500
+    ],
+    "text_source": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+    "text_sha": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+    "oracle_sha": "6bcc066d1197496214ffd86013c3b93d0cb06378f0cb2b2ea4a2e9ea8e7b9907",
+    "prior_data_not_reused": true
+  },
+  "raw": {
+    "uniform": {
+      "bytes": 1024,
+      "gate": [
+        1,
+        16383
+      ],
+      "paid_gain": [
+        120210.20642580604,
+        120210.20642580627
+      ],
+      "paid_exact": [
+        "258149452622123/2147483648",
+        "516298905244247/4294967296"
+      ],
+      "raw_gain_before_fee": [
+        128258.20642580604,
+        128258.20642580627
+      ],
+      "raw_gain_bits_per_byte": [
+        0.37593635555824384,
+        0.3759363555582445
+      ]
+    },
+    "context": {
+      "bytes": 1045,
+      "gate": [
+        1,
+        16383
+      ],
+      "paid_gain": [
+        120782.5711276338,
+        120782.57112763426
+      ],
+      "paid_exact": [
+        "518757192919981/4294967296",
+        "518757192919983/4294967296"
+      ],
+      "raw_gain_before_fee": [
+        128998.5711276338,
+        128998.57112763426
+      ],
+      "raw_gain_bits_per_byte": [
+        0.378106431185725,
+        0.37810643118572634
+      ]
+    }
+  },
+  "diagnostics": {
+    "uniform": {
+      "all": {
+        "active": 7818,
+        "false_active": 3552,
+        "requested": 4266,
+        "active_at_true": 4266,
+        "positive_correct_native": 4223,
+        "certain_correct_native": 2694,
+        "native_mode_lower": 2749,
+        "native_mode_upper": 3711,
+        "mean_correct_native": 0.7491565331672266
+      },
+      "natural": {
+        "active": 714,
+        "requested": 714,
+        "active_at_true": 714,
+        "positive_correct_native": 671,
+        "certain_correct_native": 0,
+        "native_mode_lower": 55,
+        "native_mode_upper": 159,
+        "mean_correct_native": 0.10210332001595077
+      },
+      "composition": {
+        "active": 3104,
+        "false_active": 1552,
+        "requested": 1552,
+        "active_at_true": 1552,
+        "positive_correct_native": 1552,
+        "certain_correct_native": 1170,
+        "native_mode_lower": 1170,
+        "native_mode_upper": 1552,
+        "mean_correct_native": 0.8769329896907216
+      },
+      "arithmetic": {
+        "active": 4000,
+        "false_active": 2000,
+        "requested": 2000,
+        "active_at_true": 2000,
+        "positive_correct_native": 2000,
+        "certain_correct_native": 1524,
+        "native_mode_lower": 1524,
+        "native_mode_upper": 2000,
+        "mean_correct_native": 0.881
+      },
+      "natural_default_template_length_2": {
+        "requested": 357,
+        "active_at_true": 357,
+        "positive_correct_native": 341,
+        "certain_correct_native": 0,
+        "native_mode_lower": 26,
+        "native_mode_upper": 76,
+        "mean_correct_native": 0.10134482217411005
+      },
+      "natural_default_template_length_3": {
+        "requested": 357,
+        "active_at_true": 357,
+        "positive_correct_native": 330,
+        "certain_correct_native": 0,
+        "native_mode_lower": 29,
+        "native_mode_upper": 83,
+        "mean_correct_native": 0.1028618178577915
+      },
+      "composition_test": {
+        "requested": 776,
+        "active_at_true": 776,
+        "positive_correct_native": 776,
+        "certain_correct_native": 585,
+        "native_mode_lower": 585,
+        "native_mode_upper": 776,
+        "mean_correct_native": 0.8769329896907216
+      },
+      "composition_extra": {
+        "requested": 776,
+        "active_at_true": 776,
+        "positive_correct_native": 776,
+        "certain_correct_native": 585,
+        "native_mode_lower": 585,
+        "native_mode_upper": 776,
+        "mean_correct_native": 0.8769329896907216
+      },
+      "arithmetic_test": {
+        "requested": 1000,
+        "active_at_true": 1000,
+        "positive_correct_native": 1000,
+        "certain_correct_native": 756,
+        "native_mode_lower": 756,
+        "native_mode_upper": 1000,
+        "mean_correct_native": 0.878
+      },
+      "arithmetic_extra": {
+        "requested": 1000,
+        "active_at_true": 1000,
+        "positive_correct_native": 1000,
+        "certain_correct_native": 768,
+        "native_mode_lower": 768,
+        "native_mode_upper": 1000,
+        "mean_correct_native": 0.884
+      }
+    },
+    "context": {
+      "all": {
+        "active": 7818,
+        "false_active": 3552,
+        "requested": 4266,
+        "active_at_true": 4266,
+        "positive_correct_native": 4223,
+        "certain_correct_native": 2694,
+        "native_mode_lower": 3607,
+        "native_mode_upper": 3711,
+        "mean_correct_native": 0.8317901833114253
+      },
+      "natural": {
+        "active": 714,
+        "requested": 714,
+        "active_at_true": 714,
+        "positive_correct_native": 671,
+        "certain_correct_native": 0,
+        "native_mode_lower": 55,
+        "native_mode_upper": 159,
+        "mean_correct_native": 0.10210332001595077
+      },
+      "composition": {
+        "active": 3104,
+        "false_active": 1552,
+        "requested": 1552,
+        "active_at_true": 1552,
+        "positive_correct_native": 1552,
+        "certain_correct_native": 1170,
+        "native_mode_lower": 1552,
+        "native_mode_upper": 1552,
+        "mean_correct_native": 0.9925413933145892
+      },
+      "arithmetic": {
+        "active": 4000,
+        "false_active": 2000,
+        "requested": 2000,
+        "active_at_true": 2000,
+        "positive_correct_native": 2000,
+        "certain_correct_native": 1524,
+        "native_mode_lower": 2000,
+        "native_mode_upper": 2000,
+        "mean_correct_native": 0.9675454545454546
+      },
+      "natural_default_template_length_2": {
+        "requested": 357,
+        "active_at_true": 357,
+        "positive_correct_native": 341,
+        "certain_correct_native": 0,
+        "native_mode_lower": 26,
+        "native_mode_upper": 76,
+        "mean_correct_native": 0.10134482217411005
+      },
+      "natural_default_template_length_3": {
+        "requested": 357,
+        "active_at_true": 357,
+        "positive_correct_native": 330,
+        "certain_correct_native": 0,
+        "native_mode_lower": 29,
+        "native_mode_upper": 83,
+        "mean_correct_native": 0.1028618178577915
+      },
+      "composition_test": {
+        "requested": 776,
+        "active_at_true": 776,
+        "positive_correct_native": 776,
+        "certain_correct_native": 585,
+        "native_mode_lower": 776,
+        "native_mode_upper": 776,
+        "mean_correct_native": 0.9925413933145892
+      },
+      "composition_extra": {
+        "requested": 776,
+        "active_at_true": 776,
+        "positive_correct_native": 776,
+        "certain_correct_native": 585,
+        "native_mode_lower": 776,
+        "native_mode_upper": 776,
+        "mean_correct_native": 0.9925413933145892
+      },
+      "arithmetic_test": {
+        "requested": 1000,
+        "active_at_true": 1000,
+        "positive_correct_native": 1000,
+        "certain_correct_native": 756,
+        "native_mode_lower": 1000,
+        "native_mode_upper": 1000,
+        "mean_correct_native": 0.9667272727272728
+      },
+      "arithmetic_extra": {
+        "requested": 1000,
+        "active_at_true": 1000,
+        "positive_correct_native": 1000,
+        "certain_correct_native": 768,
+        "native_mode_lower": 1000,
+        "native_mode_upper": 1000,
+        "mean_correct_native": 0.9683636363636363
+      }
+    }
+  },
+  "ledger": {
+    "active": 7818,
+    "matched": 4223,
+    "matched_mass": 3548.4169220065405,
+    "masks": {
+      "1": 714,
+      "2": 4333,
+      "6": 1443,
+      "4": 1328
+    }
+  },
+  "ledger_seconds": 2.8285887660022127,
+  "native_prepare_seconds": 2.565645037997456,
+  "batch": {
+    "candidates": 2,
+    "heads": 2,
+    "ports": 12041,
+    "passive_blocks": 8489,
+    "transfer_blocks": 7,
+    "direct_blocks": 8482,
+    "positions": 341170,
+    "old_coeffs": 3213427,
+    "inverse_steps": 3232935,
+    "semantic_coeffs": 8446,
+    "propagations": 6431461,
+    "transfer_cells": 45,
+    "max_frontier": 38,
+    "named_bytes": 2335740,
+    "packet_seconds": 0.0154362,
+    "score_seconds": 1.041561709,
+    "total_seconds": 1.056998113
+  },
+  "plan": {
+    "baseline": [
+      [
+        9837079882556436555,
+        3652
+      ],
+      [
+        9837079882557212723,
+        3652
+      ]
+    ],
+    "base_inverse": [
+      [
+        10403493389651799435,
+        785471
+      ],
+      [
+        10403493389652233165,
+        785471
+      ]
+    ],
+    "raw_bytes": 341170,
+    "ppm_records": 619200,
+    "ppm_dropped": 0,
+    "ppm_capacity": 12582912,
+    "copy_events": 3213336,
+    "copy_named_peak": 89275432,
+    "ppm_seconds": 1.49460366,
+    "copy_seconds": 0.34874169,
+    "baseline_seconds": 0.71445011,
+    "total_seconds": 2.560871415
+  },
+  "seconds": 54.7796752570066
+}

@@ -1,0 +1,51 @@
+{
+  "scope": "new independently generated official arithmetic samples, official CLUTRR built-in template shift (AMT URL unavailable), different public-domain raw text; evaluator-only unannotated tape, all Phase73 prompt IDs excluded",
+  "raw_bytes": 341170,
+  "raw_sha": "a37f77a4a74dcef9dbaf77417750b8941c5d882e6e8ec35f9b43b9d113119780",
+  "domains": {
+    "arithmetic": {
+      "bytes": 85314,
+      "chunks": 2000,
+      "strata": {
+        "test": 1000,
+        "extra": 1000
+      }
+    },
+    "composition": {
+      "bytes": 85289,
+      "chunks": 1552,
+      "strata": {
+        "test": 776,
+        "extra": 776
+      }
+    },
+    "natural": {
+      "bytes": 85253,
+      "chunks": 714,
+      "strata": {
+        "default_template_length_2": 357,
+        "default_template_length_3": 357
+      }
+    },
+    "text": {
+      "bytes": 85314,
+      "chunks": 349,
+      "strata": {
+        "plain_public_domain": 349
+      }
+    }
+  },
+  "cap_per_domain": 85314,
+  "attempts": [
+    1000,
+    1000,
+    1000,
+    1000,
+    504,
+    500
+  ],
+  "text_source": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+  "text_sha": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+  "oracle_sha": "6bcc066d1197496214ffd86013c3b93d0cb06378f0cb2b2ea4a2e9ea8e7b9907",
+  "prior_data_not_reused": true
+}

@@ -1,0 +1,517 @@
+{
+  "scope": "actual continuous raw answer cylinders; directed exact half-certificates, float display means; truth offsets evaluator only; no alternate output replay; final raw paid parity",
+  "phase": 74,
+  "raw_sha": "a37f77a4a74dcef9dbaf77417750b8941c5d882e6e8ec35f9b43b9d113119780",
+  "cuts": 8533,
+  "results": {
+    "uniform": {
+      "all": {
+        "n": 4266,
+        "certified_gt_half": 2683,
+        "upper_le_half": 1583,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.718239319590431,
+          0.7182393195905367
+        ],
+        "mean_boundary_approx_interval": [
+          0.9445970497195949,
+          0.9445970497196775
+        ],
+        "answer_nll_interval": [
+          0.9072081801057253,
+          0.9072081803865303
+        ],
+        "answer_nll_exact": [
+          "16622168094353/18322330484736",
+          "8311084049749/9161165242368"
+        ]
+      },
+      "natural": {
+        "n": 714,
+        "certified_gt_half": 12,
+        "upper_le_half": 702,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.12478235914404476,
+          0.12478235914405678
+        ],
+        "mean_boundary_approx_interval": [
+          0.9074759059047889,
+          0.9074759059048431
+        ],
+        "answer_nll_interval": [
+          3.8211173040431037,
+          3.8211173043339786
+        ],
+        "answer_nll_exact": [
+          "5858931866251/1533303324672",
+          "278996755557/73014444032"
+        ]
+      },
+      "natural_default_template_length_2": {
+        "n": 357,
+        "certified_gt_half": 5,
+        "upper_le_half": 352,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.12487187603164761,
+          0.12487187603165933
+        ],
+        "mean_boundary_approx_interval": [
+          0.9088335445025649,
+          0.9088335445026192
+        ],
+        "answer_nll_interval": [
+          3.674458335655942,
+          3.6744583359416
+        ],
+        "answer_nll_exact": [
+          "402432798745/109521666048",
+          "1408514795717/383325831168"
+        ]
+      },
+      "natural_default_template_length_3": {
+        "n": 357,
+        "certified_gt_half": 7,
+        "upper_le_half": 350,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.12469284225644191,
+          0.12469284225645423
+        ],
+        "mean_boundary_approx_interval": [
+          0.9061182673070128,
+          0.9061182673070669
+        ],
+        "answer_nll_interval": [
+          3.9677762724302648,
+          3.9677762727263572
+        ],
+        "answer_nll_exact": [
+          "253491856253/63887638528",
+          "3041902275263/766651662336"
+        ]
+      },
+      "composition": {
+        "n": 1552,
+        "certified_gt_half": 1164,
+        "upper_le_half": 388,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.8453184358920263,
+          0.8453184358921446
+        ],
+        "mean_boundary_approx_interval": [
+          0.9615833421752404,
+          0.9615833421753245
+        ],
+        "answer_nll_interval": [
+          0.3109279651680575,
+          0.3109279654445439
+        ],
+        "answer_nll_exact": [
+          "2072580285687/6665789243392",
+          "1036290143765/3332894621696"
+        ]
+      },
+      "composition_test": {
+        "n": 776,
+        "certified_gt_half": 583,
+        "upper_le_half": 193,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.8458569566678853,
+          0.8458569566680036
+        ],
+        "mean_boundary_approx_interval": [
+          0.961780182138189,
+          0.9617801821382731
+        ],
+        "answer_nll_interval": [
+          0.3089722806084349,
+          0.3089722808853714
+        ],
+        "answer_nll_exact": [
+          "1029772052293/3332894621696",
+          "32180376663/104152956928"
+        ]
+      },
+      "composition_extra": {
+        "n": 776,
+        "certified_gt_half": 581,
+        "upper_le_half": 195,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.8447799151161672,
+          0.8447799151162856
+        ],
+        "mean_boundary_approx_interval": [
+          0.9613865022122917,
+          0.9613865022123758
+        ],
+        "answer_nll_interval": [
+          0.31288364972768007,
+          0.3128836500037164
+        ],
+        "answer_nll_exact": [
+          "521404116697/1666447310848",
+          "521404117157/1666447310848"
+        ]
+      },
+      "arithmetic": {
+        "n": 2000,
+        "certified_gt_half": 1507,
+        "upper_le_half": 493,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.8314900602197528,
+          0.8314900602198821
+        ],
+        "mean_boundary_approx_interval": [
+          0.9446679351158999,
+          0.9446679351159916
+        ],
+        "answer_nll_interval": [
+          0.32965606965171174,
+          0.32965606993227264
+        ],
+        "answer_nll_exact": [
+          "707931019041/2147483648000",
+          "1415862039287/4294967296000"
+        ]
+      },
+      "arithmetic_test": {
+        "n": 1000,
+        "certified_gt_half": 749,
+        "upper_le_half": 251,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.8289402293884414,
+          0.8289402293885705
+        ],
+        "mean_boundary_approx_interval": [
+          0.9446173593011425,
+          0.9446173593012341
+        ],
+        "answer_nll_interval": [
+          0.33718443600763565,
+          0.33718443628726524
+        ],
+        "answer_nll_exact": [
+          "1448196125373/4294967296000",
+          "724098063287/2147483648000"
+        ]
+      },
+      "arithmetic_extra": {
+        "n": 1000,
+        "certified_gt_half": 758,
+        "upper_le_half": 242,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.8340398910510641,
+          0.8340398910511938
+        ],
+        "mean_boundary_approx_interval": [
+          0.9447185109306572,
+          0.944718510930749
+        ],
+        "answer_nll_interval": [
+          0.32212770329578777,
+          0.32212770357728004
+        ],
+        "answer_nll_exact": [
+          "1383527950791/4294967296000",
+          "86470497/268435456"
+        ]
+      }
+    },
+    "context": {
+      "all": {
+        "n": 4266,
+        "certified_gt_half": 3533,
+        "upper_le_half": 733,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.7965430195493735,
+          0.7965430195494906
+        ],
+        "mean_boundary_approx_interval": [
+          0.9445970497195949,
+          0.9445970497196775
+        ],
+        "answer_nll_interval": [
+          0.7336597747268877,
+          0.7336597750088387
+        ],
+        "answer_nll_exact": [
+          "13442356855903/18322330484736",
+          "13442356861069/18322330484736"
+        ]
+      },
+      "natural": {
+        "n": 714,
+        "certified_gt_half": 12,
+        "upper_le_half": 702,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.12478235914404476,
+          0.12478235914405678
+        ],
+        "mean_boundary_approx_interval": [
+          0.9074759059047889,
+          0.9074759059048431
+        ],
+        "answer_nll_interval": [
+          3.8211173040431037,
+          3.8211173043339786
+        ],
+        "answer_nll_exact": [
+          "5858931866251/1533303324672",
+          "278996755557/73014444032"
+        ]
+      },
+      "natural_default_template_length_2": {
+        "n": 357,
+        "certified_gt_half": 5,
+        "upper_le_half": 352,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.12487187603164761,
+          0.12487187603165933
+        ],
+        "mean_boundary_approx_interval": [
+          0.9088335445025649,
+          0.9088335445026191
+        ],
+        "answer_nll_interval": [
+          3.674458335655942,
+          3.6744583359416
+        ],
+        "answer_nll_exact": [
+          "402432798745/109521666048",
+          "1408514795717/383325831168"
+        ]
+      },
+      "natural_default_template_length_3": {
+        "n": 357,
+        "certified_gt_half": 7,
+        "upper_le_half": 350,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.12469284225644191,
+          0.12469284225645423
+        ],
+        "mean_boundary_approx_interval": [
+          0.9061182673070128,
+          0.9061182673070669
+        ],
+        "answer_nll_interval": [
+          3.9677762724302648,
+          3.9677762727263572
+        ],
+        "answer_nll_exact": [
+          "253491856253/63887638528",
+          "3041902275263/766651662336"
+        ]
+      },
+      "composition": {
+        "n": 1552,
+        "certified_gt_half": 1542,
+        "upper_le_half": 10,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.9545192264056795,
+          0.9545192264058129
+        ],
+        "mean_boundary_approx_interval": [
+          0.9615833421752402,
+          0.9615833421753245
+        ],
+        "answer_nll_interval": [
+          0.07572599904720921,
+          0.0757259993251958
+        ],
+        "answer_nll_exact": [
+          "252386774947/3332894621696",
+          "504773551747/6665789243392"
+        ]
+      },
+      "composition_test": {
+        "n": 776,
+        "certified_gt_half": 771,
+        "upper_le_half": 5,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.9547642364622165,
+          0.9547642364623499
+        ],
+        "mean_boundary_approx_interval": [
+          0.961780182138189,
+          0.9617801821382731
+        ],
+        "answer_nll_interval": [
+          0.07377497394318386,
+          0.07377497422342073
+        ],
+        "answer_nll_exact": [
+          "245884213871/3332894621696",
+          "245884214805/3332894621696"
+        ]
+      },
+      "composition_extra": {
+        "n": 776,
+        "certified_gt_half": 771,
+        "upper_le_half": 5,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.9542742163491427,
+          0.954274216349276
+        ],
+        "mean_boundary_approx_interval": [
+          0.9613865022122917,
+          0.9613865022123758
+        ],
+        "answer_nll_interval": [
+          0.07767702415123456,
+          0.07767702442697086
+        ],
+        "answer_nll_exact": [
+          "258889336023/3332894621696",
+          "129444668471/1666447310848"
+        ]
+      },
+      "arithmetic": {
+        "n": 2000,
+        "certified_gt_half": 1979,
+        "upper_le_half": 21,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.9137720387935823,
+          0.9137720387937243
+        ],
+        "mean_boundary_approx_interval": [
+          0.9446679351158999,
+          0.9446679351159916
+        ],
+        "answer_nll_interval": [
+          0.14199404668842908,
+          0.14199404697027057
+        ],
+        "answer_nll_exact": [
+          "1219719573507/8589934592000",
+          "152464946991/1073741824000"
+        ]
+      },
+      "arithmetic_test": {
+        "n": 1000,
+        "certified_gt_half": 989,
+        "upper_le_half": 11,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.9130327856335535,
+          0.9130327856336955
+        ],
+        "mean_boundary_approx_interval": [
+          0.9446173593011425,
+          0.9446173593012341
+        ],
+        "answer_nll_interval": [
+          0.1447914376736153,
+          0.14479143795580604
+        ],
+        "answer_nll_exact": [
+          "621874489549/4294967296000",
+          "621874490761/4294967296000"
+        ]
+      },
+      "arithmetic_extra": {
+        "n": 1000,
+        "certified_gt_half": 990,
+        "upper_le_half": 10,
+        "unresolved_half": 0,
+        "mean_probability_approx_interval": [
+          0.9145112919536109,
+          0.914511291953753
+        ],
+        "mean_boundary_approx_interval": [
+          0.9447185109306572,
+          0.944718510930749
+        ],
+        "answer_nll_interval": [
+          0.13919665570324286,
+          0.13919665598473513
+        ],
+        "answer_nll_exact": [
+          "298922541979/2147483648000",
+          "597845085167/4294967296000"
+        ]
+      }
+    }
+  },
+  "final_parity": {
+    "uniform": {
+      "final_paid_interval": [
+        120210.20642580604,
+        120210.20642580627
+      ],
+      "prior_final_paid_interval": [
+        120210.20642580604,
+        120210.20642580627
+      ],
+      "parity_overlap": true,
+      "active": 7818,
+      "native_prefix_terms": 4223,
+      "prefix_wire_bytes": 415140
+    },
+    "context": {
+      "final_paid_interval": [
+        120782.5711276338,
+        120782.57112763426
+      ],
+      "prior_final_paid_interval": [
+        120782.5711276338,
+        120782.57112763426
+      ],
+      "parity_overlap": true,
+      "active": 7818,
+      "native_prefix_terms": 4223,
+      "prefix_wire_bytes": 415140
+    }
+  },
+  "ledger_seconds": 2.170661051000934,
+  "native_prepare_seconds": 2.1888473719955073,
+  "cut_prepare": {
+    "horizon": 341170,
+    "cuts": 8533,
+    "potential_pairs": 315684,
+    "strict_positive": 61106,
+    "aligned": 0,
+    "direct_blocks": 1785,
+    "reverse_blocks": 320,
+    "direct_tests": 1501643,
+    "direct_byte_upper": 6168347,
+    "reverse_byte_tests": 618751,
+    "reverse_onsets": 16723,
+    "named_peak": 2546152,
+    "named_retained": 2447392,
+    "seconds": 0.03584777
+  },
+  "cut_score": {
+    "candidates": 2,
+    "cuts": 8533,
+    "horizon": 341170,
+    "ports": 4223,
+    "old_complete": 3213422,
+    "old_strict": 61106,
+    "semantic_complete": 8446,
+    "semantic_strict": 0,
+    "inverse_steps": 3232935,
+    "propagations": 6557502,
+    "named_peak": 6334336,
+    "packet_seconds": 0.007293168,
+    "score_seconds": 0.745659816,
+    "total_seconds": 0.752953646
+  },
+  "seconds": 13.108526839998376
+}
