@@ -1,0 +1,425 @@
+{
+  "cp_sha": "ffbf09fb797c2f956514e821f505344ec6aa25ffcf86b0101e60a2b999fd15d8",
+  "trace_sha": "2f0a7c8e6e3755bb6689528956f6205cb5552bc39811db209cb8a3d564a81e80",
+  "fit_rows": 6044,
+  "with_stored_program": 5241,
+  "bank_entries": 4476,
+  "donor_program_bank_used": 4476,
+  "both": {
+    "individual_equals_merged": 5085
+  },
+  "individual": {
+    "one_slot_finite_divergence": 1157,
+    "equal_value_group_finite_divergence": 546,
+    "cases": 5241,
+    "syntactic_tie": 1233,
+    "syntactically_single": 4008,
+    "one_slot_cases_with_probe": 1228,
+    "one_slot_eligible_interventions": 10549,
+    "one_slot_max_states": 209,
+    "one_slot_evaluated_probes": 3992,
+    "one_slot_example": {
+      "qs": [
+        "10",
+        "10"
+      ],
+      "edited_positions": [
+        0
+      ],
+      "increment": "1",
+      "factual": "9",
+      "two_values": [
+        "9",
+        "10"
+      ],
+      "program": [
+        2,
+        [
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              [
+                [
+                  "q",
+                  0
+                ],
+                [
+                  "q",
+                  1
+                ]
+              ],
+              [
+                [
+                  "c",
+                  "1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "assignments": [
+        [
+          [
+            [
+              "q",
+              1
+            ],
+            [
+              "c",
+              "1"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "q",
+              0
+            ],
+            [
+              "c",
+              "1"
+            ]
+          ]
+        ]
+      ]
+    },
+    "one_slot_two_nonnegative_integer_results": 999,
+    "one_slot_undefined_encountered_lower_bound": 14,
+    "equal_value_group_cases_with_probe": 1228,
+    "equal_value_group_eligible_interventions": 8468,
+    "equal_value_group_max_states": 58,
+    "equal_value_group_evaluated_probes": 5995,
+    "equal_value_group_example": {
+      "qs": [
+        "10",
+        "5"
+      ],
+      "edited_positions": [
+        0
+      ],
+      "increment": "1",
+      "factual": "5",
+      "two_values": [
+        "5",
+        "6"
+      ],
+      "program": [
+        2,
+        [
+          [
+            [
+              3,
+              0,
+              1
+            ],
+            [
+              [
+                [
+                  "q",
+                  1
+                ]
+              ],
+              [
+                [
+                  "c",
+                  "2"
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              [
+                [
+                  "q",
+                  0
+                ],
+                [
+                  "r",
+                  0
+                ]
+              ],
+              [
+                [
+                  "q",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "assignments": [
+        [
+          [
+            [
+              "q",
+              1
+            ],
+            [
+              "c",
+              "2"
+            ]
+          ],
+          [
+            [
+              "r",
+              0
+            ],
+            [
+              "q",
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "q",
+              1
+            ],
+            [
+              "c",
+              "2"
+            ]
+          ],
+          [
+            [
+              "q",
+              0
+            ],
+            [
+              "q",
+              1
+            ]
+          ]
+        ]
+      ]
+    },
+    "equal_value_group_two_nonnegative_integer_results": 456,
+    "equal_value_group_undefined_encountered_lower_bound": 15
+  },
+  "merged": {
+    "one_slot_finite_divergence": 1003,
+    "equal_value_group_finite_divergence": 500,
+    "cases": 5241,
+    "syntactic_tie": 1079,
+    "syntactically_single": 4162,
+    "one_slot_cases_with_probe": 1074,
+    "one_slot_eligible_interventions": 9383,
+    "one_slot_max_states": 209,
+    "one_slot_evaluated_probes": 3618,
+    "one_slot_example": {
+      "qs": [
+        "10",
+        "10"
+      ],
+      "edited_positions": [
+        0
+      ],
+      "increment": "1",
+      "factual": "9",
+      "two_values": [
+        "9",
+        "10"
+      ],
+      "program": [
+        2,
+        [
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              [
+                [
+                  "q",
+                  0
+                ],
+                [
+                  "q",
+                  1
+                ]
+              ],
+              [
+                [
+                  "c",
+                  "1"
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "assignments": [
+        [
+          [
+            [
+              "q",
+              1
+            ],
+            [
+              "c",
+              "1"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "q",
+              0
+            ],
+            [
+              "c",
+              "1"
+            ]
+          ]
+        ]
+      ]
+    },
+    "one_slot_two_nonnegative_integer_results": 860,
+    "one_slot_undefined_encountered_lower_bound": 13,
+    "equal_value_group_cases_with_probe": 1074,
+    "equal_value_group_eligible_interventions": 7557,
+    "equal_value_group_max_states": 58,
+    "equal_value_group_evaluated_probes": 5305,
+    "equal_value_group_two_nonnegative_integer_results": 414,
+    "equal_value_group_undefined_encountered_lower_bound": 14,
+    "equal_value_group_example": {
+      "qs": [
+        "10",
+        "5"
+      ],
+      "edited_positions": [
+        0
+      ],
+      "increment": "1",
+      "factual": "5",
+      "two_values": [
+        "5",
+        "6"
+      ],
+      "program": [
+        2,
+        [
+          [
+            [
+              3,
+              0,
+              1
+            ],
+            [
+              [
+                [
+                  "q",
+                  1
+                ]
+              ],
+              [
+                [
+                  "c",
+                  "2"
+                ]
+              ]
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              [
+                [
+                  "q",
+                  0
+                ],
+                [
+                  "r",
+                  0
+                ]
+              ],
+              [
+                [
+                  "q",
+                  1
+                ]
+              ]
+            ]
+          ]
+        ]
+      ],
+      "assignments": [
+        [
+          [
+            [
+              "q",
+              1
+            ],
+            [
+              "c",
+              "2"
+            ]
+          ],
+          [
+            [
+              "r",
+              0
+            ],
+            [
+              "q",
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "q",
+              1
+            ],
+            [
+              "c",
+              "2"
+            ]
+          ],
+          [
+            [
+              "q",
+              0
+            ],
+            [
+              "q",
+              1
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  "paired_transition": {
+    "one_slot:(False, False)": 4084,
+    "equal_value_group:(False, False)": 4695,
+    "one_slot:(True, False)": 154,
+    "equal_value_group:(True, False)": 46,
+    "one_slot:(True, True)": 1003,
+    "equal_value_group:(True, True)": 500
+  },
+  "seconds": 7.528011572000196,
+  "peak_rss_kib": 199752
+}

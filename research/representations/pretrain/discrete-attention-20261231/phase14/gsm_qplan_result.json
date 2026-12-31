@@ -1,0 +1,33 @@
+{
+  "fit_docs": 6044,
+  "dev_docs": 1429,
+  "dev_target_unparsed": 0,
+  "fit_plans": 5241,
+  "bank": 4476,
+  "features": 110494,
+  "bytes": 1492167,
+  "sha256": "ffbf09fb797c2f956514e821f505344ec6aa25ffcf86b0101e60a2b999fd15d8",
+  "coverage": {
+    "majority": 1429,
+    "bag_literal": 1429,
+    "order_literal": 1429,
+    "count_literal": 1429,
+    "matched_program_donor_literal": 1429,
+    "count_simple": 1429,
+    "program_only": 1172,
+    "program_or_literal": 1429,
+    "program_matched_fallback": 1429
+  },
+  "correct": {
+    "majority": 32,
+    "bag_literal": 24,
+    "order_literal": 28,
+    "count_literal": 28,
+    "matched_program_donor_literal": 30,
+    "count_simple": 40,
+    "program_only": 62,
+    "program_or_literal": 70,
+    "program_matched_fallback": 66
+  },
+  "seconds": 82.39373878200013
+}

@@ -1,0 +1,34 @@
+{
+  "fit_donors": 5241,
+  "qp1_sha": "ffbf09fb797c2f956514e821f505344ec6aa25ffcf86b0101e60a2b999fd15d8",
+  "trace_sha": "2f0a7c8e6e3755bb6689528956f6205cb5552bc39811db209cb8a3d564a81e80",
+  "stats": {
+    "one_slot": {
+      "cases": 5241,
+      "generic_same_easy_unique": 4162,
+      "local_witness": 1003,
+      "generic_different": 1003,
+      "symbolic_cases": 76,
+      "peak_states": 3,
+      "symbolic_state_steps": 343,
+      "generic_same_field_proven": 76
+    },
+    "equal_value_group": {
+      "cases": 5241,
+      "generic_same_easy_unique": 4162,
+      "symbolic_cases": 579,
+      "peak_states": 2,
+      "symbolic_state_steps": 2118,
+      "generic_same_field_proven": 579,
+      "local_witness": 500,
+      "generic_different": 500
+    }
+  },
+  "examples": {
+    "one_slot": {},
+    "equal_value_group": {}
+  },
+  "field_cache_summaries": "CacheInfo(hits=74, misses=581, maxsize=None, currsize=581)",
+  "seconds": 11.061131858999943,
+  "maxrss_KiB": 235240
+}

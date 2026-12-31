@@ -1,0 +1,101 @@
+{
+  "eval_sha": "37ae18e000fb8f4bd3c25df56f173ca04aa76c97dc1ec7a45ad76b3f030d2263",
+  "bytes": 65536,
+  "D": 4,
+  "results": {
+    "base": {
+      "ll": -144985.60898022144,
+      "bpb": 3.191681199280271,
+      "clipped_ll": -144985.60898022144,
+      "clipped_bpb": 3.191681199280271,
+      "old_write_positions": 0,
+      "old_positions_with_changed_distribution": 0,
+      "old_write_gain_nat": 0,
+      "page_old_write_gains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observed_state_bit_pairs": 38,
+      "wire": 2456
+    },
+    "cal": {
+      "ll": -144964.5110839014,
+      "bpb": 3.191216754846767,
+      "clipped_ll": -144964.5110839014,
+      "clipped_bpb": 3.191216754846767,
+      "old_write_positions": 0,
+      "old_positions_with_changed_distribution": 0,
+      "old_write_gain_nat": 0,
+      "page_old_write_gains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "observed_state_bit_pairs": 38,
+      "wire": 2470
+    },
+    "full": {
+      "ll": -144574.8854080413,
+      "bpb": 3.182639621204702,
+      "clipped_ll": -144486.40352799432,
+      "clipped_bpb": 3.180691800624375,
+      "old_write_positions": 41923,
+      "old_positions_with_changed_distribution": 1362,
+      "old_write_gain_nat": -88.48188004783236,
+      "page_old_write_gains": [
+        -10.560330355252436,
+        -7.405712116973341,
+        -3.4531678526999814,
+        -1.3524558907652349,
+        -8.667884374810487,
+        -1.7722444013134844,
+        -10.546935665941035,
+        -5.470205592156681,
+        1.565955347315695,
+        -1.3388418290049362,
+        -6.024856299166109,
+        -2.940510609377548,
+        -6.444551536927092,
+        -8.12565318947922,
+        -8.833888457994727,
+        -7.110597223286538
+      ],
+      "observed_state_bit_pairs": 73,
+      "wire": 2488
+    },
+    "suffix": {
+      "ll": -140016.90971256743,
+      "avg_bpb": 3.082301350142193,
+      "all_normalized": true,
+      "max_total_mass_bits": 17,
+      "wire": 2484
+    }
+  }
+}

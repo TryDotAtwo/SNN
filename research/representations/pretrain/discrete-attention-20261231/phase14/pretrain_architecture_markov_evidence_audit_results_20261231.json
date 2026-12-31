@@ -1,0 +1,13 @@
+[
+  {
+    "hessian_direction": 39.63593803577578,
+    "independent_fourth_order_fd": 39.63593789245473,
+    "absolute_difference": 1.4332105280345786e-7
+  },
+  {
+    "exact_path_certificates": 364,
+    "exact_local_normalizers": 121,
+    "raw_ratio_min": "66/73",
+    "raw_ratio_max": "80/73"
+  }
+]

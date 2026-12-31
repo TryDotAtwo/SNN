@@ -1,0 +1,30 @@
+{
+  "exhaustive": {
+    "problems": 30,
+    "cost_and_policy_checks": 6138
+  },
+  "machine": {
+    "train_stream_ll": -142860.27093192821,
+    "train_direct_gap_nat": 382.8888337094395,
+    "internal_error": 6.410459718608763e-9,
+    "train_pairs": 70,
+    "reachable_pairs": 82,
+    "both_at_same_base_state": 41,
+    "readout_contrast_distinct": true,
+    "unrestricted_cycle": {
+      "state": 0,
+      "cycle_byte_ids": [
+        0
+      ],
+      "length": 1
+    },
+    "cycle_from_individually_observed_arcs": {
+      "state": 0,
+      "cycle_byte_ids": [
+        103,
+        104
+      ],
+      "length": 2
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "operation_raw_byte_ids": [
+    47,
+    59
+  ],
+  "compiled_cp_bytes": 2021,
+  "same_kernel_materialized_bytes": 2515,
+  "compiled_stdlib_startup_seconds": 0.09758809499999188,
+  "materialized_stdlib_startup_seconds": 0.05420821099960449,
+  "same_all_rows_and_lambda": true,
+  "lower": "35102224660506/35106220682257",
+  "upper": "35110216704008/35106220682257",
+  "lambda": [
+    "15972789959669/16046784643072",
+    "35106220682257/33902133903360"
+  ],
+  "working_potential_values": 248,
+  "actual_wire_sha": "6cc5a464bc69cbba4ef95833b86eaa6ee0bfc78d1b9377174075c3931f9afc94"
+}
