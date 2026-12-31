@@ -1,0 +1,37 @@
+[
+  {
+    "source": "first",
+    "bytes": 125,
+    "score_error": 2.842170943040401e-14,
+    "scalar_error": 0.0,
+    "norm_error": 2.3314683517128287e-15
+  },
+  {
+    "source": "second",
+    "bytes": 126,
+    "score_error": 1.1368683772161603e-13,
+    "scalar_error": 0.0,
+    "norm_error": 4.3298697960381105e-15
+  },
+  {
+    "source": "composition",
+    "bytes": 238,
+    "score_error": 0.0,
+    "scalar_error": 0.0,
+    "norm_error": 1.587618925213974e-14
+  },
+  {
+    "source": "object",
+    "bytes": 146,
+    "score_error": 5.684341886080802e-14,
+    "scalar_error": 0.0,
+    "norm_error": 1.1102230246251565e-16
+  },
+  {
+    "source": "ordinary",
+    "bytes": 2048,
+    "score_error": 4.547473508864641e-12,
+    "scalar_error": 0.0,
+    "norm_error": 0.0
+  }
+]

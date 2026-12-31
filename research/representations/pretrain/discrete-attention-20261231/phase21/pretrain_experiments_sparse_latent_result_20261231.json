@@ -1,0 +1,557 @@
+{
+  "source": {
+    "url": "https://www.gutenberg.org/cache/epub/768/pg768.txt",
+    "bytes": 693819,
+    "sha256": "e533fe750589f0421d5d744576315f5c2b9b0d69e981179ea0551bbf134c5e02",
+    "train": [
+      0,
+      262144
+    ],
+    "train_sha256": "6ee4938c777ffb5aeb029e4fc30e8b30828113e6b6e29e641f73fb5b0ccc138b",
+    "dev": [
+      327680,
+      393216
+    ],
+    "dev_sha256": "4fda7b6812ae344a56ad9fcac6513c2dcc5c770deba48190e57c63f0b11f7eae",
+    "reset_bytes": 256,
+    "wire_cap": 9330,
+    "fit_budget_seconds": 90
+  },
+  "init": {
+    "kind": "initial",
+    "hidden": 79,
+    "operators": 79,
+    "dense_entries": 507180,
+    "wire": 9325,
+    "support": [
+      1283,
+      88,
+      1259,
+      1
+    ],
+    "bits": 920422.6995683652,
+    "mdl": 995022.6995683652,
+    "init_sec": 1.7012791170000128,
+    "wall": 2.833955101000356,
+    "size_trials": [
+      [
+        90,
+        11024
+      ],
+      [
+        89,
+        10867
+      ],
+      [
+        88,
+        10707
+      ],
+      [
+        87,
+        10550
+      ],
+      [
+        86,
+        10394
+      ],
+      [
+        85,
+        10241
+      ],
+      [
+        84,
+        10089
+      ],
+      [
+        83,
+        9938
+      ],
+      [
+        82,
+        9790
+      ],
+      [
+        81,
+        9612
+      ],
+      [
+        80,
+        9465
+      ],
+      [
+        79,
+        9325
+      ]
+    ],
+    "stats": {
+      "sparse_symbols": 89,
+      "sparse_union_edges": 112051,
+      "sparse_events": 262144,
+      "forward_multiplies": 350748672,
+      "operator_payload_bytes": 1849064
+    },
+    "sha256": "c7ae0875b29ccb27f4e20409b99b89282431083f302091f82fe46ab572ca67b2",
+    "labels": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      4,
+      11,
+      12,
+      13,
+      13,
+      14,
+      15,
+      16,
+      15,
+      17,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      30,
+      29,
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      35,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      4,
+      42,
+      76,
+      77,
+      0,
+      78
+    ]
+  },
+  "train": {
+    "type": "FIT",
+    "wire": 7965,
+    "hidden": 79,
+    "operators": 79,
+    "dense_entries": 507180,
+    "initial_support": [
+      1283,
+      88,
+      1259,
+      1
+    ],
+    "final_support": [
+      806,
+      69,
+      765,
+      2
+    ],
+    "train_bits": 878755.529608972,
+    "train_bpb": 3.3521863159521943,
+    "initial_bits": 920422.6995683652,
+    "initial_wire": 9325,
+    "train_mdl": 942475.529608972,
+    "initial_mdl": 995022.6995683652,
+    "accepted": 22,
+    "attempted": 22,
+    "stop": "identical_cp",
+    "roundoff_M": 64831488,
+    "total_loss_error_bits_bound": 2.8790964279323816e-8,
+    "actual_wall": 71.10835054500058,
+    "peak_rss_kb": 443488,
+    "row_solver": {
+      "rows": 147430,
+      "safe_pruned_coordinates": 11569755,
+      "row_candidates": 856278,
+      "row_interval_excluded": 755090,
+      "rows_changed": 3925,
+      "rows_tie_keep": 17534,
+      "all_default_rows": 126363,
+      "zero_count_rows": 23
+    },
+    "exact_row_comparisons": {
+      "row_cmp_interval": 83653,
+      "row_cmp_power": 17535
+    },
+    "compare_counters": {
+      "compare_bitinterval": 10,
+      "compare_ns": 402613094,
+      "compare_decimalinterval": 9,
+      "compare_bigint_max_bits": 52829,
+      "compare_bigint": 3
+    },
+    "stats": {
+      "sparse_symbols": 89,
+      "sparse_union_edges": 66305,
+      "sparse_events": 262144,
+      "forward_multiplies": 216006656,
+      "operator_payload_bytes": 1117128
+    },
+    "sha256": "54310de02dbc1a897ffb04c08996b1f479d33fb868db954ff572e1e90ae5e326"
+  },
+  "controls": {
+    "gru": {
+      "type": "FIT",
+      "alphabet": [
+        10,
+        13,
+        32,
+        33,
+        35,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        93,
+        95,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        128,
+        148,
+        152,
+        153,
+        156,
+        157,
+        160,
+        171,
+        195,
+        226
+      ],
+      "hidden": 21,
+      "parameters": 9014,
+      "wire": 9154,
+      "cap": 9330,
+      "best_train_nll_bits": 766786.458779303,
+      "best_train_bpb": 2.925058207623684,
+      "updates": 2244,
+      "epochs": 35,
+      "gradient_bytes": 9191424,
+      "time": 90.31890779400055,
+      "peak_rss_kb": 35076,
+      "sha256": "c5267f40fef326329fcc0a43e5c320c9bf1a1e4a96938b84218a29736e8e79c0"
+    },
+    "base_train": "BASEFIT 2381 901540.61751455488 0.00065819999999999995",
+    "tree_train": [
+      "TREECAP bytes=9327 nll=709913.15996404213 calls=54 sec=73.396985471999997 unresolved dual interval=9.663688255375968,9.6636882553759698",
+      "CONTEXT_TOTAL_WALL 73.50610735800001"
+    ],
+    "ppm_train": [
+      "PPMFIT contexts=96111 bytes=1715066 nll=427571.55109183531 sec=0.65245150399999996",
+      "PPM_TOTAL_WALL 0.7193891459992301"
+    ],
+    "compile_log": [
+      "COMPILE sparse 3.2860708950001936",
+      "COMPILE base 6.690669194000293",
+      "COMPILE context 10.39266919200054"
+    ],
+    "small_checks": {
+      "row_brute": 5,
+      "wire_roundtrip": true,
+      "exact_sparse_dense_controls": [
+        {
+          "sparse_symbols": 4,
+          "sparse_union_edges": 4,
+          "sparse_events": 10,
+          "forward_multiplies": 40,
+          "operator_payload_bytes": 160
+        },
+        {
+          "sparse_symbols": 0,
+          "sparse_union_edges": 0,
+          "sparse_events": 0,
+          "forward_multiplies": 90,
+          "operator_payload_bytes": 384
+        }
+      ],
+      "fb_equal": true
+    }
+  },
+  "dev": {
+    "init": {
+      "type": "EVAL",
+      "wire": 9325,
+      "bpb": 3.513378848769615,
+      "bits": 230252.79623296548,
+      "oov": 0,
+      "roundoff_M": 16207872,
+      "error_bits_bound": 7.197741069830954e-9,
+      "stats": {
+        "sparse_symbols": 89,
+        "sparse_union_edges": 112051,
+        "sparse_events": 65536,
+        "forward_multiplies": 87687168,
+        "operator_payload_bytes": 1849064
+      },
+      "sha256": "c7ae0875b29ccb27f4e20409b99b89282431083f302091f82fe46ab572ca67b2",
+      "sec": 0.20593459699921368,
+      "rss_kb": 27596
+    },
+    "sparse": {
+      "type": "EVAL",
+      "wire": 7965,
+      "bpb": 3.3531619623965754,
+      "bits": 219752.82236762196,
+      "oov": 0,
+      "roundoff_M": 16207872,
+      "error_bits_bound": 7.197741069830954e-9,
+      "stats": {
+        "sparse_symbols": 89,
+        "sparse_union_edges": 66305,
+        "sparse_events": 65536,
+        "forward_multiplies": 54001664,
+        "operator_payload_bytes": 1117128
+      },
+      "sha256": "54310de02dbc1a897ffb04c08996b1f479d33fb868db954ff572e1e90ae5e326",
+      "sec": 0.24436839499958296,
+      "rss_kb": 26700
+    },
+    "gru": {
+      "type": "EVAL",
+      "size": 65536,
+      "wire": 9154,
+      "nll_bits": 192065.85265081903,
+      "bpb": 2.930692331708054,
+      "sec": 0.13186822699935874,
+      "rss": 23380,
+      "sha256": "c5267f40fef326329fcc0a43e5c320c9bf1a1e4a96938b84218a29736e8e79c0"
+    },
+    "base_bpb": 3.437655494736843,
+    "base_bits": 225290.19050307374,
+    "base_sec": 0.002456501,
+    "tree_bpb": 2.730659804784335,
+    "tree_bits": 178956.52096634617,
+    "tree_sec": 0.086099334,
+    "ppm_bpb": 2.1758989344624364,
+    "ppm_bits": 142599.71256893023,
+    "ppm_sec": 0.060412657
+  },
+  "decoder": {
+    "type": "DECODER",
+    "prefix_bytes": 2,
+    "normalized_raw_vectors": 2,
+    "literal_dense_transition_equal": true,
+    "exact_likelihood_in_certificate": true,
+    "exact_numerator_bits": 1523,
+    "exact_denominator_bits": 1532,
+    "approximate_bits": 9.330268294327489,
+    "cached_observed_ops": 2,
+    "changes": [
+      {
+        "entries": 7031,
+        "old_overrides": 1283,
+        "new_overrides": 806,
+        "births": 1,
+        "deaths": 478,
+        "retuned": 751,
+        "rows_changed": 79
+      },
+      {
+        "entries": 7031,
+        "old_overrides": 88,
+        "new_overrides": 69,
+        "births": 1,
+        "deaths": 20,
+        "retuned": 50,
+        "rows_changed": 70
+      },
+      {
+        "entries": 493039,
+        "old_overrides": 1259,
+        "new_overrides": 765,
+        "births": 50,
+        "deaths": 544,
+        "retuned": 670,
+        "rows_changed": 1216
+      },
+      {
+        "entries": 79,
+        "old_overrides": 1,
+        "new_overrides": 2,
+        "births": 1,
+        "deaths": 0,
+        "retuned": 1,
+        "rows_changed": 1
+      }
+    ],
+    "distinct_transition_operators": 64,
+    "distinct_byte_routes": 69,
+    "distinct_emission_rows": 70,
+    "wire_delta": -1360,
+    "score_stats": {
+      "sparse_symbols": 89,
+      "sparse_union_edges": 66305,
+      "sparse_events": 2,
+      "forward_multiplies": 1648,
+      "operator_payload_bytes": 1117128
+    },
+    "sec": 5.5123907050001435,
+    "sha256": "54310de02dbc1a897ffb04c08996b1f479d33fb868db954ff572e1e90ae5e326"
+  },
+  "derived": {
+    "forwardDense": 1636040704,
+    "forwardActual": 216006656,
+    "reduction": 7.574029126213592,
+    "initReduction": 4.664424514200299,
+    "rate": 7.574029126213592,
+    "births": 53,
+    "deaths": 1042,
+    "retunes": 1472,
+    "sumFBSec": 35.57485416999771,
+    "sumMSec": 19.894439549001618,
+    "sumCertSec": 12.024643883999488,
+    "priceTrials": 23,
+    "totalWeightCount": 1642,
+    "gapGRU": 0.4224696306885214,
+    "oldImprove": 0.16021688637303955
+  },
+  "source_hash_log": "62ed62f9a16ca2318a9696776445dbec5be124d06d34d3f4480186c9ca681f06  sparse.py\n1dd471b5b0b2203a20df86df84899f2d108b1aed7e416168c406e9eb7ccc5438  sparse.cpp\n435f622b58702f7e069af2f707e23f32de2b5f983555ce1c7a4e122e07e964cf  sparse_decode.py\n7ccfddf40e6a7ef9afdd81471f56f43d51dab683e4799e7e0c891291c849114b  latent.py\n0d7ba7e48aeb78968dd85fb0b07de7fcfc1745eefa5ad49e6c8f3e52c68774fb  qrnn.py\nca6a000e96ae30653380a6b87d9d03cabe33265ada09ce21accb1777e7afd4bd  gru.py\n42bebabeb8beb6ff86d97da28fcf74e2ea01dd10656e068394001aec7eac7a36  numeric.cpp\n3ab0e64ab33d9d1d7386420a1f13447951b043fdc0d2e802538cf470adfc4b99  context.cpp\ne533fe750589f0421d5d744576315f5c2b9b0d69e981179ea0551bbf134c5e02  original.txt\n6ee4938c777ffb5aeb029e4fc30e8b30828113e6b6e29e641f73fb5b0ccc138b  train.bin\n",
+  "checkpoints": [
+    {
+      "name": "init.bin",
+      "bytes": 9325,
+      "sha256": "c7ae0875b29ccb27f4e20409b99b89282431083f302091f82fe46ab572ca67b2"
+    },
+    {
+      "name": "sparse.bin",
+      "bytes": 7965,
+      "sha256": "54310de02dbc1a897ffb04c08996b1f479d33fb868db954ff572e1e90ae5e326"
+    },
+    {
+      "name": "gru.bin",
+      "bytes": 9154,
+      "sha256": "c5267f40fef326329fcc0a43e5c320c9bf1a1e4a96938b84218a29736e8e79c0"
+    },
+    {
+      "name": "base.bin",
+      "bytes": 2381,
+      "sha256": "50aa2ae18de52a9fc2c35c3387fd4b7afffe568aeedd846ecd25397909204041"
+    },
+    {
+      "name": "tree-cap.bin",
+      "bytes": 9327,
+      "sha256": "de9268ff95c77003a54fe63d116547d05c15d075f9ceba1f276741d1d6fd03e4"
+    }
+  ],
+  "decision": "Negative: despite verified learning and sparsity gain, same-cap/timed GRU and suffix-tree remain substantially better on independently frozen DEV. Close offered dense/sparse latent family; no holdout tuning or GPU expenditure."
+}

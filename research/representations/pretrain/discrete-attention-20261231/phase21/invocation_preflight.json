@@ -1,0 +1,22 @@
+{
+  "docs": 3896,
+  "events": 12067,
+  "arity": {
+    "2": 10512,
+    "4": 167,
+    "3": 1334,
+    "5": 39,
+    "6": 11,
+    "7": 2,
+    "9": 1,
+    "12": 1
+  },
+  "shapes": 60,
+  "all_operands_in_prior": {
+    "true": 11853,
+    "false": 214
+  },
+  "trigger_candidates_repeated": 2143,
+  "seconds": 0.49022519499976625,
+  "scope": "new nested FIT only; no final numeric answer or old validation"
+}

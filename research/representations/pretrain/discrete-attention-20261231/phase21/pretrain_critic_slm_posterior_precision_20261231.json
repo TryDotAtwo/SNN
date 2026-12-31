@@ -1,0 +1,76 @@
+{
+  "sha": "de61cd6c051ed784ef95395c9315cb340ddd841e6f25e148b684c30cdf528c37",
+  "S": 23,
+  "C": 23,
+  "K": 102,
+  "min_p_rational": "1639137990843057163589275132702322257212482219721278418129642687079235767/826768352919237371503448093951680675145256089495660383309165268681104267823250",
+  "min_p_float": 0.0000019825843418599935,
+  "min_witness": [
+    1,
+    12,
+    1
+  ],
+  "cross_ratio_rational": "16158189352572370324018146608646664543389679616/15049279019927319888556336357787058419",
+  "cross_ratio_float": 1073685279.6188242,
+  "cross_witness": [
+    80,
+    22,
+    1,
+    21,
+    6
+  ],
+  "tau_float": 0.9999389650992849,
+  "tau_cert_upper": "32767/32769",
+  "sqrt_R_ceil": 32768,
+  "tau_min_across_x": 0.9999323443542435,
+  "tau_max_across_x": 0.9999389650992849,
+  "bounds": [
+    {
+      "epsilon_nats": "1",
+      "min_D": 16528931107,
+      "power2_D": 17179869184,
+      "bits_each": 34,
+      "posterior_bits_all": 782,
+      "posterior_bits_omit_last": 748,
+      "dyadic_mantissa_bits": 15,
+      "dyadic_exponent_bits": 5,
+      "dyadic_posterior_bits": 460
+    },
+    {
+      "epsilon_nats": "1/10",
+      "min_D": 165284771539,
+      "power2_D": 274877906944,
+      "bits_each": 38,
+      "posterior_bits_all": 874,
+      "posterior_bits_omit_last": 836,
+      "dyadic_mantissa_bits": 18,
+      "dyadic_exponent_bits": 5,
+      "dyadic_posterior_bits": 529
+    },
+    {
+      "epsilon_nats": "1/100",
+      "min_D": 1652843175855,
+      "power2_D": 2199023255552,
+      "bits_each": 41,
+      "posterior_bits_all": 943,
+      "posterior_bits_omit_last": 902,
+      "dyadic_mantissa_bits": 21,
+      "dyadic_exponent_bits": 5,
+      "dyadic_posterior_bits": 598
+    },
+    {
+      "epsilon_nats": "1/1000",
+      "min_D": 16528427219020,
+      "power2_D": 17592186044416,
+      "bits_each": 44,
+      "posterior_bits_all": 1012,
+      "posterior_bits_omit_last": 968,
+      "dyadic_mantissa_bits": 24,
+      "dyadic_exponent_bits": 5,
+      "dyadic_posterior_bits": 667
+    }
+  ],
+  "transient_T_row_lcm_max_bits": 293,
+  "seconds_scan": 1.302382408000085,
+  "scope": "exact coefficient scan, no raw data; dyadic bit sizes derived algebraically from measured m and certified tau bound"
+}

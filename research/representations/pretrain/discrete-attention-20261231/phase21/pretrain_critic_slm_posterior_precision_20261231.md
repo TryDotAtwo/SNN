@@ -1,0 +1,32 @@
+# Positive latent models: constructive finite physical posterior precision
+Independent critic, 2026-12-31. This addresses the essential distinction between finite stochastic generative state and the (possibly infinite-precision) Bayesian posterior used to condition on arbitrary raw histories. Classical positive matrix/projective filter contraction, not a novelty claim: G. Birkhoff, Trans. AMS 85 (1957), and the explicit formula derivation https://www.sciencedirect.com/science/article/pii/S0024379503006670 . This is a uniform sufficient precision certificate, not a lower bound, measured typical quality, or new data fit.
+
+## General positive finite filter
+Let p be the normalized predictive belief on S hidden states before observing the next symbol. For each raw symbol x, the evidence update is p→F_x(p):=p M_x/(p M_x 1), with M_x=diag(E_x)A_x, E_x(i)>0 and A_x strictly positive row-stochastic. More general positive substochastic operators work with an appropriate uniform normalized-output lower bound. In SLM1, A_x=Σ_o G_x(o)T_o after observing emitted x; no future symbol used.
+
+For positive row-vectors p,q let d_H(p,q)=log max_i(p_i/q_i)−log min_i(p_i/q_i). This scale-invariant Hilbert projective metric obeys the triangle inequality. By Birkhoff, d_H(F_x(p),F_x(q))≤τ_x d_H(p,q), where
+  R_x=max_{i,k,j,l} (A_x(i,j) A_x(k,l))/(A_x(i,l) A_x(k,j)),
+  τ_x=(sqrt(R_x)−1)/(sqrt(R_x)+1)<1.
+Emission row scaling diag(E_x) cancels in cross ratios; normalization also leaves d_H invariant. Let τ=max_x τ_x, including OOV category. Let m=min(all initial π_i, all A_x(i,j))>0. Every normalized true or approximate filter update before quantization has component≥m, because it is a convex combination of rows of A_x (positive normalized input). This includes all externally forced observed histories, not just a typical corpus.
+
+Apply a quantizer Q after each update with d_H(p,Q(p))≤η uniformly on p_i≥m, including quantized initialization. Then true vs approximate belief error d_t satisfies d_{t+1}≤τ d_t+η and d_0≤η; hence d_t≤η/(1−τ) for every t (no clock dependence). For any next raw byte with positive conditional emission, predictive probability ratio is between min_i p_i/q_i and max_i p_i/q_i. Since both beliefs normalized, min≤1≤max; each |log p(x|history)−log q(x|history)|≤d_H. Thus choose η≤ε(1−τ) to bound absolute next-byte log-loss distortion by ε nats for ALL histories and symbols, total by Tε. Also output TV≤tanh(d_H/4) by normalized positive reweight ratio bound; greedy equality requires a sufficient output margin or local exact comparison. No claim optimal posterior precision or universal reasoning quality.
+
+## Two physical finite quantizers
+Let certified rational upper τ_U≥τ and a=ε(1−τ_U)>0.
+
+1. Simplex integer tickets: quantize p to m_i'/D with largest remainders, coordinates sum D; absolute each error ≤1/D. If ρ=1/(Dm)<1, all positive and d_H≤log((1+ρ)/(1−ρ))≤2ρ/(1−ρ). Sufficient exact rational inequality D≥(2+a)/(m a). Choose power-of-two D=2^b covering this, derive last ticket from known total (or store all). With S≥2 and positive tickets, each <D so b bits. This is O(S) physical state plus work/temporary arithmetic, not free full update.
+
+2. More economical positive dyadic mantissa/exponent (not uniform simplex tickets): for p_i choose integer e_i with 2^e_i≤p_i<2^(e_i+1); if p_i=1 use e_i=0. Since p_i≥m, e_i∈[-B,0] for B=ceil(log2(1/m)). Set l_i=floor(2^b p_i/2^e_i), so 2^b≤l_i<2^(b+1), and unnormalized weight u_i=l_i·2^(e_i−b). Then 1−2^-b≤u_i/p_i≤1; normalize weights (Hilbert gauge unchanged) and d_H≤−log(1−2^-b)≤1/(2^b−1). Sufficient exact inequality 2^b≥1+1/a. Store offset mantissa l_i−2^b in b bits and exponent e_i+B in ceil(log2(B+1)) bits each. No giant log-base powers required; exact dyadic ratios and positive model coefficients. Normalization sum and matrix product/requantization work and temporary precision still counted. To implement exact quantization, compare rational update values to dyadic thresholds; approximate arithmetic requires outward/correct rounding certification or a separate included error term. This lower storage bound is a sufficient **state format**, not measured complete inference workspace.
+
+## Actual SLM1 frozen model audit (no raw data)
+Loaded frozen latent CP 8,553B SHA256 de61cd6c051ed784ef95395c9315cb340ddd841e6f25e148b684c30cdf528c37 from pretrain_experiments_latent_operator_checkpoints_1_20261231.json. Parsed all 4-bit exponent rows, states S=23, operators C=23, categories K=102. Computed exact rational A_x for all categories using per-source row denominator LCM across operators; cross ratio via max/min pair-row ratios (all columns), exact integer comparisons. This is an algebraic scan of fixed coefficients, not new dataset score or heldout. Actual 1.30s CPU. Script/results pretrain_critic_slm_posterior_precision_20261231.py/.json. Min probability m≈1.98258434186e−6 at x=1,i=12,j=1, includes π; max R≈1,073,685,279.6188242 at x=80,i=22,k=1,j=21,l=6. Exact ceil sqrt R=32768 yields τ_U=32767/32769; actual τ≈0.999938965099285. B=19 (5 exponent bits). Operator row common LCM max293 bits; full temporary exact product may be larger (global denominator and state arithmetic), do not count those as just posterior storage.
+
+Illustrative user-roundable absolute per-byte log-loss error contracts (not actual measured typical or optimized tolerances):
+| ε nats/byte | simplex bits/component | total23 states (omit last) | dyadic mantissa+exponent bits/component | total23 states |
+|---:|---:|---:|---:|---:|
+|1|34|748|15+5|460|
+|.1|38|836|18+5|529|
+|.01|41|902|21+5|598|
+|.001|44|968|24+5|667|
+
+The extreme worst-case contraction constant is near one, so this rigorous uniform certificate does NOT support 4-bit posterior activations despite 4-bit stored transition/emission tickets. It does establish that finite physical posterior approximation can suffice for positive latent models even with unbounded histories, and gives a model-derived precision selector for a specified quality tolerance. Typical data may need much less; local/block contraction and dynamic verified precision are possible, no claim tested here. Positivity also imposes forgetting; low precision versus long identity memory is a real tradeoff. Unweighted attention's exact accumulating state and identity-transition latent grid examples violate strict positivity/τ<1, so no contradiction to the separate finite-autonomous-memory obstruction. No new data or GPU.

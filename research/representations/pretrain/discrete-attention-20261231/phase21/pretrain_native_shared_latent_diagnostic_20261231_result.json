@@ -1,0 +1,363 @@
+{
+  "cp": [
+    "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+    "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4"
+  ],
+  "prior_args": [
+    "3132",
+    "34"
+  ],
+  "latent_truncation": 2,
+  "prior_retained_mass": "14955362843194975683/15369010847728795648",
+  "prior_retained_mass_float": 0.9730855805469779,
+  "factors": [
+    {
+      "orientation": 15,
+      "slot": 0,
+      "fixed": "3337",
+      "event": "30",
+      "kind": "prefix",
+      "reversed_latent_read": true,
+      "direct_checks": 133,
+      "diag": {
+        "pre": {
+          "states": 30,
+          "edges": 568
+        },
+        "post": {
+          "states": 25,
+          "edges": 539
+        },
+        "observer_states": 2,
+        "tail": {
+          "sccs": 3,
+          "max_scc": 2
+        },
+        "epsilon": {
+          "epsilon_edges": 7,
+          "closure_records": 40
+        },
+        "cell_observer_cache": 102,
+        "build_s": 0.019562996999411553
+      }
+    },
+    {
+      "orientation": 7,
+      "slot": 1,
+      "fixed": "38",
+      "event": "31",
+      "kind": "whole",
+      "reversed_latent_read": true,
+      "direct_checks": 133,
+      "diag": {
+        "pre": {
+          "states": 14,
+          "edges": 134
+        },
+        "post": {
+          "states": 7,
+          "edges": 55
+        },
+        "observer_states": 3,
+        "tail": {
+          "sccs": 6,
+          "max_scc": 1
+        },
+        "epsilon": {
+          "epsilon_edges": 2,
+          "closure_records": 16
+        },
+        "cell_observer_cache": 56,
+        "build_s": 0.009412598999915645
+      }
+    },
+    {
+      "orientation": 10,
+      "slot": 0,
+      "fixed": "3337",
+      "event": "30",
+      "kind": "prefix",
+      "reversed_latent_read": false,
+      "direct_checks": 133,
+      "diag": {
+        "pre": {
+          "states": 30,
+          "edges": 368
+        },
+        "post": {
+          "states": 15,
+          "edges": 242
+        },
+        "observer_states": 3,
+        "tail": {
+          "sccs": 6,
+          "max_scc": 1
+        },
+        "epsilon": {
+          "epsilon_edges": 5,
+          "closure_records": 38
+        },
+        "cell_observer_cache": 102,
+        "build_s": 0.015875187999881746
+      }
+    },
+    {
+      "orientation": 1,
+      "slot": 1,
+      "fixed": "",
+      "event": "",
+      "kind": "whole",
+      "reversed_latent_read": false,
+      "direct_checks": 133,
+      "diag": {
+        "pre": {
+          "states": 4,
+          "edges": 44
+        },
+        "post": {
+          "states": 3,
+          "edges": 22
+        },
+        "observer_states": 2,
+        "tail": {
+          "sccs": 4,
+          "max_scc": 1
+        },
+        "epsilon": {
+          "epsilon_edges": 0,
+          "closure_records": 4
+        },
+        "cell_observer_cache": 22,
+        "build_s": 0.006399499000508513
+      }
+    }
+  ],
+  "posterior_cases": [
+    {
+      "factor_ids": [
+        0,
+        1
+      ],
+      "full": {
+        "prior": {
+          "states": 3,
+          "edges": 33
+        },
+        "products": [
+          {
+            "factor": 1,
+            "before": {
+              "states": 3,
+              "edges": 33
+            },
+            "factor_size": {
+              "states": 7,
+              "edges": 55
+            },
+            "record_bound": 188,
+            "after": {
+              "states": 7,
+              "edges": 55
+            }
+          },
+          {
+            "factor": 0,
+            "before": {
+              "states": 7,
+              "edges": 55
+            },
+            "factor_size": {
+              "states": 25,
+              "edges": 539
+            },
+            "record_bound": 2874,
+            "after": {
+              "states": 44,
+              "edges": 759
+            }
+          }
+        ],
+        "joint": {
+          "states": 44,
+          "edges": 759
+        },
+        "normalization": {
+          "sccs": 41,
+          "max_scc": 4
+        },
+        "evidence": "1284900168524610917137201788017055943360954816012665215680551575/88005834005925670021723625972058908721791162138189629257429924446208",
+        "build_s": 0.03771990499990352
+      },
+      "cut": {
+        "prior": {
+          "states": 3,
+          "edges": 22
+        },
+        "products": [
+          {
+            "factor": 1,
+            "before": {
+              "states": 3,
+              "edges": 22
+            },
+            "factor_size": {
+              "states": 7,
+              "edges": 55
+            },
+            "record_bound": 133,
+            "after": {
+              "states": 7,
+              "edges": 44
+            }
+          },
+          {
+            "factor": 0,
+            "before": {
+              "states": 7,
+              "edges": 44
+            },
+            "factor_size": {
+              "states": 25,
+              "edges": 539
+            },
+            "record_bound": 2335,
+            "after": {
+              "states": 25,
+              "edges": 275
+            }
+          }
+        ],
+        "joint": {
+          "states": 25,
+          "edges": 275
+        },
+        "normalization": {
+          "sccs": 25,
+          "max_scc": 1
+        },
+        "evidence": "31065965198595473241840046326483742995325/2146611149393232044885039879052927834938933248",
+        "build_s": 0.014441991000239796
+      },
+      "full_evidence_float": 0.000014600170352775649,
+      "direct_evidence_float": 0.000014472097197192272,
+      "joint_checks": 133,
+      "conditional_checks": 133,
+      "wall_s": 0.1732400549999511,
+      "independent_alias_wrong_evidence_float": 0.000004787207963988578,
+      "shared_differs_from_independent": true
+    },
+    {
+      "factor_ids": [
+        0,
+        2
+      ],
+      "full": {
+        "prior": {
+          "states": 3,
+          "edges": 33
+        },
+        "products": [
+          {
+            "factor": 1,
+            "before": {
+              "states": 3,
+              "edges": 33
+            },
+            "factor_size": {
+              "states": 15,
+              "edges": 242
+            },
+            "record_bound": 778,
+            "after": {
+              "states": 26,
+              "edges": 506
+            }
+          },
+          {
+            "factor": 0,
+            "before": {
+              "states": 26,
+              "edges": 506
+            },
+            "factor_size": {
+              "states": 25,
+              "edges": 539
+            },
+            "record_bound": 25458,
+            "after": {
+              "states": 134,
+              "edges": 5654
+            }
+          }
+        ],
+        "joint": {
+          "states": 134,
+          "edges": 5654
+        },
+        "normalization": {
+          "sccs": 123,
+          "max_scc": 8
+        },
+        "evidence": "6266568440273182284998205118618301515658543025562019933465573/8932915150548981014595289885245084159650687007885321987132751872",
+        "build_s": 0.4061915299998873
+      },
+      "cut": {
+        "prior": {
+          "states": 3,
+          "edges": 22
+        },
+        "products": [
+          {
+            "factor": 1,
+            "before": {
+              "states": 3,
+              "edges": 22
+            },
+            "factor_size": {
+              "states": 15,
+              "edges": 242
+            },
+            "record_bound": 536,
+            "after": {
+              "states": 8,
+              "edges": 77
+            }
+          },
+          {
+            "factor": 0,
+            "before": {
+              "states": 8,
+              "edges": 77
+            },
+            "factor_size": {
+              "states": 25,
+              "edges": 539
+            },
+            "record_bound": 3981,
+            "after": {
+              "states": 22,
+              "edges": 264
+            }
+          }
+        ],
+        "joint": {
+          "states": 22,
+          "edges": 264
+        },
+        "normalization": {
+          "sccs": 22,
+          "max_scc": 1
+        },
+        "evidence": "18179560570523256535895549315742373/29015746203047098831246134625941061632",
+        "build_s": 0.02587890600079845
+      },
+      "full_evidence_float": 0.0007015143807660666,
+      "direct_evidence_float": 0.0006265412043276738,
+      "joint_checks": 133,
+      "conditional_checks": 133,
+      "wall_s": 1.1292713039993032
+    }
+  ],
+  "wall_s": 1.6016970959999526,
+  "scope": "Exact fixed-other-operand output observation pullback and same latent draw posterior; no corpus or arithmetic accuracy. Cases0,1 use unchanged frozen consumers; cases2,3 artificial ABI orientation controls only."
+}

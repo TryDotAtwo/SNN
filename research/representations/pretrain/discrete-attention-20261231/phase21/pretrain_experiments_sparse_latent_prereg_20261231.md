@@ -1,0 +1,36 @@
+# Prospective positive sparse latent operator rows with learned exact code support
+Decision: dense SLM1 actual69 strict certified EM passes learned all state/transition/route rows but lost matched GRU/suffix quality, dense wire capped S=C23. Parent approved substantive different variable-support architecture/representation co-learning, not dense dimension/mask sweep. Primary references prior HMM/OOM/IOHMM plus [Stolcke/Omohundro HMM structure induction](https://arxiv.org/abs/cmp-lg/9405017), [Chiu/Rush sparse scaling](https://aclanthology.org/2020.emnlp-main.103/), [Ding et al cloned HMM](https://www.nature.com/articles/s41467-021-22559-5), [low-rank fast inference](https://arxiv.org/abs/2201.02715). Sparse HMM/MDL known; focus exact variable ticket-support row solver and positive rank-one+sparse consumer, not novelty claim.
+
+New official public-domain Gutenberg768 Wuthering Heights https://www.gutenberg.org/cache/epub/768/pg768.txt, raw TRAIN[0,262144), gap65536, heldout[327680,393216); no earlier dense source or used corpus, fresh freeze before any DEV. If unavailable/short/previous use redeclare before content. Same DOC256 resets, cap9330B, CPU90s requested per major fit, actual atomic overrun and compilation separate, single BLAS thread, no GPU/paid. Strong same-cap/time ordinary int8 GRU and same-cap raw suffix-tree prior verified controls, PPM-C unmatched. Actual sparse initialization checkpoint and full observed NLL captured.
+
+Proper SLM1 latent law E_s(x), G_x(o), T_o(s,j), π positive normalized dyadic weights2^q, but representation now learned variable **implicit default q=0 (weight1)** per destination; only nonzero exponent overrides q1..15 stored. Every row count field ceil(log2(cols+1)) bits, sorted unique destination index ceil(log2 cols)+4 exponent bits per override, concatenated bit-level code final padding and actual header/alphabet/dimensions charged. All E/G/T/π support learned; no dead zero-probability rows, no masks predefined. S=C maximal common dimension whose actual RAW context-cluster initialization serialized wire fits cap: construct deterministic agglomerative context hierarchy from actual previous-symbol/BOS count vectors (same entropy merge criterion), inspect larger candidate dimensions' initialized code size only (no quality fits). Init q nearest log2(2count+1), clipped0..15 KT half-count prior, T rows one positive target override from source/observed-operator raw count, G route/π similarly; not a claimed exact init M-step or frozen label. This explicitly prioritizes balanced state/operator capacity from actual code; not globally quality-optimal dimension.
+
+Native transition structure T_o(s,j)=d_{os}+R_o(s,j), d=1/Σ2^q, R=(2^q−1)d on stored overrides only. A_x=Σ_o G_xo T_o = b_x(s)+R_x(s,j), union sparse positive residual. Forward fA= (Σ_s f_s b_xs)1 + sparse scatter; backward A b=base_s Σ_j b_j + sparse row reduce. Build exact semantic model from q, actual CPU C++ picks sparse vs dense fallback per x by actual arithmetic work count S+nnz vs S² (heuristic performance, no universal wall optimum). Report actual used backend and operation/support/memory; full E-step includes dense grouped C_x sufficient cross-correlations, not free sparse training. FP64 scaled FB proposal, all states latent from raw; no backprop/master. Runtime posterior not low-bit arithmetic despite model stored low-bit. Whole observed marginal independently certified positive binary64 DP with exact power2 scales and conservative sparse/dense error exponent C+2S+10/step plus initial/final; exact rational factor ratio as previous proof. Domain checks, finite positive normal, no fast-math. Exact Fraction fallback/reference, unresolved no commit. Code cost included exactly in accepted objective.
+
+Row M-step on actual FP64 expected counts quantized to high precision integer n_i via scale2^p. For price λ=2^e≥1 bits per codebit, additive penalty per override cost ℓ=ceil(log2 cols)+4, fixed headers cancel local. Intercept B_i(q)=n_i q−2^(p+e)ℓ·1[q>0]. Max Σ B_i(q_i)−N log2 Σ2^q. General finite-row conjugate upper envelope proof, integer cross-products hull over ordered weights, exact rational slope breaks, simultaneous ties endpoints; safe override prune if 15n_i≤2^(p+e)ℓ (all nonzero dominated at every positive λ_norm, denominator and code nondecrease). Exact candidate row winner via previous certified mantissa/odd-part log sign, no heuristic support mask. Signed intercept bounds. Row with zero expected count selects zero overrides under positive code penalty. λ=1 natural MDL target; if candidate full serialized wire exceeds cap, increase power2 price by exact monotonic supported-frontier search using data-derived upper price forcing all overrides off, preserve any feasible complete candidate; no claim exact arbitrary hard-cap global optimizer. Next iteration start previous selected price or one lower exponent (if prior penalty>1) to reuse observed cap range/search, charge all actual price trials and incomplete work. Strict accept only if true observed whole TRAIN NLL + actual serialized code bits improves (MDL coefficient1, including final padding), candidate within cap; raw NLL need not monotone. Stop wall, identical CP, rejected/unresolved, no further variants. All actual code/structure changes, raw NLL, MDL, train/dev, full times and memory separate. If negative retain general row and native decomposition but close this offered model, not arbitrary sparse HMM impossibility.
+
+## Pre-DEV freeze (2026-12-31T02:05 UTC)
+All fitting complete before extracting DEV. Frozen checkpoint hashes:
+```
+54310de02dbc1a897ffb04c08996b1f479d33fb868db954ff572e1e90ae5e326  /tmp/asta_sparse.AwHoohc1/sparse.bin
+c7ae0875b29ccb27f4e20409b99b89282431083f302091f82fe46ab572ca67b2  /tmp/asta_sparse.AwHoohc1/init.bin
+c5267f40fef326329fcc0a43e5c320c9bf1a1e4a96938b84218a29736e8e79c0  /tmp/asta_sparse.AwHoohc1/gru.bin
+50aa2ae18de52a9fc2c35c3387fd4b7afffe568aeedd846ecd25397909204041  /tmp/asta_sparse.AwHoohc1/base.bin
+de9268ff95c77003a54fe63d116547d05c15d075f9ceba1f276741d1d6fd03e4  /tmp/asta_sparse.AwHoohc1/tree-cap.bin
+4e797c81e7f8dbc68fe9fa78921f0d2a52599c23e46752ef3f03765d0f19eeee  /tmp/asta_sparse.AwHoohc1/ppm.bin
+```
+Source and raw TRAIN identities:
+```
+62ed62f9a16ca2318a9696776445dbec5be124d06d34d3f4480186c9ca681f06  sparse.py
+1dd471b5b0b2203a20df86df84899f2d108b1aed7e416168c406e9eb7ccc5438  sparse.cpp
+435f622b58702f7e069af2f707e23f32de2b5f983555ce1c7a4e122e07e964cf  sparse_decode.py
+7ccfddf40e6a7ef9afdd81471f56f43d51dab683e4799e7e0c891291c849114b  latent.py
+0d7ba7e48aeb78968dd85fb0b07de7fcfc1745eefa5ad49e6c8f3e52c68774fb  qrnn.py
+ca6a000e96ae30653380a6b87d9d03cabe33265ada09ce21accb1777e7afd4bd  gru.py
+42bebabeb8beb6ff86d97da28fcf74e2ea01dd10656e068394001aec7eac7a36  numeric.cpp
+3ab0e64ab33d9d1d7386420a1f13447951b043fdc0d2e802538cf470adfc4b99  context.cpp
+e533fe750589f0421d5d744576315f5c2b9b0d69e981179ea0551bbf134c5e02  original.txt
+6ee4938c777ffb5aeb029e4fc30e8b30828113e6b6e29e641f73fb5b0ccc138b  train.bin
+
+```
+No other model choice after this point. One future evaluation on predefined 65536 raw DEV bytes; include init/final latent, GRU, base, feasible suffix tree, unmatched PPM. Check actual exact decoder only on two TRAIN prefix bytes, no heldout-dependent correction. Source code and CP identities remain frozen.

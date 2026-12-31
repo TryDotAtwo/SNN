@@ -1,0 +1,810 @@
+{
+  "cp": [
+    "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+    "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4"
+  ],
+  "weighted_output_factor": {
+    "pre": {
+      "states": 14,
+      "edges": 134
+    },
+    "post": {
+      "states": 7,
+      "edges": 55
+    },
+    "observer_states": 3,
+    "tail": {
+      "sccs": 6,
+      "max_scc": 1
+    },
+    "epsilon": {
+      "epsilon_edges": 2,
+      "closure_records": 16
+    },
+    "cell_observer_cache": 56,
+    "build_s": 0.004817920999812486
+  },
+  "sibling_cut_mass": "6013237188039/6181548457984",
+  "sibling_cut_mass_float": 0.9727719889136174,
+  "backward": [
+    {
+      "slot": 0,
+      "full": {
+        "sibling": {
+          "states": 2,
+          "edges": 22
+        },
+        "sibling_mass": "1",
+        "output_factor": {
+          "states": 7,
+          "edges": 55
+        },
+        "alignment": {
+          "states": 6,
+          "edges": 660
+        },
+        "pre": {
+          "states": 43,
+          "edges": 968
+        },
+        "post": {
+          "states": 37,
+          "edges": 885
+        },
+        "tail": {
+          "sccs": 14,
+          "max_scc": 1,
+          "productive_states": 14,
+          "all_states": 14
+        },
+        "epsilon": {
+          "epsilon_edges": 12,
+          "sccs": 43,
+          "cyclic_sccs": 2,
+          "max_scc": 1,
+          "rhs_map_updates": 478,
+          "peak_local_rhs_records": 82,
+          "pretrim": {
+            "states": 43,
+            "edges": 968
+          }
+        },
+        "cell_observer_cache": 1661,
+        "build_s": 0.12319027400008054
+      },
+      "cut": {
+        "sibling": {
+          "states": 2,
+          "edges": 11
+        },
+        "sibling_mass": "6013237188039/6181548457984",
+        "output_factor": {
+          "states": 7,
+          "edges": 55
+        },
+        "alignment": {
+          "states": 6,
+          "edges": 286
+        },
+        "pre": {
+          "states": 38,
+          "edges": 476
+        },
+        "post": {
+          "states": 33,
+          "edges": 471
+        },
+        "tail": {
+          "sccs": 14,
+          "max_scc": 1,
+          "productive_states": 14,
+          "all_states": 14
+        },
+        "epsilon": {
+          "epsilon_edges": 5,
+          "sccs": 38,
+          "cyclic_sccs": 0,
+          "max_scc": 1,
+          "rhs_map_updates": 10,
+          "peak_local_rhs_records": 82,
+          "pretrim": {
+            "states": 38,
+            "edges": 476
+          }
+        },
+        "cell_observer_cache": 396,
+        "build_s": 0.034072978000040166
+      },
+      "direct_values": [
+        0.003776917953652455,
+        0.0009913717741544875,
+        0.000469099536408911
+      ],
+      "full_values": [
+        0.003939283998596572,
+        0.0012108262220760528,
+        0.0005035787797850855
+      ],
+      "exact_direct_sibling_sums": 3,
+      "actual_sibling_strings": 12,
+      "wall_s": 0.21730256600039866
+    },
+    {
+      "slot": 1,
+      "full": {
+        "sibling": {
+          "states": 2,
+          "edges": 22
+        },
+        "sibling_mass": "1",
+        "output_factor": {
+          "states": 7,
+          "edges": 55
+        },
+        "alignment": {
+          "states": 6,
+          "edges": 660
+        },
+        "pre": {
+          "states": 43,
+          "edges": 811
+        },
+        "post": {
+          "states": 32,
+          "edges": 770
+        },
+        "tail": {
+          "sccs": 14,
+          "max_scc": 1,
+          "productive_states": 14,
+          "all_states": 14
+        },
+        "epsilon": {
+          "epsilon_edges": 41,
+          "sccs": 42,
+          "cyclic_sccs": 2,
+          "max_scc": 2,
+          "rhs_map_updates": 83,
+          "peak_local_rhs_records": 85,
+          "pretrim": {
+            "states": 43,
+            "edges": 811
+          }
+        },
+        "cell_observer_cache": 1661,
+        "build_s": 0.19817139599945222
+      },
+      "cut": {
+        "sibling": {
+          "states": 2,
+          "edges": 11
+        },
+        "sibling_mass": "6013237188039/6181548457984",
+        "output_factor": {
+          "states": 7,
+          "edges": 55
+        },
+        "alignment": {
+          "states": 5,
+          "edges": 275
+        },
+        "pre": {
+          "states": 30,
+          "edges": 336
+        },
+        "post": {
+          "states": 21,
+          "edges": 327
+        },
+        "tail": {
+          "sccs": 14,
+          "max_scc": 1,
+          "productive_states": 14,
+          "all_states": 14
+        },
+        "epsilon": {
+          "epsilon_edges": 9,
+          "sccs": 30,
+          "cyclic_sccs": 0,
+          "max_scc": 1,
+          "rhs_map_updates": 18,
+          "peak_local_rhs_records": 85,
+          "pretrim": {
+            "states": 30,
+            "edges": 336
+          }
+        },
+        "cell_observer_cache": 946,
+        "build_s": 0.11485883600016678
+      },
+      "direct_values": [
+        0.015553370901750846,
+        0.015563096729193341,
+        0.0003117988243595803
+      ],
+      "full_values": [
+        0.018073345323925752,
+        0.01808298684636086,
+        0.000354190719798404
+      ],
+      "exact_direct_sibling_sums": 3,
+      "actual_sibling_strings": 12,
+      "wall_s": 0.3990817469993999
+    }
+  ],
+  "tree": {
+    "evidence": "82795239186946750934450140418436475987505073048358997053670915746354037236148531068752168352088815035840731407449471411714219044900943340473365544611/2531685284561400145560283030137557719252019670520063714851283973662310571556935125119998920397093759912747909669309353492327599599398267901612153372672",
+    "evidence_float": 0.032703606444230905,
+    "inside_s": 0.2726324099994599,
+    "marginal_s": 0.5541362280000612,
+    "nodes": [
+      {
+        "name": "root",
+        "joint": {
+          "prior": {
+            "states": 28,
+            "edges": 24
+          },
+          "products": [
+            {
+              "factor": 0,
+              "before": {
+                "states": 28,
+                "edges": 24
+              },
+              "factor_size": {
+                "states": 1,
+                "edges": 11
+              },
+              "record_bound": 56,
+              "after": {
+                "states": 28,
+                "edges": 24
+              }
+            }
+          ],
+          "joint": {
+            "states": 28,
+            "edges": 24
+          },
+          "normalization": {
+            "sccs": 28,
+            "max_scc": 1
+          },
+          "evidence": "82795239186946750934450140418436475987505073048358997053670915746354037236148531068752168352088815035840731407449471411714219044900943340473365544611/2531685284561400145560283030137557719252019670520063714851283973662310571556935125119998920397093759912747909669309353492327599599398267901612153372672",
+          "build_s": 0.001206224999805272
+        },
+        "summary": {
+          "prior": {
+            "operands": [
+              {
+                "states": 18,
+                "edges": 372
+              },
+              {
+                "states": 2,
+                "edges": 1
+              }
+            ],
+            "orientation": [
+              true,
+              true
+            ],
+            "prepad": [
+              false,
+              false
+            ],
+            "input_pretrim": {
+              "states": 52,
+              "edges": 744
+            },
+            "input": {
+              "states": 36,
+              "edges": 648
+            },
+            "output": {
+              "states": 53,
+              "edges": 3487
+            },
+            "completion": {
+              "sccs": 33,
+              "max_scc": 2
+            },
+            "operand_masses": [
+              "150372149547075809837349416561252388757966689641621845610225388643270907660790383775141396276617050919597003129291369/938134762729127573703442053530601792782014243439260547497765774620028622565971254921836920469596940499042069949448192",
+              "1"
+            ],
+            "mass": "150372149547075809837349416561252388757966689641621845610225388643270907660790383775141396276617050919597003129291369/938134762729127573703442053530601792782014243439260547497765774620028622565971254921836920469596940499042069949448192",
+            "build_s": 0.14521898200018768
+          },
+          "evidence": {
+            "prior": {
+              "states": 53,
+              "edges": 3487
+            },
+            "products": [
+              {
+                "factor": 0,
+                "before": {
+                  "states": 53,
+                  "edges": 3487
+                },
+                "factor_size": {
+                  "states": 2,
+                  "edges": 1
+                },
+                "record_bound": 427,
+                "after": {
+                  "states": 28,
+                  "edges": 24
+                }
+              }
+            ],
+            "joint": {
+              "states": 28,
+              "edges": 24
+            },
+            "normalization": {
+              "sccs": 28,
+              "max_scc": 1
+            },
+            "evidence": "82795239186946750934450140418436475987505073048358997053670915746354037236148531068752168352088815035840731407449471411714219044900943340473365544611/2531685284561400145560283030137557719252019670520063714851283973662310571556935125119998920397093759912747909669309353492327599599398267901612153372672",
+            "build_s": 0.010780827999951725
+          }
+        },
+        "inside": {
+          "states": 28,
+          "edges": 24
+        },
+        "outside": {
+          "states": 1,
+          "edges": 11
+        }
+      },
+      {
+        "name": "inner",
+        "joint": {
+          "prior": {
+            "states": 18,
+            "edges": 372
+          },
+          "products": [
+            {
+              "factor": 0,
+              "before": {
+                "states": 18,
+                "edges": 372
+              },
+              "factor_size": {
+                "states": 7,
+                "edges": 55
+              },
+              "record_bound": 1990,
+              "after": {
+                "states": 44,
+                "edges": 924
+              }
+            }
+          ],
+          "joint": {
+            "states": 44,
+            "edges": 924
+          },
+          "normalization": {
+            "sccs": 41,
+            "max_scc": 2
+          },
+          "evidence": "82795239186946750934450140418436475987505073048358997053670915746354037236148531068752168352088815035840731407449471411714219044900943340473365544611/2531685284561400145560283030137557719252019670520063714851283973662310571556935125119998920397093759912747909669309353492327599599398267901612153372672",
+          "build_s": 0.014517120999698818
+        },
+        "summary": {
+          "inside": {
+            "prior": {
+              "operands": [
+                {
+                  "states": 2,
+                  "edges": 22
+                },
+                {
+                  "states": 2,
+                  "edges": 22
+                }
+              ],
+              "orientation": [
+                true,
+                true
+              ],
+              "prepad": [
+                true,
+                false
+              ],
+              "input_pretrim": {
+                "states": 6,
+                "edges": 660
+              },
+              "input": {
+                "states": 6,
+                "edges": 660
+              },
+              "output": {
+                "states": 10,
+                "edges": 341
+              },
+              "completion": {
+                "sccs": 6,
+                "max_scc": 1
+              },
+              "operand_masses": [
+                "1",
+                "1"
+              ],
+              "mass": "1",
+              "build_s": 0.0984394480001356
+            },
+            "evidence": {
+              "prior": {
+                "states": 10,
+                "edges": 341
+              },
+              "products": [
+                {
+                  "factor": 0,
+                  "before": {
+                    "states": 10,
+                    "edges": 341
+                  },
+                  "factor_size": {
+                    "states": 2,
+                    "edges": 12
+                  },
+                  "record_bound": 394,
+                  "after": {
+                    "states": 18,
+                    "edges": 372
+                  }
+                }
+              ],
+              "joint": {
+                "states": 18,
+                "edges": 372
+              },
+              "normalization": {
+                "sccs": 15,
+                "max_scc": 2
+              },
+              "evidence": "150372149547075809837349416561252388757966689641621845610225388643270907660790383775141396276617050919597003129291369/938134762729127573703442053530601792782014243439260547497765774620028622565971254921836920469596940499042069949448192",
+              "build_s": 0.01622073199996521
+            }
+          },
+          "outside": {
+            "sibling": {
+              "states": 2,
+              "edges": 1
+            },
+            "sibling_mass": "1",
+            "output_factor": {
+              "states": 2,
+              "edges": 1
+            },
+            "alignment": {
+              "states": 6,
+              "edges": 45
+            },
+            "pre": {
+              "states": 8,
+              "edges": 56
+            },
+            "post": {
+              "states": 7,
+              "edges": 55
+            },
+            "tail": {
+              "sccs": 4,
+              "max_scc": 1,
+              "productive_states": 4,
+              "all_states": 4
+            },
+            "epsilon": {
+              "epsilon_edges": 1,
+              "sccs": 8,
+              "cyclic_sccs": 0,
+              "max_scc": 1,
+              "rhs_map_updates": 2,
+              "peak_local_rhs_records": 12,
+              "pretrim": {
+                "states": 8,
+                "edges": 56
+              }
+            },
+            "cell_observer_cache": 34,
+            "build_s": 0.0025820440005190903
+          }
+        },
+        "inside": {
+          "states": 18,
+          "edges": 372
+        },
+        "outside": {
+          "states": 7,
+          "edges": 55
+        }
+      },
+      {
+        "name": "leafA",
+        "joint": {
+          "prior": {
+            "states": 2,
+            "edges": 22
+          },
+          "products": [
+            {
+              "factor": 0,
+              "before": {
+                "states": 2,
+                "edges": 22
+              },
+              "factor_size": {
+                "states": 37,
+                "edges": 1063
+              },
+              "record_bound": 2204,
+              "after": {
+                "states": 37,
+                "edges": 1063
+              }
+            }
+          ],
+          "joint": {
+            "states": 37,
+            "edges": 1063
+          },
+          "normalization": {
+            "sccs": 34,
+            "max_scc": 2
+          },
+          "evidence": "82795239186946750934450140418436475987505073048358997053670915746354037236148531068752168352088815035840731407449471411714219044900943340473365544611/2531685284561400145560283030137557719252019670520063714851283973662310571556935125119998920397093759912747909669309353492327599599398267901612153372672",
+          "build_s": 0.0205364589992314
+        },
+        "summary": {
+          "inside": {},
+          "outside": {
+            "sibling": {
+              "states": 2,
+              "edges": 22
+            },
+            "sibling_mass": "1",
+            "output_factor": {
+              "states": 7,
+              "edges": 48
+            },
+            "alignment": {
+              "states": 6,
+              "edges": 660
+            },
+            "pre": {
+              "states": 43,
+              "edges": 1162
+            },
+            "post": {
+              "states": 37,
+              "edges": 1063
+            },
+            "tail": {
+              "sccs": 14,
+              "max_scc": 1,
+              "productive_states": 14,
+              "all_states": 14
+            },
+            "epsilon": {
+              "epsilon_edges": 12,
+              "sccs": 43,
+              "cyclic_sccs": 2,
+              "max_scc": 1,
+              "rhs_map_updates": 668,
+              "peak_local_rhs_records": 88,
+              "pretrim": {
+                "states": 43,
+                "edges": 1162
+              }
+            },
+            "cell_observer_cache": 1661,
+            "build_s": 0.11386187499920197
+          }
+        },
+        "inside": {
+          "states": 2,
+          "edges": 22
+        },
+        "outside": {
+          "states": 37,
+          "edges": 1063
+        }
+      },
+      {
+        "name": "leafB",
+        "joint": {
+          "prior": {
+            "states": 2,
+            "edges": 22
+          },
+          "products": [
+            {
+              "factor": 0,
+              "before": {
+                "states": 2,
+                "edges": 22
+              },
+              "factor_size": {
+                "states": 32,
+                "edges": 911
+              },
+              "record_bound": 1890,
+              "after": {
+                "states": 32,
+                "edges": 911
+              }
+            }
+          ],
+          "joint": {
+            "states": 32,
+            "edges": 911
+          },
+          "normalization": {
+            "sccs": 30,
+            "max_scc": 2
+          },
+          "evidence": "82795239186946750934450140418436475987505073048358997053670915746354037236148531068752168352088815035840731407449471411714219044900943340473365544611/2531685284561400145560283030137557719252019670520063714851283973662310571556935125119998920397093759912747909669309353492327599599398267901612153372672",
+          "build_s": 0.017078194000532676
+        },
+        "summary": {
+          "inside": {},
+          "outside": {
+            "sibling": {
+              "states": 2,
+              "edges": 22
+            },
+            "sibling_mass": "1",
+            "output_factor": {
+              "states": 7,
+              "edges": 48
+            },
+            "alignment": {
+              "states": 6,
+              "edges": 660
+            },
+            "pre": {
+              "states": 43,
+              "edges": 963
+            },
+            "post": {
+              "states": 32,
+              "edges": 911
+            },
+            "tail": {
+              "sccs": 14,
+              "max_scc": 1,
+              "productive_states": 14,
+              "all_states": 14
+            },
+            "epsilon": {
+              "epsilon_edges": 52,
+              "sccs": 42,
+              "cyclic_sccs": 2,
+              "max_scc": 2,
+              "rhs_map_updates": 105,
+              "peak_local_rhs_records": 63,
+              "pretrim": {
+                "states": 43,
+                "edges": 963
+              }
+            },
+            "cell_observer_cache": 1661,
+            "build_s": 0.14072386899988487
+          }
+        },
+        "inside": {
+          "states": 2,
+          "edges": 22
+        },
+        "outside": {
+          "states": 32,
+          "edges": 911
+        }
+      },
+      {
+        "name": "fixed",
+        "joint": {
+          "prior": {
+            "states": 2,
+            "edges": 1
+          },
+          "products": [
+            {
+              "factor": 0,
+              "before": {
+                "states": 2,
+                "edges": 1
+              },
+              "factor_size": {
+                "states": 69,
+                "edges": 2872
+              },
+              "record_bound": 445,
+              "after": {
+                "states": 28,
+                "edges": 24
+              }
+            }
+          ],
+          "joint": {
+            "states": 28,
+            "edges": 24
+          },
+          "normalization": {
+            "sccs": 28,
+            "max_scc": 1
+          },
+          "evidence": "82795239186946750934450140418436475987505073048358997053670915746354037236148531068752168352088815035840731407449471411714219044900943340473365544611/2531685284561400145560283030137557719252019670520063714851283973662310571556935125119998920397093759912747909669309353492327599599398267901612153372672",
+          "build_s": 0.0093164310001157
+        },
+        "summary": {
+          "inside": {},
+          "outside": {
+            "sibling": {
+              "states": 18,
+              "edges": 372
+            },
+            "sibling_mass": "150372149547075809837349416561252388757966689641621845610225388643270907660790383775141396276617050919597003129291369/938134762729127573703442053530601792782014243439260547497765774620028622565971254921836920469596940499042069949448192",
+            "output_factor": {
+              "states": 2,
+              "edges": 1
+            },
+            "alignment": {
+              "states": 45,
+              "edges": 8590
+            },
+            "pre": {
+              "states": 109,
+              "edges": 3172
+            },
+            "post": {
+              "states": 69,
+              "edges": 2872
+            },
+            "tail": {
+              "sccs": 4,
+              "max_scc": 1,
+              "productive_states": 4,
+              "all_states": 4
+            },
+            "epsilon": {
+              "epsilon_edges": 300,
+              "sccs": 106,
+              "cyclic_sccs": 5,
+              "max_scc": 2,
+              "rhs_map_updates": 601,
+              "peak_local_rhs_records": 124,
+              "pretrim": {
+                "states": 109,
+                "edges": 3172
+              }
+            },
+            "cell_observer_cache": 407,
+            "build_s": 0.22572659100023884
+          }
+        },
+        "inside": {
+          "states": 2,
+          "edges": 1
+        },
+        "outside": {
+          "states": 69,
+          "edges": 2872
+        }
+      }
+    ],
+    "all_exact_evidence_equal": true
+  },
+  "wall_s": 1.449825552999755,
+  "scope": "Actual frozen conditional likelihoods and finite tree inside/outside algebra, no data fitting, no arithmetic correctness, no throughput claim."
+}
