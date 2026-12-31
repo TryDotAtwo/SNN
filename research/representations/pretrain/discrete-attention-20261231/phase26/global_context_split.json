@@ -1,0 +1,12 @@
+{
+  "fit": {
+    "docs": 498,
+    "bytes": 261894,
+    "docsha": "c0a23c991f12f51ad76b6456e7a65455b6c516feff84b82e6f1a3c72e17e3b51",
+    "rawsha": "c15a59d05ea74b9741366a6ee6b608a87114fdf4e0db5a24710a06dd2d126307",
+    "possha": "63ed6945435fbc218830b2593f4718d414fca525b6ab5022f99cf1680e8f8a7c"
+  },
+  "conditional_docs": 124,
+  "conditional_bytes": 65183,
+  "conditional_docsha": "5992abb0372190e8d1009875f134235d1304e21e1215ad8f2f2bdb3b735317f2"
+}

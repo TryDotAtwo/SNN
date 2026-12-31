@@ -1,0 +1,17 @@
+group 0 events 148225 upper_nat 0.00145642
+group 1 events 113669 upper_nat 0.000362243
+group 2 events 261717 upper_nat 27.7795
+group 3 events 177 upper_nat 0.000180004
+group 4 events 98474 upper_nat 0.592391
+group 5 events 163420 upper_nat 3.07262
+group 6 events 7207 upper_nat 0.0211759
+group 7 events 254687 upper_nat 23.3572
+group 8 events 171508 upper_nat 11.561
+group 9 events 90386 upper_nat 15.7602
+group 10 events 179309 upper_nat 16746.1
+group 11 events 82585 upper_nat 8.66678
+group 12 events 146136 upper_nat 8.8816
+group 13 events 115758 upper_nat 8.63428
+group 14 events 170981 upper_nat 18.4118
+group 15 events 90913 upper_nat 10.4131
+ALL groups relaxed upper_nat 16883.3 wire_lower_nat 10613.5 CERT 0

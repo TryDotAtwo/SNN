@@ -1,0 +1,52 @@
+{
+  "actual": [
+    {
+      "edit": "gate",
+      "grid": 5,
+      "ledger": {
+        "direct_components": 0,
+        "documents": 2,
+        "interval_nodes": 4,
+        "point_evals": 3,
+        "polynomial_occurrences": 6,
+        "pruned_points": 2,
+        "unique_polynomial_factors": 2
+      }
+    },
+    {
+      "edit": "shape",
+      "grid": 6,
+      "ledger": {
+        "direct_components": 0,
+        "documents": 2,
+        "interval_nodes": 4,
+        "point_evals": 3,
+        "polynomial_occurrences": 6,
+        "pruned_points": 3,
+        "unique_polynomial_factors": 2
+      }
+    },
+    {
+      "edit": "base",
+      "grid": 4,
+      "ledger": {
+        "direct_components": 6,
+        "documents": 2,
+        "interval_nodes": 1,
+        "point_evals": 1,
+        "polynomial_occurrences": 74,
+        "pruned_points": 3,
+        "unique_polynomial_factors": 1
+      }
+    }
+  ],
+  "generic": {
+    "exact_choice": 160,
+    "prices": 1040,
+    "pruned": 635
+  },
+  "opt": {
+    "certified_concavity": 80,
+    "choices": 80
+  }
+}

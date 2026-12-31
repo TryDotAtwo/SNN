@@ -1,0 +1,136 @@
+{
+  "source": {
+    "url": "https://github.com/ppasupat/WikiTableQuestions/releases/download/v1.0.2/WikiTableQuestions-1.0.2-compact.zip",
+    "resolved_host": "release-assets.githubusercontent.com",
+    "archive_sha": "7c9ca7cc1ccd75fe4be0255b44be63f7b566761005f4ee6ce67e51c129d8b085",
+    "archive_bytes": 29267445,
+    "release": "v1.0.2",
+    "train_member": "WikiTableQuestions/data/training.tsv",
+    "train_tsv_sha": "38ed908ab897d1df37852d2c96a2c6c9e0a0c4fa9306cbef912965ef7670b9d0",
+    "train_tsv_bytes": 1327249,
+    "heldout_member": "WikiTableQuestions/data/pristine-unseen-tables.tsv",
+    "heldout_member_bytes": 399870,
+    "heldout_crc32": "ebbf1fac",
+    "license_path": "https://raw.githubusercontent.com/ppasupat/WikiTableQuestions/master/LICENSE",
+    "embedded_license": false,
+    "license_sha": "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297",
+    "train_tables": 1679,
+    "unique_train_table_contents": 1677,
+    "distinct_table_bytes": 3560596,
+    "train_reads_only": [
+      "training.tsv",
+      "LICENSE",
+      "only TRAIN-referenced TSV tables"
+    ],
+    "official_table_disjoint": "publisher declares; actual heldout ID/content overlap not inspected"
+  },
+  "counts": {
+    "examples": 14152,
+    "answer_items": 15278,
+    "single_answer": 13707,
+    "empty_answer_items": 0,
+    "empty_queries": 0,
+    "duplicate_answer_items": 9,
+    "all_exact_table_cells": 9146,
+    "all_exact_body_cells": 9049,
+    "items_exact_table_cells": 10209,
+    "single_exact_cell": 8743,
+    "single_answer_occurs_multiple_cells": 2426,
+    "literal_body_majority_single_exact": 348,
+    "all_answer_items_mentioned_in_query": 570,
+    "row_mention_offered": 7054,
+    "row_mention_candidate_values": 120095,
+    "row_mention_covers_all_answers": 2642,
+    "row_mention_singleton_correct": 0,
+    "row_mention_exact_answer_set": 0,
+    "header_mention_offered": 7182,
+    "header_mention_candidate_values": 150784,
+    "header_mention_covers_all_answers": 3881,
+    "header_mention_singleton_correct": 9,
+    "header_mention_exact_answer_set": 12,
+    "row_header_intersection_offered": 3669,
+    "row_header_intersection_candidate_values": 10426,
+    "row_header_intersection_covers_all_answers": 1109,
+    "row_header_intersection_singleton_correct": 403,
+    "row_header_intersection_exact_answer_set": 407,
+    "query_literal_offered": 10565,
+    "query_literal_candidate_values": 18370,
+    "query_literal_covers_all_answers": 570,
+    "query_literal_singleton_correct": 38,
+    "query_literal_exact_answer_set": 38,
+    "exact_question_repeated_across_tables": 59,
+    "examples_with_exact_question_seen_across_tables": 125
+  },
+  "shape": {
+    "tables": 1679,
+    "rows_including_header": 48006,
+    "raw_cells": 304488,
+    "ragged_tables": 0,
+    "empty_cells": 16671
+  },
+  "widths": {
+    "table_rows": {
+      "min": 5,
+      "median": 16,
+      "p90": 52,
+      "p99": 213,
+      "max": 754
+    },
+    "table_cols": {
+      "min": 3,
+      "median": 6,
+      "p90": 9,
+      "p99": 14,
+      "max": 25
+    },
+    "cell_raw_bytes": {
+      "min": 0,
+      "median": 6,
+      "p90": 21,
+      "p99": 74,
+      "max": 2009
+    },
+    "query_raw_bytes": {
+      "min": 7,
+      "median": 52,
+      "p90": 79,
+      "p99": 119,
+      "max": 352
+    },
+    "answer_raw_bytes": {
+      "min": 1,
+      "median": 5,
+      "p90": 19,
+      "p99": 53,
+      "max": 936
+    },
+    "raw_doc_bytes": {
+      "min": 215,
+      "median": 1079,
+      "p90": 3924,
+      "p99": 17829,
+      "max": 45254
+    },
+    "queries_per_table": {
+      "min": 1,
+      "median": 9,
+      "p90": 12,
+      "p99": 14,
+      "max": 16
+    }
+  },
+  "serialization_bytes": {
+    "per_query": 28184261,
+    "grouped_table_once": 4492151
+  },
+  "seconds": 23.640230337001412,
+  "scope": "TRAIN-only evaluator-side lexical/cell support; no model fit, no test/data labels or table bodies opened, no tagged features or semantic parser",
+  "table_manifest_parts": [
+    "pretrain_critic_wtq_table_manifest_part1_20261231.json",
+    "pretrain_critic_wtq_table_manifest_part2_20261231.json",
+    "pretrain_critic_wtq_table_manifest_part3_20261231.json",
+    "pretrain_critic_wtq_table_manifest_part4_20261231.json",
+    "pretrain_critic_wtq_table_manifest_part5_20261231.json",
+    "pretrain_critic_wtq_table_manifest_part6_20261231.json"
+  ]
+}

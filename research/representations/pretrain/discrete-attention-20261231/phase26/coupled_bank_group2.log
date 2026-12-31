@@ -1,0 +1,33 @@
+fit gate group 0 gate 0 gain_nat 0
+fit gate group 1 gate 0 gain_nat 0
+fit gate group 2 gate 0 gain_nat 0
+fit gate group 3 gate 0 gain_nat 0
+fit gate group 4 gate 1 gain_nat 0.0628427
+fit gate group 5 gate 0 gain_nat 0
+fit gate group 6 gate 0 gain_nat 0
+fit gate group 7 gate 0 gain_nat 0
+fit gate group 8 gate 1 gain_nat 8.61061
+fit gate group 9 gate 0 gain_nat 0
+fit gate group 10 gate 4 gain_nat 162.521
+fit gate group 11 gate 0 gain_nat 0
+fit gate group 12 gate 0 gain_nat 0
+fit gate group 13 gate 0 gain_nat 0
+fit gate group 14 gate 0 gain_nat 0
+fit gate group 15 gate 0 gain_nat 0
+group 0 events 148225 upper_nat 0.00145642
+group 1 events 113669 upper_nat 0.000362243
+group 2 events 261717 upper_nat 27.7795
+group 3 events 177 upper_nat 0.000180004
+group 4 events 98474 upper_nat 0.592391
+group 5 events 163420 upper_nat 3.07262
+group 6 events 7207 upper_nat 0.0211759
+group 7 events 254687 upper_nat 23.3572
+group 8 events 171508 upper_nat 11.561
+group 9 events 90386 upper_nat 15.7602
+group 10 events 179309 upper_nat 3047.89
+group 11 events 82585 upper_nat 8.66678
+group 12 events 146136 upper_nat 8.8816
+group 13 events 115758 upper_nat 8.63428
+group 14 events 170981 upper_nat 18.4118
+group 15 events 90913 upper_nat 10.4131
+actual all groups gain_nat 171.194 ALL groups relaxed upper_nat 3185.04 wire_lower_nat 10613.5 CERT 1

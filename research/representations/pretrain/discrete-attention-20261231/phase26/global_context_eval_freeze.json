@@ -1,0 +1,17 @@
+[
+  {
+    "name": "global_context_dp",
+    "wire": 9033,
+    "sha": "5a775a8a893d04deb49a20a9d9826eb701e3e776059163cf867e8cdd0425ec50"
+  },
+  {
+    "name": "global_context_greedy",
+    "wire": 9330,
+    "sha": "0afc92fd657180769035a12c837b7e82fb1e12828de9480ab682c3d02cda9f30"
+  },
+  {
+    "name": "global_context_hybrid",
+    "wire": 9329,
+    "sha": "19332283c874c5d36cfee2062d2b7e1c50dc06628c2e7cf8d80062b97ccf83cb"
+  }
+]
