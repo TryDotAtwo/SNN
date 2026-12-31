@@ -1,0 +1,3 @@
+START T 262144 K 701 d 18 spread 36 maximum_exact_lane_spread 38 wire 1585 score 722400.265921942 wall 2.011e-06
+RANK tried 144 best_j 11 best_h 4 proposal_paid_loss 733661.697978487 wall 1.589097635
+RESULT old_h 2 new_h 4 old_loss 722400.265921942 new_loss 720821.667096675 old_wire 1585 new_wire 1602 gate 156 exact_paid_vs_old 1 exact_paid_vs_identity -1 full_recompute_pass 1 wall 10.981771336

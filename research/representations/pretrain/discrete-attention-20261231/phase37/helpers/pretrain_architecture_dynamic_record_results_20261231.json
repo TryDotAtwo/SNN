@@ -1,0 +1,258 @@
+{
+  "FITsha": "10801bf7f97832346f2166d22415e9b9657dbb6f2d2afcb5fa249a8009364ab1",
+  "RF1sha": "d96a39d307d726ca289961458bc264def2b292f1fa42189b9d9c420c0ea44785",
+  "base_sha": "12a7872f09d88ab9637b0a79f22729b85e2f1dbdecdc6ae3480afd6fc8128d1b",
+  "docs": 30,
+  "raw_bytes": 149052,
+  "precision": 53,
+  "layout": {
+    "fields": 27989,
+    "probability_calls": 43562,
+    "peak_last_payload": 232,
+    "peak_scope_entries": 67,
+    "WB_prob_cache": 22546,
+    "WB_word_cache": 7726,
+    "WB_set_cache": 38
+  },
+  "stats": [
+    {
+      "key": [
+        7,
+        1,
+        0
+      ],
+      "events": 30,
+      "palette_size": 1,
+      "inside": 30,
+      "repeat_permanent": 0,
+      "repeat_active": 0,
+      "permanent_exhausted": 0,
+      "reset_now": 0,
+      "post_reset_reused": 0,
+      "all_role_resets": 280
+    },
+    {
+      "key": [
+        7,
+        2,
+        0
+      ],
+      "events": 272,
+      "palette_size": 1,
+      "inside": 272,
+      "repeat_permanent": 242,
+      "repeat_active": 0,
+      "permanent_exhausted": 242,
+      "reset_now": 0,
+      "post_reset_reused": 242,
+      "all_role_resets": 1330
+    },
+    {
+      "key": [
+        7,
+        4,
+        1
+      ],
+      "events": 2605,
+      "palette_size": 12,
+      "inside": 2605,
+      "repeat_permanent": 2303,
+      "repeat_active": 2214,
+      "permanent_exhausted": 287,
+      "reset_now": 11,
+      "post_reset_reused": 89,
+      "all_role_resets": 11
+    },
+    {
+      "key": [
+        9,
+        4,
+        1
+      ],
+      "events": 600,
+      "palette_size": 10,
+      "inside": 600,
+      "repeat_permanent": 300,
+      "repeat_active": 0,
+      "permanent_exhausted": 300,
+      "reset_now": 30,
+      "post_reset_reused": 300,
+      "all_role_resets": 30
+    },
+    {
+      "key": [
+        9,
+        5,
+        0
+      ],
+      "events": 600,
+      "palette_size": 10,
+      "inside": 600,
+      "repeat_permanent": 300,
+      "repeat_active": 0,
+      "permanent_exhausted": 300,
+      "reset_now": 30,
+      "post_reset_reused": 300,
+      "all_role_resets": 30
+    }
+  ],
+  "fit": {
+    "operations": 60,
+    "gate_evaluations": 892,
+    "certified_gates": 60
+  },
+  "direct": {
+    "bytes": 353,
+    "extra_bytes": 12,
+    "raw_log": [
+      177.3624680392877,
+      177.36246803928867
+    ],
+    "paid_log": [
+      110.82033870553295,
+      110.82033870553393
+    ],
+    "certified_optimum_upper_log": 110.82033870553393,
+    "raw": [
+      [
+        8288043969539565,
+        203
+      ],
+      [
+        8288043969547631,
+        203
+      ]
+    ],
+    "paid": [
+      [
+        8288043969539565,
+        107
+      ],
+      [
+        8288043969547631,
+        107
+      ]
+    ],
+    "upper": [
+      8288043969547631,
+      107
+    ],
+    "rows": [
+      {
+        "key": [
+          9,
+          5,
+          0
+        ],
+        "opcode": [
+          0,
+          "fresh",
+          1
+        ],
+        "gate": 255
+      }
+    ]
+  },
+  "dynamic": {
+    "bytes": 358,
+    "extra_bytes": 17,
+    "raw_log": [
+      446.0286496846998,
+      446.0286496847026
+    ],
+    "paid_log": [
+      351.7606331285473,
+      351.76063312855
+    ],
+    "certified_optimum_upper_log": 351.76063312855,
+    "raw": [
+      [
+        6295843028488130,
+        591
+      ],
+      [
+        6295843028505435,
+        591
+      ]
+    ],
+    "paid": [
+      [
+        6295843028488130,
+        455
+      ],
+      [
+        6295843028505435,
+        455
+      ]
+    ],
+    "upper": [
+      6295843028505435,
+      455
+    ],
+    "rows": [
+      {
+        "key": [
+          9,
+          4,
+          1
+        ],
+        "opcode": [
+          1,
+          "fresh",
+          1
+        ],
+        "gate": 255
+      },
+      {
+        "key": [
+          9,
+          5,
+          0
+        ],
+        "opcode": [
+          1,
+          "fresh",
+          1
+        ],
+        "gate": 255
+      }
+    ]
+  },
+  "proved_paid_dynamic_gain": true,
+  "load_seconds": 0.5703654419994564,
+  "prep_seconds": 8.536368681001477,
+  "fit_seconds": 0.5509361210024508,
+  "replay": {
+    "direct": {
+      "fields": 27989,
+      "peak_last_payload": 227,
+      "peak_scope_entries": 20,
+      "WB_prob_cache": 22546,
+      "WB_word_cache": 7726,
+      "WB_set_cache": 38
+    },
+    "dynamic": {
+      "fields": 27989,
+      "peak_last_payload": 228,
+      "peak_scope_entries": 40,
+      "WB_prob_cache": 22546,
+      "WB_word_cache": 7726,
+      "WB_set_cache": 38
+    },
+    "direct_seconds": 11.476745550997293,
+    "dynamic_seconds": 12.280714535001607,
+    "paid_ratio": [
+      [
+        6842134626611901,
+        295
+      ],
+      [
+        6842134627416702,
+        295
+      ]
+    ],
+    "direct_hex": "444c4331d50252463190014f48322c0903636f6d046461746102696404696e666f04706c6179047261646a057374617274037375620776657273696f6e524f320d0200010400ff04020109011d0403020403840701010701e507020300010201ca07030600030201010202260704020704140903010003e20904003b740a01010a010d0a020300010201ff0a040300010401ff0a050309030504d50804030100ff2a0203000a3001860131012832011433010d34010935010836010337010238010139010100010d0201010006010001ff0007010000ff0403010131070101010d0007020000ff040301013007040100ff26030c02303002303102303202313002313102313202323002323102323202333002333102333209040101ff16040a013001310132013301340135013601370138013909050000ff21030a02310d0331300d02320d02330d02340d02350d02360d02370d02380d02390d0109050001ff",
+    "dynamic_hex": "444c4331d50252463190014f48322c0903636f6d046461746102696404696e666f04706c6179047261646a057374617274037375620776657273696f6e524f320d0200010400ff04020109011d0403020403840701010701e507020300010201ca07030600030201010202260704020704140903010003e20904003b740a01010a010d0a020300010201ff0a040300010401ff0a050309030504d50804030100ff2a0203000a3001860131012832011433010d34010935010836010337010238010139010100010d0201010006010001ff0007010000ff0403010131070101010d0007020000ff040301013007040100ff26030c02303002303102303202313002313102313202323002323102323202333002333102333209040101ff16040a013001310132013301340135013601370138013909050000ff21030a02310d0331300d02320d02330d02340d02350d02360d02370d02380d02390d0209040109ff09050009ff"
+  },
+  "maxrss_kib": 44184
+}

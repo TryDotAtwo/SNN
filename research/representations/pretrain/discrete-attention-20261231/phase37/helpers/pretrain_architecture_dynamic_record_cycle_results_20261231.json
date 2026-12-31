@@ -1,0 +1,336 @@
+{
+  "FITsha": "10801bf7f97832346f2166d22415e9b9657dbb6f2d2afcb5fa249a8009364ab1",
+  "RF1sha": "d96a39d307d726ca289961458bc264def2b292f1fa42189b9d9c420c0ea44785",
+  "base_sha": "12a7872f09d88ab9637b0a79f22729b85e2f1dbdecdc6ae3480afd6fc8128d1b",
+  "raw_bytes": 149052,
+  "docs": 30,
+  "layout": {
+    "fields": 27989,
+    "probability_calls": 2275,
+    "peak_last_payload": 232,
+    "peak_scope_entries": 67,
+    "peak_order_entries": 66,
+    "WB_prob_cache": 22546,
+    "WB_word_cache": 7726,
+    "WB_set_cache": 38
+  },
+  "stats": [
+    {
+      "key": [
+        7,
+        1,
+        0
+      ],
+      "events": 30,
+      "available": 0,
+      "hit": 0
+    },
+    {
+      "key": [
+        7,
+        2,
+        0
+      ],
+      "events": 272,
+      "available": 242,
+      "hit": 242
+    },
+    {
+      "key": [
+        7,
+        4,
+        1
+      ],
+      "events": 2605,
+      "available": 287,
+      "hit": 18
+    },
+    {
+      "key": [
+        9,
+        4,
+        1
+      ],
+      "events": 600,
+      "available": 300,
+      "hit": 300
+    },
+    {
+      "key": [
+        9,
+        5,
+        0
+      ],
+      "events": 600,
+      "available": 300,
+      "hit": 65
+    }
+  ],
+  "new_gates": [
+    {
+      "key": [
+        7,
+        1,
+        0
+      ],
+      "gate": 0,
+      "raw_log": [
+        0,
+        0
+      ],
+      "paid_log": [
+        0,
+        0
+      ],
+      "certified": true,
+      "upper": [
+        4503599627370496,
+        -52
+      ]
+    },
+    {
+      "key": [
+        7,
+        2,
+        0
+      ],
+      "gate": 255,
+      "raw_log": [
+        0.45956547761333155,
+        0.45956547761387867
+      ],
+      "paid_log": [
+        -27.266321744784484,
+        -27.266321744783937
+      ],
+      "certified": true,
+      "upper": [
+        4503599627370496,
+        -52
+      ]
+    },
+    {
+      "key": [
+        7,
+        4,
+        1
+      ],
+      "gate": 1,
+      "raw_log": [
+        0.09324273848652354,
+        0.09324273848653775
+      ],
+      "paid_log": [
+        -27.632644483911292,
+        -27.632644483911278
+      ],
+      "certified": true,
+      "upper": [
+        4503599627370496,
+        -52
+      ]
+    },
+    {
+      "key": [
+        9,
+        4,
+        1
+      ],
+      "gate": 255,
+      "raw_log": [
+        207.70507402477486,
+        207.7050740247751
+      ],
+      "paid_log": [
+        179.97918680237703,
+        179.97918680237726
+      ],
+      "certified": true,
+      "upper": [
+        7091834356543886,
+        207
+      ]
+    },
+    {
+      "key": [
+        9,
+        5,
+        0
+      ],
+      "gate": 6,
+      "raw_log": [
+        1.1846164373286427,
+        1.1846164373286925
+      ],
+      "paid_log": [
+        -26.541270785069173,
+        -26.541270785069123
+      ],
+      "certified": true,
+      "upper": [
+        4503599627370496,
+        -52
+      ]
+    }
+  ],
+  "gate_evaluations": 75,
+  "certified_new_gates": 5,
+  "old_direct_uncertainty": [
+    4503599627374926,
+    -52
+  ],
+  "strong_direct": {
+    "bytes": 358,
+    "hex": "444c4331d50252463190014f48322c0903636f6d046461746102696404696e666f04706c6179047261646a057374617274037375620776657273696f6e524f320d0200010400ff04020109011d0403020403840701010701e507020300010201ca07030600030201010202260704020704140903010003e20904003b740a01010a010d0a020300010201ff0a040300010401ff0a050309030504d50804030100ff2a0203000a3001860131012832011433010d34010935010836010337010238010139010100010d0201010006010001ff0007010000ff0403010131070101010d0007020000ff040301013007040100ff26030c02303002303102303202313002313102313202323002323102323202333002333102333209040101ff16040a013001310132013301340135013601370138013909050000ff21030a02310d0331300d02320d02330d02340d02350d02360d02370d02380d02390d020904010cff09050001ff",
+    "raw_log": [
+      385.06754206406254,
+      385.06754206406373
+    ],
+    "paid_log": [
+      290.79952550791,
+      290.7995255079112
+    ],
+    "upper_log": 290.7995255079112,
+    "paid": [
+      [
+        6525606163400372,
+        367
+      ],
+      [
+        6525606163408311,
+        367
+      ]
+    ],
+    "upper": [
+      6525606163408278,
+      367
+    ],
+    "rows": [
+      {
+        "key": [
+          9,
+          4,
+          1
+        ],
+        "opcode": [
+          0,
+          "prior_cycle",
+          0
+        ],
+        "gate": 255
+      },
+      {
+        "key": [
+          9,
+          5,
+          0
+        ],
+        "opcode": [
+          0,
+          "fresh",
+          1
+        ],
+        "gate": 255
+      }
+    ]
+  },
+  "frozen_dynamic_paid": [
+    351.7606331285473,
+    351.76063312855
+  ],
+  "verdict": "dynamic-still-wins",
+  "replay": {
+    "fields": 27989,
+    "peak_last_payload": 228,
+    "peak_scope_entries": 40,
+    "peak_order_entries": 20,
+    "WB_prob_cache": 22546,
+    "WB_word_cache": 7726,
+    "WB_set_cache": 38
+  },
+  "replay_paid": [
+    290.79952550788266,
+    290.79952550794053
+  ],
+  "direct_byte_controls": {
+    "fields_tested": 2,
+    "byte_laws": 5,
+    "max_fraction_bits": 12223,
+    "sites": [
+      {
+        "key": [
+          9,
+          5,
+          0
+        ],
+        "op": [
+          0,
+          "fresh",
+          1
+        ],
+        "byte_laws": 3
+      },
+      {
+        "key": [
+          9,
+          4,
+          1
+        ],
+        "op": [
+          0,
+          "prior_cycle",
+          0
+        ],
+        "byte_laws": 2
+      }
+    ]
+  },
+  "dynamic_byte_controls": {
+    "fields_tested": 2,
+    "byte_laws": 5,
+    "max_fraction_bits": 24895,
+    "sites": [
+      {
+        "key": [
+          9,
+          4,
+          1
+        ],
+        "op": [
+          1,
+          "fresh",
+          1
+        ],
+        "byte_laws": 2
+      },
+      {
+        "key": [
+          9,
+          5,
+          0
+        ],
+        "op": [
+          1,
+          "fresh",
+          1
+        ],
+        "byte_laws": 3
+      }
+    ]
+  },
+  "load_seconds": 0.7832345360002364,
+  "prep_seconds": 3.733191452000028,
+  "fit_seconds": 0.011399798997445032,
+  "replay_seconds": 7.040859041000658,
+  "direct_byte_seconds": 0.5851083919988014,
+  "dynamic_byte_seconds": 2.4267562790009833,
+  "maxrss_kib": 44516,
+  "attribution": {
+    "second_role_release_gain_factor_lower": {
+      "numerator": "153479407577032530263212254967390912580157440",
+      "denominator": "565167643960020024344890731489"
+    },
+    "log_lower_diagnostic": 33.235220398237296,
+    "proof": "On first role [9,4,1], prior-cycle pointer hits all 300 available; with same gate it dominates dynamic projected complement on those events. Before first completed cycle, reset and persistent active sets coincide. Persistent fresh projected row's paid factor <= old certified residual rho, because old direct optimum's product upper divided by selected old row lower leaves all other nonnegative row opportunities. After completed cycle permanent scope always exhausted, fallback. Thus dynamic first role factor <= pointer factor*2^(8*5)*rho. Divide total dynamic/strong-direct factor by this upper; second role release vs persistent improvement is bounded below by displayed exact rational."
+  }
+}
