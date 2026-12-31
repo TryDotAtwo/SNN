@@ -1,0 +1,30 @@
+{
+  "rows": 24155,
+  "train_sha256": "220b3804b562c0156ee986eff1bdd15c27e52142549362a64f57baf86e304c78",
+  "families": [
+    {
+      "prefix": "",
+      "suffix": "",
+      "status": "compatible",
+      "observations": 24012,
+      "values": 18,
+      "offered": 5,
+      "grids": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "seconds": 0.95917122299943,
+  "peak_rss_kib": 57140
+}
