@@ -1,0 +1,193 @@
+{
+  "scope": "fresh independent author and genre; frozen Phase79 model & original baseline, causal scores only, no re-fit",
+  "raw_bytes": 248996,
+  "raw_sha": "97028b3198dc597e860dd901fbbab928cf7557d791621ce26b47124a3099e1c1",
+  "baseline_raw_NLL": [
+    499450.7387956428,
+    499450.7387956428
+  ],
+  "baseline_log_mass": [
+    6702.520306323987,
+    6702.520306323988
+  ],
+  "selected_log_mass": [
+    15243.515120573913,
+    15243.515120573913
+  ],
+  "paid_gain": [
+    8476.994814249925,
+    8476.994814249925
+  ],
+  "gate_only_paid_gain": [
+    -1630.6156928372761,
+    -1630.6156928372757
+  ],
+  "freeze_sha": "11f79ecdc2faf8b72ab616a2b39755826ffe793432e19068f586fc8819bbd10e",
+  "prep": {
+    "baseline": [
+      [
+        13228711259097125233,
+        6639
+      ],
+      [
+        13228711259097857570,
+        6639
+      ]
+    ],
+    "base_inverse": [
+      [
+        11037918695756951656,
+        506090
+      ],
+      [
+        11037918695757269943,
+        506090
+      ]
+    ],
+    "raw_bytes": 248996,
+    "ppm_records": 285260,
+    "ppm_dropped": 0,
+    "ppm_capacity": 6291456,
+    "copy_events": 1994380,
+    "copy_named_peak": 39849016,
+    "ppm_seconds": 1.309713677,
+    "copy_seconds": 0.150999653,
+    "baseline_seconds": 0.49294612,
+    "total_seconds": 1.955072677
+  },
+  "rank": {
+    "bytes": 248996,
+    "levels": 5,
+    "maximum": 16,
+    "named": 4980040,
+    "named_peak": 8963992,
+    "seconds": 0.029665075
+  },
+  "index": {
+    "bytes": 248996,
+    "d": 1,
+    "available": 248995,
+    "groups": 86,
+    "pair_groups": 7,
+    "sweep_groups": 76,
+    "pair_visits": 134,
+    "sweep_queries": 1994248,
+    "sweep_insertions": 3976035,
+    "positive_rows": 247664,
+    "positive_records": 1760577,
+    "runs": 1186203,
+    "strict_rows": 15,
+    "den_positive": 248909,
+    "named": 13473696,
+    "named_peak": 64746392,
+    "seconds": 0.378746371
+  },
+  "score": {
+    "candidates": 2,
+    "positions": 248996,
+    "uniform_records": 1994380,
+    "context_runs": 1186203,
+    "pair_runs": 1429056,
+    "products": 3356134,
+    "propagations": 4486782,
+    "wide_ratios": 0,
+    "named": 1568,
+    "seconds": 0.707417675
+  },
+  "exact": [
+    {
+      "raw": [
+        [
+          13181246172093375104,
+          15180
+        ],
+        [
+          13181246172094718345,
+          15180
+        ]
+      ],
+      "relative_paid": [
+        [
+          18380556499178746125,
+          8413
+        ],
+        [
+          18380556499181636747,
+          8413
+        ]
+      ],
+      "complete": [
+        [
+          17273581678801878750,
+          15179
+        ],
+        [
+          17273581678803639024,
+          15179
+        ]
+      ],
+      "censor": [
+        [
+          18177821330769742916,
+          15178
+        ],
+        [
+          18177821330771595330,
+          15178
+        ]
+      ],
+      "sign": 1,
+      "terms": 1994395,
+      "ring_bytes": 544,
+      "seconds": 0.707416726
+    },
+    {
+      "raw": [
+        [
+          17266548020847782416,
+          5008
+        ],
+        [
+          17266548020849635812,
+          5008
+        ]
+      ],
+      "relative_paid": [
+        [
+          12038647837216320337,
+          -1694
+        ],
+        [
+          12038647837218279025,
+          -1694
+        ]
+      ],
+      "complete": [
+        [
+          14949593912932272946,
+          5008
+        ],
+        [
+          14949593912933877644,
+          5008
+        ]
+      ],
+      "censor": [
+        [
+          9267816431662037883,
+          5006
+        ],
+        [
+          9267816431663032670,
+          5006
+        ]
+      ],
+      "sign": -1,
+      "terms": 1994395,
+      "ring_bytes": 544,
+      "seconds": 0.707417637
+    }
+  ],
+  "seconds": 3.075283939993824,
+  "rss_kib": 98308
+}

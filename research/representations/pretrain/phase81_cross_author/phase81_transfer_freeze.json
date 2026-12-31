@@ -1,0 +1,14 @@
+{
+  "scope": "frozen before raw body access",
+  "utc": "2026-12-31T17:57:42Z",
+  "files": {
+    "phase81_transfer.py": "e55a879f6a4d84e8658a6d1e87c76c85a4d18797db71ae68844512ebdaa281c7",
+    "phase81_prereg.md": "f6e1dcb608e857111ea16025a28c5e223d92626e79adf58c563e5700c030d223",
+    "pretrain_exposure_ledger_phase79.json": "f9b316edc65cf379304bc2e01a5224a5a224352c3a0f7f5843c009ce3f228b69",
+    "phase79_context_attention_selected.bin": "12938dd3bfeebbfc90e3c86b77897c73fa5ef483c2cb0eef7cdf61c28282ac4e",
+    "phase79_pg244_ppm_copy.bin": "3aa8a0072a1229fab4ce598095e558fa5f576304d8c5ef6e13725aba1f748774",
+    "phase79_frozen_manifest.json": "0bfb44187e0024009e9dfc83d4ba4d551c46eab6bba92c257526630d9685de4d",
+    "phase79_pg244_ppm_result.json": "fc6ee2de6cf2a30c4fbcb12d5ff90ecea1b6bd2aa6895ccfb5f871e4fc1d1b9e",
+    "libsemantic_context_copy.so": "5a5d33d7eeba9bb6e6c2762596daf16c75420300fd9fdf42b60aea703cad6575"
+  }
+}

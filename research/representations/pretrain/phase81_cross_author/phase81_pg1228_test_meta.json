@@ -1,0 +1,9 @@
+{
+  "url": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+  "book": "On the Origin of Species by Charles Darwin",
+  "artifact_sha": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9",
+  "body_bytes": 950692,
+  "test_bytes": 248996,
+  "raw_sha": "97028b3198dc597e860dd901fbbab928cf7557d791621ce26b47124a3099e1c1",
+  "scope": "frozen cross-author test, first body prefix"
+}
