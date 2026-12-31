@@ -1,0 +1,164 @@
+{
+  "checks": 32,
+  "bridge_endpoint_checks": 205,
+  "exact_weight_checks": 20,
+  "scope": "single constructed general positive+bad key difference ABI; no data",
+  "source_code_bytes": 106,
+  "compiled_code_bytes": 3140,
+  "compiler_seconds": 0.006814421998569742,
+  "certificates": [
+    {
+      "bad": false,
+      "recurrence_certificates": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ],
+      "pretrim_states": 80,
+      "live_blocks": [
+        20,
+        18
+      ],
+      "certified_root_bound": 2,
+      "delta_common_denominator": 1,
+      "delta_coefficient_upper": "4",
+      "delta_degree": 1
+    },
+    {
+      "bad": false,
+      "recurrence_certificates": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "pretrim_states": 5,
+      "live_blocks": [
+        1
+      ],
+      "certified_root_bound": 0,
+      "delta_common_denominator": 1,
+      "delta_coefficient_upper": "0",
+      "delta_degree": 0
+    }
+  ],
+  "baseline_states": [
+    38,
+    1
+  ],
+  "correction_lanes": [
+    10,
+    0
+  ],
+  "actual_state_wire_peak": 124,
+  "direct_state_wire_bytes": 25,
+  "replicas": 2,
+  "draw_outcomes": [
+    0,
+    1
+  ],
+  "entropy": {
+    "bits": 3268,
+    "integer_trials": 628,
+    "row_draws": 605,
+    "max_fractional_depth": 0,
+    "max_integer_bits": 6,
+    "max_block_bits": 14,
+    "max_blocks": 1,
+    "max_exponent_bits": 3
+  },
+  "bridges": [
+    {
+      "d": 39,
+      "mul_count": 592,
+      "entry_sums": 900432,
+      "power_calls": 242,
+      "leaf_checks": 341,
+      "midpoints": 236,
+      "trials": 105,
+      "failures": 0,
+      "max_p": 6,
+      "max_mantissa": 7,
+      "max_exp_bits": 3,
+      "max_stack": 3,
+      "max_pow_entries": 6084,
+      "max_named_matrix_payload": 6084
+    },
+    {
+      "d": 2,
+      "mul_count": 0,
+      "entry_sums": 0,
+      "power_calls": 0,
+      "leaf_checks": 0,
+      "midpoints": 0,
+      "trials": 0,
+      "failures": 0,
+      "max_p": 0,
+      "max_mantissa": 0,
+      "max_exp_bits": 0,
+      "max_stack": 0,
+      "max_pow_entries": 0,
+      "max_named_matrix_payload": 0
+    }
+  ],
+  "bad_certificate": [
+    {
+      "bad": true,
+      "q": 0,
+      "key": 1,
+      "reference": 0,
+      "recurrence": [
+        "-2",
+        "1"
+      ]
+    }
+  ],
+  "cauchy_rank": 8,
+  "direct_forecast": {
+    "retained_coefficient_bits": 16,
+    "semantic_state_bits": 323,
+    "scalar_scratch_bits": 192,
+    "code_bytes": 106
+  },
+  "reservoir_forecast": {
+    "semantic_state_bits": 601,
+    "scalar_matrix_scratch_proxy": 41489780,
+    "scope": "per-query named scratch proxy, not all parked matrices or host RSS",
+    "queries": [
+      {
+        "states": 38,
+        "correction": 10,
+        "coefficient_bits": 11,
+        "precision": 6,
+        "exponent_bits": 9,
+        "packed_stack_bits": 57,
+        "scratch_proxy": 41489780
+      },
+      {
+        "states": 1,
+        "correction": 0,
+        "coefficient_bits": 1,
+        "precision": 6,
+        "exponent_bits": 8,
+        "packed_stack_bits": 21,
+        "scratch_proxy": 48024
+      }
+    ],
+    "compiled_bytes": 3124
+  },
+  "selected_route": "direct",
+  "seconds": 4.684816676002811
+}

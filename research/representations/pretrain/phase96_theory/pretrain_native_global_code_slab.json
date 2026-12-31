@@ -1,0 +1,1474 @@
+{
+  "result": {
+    "checks": 9,
+    "scope": "source-only existing causal law exact global code/slab growth; no raw",
+    "old_domain_volume": 64,
+    "new_domain_volume": 128,
+    "old_code_subset_checks": 31,
+    "independent_new_models": 64,
+    "no_old_model_enumeration": true,
+    "budget": 42,
+    "old": {
+      "certified": true,
+      "feasible": true,
+      "budget": null,
+      "book": "18f5be17acf5689ea0de9e66aca82ad465ea42070433ea5f9e17c562bddac9c7",
+      "allowed": [
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "positive_support": {
+        "allowed": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "dead": true,
+        "arc_consistent": true,
+        "projections": 1,
+        "visited_records": 2,
+        "decision_edges": 0,
+        "removed_options": 0,
+        "queue_pushes": 1,
+        "refusals": 0,
+        "derived_cache_payload_bytes": 24,
+        "reverse_index_records": 0
+      },
+      "mode_results": [
+        [
+          "zero_code",
+          {
+            "certified": true,
+            "mode": "direct",
+            "positive": true,
+            "assignment": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "powers": [],
+            "fee_bytes": 71,
+            "reason": null,
+            "policy": "add",
+            "dictionary_candidates": 5,
+            "code_lower": 71,
+            "plan": {
+              "order": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "projected_label_upper": 1,
+              "planned_open_rows_upper": 2,
+              "profiles": 28,
+              "scope_scans": 56
+            },
+            "work": {
+              "raw_factor_payload": 0,
+              "peak_live_labels": 8,
+              "peak_table_labels": 1,
+              "peak_key_frontier": 1,
+              "peak_named_payload_bytes": 50,
+              "join_label_pairs": 6,
+              "projected_labels": 0,
+              "indexed_rows": 12,
+              "dominance_comparisons": 6,
+              "dominated_labels": 6,
+              "budget_pruned_labels": 0,
+              "strong_code_bounds": 0,
+              "plain_paid": true,
+              "score_merge_terms": 0,
+              "last_labels": 1
+            },
+            "seconds": 0.001935750995471608
+          }
+        ],
+        [
+          "zero_code",
+          {
+            "certified": true,
+            "mode": "packed",
+            "positive": true,
+            "assignment": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "powers": [],
+            "fee_bytes": 42,
+            "reason": null,
+            "policy": "packed",
+            "dictionary_candidates": 5,
+            "code_lower": 42,
+            "plan": {
+              "order": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "projected_label_upper": 64,
+              "planned_open_rows_upper": 2,
+              "profiles": 28,
+              "scope_scans": 56
+            },
+            "work": {
+              "raw_factor_payload": 0,
+              "peak_live_labels": 13,
+              "peak_table_labels": 2,
+              "peak_key_frontier": 2,
+              "peak_named_payload_bytes": 126,
+              "join_label_pairs": 19,
+              "projected_labels": 0,
+              "indexed_rows": 12,
+              "dominance_comparisons": 10,
+              "dominated_labels": 10,
+              "budget_pruned_labels": 0,
+              "strong_code_bounds": 0,
+              "plain_paid": false,
+              "score_merge_terms": 0,
+              "last_labels": 1
+            },
+            "seconds": 0.0031715949953650124
+          }
+        ]
+      ],
+      "preparations": [
+        [
+          "zero_code",
+          {
+            "local_cells": 0,
+            "decision_edges": 0,
+            "raw_factor_payload": 0,
+            "raw_factor_rows": 0,
+            "positive_support": true,
+            "refused": null,
+            "inspection": {
+              "event_roots": 0,
+              "source_decision_nodes": 0,
+              "global_product_width_upper": 0
+            }
+          }
+        ]
+      ],
+      "direct_fallback": null,
+      "comparison": {
+        "comparisons": 17,
+        "gcd_checks": 0,
+        "gcd_splits": 0,
+        "dyadic_rounds": 0,
+        "power_mul_upper": 0,
+        "exact_product_fallbacks": 0,
+        "peak_mantissa_bits": 0,
+        "peak_exact_product_width_upper": 0
+      },
+      "reason": null,
+      "seconds": 0.005512124997039791,
+      "best": {
+        "assignment": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "powers": [],
+        "positive": false,
+        "fee_bytes": 42,
+        "wire_sha": "f6303e88df136c9a8f990538834f93092c3c1393520c5148f5b4b780f2ba644e",
+        "wire_hex": "47444331054c5043310707010307020102010001030a02010202000103050001070302010301021e0900"
+      }
+    },
+    "unconstrained": {
+      "certified": true,
+      "feasible": true,
+      "old_reused_once": true,
+      "new_provider_calls": 1,
+      "proved_pruned_slabs": 0,
+      "full_volume": 128,
+      "comparison": {
+        "comparisons": 0,
+        "gcd_checks": 0,
+        "gcd_splits": 0,
+        "dyadic_rounds": 0,
+        "power_mul_upper": 0,
+        "exact_product_fallbacks": 0,
+        "peak_mantissa_bits": 0,
+        "peak_exact_product_width_upper": 0
+      },
+      "seconds": 0.04199374200106831,
+      "best": {
+        "assignment": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "powers": [
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            -9
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "positive": true,
+        "fee_bytes": 30,
+        "wire_sha": "b4b39d15a0ee3dec30b455a041275f612daf0a92a42992ce826398c6f0317616",
+        "wire_hex": "47444331054c504331070701020703020103020313070302010302033303"
+      },
+      "boxes": [
+        {
+          "box": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "volume": 64,
+          "source": "8d27c015db6b41c28bb519be26a56301f5623bad67481ab38e317b76637864eb",
+          "reused": true,
+          "certified": true,
+          "book": "18f5be17acf5689ea0de9e66aca82ad465ea42070433ea5f9e17c562bddac9c7"
+        },
+        {
+          "box": [
+            [
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "volume": 64,
+          "book": "04100fb88c3e98f450b1f1f30cabb0f89ec193048846914adb63d61ba00ec338",
+          "code_lower": 30,
+          "reused": false,
+          "certified": true,
+          "source": "f571245c8d4f2f600c3f5141f07e6c0528b6707b569343fbf3e4e4aa0cdb4224",
+          "result": {
+            "certified": true,
+            "feasible": true,
+            "budget": null,
+            "book": "04100fb88c3e98f450b1f1f30cabb0f89ec193048846914adb63d61ba00ec338",
+            "allowed": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "positive_support": {
+              "allowed": [
+                [
+                  0
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "dead": false,
+              "arc_consistent": true,
+              "projections": 9,
+              "visited_records": 43,
+              "decision_edges": 36,
+              "removed_options": 0,
+              "queue_pushes": 9,
+              "refusals": 0,
+              "derived_cache_payload_bytes": 48,
+              "reverse_index_records": 8
+            },
+            "mode_results": [
+              [
+                "positive",
+                {
+                  "certified": true,
+                  "mode": "direct",
+                  "positive": true,
+                  "assignment": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "powers": [
+                    [
+                      2,
+                      9
+                    ],
+                    [
+                      3,
+                      -9
+                    ],
+                    [
+                      5,
+                      1
+                    ],
+                    [
+                      9,
+                      -1
+                    ]
+                  ],
+                  "fee_bytes": 68,
+                  "reason": null,
+                  "policy": "add",
+                  "dictionary_candidates": 4,
+                  "code_lower": 68,
+                  "plan": {
+                    "order": [
+                      0,
+                      2,
+                      3,
+                      4,
+                      5,
+                      1,
+                      6
+                    ],
+                    "projected_label_upper": 2,
+                    "planned_open_rows_upper": 3,
+                    "profiles": 28,
+                    "scope_scans": 272
+                  },
+                  "work": {
+                    "raw_factor_payload": 128,
+                    "peak_live_labels": 20,
+                    "peak_table_labels": 4,
+                    "peak_key_frontier": 1,
+                    "peak_named_payload_bytes": 306,
+                    "join_label_pairs": 13,
+                    "projected_labels": 14,
+                    "indexed_rows": 24,
+                    "dominance_comparisons": 7,
+                    "dominated_labels": 7,
+                    "budget_pruned_labels": 0,
+                    "strong_code_bounds": 0,
+                    "plain_paid": true,
+                    "score_merge_terms": 54,
+                    "last_labels": 1
+                  },
+                  "seconds": 0.0030222580026020296
+                }
+              ],
+              [
+                "positive",
+                {
+                  "certified": true,
+                  "mode": "packed",
+                  "positive": true,
+                  "assignment": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "powers": [
+                    [
+                      2,
+                      9
+                    ],
+                    [
+                      3,
+                      -9
+                    ],
+                    [
+                      5,
+                      1
+                    ],
+                    [
+                      9,
+                      -1
+                    ]
+                  ],
+                  "fee_bytes": 30,
+                  "reason": null,
+                  "policy": "packed",
+                  "dictionary_candidates": 4,
+                  "code_lower": 30,
+                  "plan": {
+                    "order": [
+                      0,
+                      2,
+                      3,
+                      4,
+                      5,
+                      1,
+                      6
+                    ],
+                    "projected_label_upper": 64,
+                    "planned_open_rows_upper": 3,
+                    "profiles": 28,
+                    "scope_scans": 272
+                  },
+                  "work": {
+                    "raw_factor_payload": 128,
+                    "peak_live_labels": 23,
+                    "peak_table_labels": 4,
+                    "peak_key_frontier": 4,
+                    "peak_named_payload_bytes": 399,
+                    "join_label_pairs": 32,
+                    "projected_labels": 16,
+                    "indexed_rows": 24,
+                    "dominance_comparisons": 24,
+                    "dominated_labels": 13,
+                    "budget_pruned_labels": 0,
+                    "strong_code_bounds": 0,
+                    "plain_paid": false,
+                    "score_merge_terms": 127,
+                    "last_labels": 1
+                  },
+                  "seconds": 0.002187582998885773
+                }
+              ]
+            ],
+            "preparations": [
+              [
+                "positive",
+                {
+                  "local_cells": 18,
+                  "decision_edges": 20,
+                  "raw_factor_payload": 128,
+                  "raw_factor_rows": 18,
+                  "positive_support": true,
+                  "refused": null,
+                  "inspection": {
+                    "event_roots": 9,
+                    "source_decision_nodes": 16,
+                    "global_product_width_upper": 34
+                  }
+                }
+              ]
+            ],
+            "direct_fallback": null,
+            "comparison": {
+              "comparisons": 32,
+              "gcd_checks": 32,
+              "gcd_splits": 4,
+              "dyadic_rounds": 3,
+              "power_mul_upper": 24,
+              "exact_product_fallbacks": 0,
+              "peak_mantissa_bits": 6,
+              "peak_exact_product_width_upper": 0
+            },
+            "reason": null,
+            "seconds": 0.008033926998905372,
+            "best": {
+              "assignment": [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "powers": [
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  -9
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  9,
+                  -1
+                ]
+              ],
+              "positive": true,
+              "fee_bytes": 30,
+              "wire_sha": "b4b39d15a0ee3dec30b455a041275f612daf0a92a42992ce826398c6f0317616",
+              "wire_hex": "47444331054c504331070701020703020103020313070302010302033303"
+            }
+          }
+        }
+      ]
+    },
+    "budgeted": {
+      "certified": true,
+      "feasible": true,
+      "old_reused_once": true,
+      "new_provider_calls": 1,
+      "proved_pruned_slabs": 0,
+      "full_volume": 128,
+      "comparison": {
+        "comparisons": 0,
+        "gcd_checks": 0,
+        "gcd_splits": 0,
+        "dyadic_rounds": 0,
+        "power_mul_upper": 0,
+        "exact_product_fallbacks": 0,
+        "peak_mantissa_bits": 0,
+        "peak_exact_product_width_upper": 0
+      },
+      "seconds": 0.005857203002960887,
+      "best": {
+        "assignment": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "powers": [
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            -9
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            9,
+            -1
+          ]
+        ],
+        "positive": true,
+        "fee_bytes": 30,
+        "wire_sha": "b4b39d15a0ee3dec30b455a041275f612daf0a92a42992ce826398c6f0317616",
+        "wire_hex": "47444331054c504331070701020703020103020313070302010302033303"
+      },
+      "boxes": [
+        {
+          "box": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "volume": 64,
+          "source": "8d27c015db6b41c28bb519be26a56301f5623bad67481ab38e317b76637864eb",
+          "reused": true,
+          "certified": true,
+          "book": "18f5be17acf5689ea0de9e66aca82ad465ea42070433ea5f9e17c562bddac9c7"
+        },
+        {
+          "box": [
+            [
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "volume": 64,
+          "book": "04100fb88c3e98f450b1f1f30cabb0f89ec193048846914adb63d61ba00ec338",
+          "code_lower": 30,
+          "reused": false,
+          "certified": true,
+          "source": "f571245c8d4f2f600c3f5141f07e6c0528b6707b569343fbf3e4e4aa0cdb4224",
+          "result": {
+            "certified": true,
+            "feasible": true,
+            "budget": 42,
+            "book": "04100fb88c3e98f450b1f1f30cabb0f89ec193048846914adb63d61ba00ec338",
+            "allowed": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "positive_support": {
+              "allowed": [
+                [
+                  0
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "dead": false,
+              "arc_consistent": true,
+              "projections": 9,
+              "visited_records": 43,
+              "decision_edges": 36,
+              "removed_options": 0,
+              "queue_pushes": 9,
+              "refusals": 0,
+              "derived_cache_payload_bytes": 48,
+              "reverse_index_records": 8
+            },
+            "mode_results": [
+              [
+                "positive",
+                {
+                  "certified": true,
+                  "mode": "direct",
+                  "positive": false,
+                  "assignment": null,
+                  "powers": [],
+                  "fee_bytes": null,
+                  "reason": "proven mode byte lower",
+                  "policy": "add",
+                  "dictionary_candidates": 4,
+                  "code_lower": 68,
+                  "plan": null,
+                  "work": null,
+                  "seconds": 0.000007465998351108283
+                }
+              ],
+              [
+                "positive",
+                {
+                  "certified": true,
+                  "mode": "packed",
+                  "positive": true,
+                  "assignment": [
+                    0,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1,
+                    1
+                  ],
+                  "powers": [
+                    [
+                      2,
+                      9
+                    ],
+                    [
+                      3,
+                      -9
+                    ],
+                    [
+                      5,
+                      1
+                    ],
+                    [
+                      9,
+                      -1
+                    ]
+                  ],
+                  "fee_bytes": 30,
+                  "reason": null,
+                  "policy": "packed",
+                  "dictionary_candidates": 4,
+                  "code_lower": 30,
+                  "plan": {
+                    "order": [
+                      0,
+                      2,
+                      3,
+                      4,
+                      5,
+                      1,
+                      6
+                    ],
+                    "projected_label_upper": 64,
+                    "planned_open_rows_upper": 3,
+                    "profiles": 28,
+                    "scope_scans": 272
+                  },
+                  "work": {
+                    "raw_factor_payload": 128,
+                    "peak_live_labels": 23,
+                    "peak_table_labels": 4,
+                    "peak_key_frontier": 4,
+                    "peak_named_payload_bytes": 399,
+                    "join_label_pairs": 32,
+                    "projected_labels": 16,
+                    "indexed_rows": 24,
+                    "dominance_comparisons": 20,
+                    "dominated_labels": 11,
+                    "budget_pruned_labels": 2,
+                    "strong_code_bounds": 67,
+                    "plain_paid": false,
+                    "score_merge_terms": 127,
+                    "last_labels": 1
+                  },
+                  "seconds": 0.004866903997026384
+                }
+              ]
+            ],
+            "preparations": [
+              [
+                "positive",
+                {
+                  "local_cells": 18,
+                  "decision_edges": 20,
+                  "raw_factor_payload": 128,
+                  "raw_factor_rows": 18,
+                  "positive_support": true,
+                  "refused": null,
+                  "inspection": {
+                    "event_roots": 9,
+                    "source_decision_nodes": 16,
+                    "global_product_width_upper": 34
+                  }
+                }
+              ]
+            ],
+            "direct_fallback": null,
+            "comparison": {
+              "comparisons": 20,
+              "gcd_checks": 16,
+              "gcd_splits": 2,
+              "dyadic_rounds": 2,
+              "power_mul_upper": 16,
+              "exact_product_fallbacks": 0,
+              "peak_mantissa_bits": 6,
+              "peak_exact_product_width_upper": 0
+            },
+            "reason": null,
+            "seconds": 0.005531711998628452,
+            "best": {
+              "assignment": [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              "powers": [
+                [
+                  2,
+                  9
+                ],
+                [
+                  3,
+                  -9
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  9,
+                  -1
+                ]
+              ],
+              "positive": true,
+              "fee_bytes": 30,
+              "wire_sha": "b4b39d15a0ee3dec30b455a041275f612daf0a92a42992ce826398c6f0317616",
+              "wire_hex": "47444331054c504331070701020703020103020313070302010302033303"
+            }
+          }
+        }
+      ]
+    },
+    "unavailable": {
+      "certified": false,
+      "feasible": true,
+      "old_reused_once": true,
+      "new_provider_calls": 1,
+      "proved_pruned_slabs": 0,
+      "full_volume": 128,
+      "comparison": {
+        "comparisons": 0,
+        "gcd_checks": 0,
+        "gcd_splits": 0,
+        "dyadic_rounds": 0,
+        "power_mul_upper": 0,
+        "exact_product_fallbacks": 0,
+        "peak_mantissa_bits": 0,
+        "peak_exact_product_width_upper": 0
+      },
+      "seconds": 0.0014593119994970039,
+      "best": {
+        "assignment": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "powers": [],
+        "positive": false,
+        "fee_bytes": 42,
+        "wire_sha": "f6303e88df136c9a8f990538834f93092c3c1393520c5148f5b4b780f2ba644e",
+        "wire_hex": "47444331054c5043310707010307020102010001030a02010202000103050001070302010301021e0900"
+      },
+      "boxes": [
+        {
+          "box": [
+            [
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "volume": 64,
+          "source": "8d27c015db6b41c28bb519be26a56301f5623bad67481ab38e317b76637864eb",
+          "reused": true,
+          "certified": true,
+          "book": "18f5be17acf5689ea0de9e66aca82ad465ea42070433ea5f9e17c562bddac9c7"
+        },
+        {
+          "box": [
+            [
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "volume": 64,
+          "book": "04100fb88c3e98f450b1f1f30cabb0f89ec193048846914adb63d61ba00ec338",
+          "code_lower": 30,
+          "reused": false,
+          "certified": false,
+          "reason": "new-support replay unavailable"
+        }
+      ]
+    },
+    "preparation": [
+      {
+        "box": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "report": {
+          "raw_bytes": 19,
+          "observations": 20,
+          "terms": 0,
+          "likelihood_roots": 2,
+          "wire_bytes": 47,
+          "trace_records": 0,
+          "ratio_cache_entries": 0,
+          "arena": {
+            "arena_nodes": 7,
+            "apply_records": 6,
+            "apply_cache_hits": 2,
+            "hist_entries": 0,
+            "hist_lane_ops": 0,
+            "care_records": 0,
+            "care_cache_hits": 0,
+            "domain_assignments": 64
+          },
+          "ledger": {
+            "ratio_pairs": 0,
+            "ratio_hits": 0,
+            "offcare_clipped": 0,
+            "offcare_zero": 0,
+            "canceled_records": 0,
+            "canceled_occurrences": 0,
+            "stripped_records": 0,
+            "stripped_occurrences": 0,
+            "full_materializations": 0,
+            "local_products": 0,
+            "local_sums": 0,
+            "cache_reuses": 0,
+            "norm_builds": 1,
+            "norm_reuses": 1,
+            "arm_visits": 1,
+            "bundled": 0,
+            "coalesced": 0,
+            "peak_terms": 1,
+            "peak_scalar_records": 0,
+            "partial_nodes": 0,
+            "peak_partial_nodes": 0,
+            "scope_pairs": 0,
+            "scope_removed": 0,
+            "scope_blocked": 0,
+            "scope_refused": 0,
+            "direct_successors": 1,
+            "projected_successors": 0,
+            "stop_query_paths": 0,
+            "ratio_domain_snapshots": 0,
+            "ratio_domain_snapshot_payload_bytes": 0
+          },
+          "factor_work": {
+            "matching_pairs": 0,
+            "projected_records": 2,
+            "indexed_records": 0,
+            "peak_factor_records": 1,
+            "planned_contractions": 4,
+            "direct": 2,
+            "elimination": 0,
+            "compacted_components": 0
+          },
+          "prior_support": {
+            "allowed": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "dead": true,
+            "arc_consistent": true,
+            "projections": 1,
+            "visited_records": 2,
+            "decision_edges": 0,
+            "removed_options": 0,
+            "queue_pushes": 1,
+            "refusals": 0,
+            "derived_cache_payload_bytes": 24,
+            "reverse_index_records": 0
+          }
+        }
+      },
+      {
+        "box": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "report": {
+          "raw_bytes": 19,
+          "observations": 20,
+          "terms": 0,
+          "likelihood_roots": 9,
+          "wire_bytes": 112,
+          "trace_records": 0,
+          "ratio_cache_entries": 12,
+          "arena": {
+            "arena_nodes": 71,
+            "apply_records": 116,
+            "apply_cache_hits": 493,
+            "hist_entries": 0,
+            "hist_lane_ops": 0,
+            "care_records": 0,
+            "care_cache_hits": 0,
+            "domain_assignments": 64
+          },
+          "ledger": {
+            "ratio_pairs": 40,
+            "ratio_hits": 8,
+            "offcare_clipped": 0,
+            "offcare_zero": 0,
+            "canceled_records": 18,
+            "canceled_occurrences": 18,
+            "stripped_records": 8,
+            "stripped_occurrences": 8,
+            "full_materializations": 0,
+            "local_products": 49,
+            "local_sums": 9,
+            "cache_reuses": 0,
+            "norm_builds": 14,
+            "norm_reuses": 32,
+            "arm_visits": 25,
+            "bundled": 0,
+            "coalesced": 0,
+            "peak_terms": 2,
+            "peak_scalar_records": 2,
+            "partial_nodes": 43,
+            "peak_partial_nodes": 7,
+            "scope_pairs": 0,
+            "scope_removed": 0,
+            "scope_blocked": 0,
+            "scope_refused": 0,
+            "direct_successors": 23,
+            "projected_successors": 0,
+            "stop_query_paths": 2,
+            "ratio_domain_snapshots": 1,
+            "ratio_domain_snapshot_payload_bytes": 21
+          },
+          "factor_work": {
+            "matching_pairs": 142,
+            "projected_records": 252,
+            "indexed_records": 274,
+            "peak_factor_records": 4,
+            "planned_contractions": 34,
+            "direct": 6,
+            "elimination": 11,
+            "compacted_components": 0
+          },
+          "prior_support": {
+            "allowed": [
+              [
+                0
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ],
+            "dead": false,
+            "arc_consistent": true,
+            "projections": 9,
+            "visited_records": 43,
+            "decision_edges": 36,
+            "removed_options": 0,
+            "queue_pushes": 9,
+            "refusals": 0,
+            "derived_cache_payload_bytes": 48,
+            "reverse_index_records": 8
+          }
+        }
+      }
+    ],
+    "reference": {
+      "unconstrained": [
+        "2560/177147",
+        30,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "budgeted": [
+        "2560/177147",
+        30,
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "comparison": {
+        "comparisons": 98,
+        "exact_cross": 96,
+        "interval_rounds": 0,
+        "peak_cross_bits_upper": 30,
+        "peak_mantissa_bits": 0
+      }
+    },
+    "uleb_boundary_bytes": 1043,
+    "seconds": 0.07992868599831127
+  },
+  "native_direct_bound": {
+    "row_lengths": [
+      [
+        10,
+        7
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        7,
+        7
+      ]
+    ],
+    "native_old_lower": 57,
+    "native_new_lower": 54,
+    "native_upper_vs_actual": -1
+  }
+}
