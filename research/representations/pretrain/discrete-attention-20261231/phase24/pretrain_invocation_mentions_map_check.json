@@ -1,0 +1,10 @@
+{
+  "finite_oracle_and_resource_cases": 270,
+  "appropriately_unresolved": 179,
+  "viterbi_unique_spell": "7=",
+  "viterbi_raw_mass": "16/37",
+  "marginal_mode": "4=",
+  "marginal_raw_mass": "21/37",
+  "greedy_bytes": "a1",
+  "global_example": "b"
+}

@@ -1,0 +1,21 @@
+{
+  "synthesized_document_bytes": 50,
+  "wire_sha": "23ea89c516a2ecf7f0211b729ddbb728f828065fa82ab593a7d9f6085ac1cff9",
+  "model_shape_count": 60,
+  "exact_extension_vector": true,
+  "positive_extension_count": 4,
+  "prefix_positive": true,
+  "wire_load_time_excluded": true,
+  "golden_257_calls_cpu_wall": 0.305913533000421,
+  "joint_including_input_index_cpu_wall": 0.004715991999546532,
+  "optional_packed_checkpoints": 24,
+  "ledger": {
+    "packed_bytes": 6,
+    "packed_occurrences": 2,
+    "suffix_states": 3,
+    "projected_visits": 120,
+    "tail_rescans": 0,
+    "frontier_passes": 60,
+    "first_histogram_built": false
+  }
+}

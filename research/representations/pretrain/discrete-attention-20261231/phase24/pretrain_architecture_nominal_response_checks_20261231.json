@@ -1,0 +1,6 @@
+{
+  "sharp_worst_keys": 3,
+  "expected_keys": "17/8",
+  "supported_values": 3,
+  "one_query_marginals_exact": true
+}

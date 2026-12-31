@@ -1,0 +1,26 @@
+{
+  "benchmark_scope": "frozen check, invented raw history, no new fit/DEV/TEST",
+  "wire_sha": "23ea89c516a2ecf7f0211b729ddbb728f828065fa82ab593a7d9f6085ac1cff9",
+  "raw_bytes": 23,
+  "mentions": 8,
+  "unique_spellings": 2,
+  "shapes": 60,
+  "learned_pointer_tickets": [
+    151,
+    250,
+    3
+  ],
+  "best_hidden_path_spell": "4*7=",
+  "best_hidden_path_mass": 0.08175695493793765,
+  "best_hidden_spell_total_mass": 0.08285841431426696,
+  "raw_marginal_MAP": "4*4=",
+  "MAP_mass": 0.11424050352699136,
+  "strict_reversal": true,
+  "certified": true,
+  "expanded": 8,
+  "calls": 9,
+  "peak_entries": 7,
+  "peak_logical_payload_bytes": 204,
+  "separate_viterbi_seconds": 0.008229040999140125,
+  "marginal_MAP_seconds_incl_seed_scoring": 0.05157144199984032
+}
