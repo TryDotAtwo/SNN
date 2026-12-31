@@ -1,0 +1,16 @@
+# Phase 47 — theorem-certified compact legal-domain compiler
+
+The frozen Phase46 PCFG model is not merely empirically perfect. Independent [semantic proof](pretrain_critic_pcfg_semantics_20261231.md) establishes its exact equality to the publisher grammar on **every finite legal expression over the known 520 mobile symbols, with nonempty word leaves**, at arbitrary finite depth given sufficient execution resources. This is a post-freeze proof, no retraining or held-out reread.
+
+[Generic compiler](certified_legal_compiler.py) derives disjoint unary/binary prefix roots and separators from the actual learned source-rule descriptors (no function names). It certifies the prefix-balance invariant on all rules and literal keys, exact direct outputs on every legal stored literal, and two extra rule cases: full-slice composed skeleton and erased-side balanced split. If certificate fails, no optimized legal path is admitted. The direct parser consumes maximal mobile leaves and uses only the learned core template execution; arbitrary nonlegal inputs still require the original model fallback.
+
+Actual certification:
+- 10 core learned rules, both extras certified, all 47,369 retained literal keys legal and direct-exact; certificate1.758s CPU.
+- Original model SHA2567b41586bf4e399d9937b7bbd51e896896ce665311c0e5fd30227d9273b419dcb.
+- **Domain-only** NCL1 checkpoint2151B, best ordinary LZMA+codec753B, SHA256261819d7beabc879f069315393b2fa22c78e65d4dfe73d604e8d9558f7054f23. Both auxiliary rules and all retained literal overrides are provably redundant on this domain. This is not the empirically tested Phase46 checkpoint nor a full-domain fallback storage claim.
+- Complete constructed 10³ operation triples: exact parity, generic0.05350s vs direct0.01568s on same CPU control. Deep 4099-token constructed duplication input: exact output length bitlength4098, direct parse0.01815s without materializing output. No official held-out rerun, no LLM throughput.
+
+[Compact checkpoint hex](pcfg_legal_compact.hex) can be decoded directly to bytes, SHA verified, and loaded using read_compact from the compiler. Earlier phase44/45 source dependencies apply. Keep original NGP1 for unrestricted malformed-input behavior; no claim of equivalence outside declared legal domain, OOV, or arbitrary grammar. See [actual compiler results](pcfg_legal_compiler_result.json) and [independent certificate source](pretrain_critic_pcfg_semantics_20261231.py).
+
+## Full-price natural-stream negative result
+Exact native CMG1 factor and event-boundary compilers were independently audited. Constructed event prefill accelerated14.3×, but the actual old same-model 262,144-byte raw FIT runtime attempt did **not** complete within the explicit90s resource contract: base PPM prefill0.927s; exact macro event atomic attempt timed out after88.20s with no delivered prefix. Prior direct matched184-byte runtime was ~295× slower than same PPM. This preserves the independent small coding gain while rejecting a deployment speed advantage. No new quality score, no retry, no test access. General exact output arithmetic may require growing bit lengths even with fixed latent lifetimes; see [event report](runtime/pretrain_experiments_cmg_event_20261231.md) and [actual final runtime ledger](runtime/pretrain_experiments_cmg_event_fit_result_20261231.json).

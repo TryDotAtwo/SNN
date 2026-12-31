@@ -1,0 +1,25 @@
+{
+  "core_rules": 10,
+  "extra_certificates": [
+    "composed-full-slices",
+    "erased-side-balance"
+  ],
+  "legal_literal_exact": 47369,
+  "balanced_nonlegal_literals": 0,
+  "certification_seconds": 1.7580676519974077,
+  "original_sha256": "7b41586bf4e399d9937b7bbd51e896896ce665311c0e5fd30227d9273b419dcb",
+  "legal_cp_sha256": "261819d7beabc879f069315393b2fa22c78e65d4dfe73d604e8d9558f7054f23",
+  "legal_cp_bytes": 2151,
+  "legal_cp_raw_plus_tag": 2152,
+  "legal_cp_zlib_plus_tag": 1074,
+  "legal_cp_lzma_plus_tag": 753,
+  "constructed_operator_triples": 1000,
+  "constructed_exact": true,
+  "generic_seconds": 0.053504224997595884,
+  "direct_seconds": 0.01567988900205819,
+  "constructed_emitted_symbols": 3556,
+  "peak_rss_kib": 96352,
+  "deep_constructed_input": 4099,
+  "deep_exact_length_bits": 4098,
+  "deep_parse_seconds": 0.018149441999412375
+}

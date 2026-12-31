@@ -1,0 +1,158 @@
+{
+  "scope": "old FIT input-only, runtime not quality",
+  "sha256": "8274ae875bd9e72b0aa7c0a7414b852b7bb2d06bb00305de04100b10da81e8f0",
+  "file_bytes": 262144,
+  "read_digest_s": 0.004433518999576336,
+  "parity_prefix_bytes": 30,
+  "parity": "exact equal all256",
+  "parity_s": 0.01995089000047301,
+  "setup": {
+    "cmg": {
+      "init_s": 0.0047969449988158885,
+      "rss_kib": 25704,
+      "startup_cycle_s": 0.4145360129987239
+    },
+    "ppm": {
+      "init_s": 0.0012144319989602081,
+      "rss_kib": 25704,
+      "startup_cycle_s": 0.4344544659979874
+    }
+  },
+  "blocks": [
+    {
+      "requested": 92,
+      "common_committed": 92,
+      "cumulative_common_bytes": 92,
+      "cmg": {
+        "committed": 92,
+        "wall_s": 0.08288625299974228,
+        "rss_kib": 25704,
+        "stats": {
+          "native": true,
+          "fallbacks": 0,
+          "wrapper_history_bytes": 92,
+          "bytes": 92,
+          "ppm_used": 818,
+          "ppm_capacity_bytes": 12288,
+          "ppm_slots": 3407874,
+          "ppm_dropped": 0,
+          "raw_capacity": 128,
+          "peak_launches": 4,
+          "peak_local_states": 2646,
+          "peak_local_bits": 17,
+          "peak_local_den_bits": 24,
+          "peak_global_bits": 80,
+          "peak_key_bytes": 33726,
+          "peak_coeff_payload_lower": 3776,
+          "local_transitions": 90673,
+          "merges": 1316,
+          "affine_calls": 0,
+          "candidate_cells": 0
+        },
+        "cycle_s": 0.08398629400107893
+      },
+      "ppm": {
+        "committed": 92,
+        "wall_s": 0.0002963229999295436,
+        "rss_kib": 25704,
+        "stats": {
+          "native": true,
+          "fallbacks": 0,
+          "wrapper_history_bytes": 92,
+          "bytes": 92,
+          "ppm_used": 818,
+          "ppm_capacity_bytes": 12288,
+          "ppm_slots": 3407874,
+          "ppm_dropped": 0,
+          "raw_capacity": 128,
+          "peak_launches": 0,
+          "peak_local_states": 0,
+          "peak_local_bits": 0,
+          "peak_local_den_bits": 0,
+          "peak_global_bits": 1,
+          "peak_key_bytes": 0,
+          "peak_coeff_payload_lower": 1,
+          "local_transitions": 0,
+          "merges": 0,
+          "affine_calls": 0,
+          "candidate_cells": 0
+        },
+        "cycle_s": 0.0012526199971034657
+      }
+    },
+    {
+      "requested": 92,
+      "common_committed": 92,
+      "cumulative_common_bytes": 184,
+      "cmg": {
+        "committed": 92,
+        "wall_s": 0.0963660939996771,
+        "rss_kib": 25704,
+        "stats": {
+          "native": true,
+          "fallbacks": 0,
+          "wrapper_history_bytes": 184,
+          "bytes": 184,
+          "ppm_used": 1574,
+          "ppm_capacity_bytes": 24576,
+          "ppm_slots": 3407874,
+          "ppm_dropped": 0,
+          "raw_capacity": 256,
+          "peak_launches": 8,
+          "peak_local_states": 3011,
+          "peak_local_bits": 24,
+          "peak_local_den_bits": 24,
+          "peak_global_bits": 137,
+          "peak_key_bytes": 37326,
+          "peak_coeff_payload_lower": 3776,
+          "local_transitions": 229337,
+          "merges": 2689,
+          "affine_calls": 0,
+          "candidate_cells": 0
+        },
+        "cycle_s": 0.09809683000275982
+      },
+      "ppm": {
+        "committed": 92,
+        "wall_s": 0.00031184800172923133,
+        "rss_kib": 25704,
+        "stats": {
+          "native": true,
+          "fallbacks": 0,
+          "wrapper_history_bytes": 184,
+          "bytes": 184,
+          "ppm_used": 1574,
+          "ppm_capacity_bytes": 24576,
+          "ppm_slots": 3407874,
+          "ppm_dropped": 0,
+          "raw_capacity": 256,
+          "peak_launches": 0,
+          "peak_local_states": 0,
+          "peak_local_bits": 0,
+          "peak_local_den_bits": 0,
+          "peak_global_bits": 1,
+          "peak_key_bytes": 0,
+          "peak_coeff_payload_lower": 1,
+          "local_transitions": 0,
+          "merges": 0,
+          "affine_calls": 0,
+          "candidate_cells": 0
+        },
+        "cycle_s": 0.0038484569995489437
+      }
+    }
+  ],
+  "completed_common_prefix_bytes": 184,
+  "stop_reason": "two completed incremental windows; faster observed paired rate projects beyond remaining wall",
+  "total_wall_s": 1.1598850730006234,
+  "parent_peak_rss_kib": 25832,
+  "budget_s": 90,
+  "derived": {
+    "cmg_commit_s": 0.1792523469994194,
+    "ppm_commit_s": 0.0006081710016587749,
+    "cmg_bytes_per_s": 1026.4858624171654,
+    "ppm_bytes_per_s": 302546.48692249955,
+    "macro_to_base_commit_time": 294.74004270264777,
+    "optimistic_remaining_wall_forecast_s": 242.70854251047675
+  }
+}
