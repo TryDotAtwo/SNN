@@ -1,0 +1,12 @@
+{
+  "boxes": 352,
+  "callback_optima": 70,
+  "explicit_gauge_and_zero": true,
+  "gauge_collapses": 94,
+  "honest_cutoffs": 42,
+  "infeasible": 22,
+  "joint_envelope_points": 3148,
+  "joint_optima": 70,
+  "robust_row_maxima": 166,
+  "wire_minima": 733
+}

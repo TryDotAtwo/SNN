@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "prior_fit_groups": 1073,
+    "prospective_fit_groups": 851,
+    "prospective_reserve_groups": 222,
+    "invariant_groups": 1073,
+    "quarantined_groups": 0,
+    "quarantined_queries": 0,
+    "fit_groups": 851,
+    "fit_paths": 852,
+    "fit_queries": 7412,
+    "fit_group_sha": "025554db1144a16629660f17154405e66ff25b23aa34416bd1361978be15bc20",
+    "reserve_groups": 222,
+    "reserve_paths": 222,
+    "reserve_queries": 1775,
+    "reserve_group_sha": "7ff38c4997a8d643d72ac52d7c7b92ab99bca5494a892bca203ac825a67c146c",
+    "preflight_groups_retained": 8,
+    "quarantine_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "archive_sha": "567c92c8c1af4de4bb7eb12f35205f6be9e6b0b94586a848558547d51e842fe5",
+    "archive_compressed_bytes": 16910221,
+    "archive_members": 4284
+  },
+  "annotations": {
+    "annotation_source_sha": "ceb244393916dc035a2f71a784c634d6a5fd4595b63e05d3b2fa58883af4f5cd",
+    "annotation_objects": 11276,
+    "panel_annotations": 5862
+  },
+  "excluded": {
+    "table_excluded": 5968,
+    "multitarget_factual": 42,
+    "no_squall_annotation": 304,
+    "annotation_header_alignment": 9,
+    "intervention_nonscalar": 69,
+    "factual_raw_mismatch": 104,
+    "factual_nonscalar": 15,
+    "factual_null_or_ambiguous_render": 1,
+    "factual_sql_execution": 1,
+    "intervention_null_or_ambiguous_render": 1
+  },
+  "counts": {
+    "eligible_questions": 898,
+    "all_worlds": 3592,
+    "answer_changes": 1397,
+    "questions_any_change": 524,
+    "distinct_world_input": 3592
+  },
+  "seconds": 23.217543923999983,
+  "peak_rss_kib": 216712,
+  "scope": "FIT-only predeclared original content groups; program-generated reference scalar labels; no SQL/annotations emitted"
+}
+

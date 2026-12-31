@@ -1,0 +1,196 @@
+{
+  "checks": {
+    "cases": 12,
+    "exact_rational_checks": 51599,
+    "scope": "synthetic causal correctness only; exact offline cutoff and arbitrary-weight fallback, full output normalization",
+    "structures": [
+      {
+        "endpos_endpoint_copies": 28,
+        "moment_integer_cells": 126,
+        "range_nodes": 16,
+        "raw_bytes": 7,
+        "states": 8,
+        "transitions": 12
+      },
+      {
+        "endpos_endpoint_copies": 28,
+        "moment_integer_cells": 126,
+        "range_nodes": 16,
+        "raw_bytes": 7,
+        "states": 8,
+        "transitions": 7
+      },
+      {
+        "endpos_endpoint_copies": 35,
+        "moment_integer_cells": 159,
+        "range_nodes": 32,
+        "raw_bytes": 7,
+        "states": 10,
+        "transitions": 14
+      },
+      {
+        "endpos_endpoint_copies": 20,
+        "moment_integer_cells": 93,
+        "range_nodes": 16,
+        "raw_bytes": 5,
+        "states": 6,
+        "transitions": 6
+      },
+      {
+        "endpos_endpoint_copies": 6,
+        "moment_integer_cells": 33,
+        "range_nodes": 8,
+        "raw_bytes": 2,
+        "states": 3,
+        "transitions": 2
+      },
+      {
+        "endpos_endpoint_copies": 9,
+        "moment_integer_cells": 45,
+        "range_nodes": 8,
+        "raw_bytes": 3,
+        "states": 4,
+        "transitions": 5
+      },
+      {
+        "endpos_endpoint_copies": 16,
+        "moment_integer_cells": 78,
+        "range_nodes": 16,
+        "raw_bytes": 4,
+        "states": 5,
+        "transitions": 4
+      },
+      {
+        "endpos_endpoint_copies": 20,
+        "moment_integer_cells": 96,
+        "range_nodes": 16,
+        "raw_bytes": 5,
+        "states": 8,
+        "transitions": 9
+      },
+      {
+        "endpos_endpoint_copies": 30,
+        "moment_integer_cells": 141,
+        "range_nodes": 32,
+        "raw_bytes": 6,
+        "states": 9,
+        "transitions": 12
+      },
+      {
+        "endpos_endpoint_copies": 35,
+        "moment_integer_cells": 159,
+        "range_nodes": 32,
+        "raw_bytes": 7,
+        "states": 10,
+        "transitions": 13
+      },
+      {
+        "endpos_endpoint_copies": 40,
+        "moment_integer_cells": 180,
+        "range_nodes": 32,
+        "raw_bytes": 8,
+        "states": 11,
+        "transitions": 15
+      },
+      {
+        "endpos_endpoint_copies": 45,
+        "moment_integer_cells": 204,
+        "range_nodes": 32,
+        "raw_bytes": 9,
+        "states": 13,
+        "transitions": 19
+      }
+    ],
+    "wall_s": 5.019051286999456
+  },
+  "batch": [
+    {
+      "all_reference_occurrence_count": 148171,
+      "decisions": [
+        {
+          "declared_enum_work": 98818,
+          "declared_sweep_work": 525388,
+          "mode": "enumerate",
+          "queries": 16373,
+          "reference_occurrence_count": 49409,
+          "shift": 0
+        },
+        {
+          "declared_enum_work": 98782,
+          "declared_sweep_work": 525359,
+          "mode": "enumerate",
+          "queries": 16372,
+          "reference_occurrence_count": 49391,
+          "shift": 1
+        },
+        {
+          "declared_enum_work": 98742,
+          "declared_sweep_work": 525293,
+          "mode": "enumerate",
+          "queries": 16370,
+          "reference_occurrence_count": 49371,
+          "shift": 2
+        }
+      ],
+      "direct_reference_s": 0.29454129899932013,
+      "endpos_endpoint_copies": 57344,
+      "integer_checks": 49115,
+      "moment_integer_cells": 65934,
+      "nonempty_range_nodes": 64468,
+      "prep_s": 0.04389195699877746,
+      "queries": 49115,
+      "range_nodes": 16384,
+      "raw_bytes": 4096,
+      "selected_enumerated_occurrences": 148171,
+      "selected_s": 0.24205044500013173,
+      "selected_swept_endpoints": 0,
+      "selected_weight_calls": 148171,
+      "states": 4488,
+      "transitions": 8579
+    },
+    {
+      "all_reference_occurrence_count": 19662336,
+      "decisions": [
+        {
+          "declared_enum_work": 13112320,
+          "declared_sweep_work": 305978,
+          "mode": "sweep",
+          "queries": 16373,
+          "reference_occurrence_count": 6556160,
+          "shift": 0
+        },
+        {
+          "declared_enum_work": 13108224,
+          "declared_sweep_work": 305951,
+          "mode": "sweep",
+          "queries": 16372,
+          "reference_occurrence_count": 6554112,
+          "shift": 1
+        },
+        {
+          "declared_enum_work": 13104128,
+          "declared_sweep_work": 305905,
+          "mode": "sweep",
+          "queries": 16370,
+          "reference_occurrence_count": 6552064,
+          "shift": 2
+        }
+      ],
+      "direct_reference_s": 20.081696874000045,
+      "endpos_endpoint_copies": 57344,
+      "integer_checks": 49115,
+      "moment_integer_cells": 65548,
+      "nonempty_range_nodes": 382467,
+      "prep_s": 0.036326340999949025,
+      "queries": 49115,
+      "range_nodes": 16384,
+      "raw_bytes": 4096,
+      "selected_enumerated_occurrences": 0,
+      "selected_s": 0.5783864520017232,
+      "selected_swept_endpoints": 12285,
+      "selected_weight_calls": 12285,
+      "states": 4097,
+      "transitions": 4102
+    }
+  ]
+}

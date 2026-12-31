@@ -1,0 +1,34 @@
+{
+  "bounds": {
+    "envelope_points": 3226,
+    "priced_envelopes": 136,
+    "row_maxima": 513,
+    "zero_boxes": 6
+  },
+  "counterexamples": {
+    "strict_pair_neighbours": 512,
+    "actual_5byte_active_trap_repeat": 1761,
+    "known_global_certificate_one_box": true,
+    "global_from_local_trap_certified": true,
+    "global_from_local_boxes": 41,
+    "global_from_local_cpu_sec": 0.0188187720013957,
+    "normalized_worse_endpoint_strict_local": true,
+    "normalized_exact_global_tickets": [
+      0,
+      256
+    ]
+  },
+  "generic": {
+    "boxes": 488,
+    "callback_optima": 96,
+    "envelope_aborts": 52,
+    "exact_optima": 96,
+    "honest_cutoffs": 67,
+    "infeasible": 14
+  },
+  "laminar": {
+    "exchange_local_optima": 24,
+    "laminar_optima": 48
+  },
+  "dominance": true
+}

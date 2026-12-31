@@ -1,0 +1,11 @@
+{
+  "canonical_equalities": 8334,
+  "duplicate_and_active_gauge": true,
+  "fixed_power_optima": 55,
+  "joint_power_optima": 55,
+  "large_factor_ledger": {
+    "exponent_bits": 5,
+    "factor_count": 3,
+    "max_factor_bits": 3
+  }
+}
