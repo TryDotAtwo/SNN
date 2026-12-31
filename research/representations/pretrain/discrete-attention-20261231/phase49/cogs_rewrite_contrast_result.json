@@ -1,0 +1,22 @@
+{
+  "source_rows": 24155,
+  "source_context_classes": 161776,
+  "raw_star_edges": 5078,
+  "repeated_edges": 2563,
+  "repeated_contexts": 16433,
+  "evaluated_edges": 2563,
+  "evaluated_contexts": 16433,
+  "edge_status": {
+    "inconsistent": 73,
+    "compatible": 2490
+  },
+  "context_status": {
+    "inconsistent": 1888,
+    "compatible": 14545
+  },
+  "unique_edges": 44,
+  "index_seconds": 0.7617793760000495,
+  "total_seconds": 3.9166694929990626,
+  "peak_rss_kib": 106808,
+  "scope": "TRAIN only; star edges; no heldout or prediction"
+}

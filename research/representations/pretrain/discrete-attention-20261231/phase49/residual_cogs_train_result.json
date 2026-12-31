@@ -1,0 +1,128 @@
+{
+  "source_rows": 24155,
+  "initial_states": 104025,
+  "menu": [
+    {
+      "chart": "literal",
+      "grid": [],
+      "states": 25631,
+      "wire": 3951072,
+      "edges": 49559
+    },
+    {
+      "chart": "relative",
+      "grid": [
+        [
+          [
+            "",
+            ""
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "states": 25611,
+      "wire": 4201272,
+      "edges": 49520
+    },
+    {
+      "chart": "absolute",
+      "grid": [
+        [
+          [
+            "",
+            ""
+          ],
+          [
+            1,
+            -1
+          ]
+        ]
+      ],
+      "states": 25631,
+      "wire": 4202759,
+      "edges": 49559
+    },
+    {
+      "chart": "relative",
+      "grid": [
+        [
+          [
+            "",
+            ""
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "states": 25611,
+      "wire": 4201272,
+      "edges": 49520
+    },
+    {
+      "chart": "absolute",
+      "grid": [
+        [
+          [
+            "",
+            ""
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      ],
+      "states": 25631,
+      "wire": 4202759,
+      "edges": 49559
+    },
+    {
+      "chart": "relative",
+      "grid": [
+        [
+          [
+            "",
+            ""
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "states": 25611,
+      "wire": 4201272,
+      "edges": 49520
+    },
+    {
+      "chart": "absolute",
+      "grid": [
+        [
+          [
+            "",
+            ""
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "states": 25631,
+      "wire": 4202759,
+      "edges": 49559
+    }
+  ],
+  "complete": true,
+  "seconds": 19.588454231998185,
+  "peak_rss_kib": 381928,
+  "total_after_read_seconds": 19.735547648000647,
+  "source": "official TRAIN only",
+  "train_sha256": "220b3804b562c0156ee986eff1bdd15c27e52142549362a64f57baf86e304c78",
+  "selected_wire": 3951072
+}

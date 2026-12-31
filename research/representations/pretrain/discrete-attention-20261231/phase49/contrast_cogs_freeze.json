@@ -1,0 +1,23 @@
+{
+  "train": {
+    "rows": 24155,
+    "source_contexts": 161776,
+    "learned_directed": 4980,
+    "rejected": 146,
+    "unknown": 0,
+    "single_context": 5030,
+    "menu_atoms": 43526,
+    "seconds": 6.324178299000778
+  },
+  "checkpoint_bytes": 6115667,
+  "checkpoint_zlib_bytes": 779021,
+  "lookup_only_bytes": 3809138,
+  "lookup_only_zlib_bytes": 508969,
+  "sha256": "08b3643e7776da0759250d3c67126af00114aa38acd8e2e50f462097d73cdac7",
+  "method_sha256": "bb0650604f04913bdfd0deb3bb5c69df016b8fd47626eb53e3f18fb3979f5f2c",
+  "rewrite_sha256": "a4d669aec004940d33093441deca645e3ba2d409a768a21f2b704c3532da4695",
+  "training_after_read_seconds": 14.469098944002326,
+  "peak_rss_kib": 295004,
+  "train_source_sha": "220b3804b562c0156ee986eff1bdd15c27e52142549362a64f57baf86e304c78",
+  "domain": "TRAIN only"
+}

@@ -1,0 +1,173 @@
+{
+  "delimiter": "x",
+  "global_value_lower_bound": 379308,
+  "source_rows": 24155,
+  "complete_rows": 22916,
+  "groups": 14,
+  "wire": 6242426,
+  "seconds": 123.48568376999901,
+  "peak_rss_kib": 183060,
+  "group_reports": {
+    "1": {
+      "rows": 143,
+      "columns": 2,
+      "completed": 2,
+      "wire": 7639,
+      "nodes": 2,
+      "exact_optimal": true
+    },
+    "3": {
+      "rows": 790,
+      "columns": 3,
+      "completed": 3,
+      "wire": 3920,
+      "nodes": 3,
+      "exact_optimal": true
+    },
+    "4": {
+      "rows": 1823,
+      "columns": 5,
+      "completed": 5,
+      "wire": 103020,
+      "nodes": 8,
+      "exact_optimal": true
+    },
+    "5": {
+      "rows": 3655,
+      "columns": 6,
+      "completed": 6,
+      "wire": 400023,
+      "nodes": 6,
+      "exact_optimal": true
+    },
+    "6": {
+      "rows": 2123,
+      "columns": 9,
+      "completed": 9,
+      "wire": 409587,
+      "nodes": 28,
+      "exact_optimal": true
+    },
+    "7": {
+      "rows": 3522,
+      "columns": 9,
+      "completed": 9,
+      "wire": 849549,
+      "nodes": 25,
+      "exact_optimal": true
+    },
+    "8": {
+      "rows": 4697,
+      "columns": 11,
+      "completed": 11,
+      "wire": 1589234,
+      "nodes": 108,
+      "exact_optimal": true
+    },
+    "9": {
+      "rows": 2464,
+      "columns": 12,
+      "completed": 12,
+      "wire": 1056603,
+      "nodes": 313,
+      "exact_optimal": true
+    },
+    "19": {
+      "rows": 2,
+      "columns": 24,
+      "completed": 24,
+      "wire": 1009,
+      "nodes": 415,
+      "exact_optimal": true
+    },
+    "10": {
+      "rows": 1865,
+      "columns": 14,
+      "completed": 14,
+      "wire": 822911,
+      "nodes": 873,
+      "exact_optimal": true
+    },
+    "11": {
+      "rows": 1448,
+      "columns": 14,
+      "completed": 14,
+      "wire": 791476,
+      "nodes": 1748,
+      "exact_optimal": true
+    },
+    "20": {
+      "rows": 2,
+      "columns": 22,
+      "completed": 22,
+      "wire": 988,
+      "nodes": 361,
+      "exact_optimal": true
+    },
+    "13": {
+      "rows": 363,
+      "columns": 17,
+      "completed": 17,
+      "wire": 196617,
+      "nodes": 26435,
+      "exact_optimal": true
+    },
+    "17": {
+      "rows": 19,
+      "columns": 21,
+      "completed": 21,
+      "wire": 9350,
+      "nodes": 3258,
+      "exact_optimal": true
+    },
+    "14": {
+      "rows": 184,
+      "columns": 19,
+      "completed": 4,
+      "wire": 29155,
+      "nodes": 6519,
+      "exact_optimal": false
+    },
+    "18": {
+      "rows": 10,
+      "columns": 22,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "12": {
+      "rows": 895,
+      "columns": 16,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "16": {
+      "rows": 49,
+      "columns": 19,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "15": {
+      "rows": 100,
+      "columns": 19,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "22": {
+      "rows": 1,
+      "columns": 23,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    }
+  },
+  "scope": "TRAIN only"
+}

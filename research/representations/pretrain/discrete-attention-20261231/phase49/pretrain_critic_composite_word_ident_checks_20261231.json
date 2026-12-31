@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "menus": 184,
+  "member_queries": 1600,
+  "nonmember_queries": 1055,
+  "exact_checks": 5855,
+  "max_countermodel_degree": 15,
+  "max_expression_nodes": 52,
+  "wall_seconds": 0.473240293,
+  "scope": "constructed source-only; no corpus"
+}

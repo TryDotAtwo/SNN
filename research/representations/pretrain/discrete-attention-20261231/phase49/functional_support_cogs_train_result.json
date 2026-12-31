@@ -1,0 +1,171 @@
+{
+  "rows": 24155,
+  "complete_rows": 12056,
+  "group_reports": {
+    "1": {
+      "rows": 143,
+      "columns": 27,
+      "completed": 27,
+      "wire": 34171,
+      "nodes": 49,
+      "exact_optimal": true
+    },
+    "3": {
+      "rows": 790,
+      "columns": 11,
+      "completed": 11,
+      "wire": 3290,
+      "nodes": 17,
+      "exact_optimal": true
+    },
+    "4": {
+      "rows": 1823,
+      "columns": 22,
+      "completed": 22,
+      "wire": 72069,
+      "nodes": 109,
+      "exact_optimal": true
+    },
+    "5": {
+      "rows": 3655,
+      "columns": 35,
+      "completed": 35,
+      "wire": 505398,
+      "nodes": 348,
+      "exact_optimal": true
+    },
+    "6": {
+      "rows": 2123,
+      "columns": 47,
+      "completed": 47,
+      "wire": 689252,
+      "nodes": 1005,
+      "exact_optimal": true
+    },
+    "7": {
+      "rows": 3522,
+      "columns": 53,
+      "completed": 53,
+      "wire": 1862688,
+      "nodes": 2344,
+      "exact_optimal": true
+    },
+    "8": {
+      "rows": 4697,
+      "columns": 63,
+      "completed": 61,
+      "wire": 4616583,
+      "nodes": 6442,
+      "exact_optimal": false
+    },
+    "9": {
+      "rows": 2464,
+      "columns": 71,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "10": {
+      "rows": 1865,
+      "columns": 81,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "19": {
+      "rows": 2,
+      "columns": 150,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "11": {
+      "rows": 1448,
+      "columns": 86,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "20": {
+      "rows": 2,
+      "columns": 145,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "13": {
+      "rows": 363,
+      "columns": 103,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "17": {
+      "rows": 19,
+      "columns": 133,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "14": {
+      "rows": 184,
+      "columns": 114,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "12": {
+      "rows": 895,
+      "columns": 97,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "18": {
+      "rows": 10,
+      "columns": 141,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "15": {
+      "rows": 100,
+      "columns": 115,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "16": {
+      "rows": 49,
+      "columns": 123,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    },
+    "22": {
+      "rows": 1,
+      "columns": 154,
+      "completed": 0,
+      "wire": 0,
+      "nodes": 0,
+      "exact_optimal": false
+    }
+  },
+  "wire": 3165265,
+  "model_groups": 6,
+  "seconds": 121.75506367799971,
+  "peak_rss_kib": 114700,
+  "domain": "TRAIN only"
+}
