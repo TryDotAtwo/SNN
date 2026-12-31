@@ -1,0 +1,67 @@
+{
+  "documents": [
+    {
+      "bytes": 62844,
+      "captured": 44145,
+      "completed_runs": 18136,
+      "captured_runs": 8260,
+      "peak_open_captured_bytes": 93,
+      "lex_slots": 62,
+      "object_pairs": 1496,
+      "front_trie_nodes": 101
+    },
+    {
+      "bytes": 14014,
+      "captured": 9549,
+      "completed_runs": 4110,
+      "captured_runs": 1845,
+      "peak_open_captured_bytes": 27,
+      "lex_slots": 48,
+      "object_pairs": 645,
+      "front_trie_nodes": 101
+    },
+    {
+      "bytes": 188424,
+      "captured": 125845,
+      "completed_runs": 56966,
+      "captured_runs": 25238,
+      "peak_open_captured_bytes": 160,
+      "lex_slots": 65,
+      "object_pairs": 3794,
+      "front_trie_nodes": 101
+    },
+    {
+      "bytes": 98140,
+      "captured": 63302,
+      "completed_runs": 29894,
+      "captured_runs": 13163,
+      "peak_open_captured_bytes": 90,
+      "lex_slots": 64,
+      "object_pairs": 2429,
+      "front_trie_nodes": 101
+    },
+    {
+      "bytes": 171759,
+      "captured": 115481,
+      "completed_runs": 51372,
+      "captured_runs": 22853,
+      "peak_open_captured_bytes": 120,
+      "lex_slots": 64,
+      "object_pairs": 3621,
+      "front_trie_nodes": 101
+    },
+    {
+      "bytes": 161792,
+      "captured": 105713,
+      "completed_runs": 48730,
+      "captured_runs": 21262,
+      "peak_open_captured_bytes": 95,
+      "lex_slots": 63,
+      "object_pairs": 3339,
+      "front_trie_nodes": 101
+    }
+  ],
+  "conditional_unbounded_filler_test_min_length": 8,
+  "correct": true,
+  "seconds": 1.8053504839999732
+}

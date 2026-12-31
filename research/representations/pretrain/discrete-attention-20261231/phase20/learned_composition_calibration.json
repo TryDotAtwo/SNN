@@ -1,0 +1,8 @@
+{
+  "source_hash": "fe3249b02df38671abcd941a267c3d1e8b2818b1bb79467921ef6f586565153d",
+  "pilot_s": 0.0009441820002393797,
+  "threshold": 46656,
+  "estimated_seconds": 184.8076024294831,
+  "step_edges": 35,
+  "recovery": "original timing calibration from pre-score log"
+}

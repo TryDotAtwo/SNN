@@ -1,0 +1,10 @@
+events 896
+progress 100 {'time': 200} 14.836288319000232
+progress 200 {'time': 400} 21.292321697999796
+progress 300 {'time': 600} 27.7464854509999
+progress 400 {'time': 800} 35.11885327900018
+progress 500 {'time': 1000} 41.20042919299976
+progress 600 {'time': 1200} 47.252253661000395
+progress 700 {'time': 1400} 52.248772332000044
+progress 800 {'time': 1600} 57.632617526000104
+RESULT {'events': 896, 'methods': {'time': 1788, 'tree': 4}, 'times': {'time': 56.59276339099688, 'tree': 16.549869913999828}, 'arms': [{'side': 0, 'gate': 238, 'raw_gain': 3647.763682855044, 'wire': 234, 'priced_gain': 2350.1921608468265, 'sha': '81acfaeb4e3e66d64084f7072d396dd550630e6e779984ed9af5f049a3093b65'}, {'side': 1, 'gate': 237, 'raw_gain': 3595.851521741822, 'wire': 234, 'priced_gain': 2298.2799997336047, 'sha': '068ecf81248613bbae1529b42083d63e938a9567e43c79ec72376585065e5cd2'}], 'seconds': 81.50799408400053, 'scope': 'all complete actual nested FIT chains; exact full probability, no previous DEV'}

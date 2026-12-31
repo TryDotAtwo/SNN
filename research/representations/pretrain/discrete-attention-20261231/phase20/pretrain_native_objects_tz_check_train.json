@@ -1,0 +1,90 @@
+{
+  "rows": [
+    {
+      "n": 62844,
+      "native_gain": 263.88808912993323,
+      "lex_gain": 813.519566608432,
+      "base_nats": 106884.0931776036,
+      "norm": 1.1102230246251565e-16,
+      "handles": 3880,
+      "writes": 5209,
+      "revisits": 3264,
+      "native_byte_steps": 3035,
+      "lexical_byte_steps": 8216,
+      "final_stored_pairs": 1496,
+      "dynamic_reference_bytes": 16883
+    },
+    {
+      "n": 14014,
+      "native_gain": 9.89388832918284,
+      "lex_gain": 42.797639620864345,
+      "base_nats": 30917.972475722017,
+      "norm": 1.1102230246251565e-16,
+      "handles": 968,
+      "writes": 1301,
+      "revisits": 546,
+      "native_byte_steps": 463,
+      "lexical_byte_steps": 1110,
+      "final_stored_pairs": 645,
+      "dynamic_reference_bytes": 7570
+    },
+    {
+      "n": 188424,
+      "native_gain": 699.8957391327557,
+      "lex_gain": 2560.487741351838,
+      "base_nats": 312862.3641956229,
+      "norm": 1.1102230246251565e-16,
+      "handles": 13021,
+      "writes": 16575,
+      "revisits": 11347,
+      "native_byte_steps": 6129,
+      "lexical_byte_steps": 19107,
+      "final_stored_pairs": 3794,
+      "dynamic_reference_bytes": 46256
+    },
+    {
+      "n": 98140,
+      "native_gain": 203.63160804728838,
+      "lex_gain": 723.1755285501215,
+      "base_nats": 172541.18883779793,
+      "norm": 1.1102230246251565e-16,
+      "handles": 6841,
+      "writes": 8481,
+      "revisits": 5406,
+      "native_byte_steps": 2597,
+      "lexical_byte_steps": 8333,
+      "final_stored_pairs": 2429,
+      "dynamic_reference_bytes": 28352
+    },
+    {
+      "n": 171759,
+      "native_gain": 1076.5356430817505,
+      "lex_gain": 1996.4297406189182,
+      "base_nats": 279018.61504860636,
+      "norm": 1.1102230246251565e-16,
+      "handles": 11090,
+      "writes": 14566,
+      "revisits": 9733,
+      "native_byte_steps": 7809,
+      "lexical_byte_steps": 20120,
+      "final_stored_pairs": 3621,
+      "dynamic_reference_bytes": 42778
+    },
+    {
+      "n": 161792,
+      "native_gain": 611.5576307007838,
+      "lex_gain": 1965.430092188111,
+      "base_nats": 270317.751549833,
+      "norm": 1.1102230246251565e-16,
+      "handles": 10149,
+      "writes": 13169,
+      "revisits": 8575,
+      "native_byte_steps": 4982,
+      "lexical_byte_steps": 15612,
+      "final_stored_pairs": 3339,
+      "dynamic_reference_bytes": 38538
+    }
+  ],
+  "seconds": 15.42437555199922,
+  "peak": 184028
+}

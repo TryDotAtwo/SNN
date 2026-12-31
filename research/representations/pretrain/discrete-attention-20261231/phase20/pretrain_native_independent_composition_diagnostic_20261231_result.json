@@ -1,0 +1,180 @@
+{
+  "frozen_sha": [
+    "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+    "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4"
+  ],
+  "finite_control": {
+    "orientations": 32,
+    "unique_pairs_each": 12,
+    "duplicate_latent_path": true,
+    "exact_whole_prefix_events_each": 6,
+    "max_output_states": 46,
+    "wall_s": 1.3464681479999854
+  },
+  "actual": {
+    "operand_raw_args": [
+      [
+        "31",
+        "32"
+      ],
+      [
+        "33",
+        "34"
+      ]
+    ],
+    "full": {
+      "operands": [
+        {
+          "states": 2,
+          "edges": 22
+        },
+        {
+          "states": 2,
+          "edges": 22
+        }
+      ],
+      "orientation": [
+        true,
+        true
+      ],
+      "prepad": [
+        true,
+        false
+      ],
+      "input_pretrim": {
+        "states": 6,
+        "edges": 660
+      },
+      "input": {
+        "states": 6,
+        "edges": 660
+      },
+      "output": {
+        "states": 10,
+        "edges": 341
+      },
+      "completion": {
+        "sccs": 6,
+        "max_scc": 1
+      },
+      "operand_masses": [
+        "1",
+        "1"
+      ],
+      "mass": "1",
+      "build_s": 0.12786690699977044
+    },
+    "restricted": {
+      "operands": [
+        {
+          "states": 3,
+          "edges": 22
+        },
+        {
+          "states": 2,
+          "edges": 11
+        }
+      ],
+      "orientation": [
+        true,
+        true
+      ],
+      "prepad": [
+        true,
+        false
+      ],
+      "input_pretrim": {
+        "states": 7,
+        "edges": 286
+      },
+      "input": {
+        "states": 7,
+        "edges": 286
+      },
+      "output": {
+        "states": 12,
+        "edges": 242
+      },
+      "completion": {
+        "sccs": 7,
+        "max_scc": 1
+      },
+      "operand_masses": [
+        "15357484050406612323/15369010847728795648",
+        "2962807117709/3177406070784"
+      ],
+      "mass": "1378826153171125876550987603879/1479805708167231076071641186304",
+      "build_s": 0.04119461699974636
+    },
+    "restriction": [
+      2,
+      1
+    ],
+    "explicit_pairs": 1596,
+    "retained_mass": "1378826153171125876550987603879/1479805708167231076071641186304",
+    "retained_mass_float": 0.9317616127314643,
+    "build_s": 0.16931692699927225,
+    "alignment_checks_s": 0.14734841199970106,
+    "direct_s": 1.7544284939995123,
+    "verification_s": 0.03476213999965694,
+    "whole_prefix_checks": 6,
+    "full_visit": {
+      "sccs": 7,
+      "max_scc": 2
+    },
+    "cut_visit": {
+      "sccs": 12,
+      "max_scc": 1
+    },
+    "max_visit_bits": 286,
+    "recursive": {
+      "operands": [
+        {
+          "states": 10,
+          "edges": 341
+        },
+        {
+          "states": 2,
+          "edges": 1
+        }
+      ],
+      "orientation": [
+        true,
+        true
+      ],
+      "prepad": [
+        false,
+        false
+      ],
+      "input_pretrim": {
+        "states": 29,
+        "edges": 684
+      },
+      "input": {
+        "states": 29,
+        "edges": 684
+      },
+      "output": {
+        "states": 54,
+        "edges": 2772
+      },
+      "completion": {
+        "sccs": 26,
+        "max_scc": 2
+      },
+      "operand_masses": [
+        "1",
+        "1"
+      ],
+      "mass": "1",
+      "build_s": 0.1833819780003978
+    },
+    "recursive_s": 0.2741345390004426,
+    "recursive_visit": {
+      "sccs": 43,
+      "max_scc": 4
+    }
+  },
+  "total_wall_s": 3.757821821000107,
+  "scope": "Two independent latent draws, no shared alias; conditional composition exact and proper, not quality or production throughput. Artificial full orientation test only structural control, actual CP unchanged in actual section."
+}

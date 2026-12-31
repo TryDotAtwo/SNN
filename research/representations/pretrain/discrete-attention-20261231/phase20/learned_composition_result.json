@@ -1,0 +1,106 @@
+{
+  "recovery": "first compute interrupted in final literal opt due ndarray truth value; original timing-only threshold retained; whole first compute charged",
+  "eligibility_threshold": 46656,
+  "timing_pilot_s": 0.0009441820002393797,
+  "estimated_seconds": 184.8076024294831,
+  "events": 896,
+  "event_lengths": {
+    "3": 674,
+    "4": 168,
+    "5": 43,
+    "6": 7,
+    "7": 3,
+    "10": 1
+  },
+  "exact_events": 706,
+  "exact_by_length": {
+    "3": 674,
+    "4": 32
+  },
+  "time_by_length": {
+    "3": 5.549658025004646,
+    "4": 0.7396584899997833
+  },
+  "arms": [
+    {
+      "arm": "last_pair",
+      "gate": 2,
+      "raw_gain": 4.4012851247030245,
+      "wire": 243,
+      "priced_gain": -1343.0768338838307,
+      "sha": "2053e9ba9e415d3a3d00893907407655ab281b017d2517719c94b81f3057f435"
+    },
+    {
+      "arm": "modal0",
+      "gate": 218,
+      "raw_gain": 3549.9799663861613,
+      "wire": 240,
+      "priced_gain": 2219.1373797110664,
+      "sha": "5e0d68cd8fe03f80b3764f72dcf3a069a2e7cd12f6ceaccf4a8ae6fe12c5a37e"
+    },
+    {
+      "arm": "modal1",
+      "gate": 216,
+      "raw_gain": 3523.7201321030097,
+      "wire": 240,
+      "priced_gain": 2192.877545427915,
+      "sha": "d3f33360dbaba78cde8e3f354c69d1e2901b589345b1185d1c14e08f75d5356c"
+    },
+    {
+      "arm": "copy0",
+      "gate": 0,
+      "raw_gain": 0.0,
+      "wire": 18,
+      "priced_gain": -99.81319400063212,
+      "sha": "7542bf36b445248d7ef84ae1833d8582a44c550e821b7a2cb208dc1420fe8f73"
+    },
+    {
+      "arm": "copy-1",
+      "gate": 0,
+      "raw_gain": 0.0,
+      "wire": 19,
+      "priced_gain": -105.35837144511169,
+      "sha": "c124d07e254d0bbcc014005460c5cd742502eb7aa0d26ea843d3ce66e467370b"
+    },
+    {
+      "arm": "stoch0",
+      "gate": 190,
+      "raw_gain": 2597.936428314947,
+      "wire": 243,
+      "priced_gain": 1250.4583093064134,
+      "sha": "031ef7573c29cf1188ba4eefcd37a21e2c01720927d4f1cec39d2248d591576d"
+    },
+    {
+      "arm": "stoch1",
+      "gate": 189,
+      "raw_gain": 2573.8280152924453,
+      "wire": 243,
+      "priced_gain": 1226.3498962839117,
+      "sha": "b1a21e0bb79ed8a3ec897fc679a5604c0ba7e82fc964b3a56ed29d5db8b05813"
+    },
+    {
+      "arm": "literal",
+      "gate": 0,
+      "raw_gain": 0.0,
+      "wire": 0,
+      "priced_gain": 0.0
+    },
+    {
+      "arm": "off",
+      "gate": 0,
+      "raw_gain": 0.0,
+      "wire": 0,
+      "priced_gain": 0.0
+    }
+  ],
+  "winner": {
+    "arm": "modal0",
+    "gate": 218,
+    "raw_gain": 3549.9799663861613,
+    "wire": 240,
+    "priced_gain": 2219.1373797110664,
+    "sha": "5e0d68cd8fe03f80b3764f72dcf3a069a2e7cd12f6ceaccf4a8ae6fe12c5a37e"
+  },
+  "seconds": 11.412095178000527,
+  "scope": "raw nested FIT only; computationally unavailable exact tree arms use same direct last pair provider fallback; no external or prior validation"
+}

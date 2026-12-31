@@ -1,0 +1,185 @@
+{
+  "producer": "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+  "consumer": "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4",
+  "producer_orientation": 7,
+  "consumer_orientation": 15,
+  "raw_args": [
+    "3132",
+    "34",
+    "3337"
+  ],
+  "restricted_length": 3,
+  "restricted_mass": "38183212654813869553041231/38211541338404368213344256",
+  "restricted_mass_float": 0.9992586354122798,
+  "reversal_strings": 1464,
+  "results": [
+    {
+      "slot": 0,
+      "unbounded": {
+        "producer": {
+          "states": 3,
+          "edges": 33
+        },
+        "input_before_trim": {
+          "states": 10,
+          "edges": 79
+        },
+        "input": {
+          "states": 10,
+          "edges": 79
+        },
+        "output": {
+          "states": 17,
+          "edges": 308
+        },
+        "input_reversal": false,
+        "latent_prepad": true,
+        "known_prepad": false,
+        "input_completion": {
+          "sccs": 10,
+          "max_scc": 1
+        },
+        "total_mass": "1",
+        "build_s": 0.016046112999902107
+      },
+      "restricted": {
+        "producer": {
+          "states": 4,
+          "edges": 33
+        },
+        "input_before_trim": {
+          "states": 10,
+          "edges": 68
+        },
+        "input": {
+          "states": 10,
+          "edges": 68
+        },
+        "output": {
+          "states": 17,
+          "edges": 275
+        },
+        "input_reversal": false,
+        "latent_prepad": true,
+        "known_prepad": false,
+        "input_completion": {
+          "sccs": 10,
+          "max_scc": 1
+        },
+        "total_mass": "38183212654813869553041231/38211541338404368213344256",
+        "build_s": 0.011339848000716302
+      },
+      "visit": {
+        "sccs": 16,
+        "max_scc": 2
+      },
+      "cut_visit": {
+        "sccs": 17,
+        "max_scc": 1
+      },
+      "max_full_visit_bits": 181,
+      "alignment_strings": 1464,
+      "whole_exact_checks": 3,
+      "prefix_exact_checks": 3,
+      "mass_extension_checks": 8,
+      "build_and_alignment_checks_s": 0.14122912799939513,
+      "enumeration_s": 1.6008934090004914,
+      "final_checks_s": 0.10949862899997242,
+      "selected_prefix_probability": [
+        1,
+        0.03542176804364237,
+        0.0015723878894660292
+      ],
+      "selected_whole_probability": [
+        0.03187250423622391,
+        0.0006816011038983257,
+        0.0012619185151367743
+      ]
+    },
+    {
+      "slot": 1,
+      "unbounded": {
+        "producer": {
+          "states": 3,
+          "edges": 33
+        },
+        "input_before_trim": {
+          "states": 10,
+          "edges": 91
+        },
+        "input": {
+          "states": 10,
+          "edges": 91
+        },
+        "output": {
+          "states": 13,
+          "edges": 209
+        },
+        "input_reversal": false,
+        "latent_prepad": false,
+        "known_prepad": true,
+        "input_completion": {
+          "sccs": 10,
+          "max_scc": 1
+        },
+        "total_mass": "1",
+        "build_s": 0.008911554999940563
+      },
+      "restricted": {
+        "producer": {
+          "states": 4,
+          "edges": 33
+        },
+        "input_before_trim": {
+          "states": 12,
+          "edges": 91
+        },
+        "input": {
+          "states": 9,
+          "edges": 58
+        },
+        "output": {
+          "states": 12,
+          "edges": 176
+        },
+        "input_reversal": false,
+        "latent_prepad": false,
+        "known_prepad": true,
+        "input_completion": {
+          "sccs": 9,
+          "max_scc": 1
+        },
+        "total_mass": "38183212654813869553041231/38211541338404368213344256",
+        "build_s": 0.008835501000248769
+      },
+      "visit": {
+        "sccs": 13,
+        "max_scc": 1
+      },
+      "cut_visit": {
+        "sccs": 12,
+        "max_scc": 1
+      },
+      "max_full_visit_bits": 188,
+      "alignment_strings": 1464,
+      "whole_exact_checks": 3,
+      "prefix_exact_checks": 3,
+      "mass_extension_checks": 8,
+      "build_and_alignment_checks_s": 0.16512352000063402,
+      "enumeration_s": 1.171492804999616,
+      "final_checks_s": 0.012033033999614418,
+      "selected_prefix_probability": [
+        1,
+        0.03424318458498397,
+        0.008424810125911921
+      ],
+      "selected_whole_probability": [
+        0.039291094649342925,
+        0.00076399992645995,
+        0.00015407132811357769
+      ]
+    }
+  ],
+  "wall_s": 3.5794974559994444,
+  "scope": "Exact conditional composition and alignment, no fit, no quality or throughput test. Bounds charges omitted producer mass; explicit reference state/SCC caps are diagnostic, not physical hard memory caps."
+}

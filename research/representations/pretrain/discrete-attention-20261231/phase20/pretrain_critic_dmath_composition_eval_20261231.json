@@ -1,0 +1,365 @@
+{
+  "source_url": "https://raw.githubusercontent.com/JiwooKimAR/dmath/149a7403619ac1bd6ed10f50694ad82699d5cc03/dataset/test.json",
+  "blob_sha1": "de4cefa486ff0bed6c89612e0e31d476c248c1a8",
+  "source_sha256": "2e177f353de07ff3937b0eab2b5cf49d8675b806195622a2505e8aebc992a394",
+  "source_bytes": 3395033,
+  "docs": 2079,
+  "parseable_fourop_postfix": 899,
+  "primary_eligible": 28,
+  "primary_published_valid": 28,
+  "primary_published_agrees": 28,
+  "secondary_eligible_subtrees": 18,
+  "secondary_docs": 17,
+  "unique_operand_tuples_scored": 35,
+  "seconds": 13.730797428999722,
+  "cohorts": {
+    "primary_all": {
+      "cases": 28,
+      "docs": 28,
+      "answer_bytes": 93,
+      "exact_overlap": 0,
+      "canonical_overlap": 0,
+      "stoch_exact": 27,
+      "modal_cycle": 0,
+      "arms": {
+        "off": {
+          "nll": 188.1012815265371,
+          "raw_exact": 5,
+          "scalar_exact": 5,
+          "terminated": 28,
+          "cap_reached": 0,
+          "conditional_bpb": 2.917986946701009,
+          "raw_gain_vs_off_nats": 0
+        },
+        "last_pair": {
+          "nll": 187.63543752551348,
+          "raw_exact": 5,
+          "scalar_exact": 5,
+          "terminated": 28,
+          "cap_reached": 0,
+          "native_complete_probability": 0.01828823832615084,
+          "conditional_bpb": 2.9107603786353677,
+          "raw_gain_vs_off_nats": 0.465844001023612
+        },
+        "modal0": {
+          "nll": 82.8064769092021,
+          "raw_exact": 21,
+          "scalar_exact": 21,
+          "terminated": 28,
+          "cap_reached": 0,
+          "native_complete_probability": 21,
+          "conditional_bpb": 1.2845644472085196,
+          "raw_gain_vs_off_nats": 105.29480461733499
+        },
+        "stoch0": {
+          "nll": 65.3100972010862,
+          "raw_exact": 21,
+          "scalar_exact": 21,
+          "terminated": 28,
+          "cap_reached": 0,
+          "native_complete_probability": 17.039816382845657,
+          "conditional_bpb": 1.0131457349675614,
+          "raw_gain_vs_off_nats": 122.7911843254509
+        }
+      }
+    },
+    "primary_novel_canonical": {
+      "cases": 28,
+      "docs": 28,
+      "answer_bytes": 93,
+      "exact_overlap": 0,
+      "canonical_overlap": 0,
+      "stoch_exact": 27,
+      "modal_cycle": 0,
+      "arms": {
+        "off": {
+          "nll": 188.1012815265371,
+          "raw_exact": 5,
+          "scalar_exact": 5,
+          "terminated": 28,
+          "cap_reached": 0,
+          "conditional_bpb": 2.917986946701009,
+          "raw_gain_vs_off_nats": 0
+        },
+        "last_pair": {
+          "nll": 187.63543752551348,
+          "raw_exact": 5,
+          "scalar_exact": 5,
+          "terminated": 28,
+          "cap_reached": 0,
+          "native_complete_probability": 0.01828823832615084,
+          "conditional_bpb": 2.9107603786353677,
+          "raw_gain_vs_off_nats": 0.465844001023612
+        },
+        "modal0": {
+          "nll": 82.8064769092021,
+          "raw_exact": 21,
+          "scalar_exact": 21,
+          "terminated": 28,
+          "cap_reached": 0,
+          "native_complete_probability": 21,
+          "conditional_bpb": 1.2845644472085196,
+          "raw_gain_vs_off_nats": 105.29480461733499
+        },
+        "stoch0": {
+          "nll": 65.3100972010862,
+          "raw_exact": 21,
+          "scalar_exact": 21,
+          "terminated": 28,
+          "cap_reached": 0,
+          "native_complete_probability": 17.039816382845657,
+          "conditional_bpb": 1.0131457349675614,
+          "raw_gain_vs_off_nats": 122.7911843254509
+        }
+      }
+    },
+    "primary_arity_3": {
+      "cases": 24,
+      "docs": 24,
+      "answer_bytes": 77,
+      "exact_overlap": 0,
+      "canonical_overlap": 0,
+      "stoch_exact": 24,
+      "modal_cycle": 0,
+      "arms": {
+        "off": {
+          "nll": 140.86205148171047,
+          "raw_exact": 5,
+          "scalar_exact": 5,
+          "terminated": 24,
+          "cap_reached": 0,
+          "conditional_bpb": 2.6392335470403836,
+          "raw_gain_vs_off_nats": 0
+        },
+        "last_pair": {
+          "nll": 141.0195679923564,
+          "raw_exact": 5,
+          "scalar_exact": 5,
+          "terminated": 24,
+          "cap_reached": 0,
+          "conditional_bpb": 2.6421848235178773,
+          "raw_gain_vs_off_nats": -0.15751651064593375
+        },
+        "modal0": {
+          "nll": 48.60805158602152,
+          "raw_exact": 18,
+          "scalar_exact": 18,
+          "terminated": 24,
+          "cap_reached": 0,
+          "conditional_bpb": 0.9107349996159501,
+          "raw_gain_vs_off_nats": 92.25399989568895
+        },
+        "stoch0": {
+          "nll": 36.30668015428529,
+          "raw_exact": 18,
+          "scalar_exact": 18,
+          "terminated": 24,
+          "cap_reached": 0,
+          "conditional_bpb": 0.6802528235029757,
+          "raw_gain_vs_off_nats": 104.55537132742518
+        }
+      }
+    },
+    "primary_arity_4": {
+      "cases": 4,
+      "docs": 4,
+      "answer_bytes": 16,
+      "exact_overlap": 0,
+      "canonical_overlap": 0,
+      "stoch_exact": 3,
+      "modal_cycle": 0,
+      "arms": {
+        "off": {
+          "nll": 47.23923004482664,
+          "raw_exact": 0,
+          "scalar_exact": 0,
+          "terminated": 4,
+          "cap_reached": 0,
+          "conditional_bpb": 4.25948768256777,
+          "raw_gain_vs_off_nats": 0
+        },
+        "last_pair": {
+          "nll": 46.61586953315708,
+          "raw_exact": 0,
+          "scalar_exact": 0,
+          "terminated": 4,
+          "cap_reached": 0,
+          "conditional_bpb": 4.20328023763829,
+          "raw_gain_vs_off_nats": 0.62336051166956
+        },
+        "modal0": {
+          "nll": 34.19842532318059,
+          "raw_exact": 3,
+          "scalar_exact": 3,
+          "terminated": 4,
+          "cap_reached": 0,
+          "conditional_bpb": 3.083618663747761,
+          "raw_gain_vs_off_nats": 13.040804721646055
+        },
+        "stoch0": {
+          "nll": 29.003417046800905,
+          "raw_exact": 3,
+          "scalar_exact": 3,
+          "terminated": 4,
+          "cap_reached": 0,
+          "conditional_bpb": 2.6151928713908807,
+          "raw_gain_vs_off_nats": 18.235812998025736
+        }
+      }
+    },
+    "secondary_all": {
+      "cases": 18,
+      "docs": 17,
+      "answer_bytes": 59,
+      "exact_overlap": 4,
+      "canonical_overlap": 4,
+      "stoch_exact": 17,
+      "modal_cycle": 0,
+      "arms": {
+        "off": {
+          "nll": 119.53813762045617,
+          "raw_exact": 0,
+          "scalar_exact": 0,
+          "terminated": 18,
+          "cap_reached": 0,
+          "conditional_bpb": 2.923001327832789,
+          "raw_gain_vs_off_nats": 0
+        },
+        "last_pair": {
+          "nll": 118.32594811718636,
+          "raw_exact": 0,
+          "scalar_exact": 0,
+          "terminated": 18,
+          "cap_reached": 0,
+          "native_complete_probability": 0.8906057029231111,
+          "conditional_bpb": 2.8933603145279583,
+          "raw_gain_vs_off_nats": 1.212189503269812
+        },
+        "modal0": {
+          "nll": 9.545136706018226,
+          "raw_exact": 17,
+          "scalar_exact": 17,
+          "terminated": 18,
+          "cap_reached": 0,
+          "native_complete_probability": 17,
+          "conditional_bpb": 0.23340205746406292,
+          "raw_gain_vs_off_nats": 109.99300091443794
+        },
+        "stoch0": {
+          "nll": 20.815624247105205,
+          "raw_exact": 17,
+          "scalar_exact": 17,
+          "terminated": 18,
+          "cap_reached": 0,
+          "native_complete_probability": 13.107519754249562,
+          "conditional_bpb": 0.5089931843102838,
+          "raw_gain_vs_off_nats": 98.72251337335096
+        }
+      }
+    },
+    "secondary_novel_canonical": {
+      "cases": 14,
+      "docs": 13,
+      "answer_bytes": 51,
+      "exact_overlap": 0,
+      "canonical_overlap": 0,
+      "stoch_exact": 13,
+      "modal_cycle": 0,
+      "arms": {
+        "off": {
+          "nll": 110.00561632570397,
+          "raw_exact": 0,
+          "scalar_exact": 0,
+          "terminated": 14,
+          "cap_reached": 0,
+          "conditional_bpb": 3.111854061627983,
+          "raw_gain_vs_off_nats": 0
+        },
+        "last_pair": {
+          "nll": 108.7631240240052,
+          "raw_exact": 0,
+          "scalar_exact": 0,
+          "terminated": 14,
+          "cap_reached": 0,
+          "native_complete_probability": 0.8823998024752252,
+          "conditional_bpb": 3.0767062678632078,
+          "raw_gain_vs_off_nats": 1.2424923016987748
+        },
+        "modal0": {
+          "nll": 8.983396384583969,
+          "raw_exact": 13,
+          "scalar_exact": 13,
+          "terminated": 14,
+          "cap_reached": 0,
+          "native_complete_probability": 13,
+          "conditional_bpb": 0.254123557144689,
+          "raw_gain_vs_off_nats": 101.02221994112
+        },
+        "stoch0": {
+          "nll": 19.281899590977815,
+          "raw_exact": 13,
+          "scalar_exact": 13,
+          "terminated": 14,
+          "cap_reached": 0,
+          "native_complete_probability": 9.597078296741138,
+          "conditional_bpb": 0.5454490376239731,
+          "raw_gain_vs_off_nats": 90.72371673472615
+        }
+      }
+    },
+    "secondary_seen_canonical": {
+      "cases": 4,
+      "docs": 4,
+      "answer_bytes": 8,
+      "exact_overlap": 4,
+      "canonical_overlap": 4,
+      "stoch_exact": 4,
+      "modal_cycle": 0,
+      "arms": {
+        "off": {
+          "nll": 9.5325212947522,
+          "raw_exact": 0,
+          "scalar_exact": 0,
+          "terminated": 4,
+          "cap_reached": 0,
+          "conditional_bpb": 1.7190651498884302,
+          "raw_gain_vs_off_nats": 0
+        },
+        "last_pair": {
+          "nll": 9.562824093181163,
+          "raw_exact": 0,
+          "scalar_exact": 0,
+          "terminated": 4,
+          "cap_reached": 0,
+          "conditional_bpb": 1.7245298620157454,
+          "raw_gain_vs_off_nats": -0.030302798428962774
+        },
+        "modal0": {
+          "nll": 0.5617403214342573,
+          "raw_exact": 4,
+          "scalar_exact": 4,
+          "terminated": 4,
+          "cap_reached": 0,
+          "conditional_bpb": 0.10130249700007192,
+          "raw_gain_vs_off_nats": 8.970780973317943
+        },
+        "stoch0": {
+          "nll": 1.53372465612739,
+          "raw_exact": 4,
+          "scalar_exact": 4,
+          "terminated": 4,
+          "cap_reached": 0,
+          "conditional_bpb": 0.27658711943551456,
+          "raw_gain_vs_off_nats": 7.99879663862481
+        }
+      }
+    }
+  },
+  "aliases": {
+    "copy0": "off frozen gate0",
+    "copy-1": "off frozen gate0",
+    "literal": "off frozen gate0",
+    "known_sum_oracle": "reference only"
+  },
+  "scope": "external authored expression conditional pure-add chain, not question-only; aggregate retained verified values from sole tool output. Output truncation omitted some ancillary secondary arity fields; no rerun. Main primary off/last NLL recovered by exact summation of displayed arity strata; rounding at binary64 scale."
+}

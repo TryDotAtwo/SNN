@@ -1,0 +1,544 @@
+{
+  "chosen_interface": [
+    "2d",
+    "3d",
+    ""
+  ],
+  "orientation": 15,
+  "fit_activations": 2559,
+  "val_activations": 561,
+  "fit_counts": {
+    "whole": 2180,
+    "miss": 379
+  },
+  "val_counts": {
+    "whole": 469,
+    "miss": 92
+  },
+  "overlap": 0,
+  "trie_nodes": 1394,
+  "initial": {
+    "raw_gain": 3105.7104806905945,
+    "raw_net": 2462.4698971309654,
+    "wire": 116,
+    "gate": 161,
+    "repr": {
+      "mode_iterations": 1,
+      "complete_coordinate_loop": true,
+      "global_emission_gate_256": 199,
+      "dense_bytes": 104,
+      "sparse_bytes": 273,
+      "chosen_bytes": 104,
+      "cell_bits": 4
+    }
+  },
+  "training": {
+    "history": [
+      {
+        "spec": [
+          "birth",
+          0,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              6
+            ],
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              11
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              0,
+              15
+            ],
+            [
+              0,
+              16
+            ],
+            [
+              0,
+              17
+            ],
+            [
+              0,
+              18
+            ],
+            [
+              0,
+              19
+            ],
+            [
+              0,
+              20
+            ],
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              26
+            ],
+            [
+              0,
+              27
+            ],
+            [
+              0,
+              28
+            ],
+            [
+              0,
+              29
+            ],
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              31
+            ],
+            [
+              0,
+              32
+            ],
+            [
+              0,
+              33
+            ],
+            [
+              0,
+              41
+            ],
+            [
+              0,
+              42
+            ],
+            [
+              0,
+              44
+            ],
+            [
+              0,
+              45
+            ],
+            [
+              0,
+              53
+            ],
+            [
+              0,
+              54
+            ],
+            [
+              0,
+              55
+            ],
+            [
+              0,
+              56
+            ],
+            [
+              0,
+              57
+            ],
+            [
+              0,
+              68
+            ],
+            [
+              0,
+              69
+            ],
+            [
+              0,
+              79
+            ],
+            [
+              0,
+              80
+            ],
+            [
+              0,
+              81
+            ],
+            [
+              0,
+              104
+            ],
+            [
+              0,
+              105
+            ],
+            [
+              0,
+              131
+            ]
+          ]
+        ],
+        "K": 2,
+        "wire": 225,
+        "raw_gain": 5327.464897816121,
+        "raw_net": 4079.7999728082195,
+        "verified": true,
+        "reopt": true,
+        "round_complete": true,
+        "proposal_diag": {
+          "visited": 622,
+          "bound": 790,
+          "backend": "sparse",
+          "changed_nodes": 181,
+          "touched_count_rows": 186,
+          "changed_modes": 102,
+          "affected_events": 1423,
+          "price_bits": 872,
+          "sign": 1
+        }
+      },
+      {
+        "spec": [
+          "edit",
+          [
+            [
+              [
+                1,
+                7
+              ],
+              1
+            ]
+          ]
+        ],
+        "K": 2,
+        "wire": 225,
+        "raw_gain": 5412.911043440032,
+        "raw_net": 4165.24611843213,
+        "verified": true,
+        "reopt": true,
+        "round_complete": true,
+        "proposal_diag": {
+          "visited": 17,
+          "bound": 17,
+          "backend": "sparse",
+          "changed_nodes": 7,
+          "touched_count_rows": 18,
+          "changed_modes": 2,
+          "affected_events": 38,
+          "price_bits": 0,
+          "sign": 1
+        }
+      },
+      {
+        "spec": [
+          "edit",
+          [
+            [
+              [
+                0,
+                9
+              ],
+              1
+            ]
+          ]
+        ],
+        "K": 2,
+        "wire": 225,
+        "raw_gain": 5470.606046617343,
+        "raw_net": 4222.941121609441,
+        "verified": true,
+        "reopt": true,
+        "round_complete": true,
+        "proposal_diag": {
+          "visited": 14,
+          "bound": 17,
+          "backend": "sparse",
+          "changed_nodes": 5,
+          "touched_count_rows": 30,
+          "changed_modes": 1,
+          "affected_events": 22,
+          "price_bits": 0,
+          "sign": 1
+        }
+      },
+      {
+        "spec": [
+          "edit",
+          [
+            [
+              [
+                0,
+                26
+              ],
+              0
+            ]
+          ]
+        ],
+        "K": 2,
+        "wire": 225,
+        "raw_gain": 5542.248865708276,
+        "raw_net": 4294.583940700374,
+        "verified": true,
+        "reopt": true,
+        "round_complete": true,
+        "proposal_diag": {
+          "visited": 25,
+          "bound": 29,
+          "backend": "sparse",
+          "changed_nodes": 8,
+          "touched_count_rows": 26,
+          "changed_modes": 2,
+          "affected_events": 24,
+          "price_bits": 0,
+          "sign": 1
+        }
+      },
+      {
+        "spec": [
+          "edit",
+          [
+            [
+              [
+                0,
+                104
+              ],
+              0
+            ]
+          ]
+        ],
+        "K": 2,
+        "wire": 225,
+        "raw_gain": 5610.050527885356,
+        "raw_net": 4362.385602877454,
+        "verified": true,
+        "reopt": true,
+        "round_complete": true,
+        "proposal_diag": {
+          "visited": 19,
+          "bound": 21,
+          "backend": "sparse",
+          "changed_nodes": 8,
+          "touched_count_rows": 20,
+          "changed_modes": 3,
+          "affected_events": 29,
+          "price_bits": 0,
+          "sign": 1
+        }
+      },
+      {
+        "spec": [
+          "edit",
+          [
+            [
+              [
+                0,
+                67
+              ],
+              1
+            ]
+          ]
+        ],
+        "K": 2,
+        "wire": 225,
+        "raw_gain": 5657.252440892847,
+        "raw_net": 4409.587515884945,
+        "verified": true,
+        "reopt": true,
+        "round_complete": true,
+        "proposal_diag": {
+          "visited": 14,
+          "bound": 18,
+          "backend": "sparse",
+          "changed_nodes": 4,
+          "touched_count_rows": 22,
+          "changed_modes": 3,
+          "affected_events": 23,
+          "price_bits": 0,
+          "sign": 1
+        }
+      },
+      {
+        "spec": [
+          "edit",
+          [
+            [
+              [
+                1,
+                2
+              ],
+              1
+            ]
+          ]
+        ],
+        "K": 2,
+        "wire": 225,
+        "raw_gain": 5699.751452759223,
+        "raw_net": 4452.086527751321,
+        "verified": true,
+        "reopt": false,
+        "round_complete": false,
+        "proposal_diag": {
+          "visited": 14,
+          "bound": 14,
+          "backend": "sparse",
+          "changed_nodes": 9,
+          "touched_count_rows": 20,
+          "changed_modes": 1,
+          "affected_events": 11,
+          "price_bits": 0,
+          "sign": 1
+        }
+      }
+    ],
+    "ledger": {
+      "generated": 4634,
+      "evaluated": 4401,
+      "sparse": 4401,
+      "visited": 331564,
+      "bound": 642932,
+      "changed_nodes": 99828,
+      "touched_count_rows": 250582,
+      "affected_events": 1027660,
+      "positive": 395,
+      "no strict raw gain": 1754,
+      "exact raw upper prune": 2252
+    },
+    "complete": false,
+    "wall_s": 121.98440450500038
+  },
+  "learned_states": 2,
+  "learned_wire": 225,
+  "row_screen_s": 11.963899162000416,
+  "shared_simple_screen": {
+    "candidates": 64,
+    "seconds": 15.836823591000211
+  },
+  "prefix_upper": {
+    "raw_gain_upper_nats": 9265.431642720096,
+    "min_model_wire_bytes": 5606,
+    "cannot_pay": true,
+    "overlap": 0,
+    "events": {
+      "whole": 2180,
+      "miss": 379
+    }
+  },
+  "model_results": {
+    "initial": {
+      "kind": "U",
+      "states": 1,
+      "orientation": 15,
+      "wire_bytes": 116,
+      "sha256": "b8ff67aa8d23e7842f59f0eea3398165d6c1aef00beaa6ea1bdf46877994c0d3",
+      "gate": 161,
+      "raw_fit_gain": 3105.7104806905945,
+      "raw_fit_net": 2462.4698971309654,
+      "raw_fit_pays": true,
+      "raw_val_gain": 627.433751636452,
+      "raw_val_net": -15.806831923177242
+    },
+    "learned": {
+      "kind": "M",
+      "states": 2,
+      "orientation": 15,
+      "wire_bytes": 225,
+      "sha256": "01c6e54531b8da08eb7973065ea27c53cce0fd2f3e9195f29e86aa228ac2e1d4",
+      "gate": 194,
+      "raw_fit_gain": 5699.751452759223,
+      "raw_fit_net": 4452.086527751321,
+      "raw_fit_pays": true,
+      "raw_val_gain": 1126.4012585919284,
+      "raw_val_net": -121.26366641597315
+    },
+    "simple_row": {
+      "kind": "U",
+      "states": 1,
+      "orientation": 7,
+      "wire_bytes": 403,
+      "sha256": "a4c35fc283de29495ce0abc515a9ab13ca42d0981cc086146c932cb1cb5af1be",
+      "gate": 178,
+      "raw_fit_gain": 3655.242255596113,
+      "raw_fit_net": 1420.5357454708492,
+      "raw_fit_pays": true,
+      "raw_val_gain": 667.5924679718183,
+      "raw_val_net": -1567.1140421534456
+    },
+    "simple_shared": {
+      "kind": "U",
+      "states": 1,
+      "orientation": 7,
+      "wire_bytes": 116,
+      "sha256": "b04a1a6bdeb1cd53b57730ab79c60ef4c6622dc647b892cf33250f7a42e595b3",
+      "gate": 161,
+      "raw_fit_gain": 3129.367185953539,
+      "raw_fit_net": 2486.1266023939097,
+      "raw_fit_pays": true,
+      "raw_val_gain": 626.7760240999172,
+      "raw_val_net": -16.464559459712063
+    },
+    "literal_row": {
+      "kind": "literal",
+      "states": 1,
+      "orientation": 7,
+      "wire_bytes": 410,
+      "sha256": "f7bae7c2e6add979fa54d6a146884897e45c403274c05c8c21ef8e10f79d1973",
+      "gate": 178,
+      "raw_fit_gain": 3655.242255596113,
+      "raw_fit_net": 1381.7195033594926,
+      "raw_fit_pays": true,
+      "raw_val_gain": 667.5924679718183,
+      "raw_val_net": -1605.9302842648021
+    },
+    "literal_shared": {
+      "kind": "literal",
+      "states": 1,
+      "orientation": 7,
+      "wire_bytes": 132,
+      "sha256": "bf8b86d6dd27e58e0c96001cad036516a145d8d0d921214ae67b7acd7e7fad4f",
+      "gate": 163,
+      "raw_fit_gain": 3176.8891453367364,
+      "raw_fit_net": 2444.9257226654345,
+      "raw_fit_pays": true,
+      "raw_val_gain": 625.6141026915038,
+      "raw_val_net": -106.34931997979834
+    }
+  },
+  "fit_selected": "learned",
+  "artifact_hex": {
+    "learned": "4e465452012d013d003ec2d4014e464d314d0fe69a09db058b05d602a903d003b602a101a402a9013684110200c0563a6584cf311b70aa74ca085f0922305be9941132314460a95223231b6488c06ca5533252c81001a44aa72aa6902102b09532734c214304905038e898428608c03294d031850c11164b4c31c618638cb1cb1862a930c1805a095153c87801b0c4123a861126185b612574582143b0c0c24a8cb14218134384c5103385b04186088ba1630a23800c115642c7b0c20a1922acc41833cc1432445889b1c38e2964888018438c31c618638c19c618638c31c61863"
+  },
+  "scope": "Independent prior structural FIT interface excluding already acquired source. NFT3 nested pair split inside previous FIT only; old validations closed. Raw edit/gates exact + actual wire; no known arithmetic.",
+  "wall_s": 154.85272806800003,
+  "peak_rss_kib": 126044
+}

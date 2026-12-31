@@ -1,0 +1,174 @@
+{
+  "source": [
+    [
+      "southamerica",
+      91877,
+      "a10c7c13a735f657d1238d9832c4ce260b1c740dbae09d9a57fdece8cbe5b901"
+    ]
+  ],
+  "arms": {
+    "base": {
+      "rows": [
+        {
+          "n": 91877,
+          "base_nll": 153526.85740536827,
+          "finite_vector_normalization_error": 1.1102230246251565e-16,
+          "nll": 153526.85740536827,
+          "bpb": 2.4107495436506614,
+          "lex_nll": 153526.85740536827,
+          "object_active_gain": 0,
+          "activated_byte_steps": 0,
+          "reentries": 0,
+          "registered_handle_changes": 0,
+          "writes": 0,
+          "peak_object_slots": 0,
+          "peak_lexical_slots": 0,
+          "raw_model_bytes": 0,
+          "wire_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "arm_wall_s": 1.4447341719996984
+    },
+    "lex": {
+      "rows": [
+        {
+          "n": 91877,
+          "base_nll": 153526.85740536827,
+          "finite_vector_normalization_error": 1.1102230246251565e-16,
+          "nll": 152755.33397624423,
+          "bpb": 2.3986347268289663,
+          "lex_nll": 152755.33397624423,
+          "object_active_gain": 0,
+          "activated_byte_steps": 0,
+          "reentries": 0,
+          "registered_handle_changes": 0,
+          "writes": 0,
+          "peak_object_slots": 0,
+          "peak_lexical_slots": 58,
+          "raw_model_bytes": 363,
+          "wire_sha": "feab262b65ab6eaee2f5ea50ad23670c3a26d292414e9e9dc2e7bdf755cc0a45"
+        }
+      ],
+      "arm_wall_s": 1.6170751460003885
+    },
+    "key": {
+      "rows": [
+        {
+          "n": 91877,
+          "base_nll": 153526.85740536827,
+          "finite_vector_normalization_error": 1.1102230246251565e-16,
+          "nll": 152423.84387025287,
+          "bpb": 2.393429516253768,
+          "lex_nll": 152755.33397624423,
+          "object_active_gain": 331.4901059913683,
+          "activated_byte_steps": 3597,
+          "reentries": 5043,
+          "registered_handle_changes": 6213,
+          "writes": 8104,
+          "peak_object_slots": 2331,
+          "peak_lexical_slots": 58,
+          "raw_model_bytes": 410,
+          "wire_sha": "238382b9686e1627edbddbae6c40a494c2f373a08f8c40eec743aabd8d330254"
+        }
+      ],
+      "arm_wall_s": 1.8013531739998143
+    },
+    "matched": {
+      "rows": [
+        {
+          "n": 91877,
+          "base_nll": 153526.85740536827,
+          "finite_vector_normalization_error": 1.1102230246251565e-16,
+          "nll": 152936.38901258347,
+          "bpb": 2.401477736538193,
+          "lex_nll": 152755.33397624423,
+          "object_active_gain": -181.05503633922606,
+          "activated_byte_steps": 1594,
+          "reentries": 5043,
+          "registered_handle_changes": 6213,
+          "writes": 8104,
+          "peak_object_slots": 2331,
+          "peak_lexical_slots": 58,
+          "raw_model_bytes": 410,
+          "wire_sha": "d2554b6bda48dfb25cd262082b898273941f625585d268344792cf5b1b10b5f9"
+        }
+      ],
+      "arm_wall_s": 1.5842551720006668
+    },
+    "decoy": {
+      "rows": [
+        {
+          "n": 91877,
+          "base_nll": 153526.85740536827,
+          "finite_vector_normalization_error": 1.1102230246251565e-16,
+          "nll": 152755.33397624423,
+          "bpb": 2.3986347268289663,
+          "lex_nll": 152755.33397624423,
+          "object_active_gain": 0,
+          "activated_byte_steps": 0,
+          "reentries": 0,
+          "registered_handle_changes": 0,
+          "writes": 0,
+          "peak_object_slots": 0,
+          "peak_lexical_slots": 58,
+          "raw_model_bytes": 363,
+          "wire_sha": "feab262b65ab6eaee2f5ea50ad23670c3a26d292414e9e9dc2e7bdf755cc0a45"
+        }
+      ],
+      "arm_wall_s": 1.6170751460003885,
+      "same_wire_as": "lex"
+    }
+  },
+  "zlib_bytes": [
+    31290
+  ],
+  "peak_kib": 274760,
+  "completed_reentry_audit": {
+    "base": {
+      "completed_reentry_queries": 0,
+      "exact_full_run_matches": 0,
+      "age_bytes_min": null,
+      "age_bytes_max": null,
+      "age_bytes_mean": null,
+      "age_bytes_all_max": null,
+      "pending_censored_reentry": 0
+    },
+    "lex": {
+      "completed_reentry_queries": 0,
+      "exact_full_run_matches": 0,
+      "age_bytes_min": null,
+      "age_bytes_max": null,
+      "age_bytes_mean": null,
+      "age_bytes_all_max": null,
+      "pending_censored_reentry": 0
+    },
+    "decoy": {
+      "completed_reentry_queries": 0,
+      "exact_full_run_matches": 0,
+      "age_bytes_min": null,
+      "age_bytes_max": null,
+      "age_bytes_mean": null,
+      "age_bytes_all_max": null,
+      "pending_censored_reentry": 0
+    },
+    "key": {
+      "completed_reentry_queries": 5043,
+      "exact_full_run_matches": 655,
+      "age_bytes_min": 16,
+      "age_bytes_max": 79579,
+      "age_bytes_mean": 4575.221374045802,
+      "age_bytes_all_max": 88479,
+      "pending_censored_reentry": 0
+    },
+    "matched": {
+      "completed_reentry_queries": 5043,
+      "exact_full_run_matches": 176,
+      "age_bytes_min": 6,
+      "age_bytes_max": 3204,
+      "age_bytes_mean": 135.4715909090909,
+      "age_bytes_all_max": 17739,
+      "pending_censored_reentry": 0
+    }
+  },
+  "scope": "one authorized official southamerica whole document; all eligible frozen arms scored once, no training"
+}

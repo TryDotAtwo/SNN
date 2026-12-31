@@ -1,0 +1,103 @@
+{
+  "checks": 270,
+  "metadata": [
+    [
+      "africa",
+      62844,
+      "d3ca90ea6e5171f2125eb81c53f4dc62d52c1c9189fd020774fdfff9b0e21c40"
+    ],
+    [
+      "antarctica",
+      14014,
+      "3226b844e9b7a35cedff813d20aba5fc07fcd6f0eea268e998f409bcb813868a"
+    ],
+    [
+      "asia",
+      188424,
+      "5ee9bf22ce72cbd3da504be8a7332e87d9afab6b69a657121d885d91ef000d92"
+    ],
+    [
+      "australasia",
+      98140,
+      "0d9b025e15e375c456cff94f7163cce7d308929baab3ab2b6037facd24d42359"
+    ],
+    [
+      "europe",
+      171759,
+      "cc7ced8b5713eaa780937839764daff17bbe9a226c289b709d1afd80d247e0ef"
+    ],
+    [
+      "northamerica",
+      161792,
+      "f1e040f23c69f60e222a6784e9ab27fd5a45daedb3d8814145a7e52e962892ff"
+    ]
+  ],
+  "common": [
+    {
+      "bytes": 62844,
+      "wb_nats": 106883.40003042373,
+      "lz_nats": 114622.9368470212,
+      "common_nats": 106884.0931776036,
+      "max_match": 100,
+      "hits": 37448,
+      "sam_states": 95421
+    },
+    {
+      "bytes": 14014,
+      "wb_nats": 30917.2793285415,
+      "lz_nats": 32147.784041838804,
+      "common_nats": 30917.972475722017,
+      "max_match": 60,
+      "hits": 6898,
+      "sam_states": 20811
+    },
+    {
+      "bytes": 188424,
+      "wb_nats": 312861.67104843666,
+      "lz_nats": 337152.3468618477,
+      "common_nats": 312862.3641956229,
+      "max_match": 266,
+      "hits": 112412,
+      "sam_states": 282740
+    },
+    {
+      "bytes": 98140,
+      "wb_nats": 172540.49569061748,
+      "lz_nats": 183829.60616153717,
+      "common_nats": 172541.1888377979,
+      "max_match": 102,
+      "hits": 57310,
+      "sam_states": 147584
+    },
+    {
+      "bytes": 171759,
+      "wb_nats": 279017.92190142535,
+      "lz_nats": 297224.31929080357,
+      "common_nats": 279018.61504860636,
+      "max_match": 213,
+      "hits": 105184,
+      "sam_states": 259853
+    },
+    {
+      "bytes": 161792,
+      "wb_nats": 270317.0584026501,
+      "lz_nats": 288651.5736756467,
+      "common_nats": 270317.751549833,
+      "max_match": 300,
+      "hits": 96435,
+      "sam_states": 243750
+    }
+  ],
+  "front": {
+    "proposed": 361,
+    "selected_bytes": 33,
+    "selected_hex": "4200000000f7d700f8ffffffff00000078fffffbbfffffffff7c058303fa3f0000",
+    "raw_token_proxy_nats": 2441277.373034167,
+    "alphabet": 182,
+    "n_runs": 209214,
+    "minimum_proxy_check": 2441277.373034167
+  },
+  "bg_seconds": 12.965499017999718,
+  "front_seconds": 11.436726036999971,
+  "peak": 152284
+}
