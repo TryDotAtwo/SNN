@@ -1,0 +1,55 @@
+{
+  "scope": "exact source-equivalent same-location structural sharing across both tie modes; readout unchanged",
+  "a": [
+    {
+      "lo": "4/9",
+      "hi": "1/2",
+      "lo_closed": false,
+      "hi_closed": true
+    },
+    {
+      "lo": "4/9",
+      "hi": "1/2",
+      "lo_closed": true,
+      "hi_closed": false
+    }
+  ],
+  "b": [
+    {
+      "lo": "1/2",
+      "hi": "5/9",
+      "lo_closed": false,
+      "hi_closed": true
+    },
+    {
+      "lo": "1/2",
+      "hi": "5/9",
+      "lo_closed": true,
+      "hi_closed": false
+    }
+  ],
+  "shared": [
+    {
+      "upper_a": false,
+      "upper_b": true,
+      "interval": {
+        "lo": "1/2",
+        "hi": "1/2",
+        "lo_closed": true,
+        "hi_closed": true
+      },
+      "p": "1/2",
+      "bytes": 12
+    }
+  ],
+  "old_bytes": 15,
+  "profiles": 322,
+  "chosen": {
+    "p": "1/2",
+    "upper_a": false,
+    "upper_b": true,
+    "w": "1/2",
+    "bias": "1/2",
+    "bytes": 12
+  }
+}

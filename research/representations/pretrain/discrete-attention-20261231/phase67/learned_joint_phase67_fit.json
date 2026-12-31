@@ -1,0 +1,18 @@
+{
+  "scope": "same exact source NSL1 table, no previous heldout or raw score repeat; actual shared parameter code fee",
+  "old_bytes": 100,
+  "new_bytes": 97,
+  "gain_bits": 24,
+  "paid_exact": [
+    "1909131115667/2147483648",
+    "477282778917/536870912"
+  ],
+  "paid_gain": [
+    889.0084529607557,
+    889.0084529612213
+  ],
+  "raw_table_sha": "c0c4c4cd07a206070ebb287ae3f19e571d6020fcd664ce81dae3ebff090f8192",
+  "active": 373,
+  "matched": 373,
+  "events": 373
+}
