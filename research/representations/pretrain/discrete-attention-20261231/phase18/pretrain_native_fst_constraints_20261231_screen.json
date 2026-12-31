@@ -1,0 +1,225 @@
+{
+  "interfaces": 4,
+  "orientations": 128,
+  "eligible": 83,
+  "screen_s": 17.791863688000376,
+  "groups": [
+    {
+      "key_hex": [
+        "2a",
+        "3d",
+        "3c"
+      ],
+      "eligible": 32,
+      "o": 16,
+      "fit_numeric": 4975,
+      "obs": 17576,
+      "E0": 2147,
+      "E1": 7058,
+      "prefix_MLE_ll": -5584.588061534767,
+      "stateless_MLE_ll": -20998.166960304105,
+      "history_gap": 15413.578898769338,
+      "K_hard": 12,
+      "curve": [
+        4802,
+        2055,
+        1365,
+        903,
+        542,
+        286,
+        98,
+        49,
+        21,
+        7,
+        2,
+        0
+      ],
+      "K_noise": 2,
+      "states": 2925,
+      "rows": 4254,
+      "edges": 2924,
+      "solver_vars": 12160,
+      "solver_constraints": 103643
+    },
+    {
+      "key_hex": [
+        "2b",
+        "3d",
+        "3c"
+      ],
+      "eligible": 32,
+      "o": 7,
+      "fit_numeric": 2863,
+      "obs": 9706,
+      "E0": 141,
+      "E1": 1333,
+      "prefix_MLE_ll": -451.15994047996884,
+      "stateless_MLE_ll": -4222.427158552759,
+      "history_gap": 3771.2672180727895,
+      "K_hard": 12,
+      "curve": [
+        1178,
+        122,
+        89,
+        71,
+        58,
+        47,
+        36,
+        26,
+        16,
+        10,
+        4,
+        0
+      ],
+      "K_noise": 2,
+      "states": 2052,
+      "rows": 3368,
+      "edges": 2051,
+      "solver_vars": 8620,
+      "solver_constraints": 61140,
+      "hard_witness_suffix": [
+        143
+      ],
+      "hard_witness": [
+        [
+          0,
+          902
+        ],
+        [
+          1,
+          1118
+        ],
+        [
+          2,
+          1012
+        ],
+        [
+          3,
+          925
+        ],
+        [
+          4,
+          886
+        ],
+        [
+          5,
+          1105
+        ],
+        [
+          6,
+          924
+        ],
+        [
+          7,
+          688
+        ],
+        [
+          8,
+          2015
+        ],
+        [
+          9,
+          1621
+        ],
+        [
+          10,
+          923
+        ],
+        [
+          11,
+          1581
+        ]
+      ]
+    },
+    {
+      "key_hex": [
+        "2d",
+        "3d",
+        ""
+      ],
+      "eligible": 17,
+      "o": 15,
+      "fit_numeric": 2666,
+      "obs": 8504,
+      "E0": 291,
+      "E1": 1661,
+      "prefix_MLE_ll": -864.948700489029,
+      "stateless_MLE_ll": -4888.320257003432,
+      "history_gap": 4023.371556514403,
+      "K_hard": 12,
+      "curve": [
+        1343,
+        198,
+        104,
+        63,
+        44,
+        30,
+        22,
+        15,
+        10,
+        6,
+        3,
+        0
+      ],
+      "K_noise": 2,
+      "states": 1657,
+      "rows": 2988,
+      "edges": 1656,
+      "solver_vars": 7724,
+      "solver_constraints": 55141
+    },
+    {
+      "key_hex": [
+        "2f",
+        "3d",
+        ""
+      ],
+      "eligible": 2,
+      "o": 0,
+      "fit_numeric": 2456,
+      "obs": 6933,
+      "E0": 1208,
+      "E1": 2719,
+      "prefix_MLE_ll": -3137.183648799278,
+      "stateless_MLE_ll": -7659.654261008189,
+      "history_gap": 4522.47061220891,
+      "K_hard": 12,
+      "curve": [
+        1464,
+        655,
+        304,
+        185,
+        110,
+        63,
+        38,
+        20,
+        10,
+        4,
+        1,
+        0
+      ],
+      "K_noise": 2,
+      "states": 914,
+      "rows": 1542,
+      "edges": 913,
+      "solver_vars": 4940,
+      "solver_constraints": 34646
+    }
+  ],
+  "selected": {
+    "key_hex": [
+      "2b",
+      "3d",
+      "3c"
+    ],
+    "orientation": 7,
+    "K": 2,
+    "fit_numeric": 2863,
+    "obs": 9706,
+    "E0": 141,
+    "E1": 1333,
+    "hard_state_lb": 12,
+    "extra_lb": 122
+  },
+  "scope": "All four distinct prior raw interface keys, 32 orientation/PAD alignments each, inner FIT pair hash within previous FIT only; earlier validation closed. No supplied arithmetic operation or verified label filters. Selection predeclared smallest K_noise>1, highest prefix deterministic oracle consistency, then history likelihood gap, solver size, orientation tie."
+}
