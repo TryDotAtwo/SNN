@@ -1,0 +1,332 @@
+{
+  "scope": "FIT-only exact single existing causal provider structure transfer and one relative/direct grouped Q refit; no raw-optimum/test claim",
+  "source_sha": "e2db43446580f2b3080b98bd9567eb072df24ecc843131acf85a78a45fc626c4",
+  "base_sha": "b0625f4bbd3eee608bb2efb2a452b93ccd639d4e996707f9fa739ddf3cfe7e98",
+  "transfer_origin_sha": "bd59da107b79b4bebdbd3059f16a4f93669f2e49bf032daaa9b13da340cb7fd6",
+  "program": 0,
+  "old_beta": "7/52",
+  "old_direct": "2/105",
+  "stages": {
+    "transfer_score_s": 17.48926962200494,
+    "relative_posterior_s": 40.7280637419899,
+    "relative_proposal_s": 0.05976153899973724,
+    "direct_bins_s": 33.0989297759952,
+    "direct_proposal_s": 0.8410265709972009,
+    "refit_score_s": 19.37938903000031
+  },
+  "transfer": {
+    "cp_bytes": 107956,
+    "cp_sha": "db9f65eff1d51160432e49ffb6baa947630e6c571272bc2c38dcee7a14ae239b",
+    "fee_bytes": 21,
+    "raw_gain": [
+      525704.9823867528,
+      525704.9823867528
+    ],
+    "paid_gain": [
+      525536.9823867528,
+      525536.9823867528
+    ],
+    "stats": {
+      "relative": [
+        [
+          18222904819055375773,
+          525641
+        ],
+        [
+          18222904819095243248,
+          525641
+        ]
+      ],
+      "paid": [
+        [
+          18222904819055375773,
+          525473
+        ],
+        [
+          18222904819095243248,
+          525473
+        ]
+      ],
+      "J": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "JP": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "M": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "E": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "max_inverse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "docs": 12533,
+      "events": 10928419,
+      "available": 3083310,
+      "complete": 1125714,
+      "strict": 1017,
+      "named": 108815412,
+      "seconds": 16.583970848
+    }
+  },
+  "selected": "refit",
+  "status": "exact source comparison complete",
+  "elapsed_s": 111.8440420130064,
+  "peak_rss_kib": 165924,
+  "relative_posterior": {
+    "stats": {
+      "launches": [
+        [
+          11775868383447555081,
+          -40
+        ],
+        [
+          11775868383457399044,
+          -40
+        ]
+      ],
+      "shadow": [
+        [
+          11657927209683857511,
+          -40
+        ],
+        [
+          11657927209693434044,
+          -40
+        ]
+      ],
+      "docs": 12533,
+      "events": 10928419,
+      "programs": 1,
+      "named": 108960308,
+      "seconds": 40.303524853
+    },
+    "program": {
+      "boosts": [
+        [
+          15096470241769117154,
+          -47
+        ],
+        [
+          15096470241769789121,
+          -47
+        ]
+      ],
+      "exposure": [
+        [
+          13852157638057578364,
+          -45
+        ],
+        [
+          13852157638059301879,
+          -45
+        ]
+      ]
+    }
+  },
+  "relative_proposal": {
+    "den": 84,
+    "programs": {
+      "0": 23
+    },
+    "old_effective": "7/52",
+    "new_effective": "23/84",
+    "fee_bytes": 12,
+    "fee_delta_bytes": 0,
+    "paid_aux_lower_bits": 31017.025253976008,
+    "paid_surrogate_upper_bits": 31017.045402873136,
+    "surrogate_gap_bits": 0.02014889712666891,
+    "continuous_targets": [
+      "1/18446744073709551615",
+      "7/52",
+      "8657417140582204760987462793977164951903/31613542260586185208187774268699733034836",
+      "18446744073709551615"
+    ],
+    "rectangles": 100,
+    "pruned_rectangles": 99,
+    "actual_ratios": 5,
+    "seconds": 0.05590737599413842,
+    "scope": "global conservative lower surrogate enclosure over actual uint64 numerator/denominator rectangles, not raw/Q global; whole actual replay authority"
+  },
+  "refit_beta": "23/84",
+  "direct_bins": {
+    "stats": {
+      "docs": 12533,
+      "events": 10928419,
+      "available": 3083310,
+      "used": 52,
+      "named": 109449140,
+      "seconds": 32.043742924
+    },
+    "groups": 52,
+    "J_lo": "395702375810912098193391/2305843009213693952",
+    "M_hi": "25272735726744676694660513/9223372036854775808",
+    "E_hi": "6103515369168729169542995/2305843009213693952"
+  },
+  "direct_proposal": {
+    "rate": "2/67",
+    "lower": "1586593888067832590360529662243855/9903520314283042199192993792",
+    "upper": "1586594095072110438878435836758721/9903520314283042199192993792",
+    "complete": true,
+    "rectangles": 100,
+    "pruned": 98,
+    "ratios": 5,
+    "iterations": 28,
+    "seconds": 0.8406405309942784,
+    "root_bracket": [
+      "8033041/268435456",
+      "4016521/134217728"
+    ]
+  },
+  "refit_direct": "2/67",
+  "refit": {
+    "cp_bytes": 107956,
+    "cp_sha": "2e49f03da1468a6c14d9fc1c54c3dcd2fad7fdf11910fbb07ac5079d4f79c3c9",
+    "fee_bytes": 21,
+    "raw_gain": [
+      603211.3304365291,
+      603211.3304365291
+    ],
+    "paid_gain": [
+      603043.3304365291,
+      603043.3304365291
+    ],
+    "stats": {
+      "relative": [
+        [
+          11597410610079828117,
+          603148
+        ],
+        [
+          11597410610105124840,
+          603148
+        ]
+      ],
+      "paid": [
+        [
+          11597410610079828117,
+          602980
+        ],
+        [
+          11597410610105124840,
+          602980
+        ]
+      ],
+      "J": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "JP": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "M": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "E": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "D": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "max_inverse": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "docs": 12533,
+      "events": 10928419,
+      "available": 3083310,
+      "complete": 1125714,
+      "strict": 1017,
+      "named": 108815412,
+      "seconds": 18.79838705
+    }
+  },
+  "refit_strict_paid_improvement": true
+}

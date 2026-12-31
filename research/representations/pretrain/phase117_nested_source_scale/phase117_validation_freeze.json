@@ -1,0 +1,140 @@
+{
+  "scope": "nested-source factor controlled fixed comparator topology/source-derived code; score actual CP including all fields; retain exact source-document and within-panel duplicate exclusion; no test tuning",
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "skip_retrieved_prefix_bytes": 1298042,
+  "limit": 248996,
+  "source_raw": "phase117_tinystories_train.raw",
+  "source_meta": "phase117_tinystories_train_meta.json",
+  "source_sha": "e2db43446580f2b3080b98bd9567eb072df24ecc843131acf85a78a45fc626c4",
+  "source_bytes": 10928419,
+  "score_seconds": 62.520158662009635,
+  "neural_threads": 2,
+  "neural_batch": 64,
+  "models": {
+    "old_FNG2": {
+      "kind": "FNG2",
+      "path": "phase96_smoothed_selected.bin",
+      "bytes": 108344,
+      "sha": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970"
+    },
+    "old_DGR1": {
+      "kind": "DGR1",
+      "path": "phase109_root_direct_candidate.bin",
+      "bytes": 108365,
+      "sha": "bd59da107b79b4bebdbd3059f16a4f93669f2e49bf032daaa9b13da340cb7fd6"
+    },
+    "old_TRG1": {
+      "kind": "TRG1",
+      "path": "phase111_root_transducer_candidate.bin",
+      "bytes": 108377,
+      "sha": "ba7209f9dd2ba4b45838d86b189d9c9cc1a9d6ba3d315d1b8eb075bfc7453f4a"
+    },
+    "old_MKN": {
+      "kind": "MKN",
+      "path": "phase99_mkn_true_selected.bin",
+      "bytes": 104174,
+      "sha": "e67a84372284e19adac6704d2195c1975cf28116077b0372a822faf951cbcbe7"
+    },
+    "old_WB": {
+      "kind": "MKN",
+      "path": "phase99_mkn_selected.bin",
+      "bytes": 106171,
+      "sha": "0d9c420fdb25d7c242d01e5f9fec944cabe270f5fb823be5666295ba9d8a2efb"
+    },
+    "old_Transformer1": {
+      "kind": "Transformer",
+      "path": "phase96_transformer_selected.bin",
+      "bytes": 99724,
+      "sha": "a1566ed296764a2ee5b0c2e52090f35c97bc2571b4716ac0b3bdc56a2e299d4e"
+    },
+    "old_Transformer2": {
+      "kind": "Transformer",
+      "path": "phase99_transformer_2pass.bin",
+      "bytes": 99724,
+      "sha": "85c63af5591135c54d38b4c84cc92571ccdd048d424fab98a595ed95cdd1d8da"
+    },
+    "new_FNG2": {
+      "kind": "FNG2",
+      "path": "phase117_fixed.fng.bin",
+      "bytes": 107935,
+      "sha": "b0625f4bbd3eee608bb2efb2a452b93ccd639d4e996707f9fa739ddf3cfe7e98"
+    },
+    "new_DGR1": {
+      "kind": "DGR1",
+      "path": "phase117_dgr.bin",
+      "bytes": 107956,
+      "sha": "2e49f03da1468a6c14d9fc1c54c3dcd2fad7fdf11910fbb07ac5079d4f79c3c9"
+    },
+    "new_MKN": {
+      "kind": "MKN",
+      "path": "phase117_fixed.mkn.bin",
+      "bytes": 105986,
+      "sha": "07e44fbe6a785ac881221cf040dd29a5eb61482e0d73e92e755b1ffc66f308af"
+    },
+    "new_WB": {
+      "kind": "MKN",
+      "path": "phase117_fixed.wb.bin",
+      "bytes": 105572,
+      "sha": "ea358091b644850db93db005f0683847d688dffbdf2a8e7c7b8cdcc631aed1ef"
+    },
+    "new_Transformer1": {
+      "kind": "Transformer",
+      "path": "phase117_neural_scale.bin",
+      "bytes": 99724,
+      "sha": "4551b112e1d494e6db7d46d611688ed4962102d1adf69e6555477b58d732b2ab"
+    },
+    "new_DGR_transfer": {
+      "kind": "DGR1",
+      "path": "phase117_dgr_transfer.bin",
+      "bytes": 107956,
+      "sha": "db9f65eff1d51160432e49ffb6baa947630e6c571272bc2c38dcee7a14ae239b"
+    }
+  },
+  "files": {
+    "phase96_smoothed_selected.bin": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970",
+    "phase109_root_direct_candidate.bin": "bd59da107b79b4bebdbd3059f16a4f93669f2e49bf032daaa9b13da340cb7fd6",
+    "phase111_root_transducer_candidate.bin": "ba7209f9dd2ba4b45838d86b189d9c9cc1a9d6ba3d315d1b8eb075bfc7453f4a",
+    "phase99_mkn_true_selected.bin": "e67a84372284e19adac6704d2195c1975cf28116077b0372a822faf951cbcbe7",
+    "phase99_mkn_selected.bin": "0d9c420fdb25d7c242d01e5f9fec944cabe270f5fb823be5666295ba9d8a2efb",
+    "phase96_transformer_selected.bin": "a1566ed296764a2ee5b0c2e52090f35c97bc2571b4716ac0b3bdc56a2e299d4e",
+    "phase99_transformer_2pass.bin": "85c63af5591135c54d38b4c84cc92571ccdd048d424fab98a595ed95cdd1d8da",
+    "phase117_fixed.fng.bin": "b0625f4bbd3eee608bb2efb2a452b93ccd639d4e996707f9fa739ddf3cfe7e98",
+    "phase117_dgr.bin": "2e49f03da1468a6c14d9fc1c54c3dcd2fad7fdf11910fbb07ac5079d4f79c3c9",
+    "phase117_fixed.mkn.bin": "07e44fbe6a785ac881221cf040dd29a5eb61482e0d73e92e755b1ffc66f308af",
+    "phase117_fixed.wb.bin": "ea358091b644850db93db005f0683847d688dffbdf2a8e7c7b8cdcc631aed1ef",
+    "phase117_neural_scale.bin": "4551b112e1d494e6db7d46d611688ed4962102d1adf69e6555477b58d732b2ab",
+    "phase117_dgr_transfer.bin": "db9f65eff1d51160432e49ffb6baa947630e6c571272bc2c38dcee7a14ae239b",
+    "phase117_tinystories_train_meta.json": "9ac0130bb6a4d9f07aa77f579e8035e2700d86eb288704d0c5a4a1949e35fd3d",
+    "phase117_freeze_scale.py": "ed5253e27b074eaee0e1d21a84b26e6a393d33842bf27e5949e519bacdea0aa7",
+    "phase117_tinystories_next_fetch.py": "bdca1a339b4b8381712148b76e069041d17c8f2763132b5733c0de6c913f25d7",
+    "phase117_validate_scale.py": "e8f4e889691d935817884444eb3c0438c8457d46db23018f50468f0e474c811b",
+    "phase96_tinystories_fetch.py": "3f14cd62ef69663a24240535e9bab6882be68cb04e37605657cb4caa49bcc112",
+    "phase96_tiny_transformer.py": "87d1703bad55aa11269f72f08cc14967eb8e5c2a33164b385d3ef1bf2ffc582f",
+    "phase109_direct_provider.py": "ec05f46c0f5522a776fd5d8742bcf3cac70164ab111dc2722028f08e5bd33563",
+    "phase102_causal_provider.py": "8b22680d1e2eb42cfcfb3618f729472606ed597b3d44ad6a940f94c45c575dc9",
+    "phase111_transducer.py": "102908ca6eb96804b1989e80ff9f5bd041482b1f6bd2e4f742c4da073c265067",
+    "mkn_native.py": "e52c7a0c7f4b1566695e2db946467b5e2f550d74e7772778090bd33d613a9754",
+    "frozen_context_native.py": "c19dbb51e3118ab94c79286208ee7c90ef01f352ed89576c859f89c03015e176",
+    "libfrozen_context_native.so": "c20fabfa5145c034a5fccbd8b082190152701acbfedc95ff6cf933372eb902a5",
+    "libdirect_provider.so": "a1e65eacf43b24bb25b69f30093c30df7e5829190f7825efcf822f99d8f47500",
+    "libtransducer.so": "ff46e8b9a83e2149df9ceefc46abf2905a699ddce79aa06533b2cb9f11ff7286",
+    "libmkn_native.so": "981118b532494bf16a9ff5408f251640cc0735cad7926feb030ee02eb12304f2",
+    "phase79_pg244_ppm_result.json": "fc6ee2de6cf2a30c4fbcb12d5ff90ecea1b6bd2aa6895ccfb5f871e4fc1d1b9e",
+    "phase110_tinystories_valid_meta.json": "5798150a72d79d14fd5b20702f1b80d57d116ecab70938ad0c2af8b82ac735ed",
+    "phase79_context_fit.py": "11ad1a0945e6b1d5bf881969a0e370cf8540f994dfc41378d2095d4ea8045062",
+    "phase89_smoothing.py": "3592fa446efe659658553ddaf657422f3c5834f204a7221ae9dab511a9a3d550",
+    "semantic_shared_renewal_io.py": "e1dd1546a72e1c29ce269cbd3e0714021319b124f651ab54c36a47911adf402a",
+    "raw_lexical_odds.py": "eec26802d2b60dcb8816e6e4f722f80b7bc68a45a5c998cf03ba65f952b134fb",
+    "phase117_fixed.json": "9e8ccafdfa8773992b72dad13b4c91cd50d475d04f71697c91ff385b6ffc127b",
+    "phase117_dgr.json": "6b0290d4045175a045244b8bace30ed637595e7c30de43c5b69c55dbf324a35e",
+    "phase117_neural_scale.json": "ca79cfbd8b7d492a99f964c6b281c16bf72a3c19d12e3081c4bca0d5cdaa0071",
+    "phase117_neural_scale.py": "3ebc224b54c4a6e53fdc60ce2f17a1bbcfe1c38867f3cbf5e251f8803b49c4c6",
+    "fixed_dictionary_scaling.py": "d2518b5a54388501efe12447d5f5ddb8bbf957bf0deff5d71842ed10e6919c8a",
+    "training_dgr_refit_runner.py": "21a525facfcf7b7a1d39928b1ed3387386ae4518d678850a92f09b57bf6d0624",
+    "grouped_direct_refit.py": "fbb5f254c20705d786c1149d6c81fe0e39b3af25a7fa54162e45a5633d1bfeb2",
+    "phase96_tinystories_train_meta.json": "34ac9932a4115e337d1a9365f73167e62708e4297fbc1898cfdcaba7fa050767",
+    "phase96_transformer_train_result.json": "c1cc60b16c888a382c4b8c8edd588cd5a952f64ad346dd97fc884bbecafb3d8e",
+    "phase99_transformer_continue_result.json": "7ae41e5021676a0990c59d8a9a2dd006dc15418df5a2c9fb9a3958556a87618e"
+  },
+  "frozen_unix": 1798749662.4060905
+}

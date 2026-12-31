@@ -1,0 +1,13 @@
+{
+  "scope": "official split deterministic first complete stories, delimiter removed, original body bytes retained, histories reset",
+  "dataset": "roneneldan/TinyStories",
+  "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "url": "https://huggingface.co/datasets/roneneldan/TinyStories/resolve/f54c09fd23315a6f9c86f9dc80f725de7d8f9c64/TinyStories-train.txt",
+  "split": "train",
+  "limit": 10928610,
+  "bytes": 10928419,
+  "docs": 12533,
+  "sha": "e2db43446580f2b3080b98bd9567eb072df24ecc843131acf85a78a45fc626c4",
+  "retrieved_prefix_bytes": 11101670,
+  "seconds": 7.931019184004981
+}

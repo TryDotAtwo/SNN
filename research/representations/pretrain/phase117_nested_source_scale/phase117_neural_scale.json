@@ -1,0 +1,16 @@
+{
+  "scope": "same topology, initialization seed, optimizer and batch as Phase96; expanded nested source one pass; no validation",
+  "source_bytes": 10928419,
+  "docs": 12533,
+  "source_targets_exposed": 10928419,
+  "model_bytes": 99724,
+  "params": 49800,
+  "train_bpb_online": 3.4140015327261435,
+  "steps": 436,
+  "seconds": 676.9046244720084,
+  "all_in_seconds": 680.915694380994,
+  "threads": 2,
+  "batch": 64,
+  "sha": "4551b112e1d494e6db7d46d611688ed4962102d1adf69e6555477b58d732b2ab",
+  "peak_rss_kib": 808892
+}

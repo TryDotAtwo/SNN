@@ -1,0 +1,398 @@
+{
+  "scope": "fixed original source-selected context dictionary; expanded FIT complete-story tail calibrates earlier counts; actual same cap; finite proposal menu; no official validation",
+  "source_bytes": 10928419,
+  "source_docs": 12533,
+  "source_sha256": "e2db43446580f2b3080b98bd9567eb072df24ecc843131acf85a78a45fc626c4",
+  "context_sha256": "862ec06f97bb185d328642ac165bb098e3c03c153a6556e2a910d6e0e2485970",
+  "context_count": 11295,
+  "cap_bytes": 108344,
+  "fit_docs": 12239,
+  "fit_bytes": 10680807,
+  "calibration_docs": 294,
+  "calibration_bytes": 247612,
+  "criterion": "raw",
+  "counts": {
+    "bytes": 10928419,
+    "docs": 12533,
+    "fit_bytes": 10680807,
+    "fit_docs": 12239,
+    "contexts": 11295,
+    "nodes": 14853,
+    "edges": 14852,
+    "matches": 49594433,
+    "fit_matches": 48476631,
+    "leaf_pairs_fit": 75122,
+    "leaf_pairs_cal": 29072,
+    "named": 202659115,
+    "dense_bytes": 15209472,
+    "prepare": 0.489881754,
+    "scan": 4.929877684,
+    "total": 5.419760331,
+    "full_seconds": 5.568117542003165
+  },
+  "retained_named_counts": 72593396,
+  "calibration_cache_named": 0,
+  "overcap": {
+    "fng": 55,
+    "mkn": 33,
+    "wb": 15
+  },
+  "calibration_alias_scores": 45,
+  "unresolved": [],
+  "timings": {
+    "counts": 5.568117542003165,
+    "calibration_code": 72.53141465707449,
+    "calibration_score": 108.43553116889962,
+    "refit": 2.4560135659994557,
+    "full_score": 1.0314943739795126,
+    "calibration_all": 204.10408145601104,
+    "old_score": 0.5125758670037612,
+    "total": 214.8651751120051
+  },
+  "peak_RSS_KiB": 236864,
+  "complete": true,
+  "selection_complete": true,
+  "selected": {
+    "fng": {
+      "calibration": {
+        "family": "fng",
+        "policy": {
+          "kind": "prior",
+          "value": 0,
+          "eta": "1"
+        },
+        "ticks": 22,
+        "raw_ticks": [
+          1676418813298,
+          1676419308522
+        ],
+        "paid_ticks": [
+          5294089899378,
+          5294090394602
+        ],
+        "raw_bits_interval": [
+          399689.39144563675,
+          399689.50951623917
+        ],
+        "paid_bits_interval": [
+          1262209.3914456367,
+          1262209.5095162392
+        ],
+        "code_bytes": 107815,
+        "score_seconds": 0.12237924999499228
+      },
+      "code_bytes": 107935,
+      "sha256": "b0625f4bbd3eee608bb2efb2a452b93ccd639d4e996707f9fa739ddf3cfe7e98",
+      "full_refit_fee_multiplier": null,
+      "score": {
+        "ticks": 28,
+        "events": 10928419,
+        "docs": 0,
+        "pairs": 75605,
+        "route": 1,
+        "chunks": 0,
+        "goto_dense": 0,
+        "lookups": 0,
+        "failures": 0,
+        "exact_word": 75605,
+        "wide_interval": 0,
+        "memo_hits": 0,
+        "log_calls": 185080,
+        "log_hits": 0,
+        "named_scratch": 14480064,
+        "prepare": 0.0011542,
+        "scan": 0.0,
+        "score": 0.11993686,
+        "total": 0.121091161,
+        "raw_ticks": [
+          4429160019862903,
+          4429160041719741
+        ],
+        "paid_ticks": [
+          4660948667409783,
+          4660948689266621
+        ],
+        "full_seconds": 0.24260363398934714,
+        "raw_bits_interval": [
+          16499906.852330651,
+          16499906.933753718
+        ],
+        "paid_bits_interval": [
+          17363386.85233065,
+          17363386.933753718
+        ]
+      },
+      "bpb_interval": [
+        1.5098164567382208,
+        1.5098164641888014
+      ],
+      "paid_bpb_interval": [
+        1.588828800609736,
+        1.5888288080603166
+      ],
+      "gain_vs_old_raw_bits_interval": [
+        -11943.865884695202,
+        -11943.70303856209
+      ],
+      "gain_vs_old_paid_bits_interval": [
+        -8671.865884695202,
+        -8671.70303856209
+      ]
+    },
+    "mkn": {
+      "calibration": {
+        "family": "mkn",
+        "policy": {
+          "mode": 0,
+          "method": 0,
+          "width": 4
+        },
+        "ticks": 22,
+        "raw_ticks": [
+          1805197223898,
+          1805197599443
+        ],
+        "paid_ticks": [
+          5354014615514,
+          5354014991059
+        ],
+        "raw_bits_interval": [
+          430392.55711984634,
+          430392.64665675163
+        ],
+        "paid_bits_interval": [
+          1276496.5571198463,
+          1276496.6466567516
+        ],
+        "code_bytes": 105763,
+        "score_seconds": 0.8757293389935512
+      },
+      "code_bytes": 105986,
+      "sha256": "07e44fbe6a785ac881221cf040dd29a5eb61482e0d73e92e755b1ffc66f308af",
+      "full_refit_fee_multiplier": null,
+      "score": {
+        "ticks": 28,
+        "events": 10928419,
+        "docs": 0,
+        "pairs": 75605,
+        "route": 1,
+        "chunks": 0,
+        "goto_dense": 0,
+        "lookups": 0,
+        "failures": 0,
+        "exact_word": 33167,
+        "wide_interval": 42438,
+        "memo_hits": 0,
+        "log_calls": 210011,
+        "log_hits": 0,
+        "named_scratch": 15546080,
+        "prepare": 0.001397709,
+        "scan": 0.0,
+        "score": 0.21355998,
+        "total": 0.21495779,
+        "raw_ticks": [
+          4855944226542512,
+          4855944243168999
+        ],
+        "paid_ticks": [
+          5083547428459440,
+          5083547445085927
+        ],
+        "full_seconds": 0.40700214299431536,
+        "raw_bits_interval": [
+          18089801.917010963,
+          18089801.978949454
+        ],
+        "paid_bits_interval": [
+          18937689.917010963,
+          18937689.978949454
+        ]
+      },
+      "bpb_interval": [
+        1.6552990800417666,
+        1.6552990857094199
+      ],
+      "paid_bpb_interval": [
+        1.7328846850592903,
+        1.7328846907269435
+      ],
+      "gain_vs_old_raw_bits_interval": [
+        -1601838.9110804312,
+        -1601838.767718874
+      ],
+      "gain_vs_old_paid_bits_interval": [
+        -1582974.9110804312,
+        -1582974.767718874
+      ]
+    },
+    "wb": {
+      "calibration": {
+        "family": "wb",
+        "policy": {
+          "mode": 2,
+          "method": 2,
+          "width": 6
+        },
+        "ticks": 22,
+        "raw_ticks": [
+          1745990948626,
+          1745991443850
+        ],
+        "paid_ticks": [
+          5284943337234,
+          5284943832458
+        ],
+        "raw_bits_interval": [
+          416276.6810956001,
+          416276.79916620255
+        ],
+        "paid_bits_interval": [
+          1260028.6810956001,
+          1260028.7991662025
+        ],
+        "code_bytes": 105469,
+        "score_seconds": 0.3147744800080545
+      },
+      "code_bytes": 105572,
+      "sha256": "ea358091b644850db93db005f0683847d688dffbdf2a8e7c7b8cdcc631aed1ef",
+      "full_refit_fee_multiplier": null,
+      "score": {
+        "ticks": 28,
+        "events": 10928419,
+        "docs": 0,
+        "pairs": 75605,
+        "route": 1,
+        "chunks": 0,
+        "goto_dense": 0,
+        "lookups": 0,
+        "failures": 0,
+        "exact_word": 75605,
+        "wide_interval": 0,
+        "memo_hits": 0,
+        "log_calls": 151211,
+        "log_hits": 0,
+        "named_scratch": 14688960,
+        "prepare": 0.001551969,
+        "scan": 0.0,
+        "score": 0.109121169,
+        "total": 0.110673234,
+        "raw_ticks": [
+          4574860139712905,
+          4574860161569743
+        ],
+        "paid_ticks": [
+          4801574283399561,
+          4801574305256399
+        ],
+        "full_seconds": 0.3818885969958501,
+        "raw_bits_interval": [
+          17042682.0952926,
+          17042682.17671567
+        ],
+        "paid_bits_interval": [
+          17887258.0952926,
+          17887258.17671567
+        ]
+      },
+      "bpb_interval": [
+        1.5594828579772244,
+        1.559482865427805
+      ],
+      "paid_bpb_interval": [
+        1.6367653999441825,
+        1.636765407394763
+      ],
+      "gain_vs_old_raw_bits_interval": [
+        -554719.1088466458,
+        -554718.9460005127
+      ],
+      "gain_vs_old_paid_bits_interval": [
+        -532543.1088466458,
+        -532542.9460005127
+      ]
+    }
+  },
+  "refit_rejections": {
+    "fng": [],
+    "mkn": [],
+    "wb": []
+  },
+  "old_frozen_full": {
+    "ticks": 28,
+    "events": 10928419,
+    "docs": 0,
+    "pairs": 75605,
+    "route": 1,
+    "chunks": 0,
+    "goto_dense": 0,
+    "lookups": 0,
+    "failures": 0,
+    "exact_word": 75605,
+    "wide_interval": 0,
+    "memo_hits": 0,
+    "log_calls": 185027,
+    "log_hits": 0,
+    "named_scratch": 14492032,
+    "prepare": 0.001898206,
+    "scan": 0.0,
+    "score": 0.142828808,
+    "total": 0.144727111,
+    "raw_ticks": [
+      4425953884634580,
+      4425953906491418
+    ],
+    "paid_ticks": [
+      4658620852993492,
+      4658620874850330
+    ],
+    "full_seconds": 0.29298439700505696,
+    "raw_bits_interval": [
+      16487963.067869022,
+      16487963.149292089
+    ],
+    "paid_bits_interval": [
+      17354715.067869022,
+      17354715.14929209
+    ]
+  },
+  "old_frozen_calibration_tail": {
+    "ticks": 22,
+    "events": 247612,
+    "docs": 0,
+    "pairs": 29072,
+    "route": 1,
+    "chunks": 0,
+    "goto_dense": 0,
+    "lookups": 0,
+    "failures": 0,
+    "exact_word": 29072,
+    "wide_interval": 0,
+    "memo_hits": 0,
+    "log_calls": 73057,
+    "log_hits": 0,
+    "named_scratch": 14492032,
+    "prepare": 0.00112598,
+    "scan": 0.0,
+    "score": 0.03999974,
+    "total": 0.041125812,
+    "raw_ticks": [
+      1663338644266,
+      1663339139490
+    ],
+    "paid_ticks": [
+      5298760024874,
+      5298760520098
+    ],
+    "full_seconds": 0.21959146999870427,
+    "raw_bits_interval": [
+      396570.83613061905,
+      396570.95420122147
+    ],
+    "paid_bits_interval": [
+      1263322.836130619,
+      1263322.9542012215
+    ]
+  },
+  "old_eta": "1",
+  "calibration_menu_count": 633
+}
