@@ -1,0 +1,464 @@
+{
+  "protocol": "Nested exact-input-component conditional diagnostic inside prior official Unicode FIT only; one shot after freeze; old official reserve prohibited",
+  "fit_records": 12778,
+  "fit_sha_len8le": "24d3a153dbb58a1b28736fd52d1bc475b6b086c62ee32b568d5302b0c5b7d71f",
+  "diagnostic_records": 3174,
+  "diagnostic_sha_len8le": "50292465d539e7e2197cdf35e34921f4fd4ec309f01ce1d25203f7bb1602ee4e",
+  "mask_sha": "f74c37078183a4ae6288da626bd247955da5f13220ce2db777d44b762d239460",
+  "base_bytes": 593507,
+  "base_sha": "012f4ae41036710feb86831b4e3d3635b8e78024cb92089ac78ddbc1d3b1168d",
+  "base_order": 4,
+  "base_reconstruct": "WB4 from nested FIT′ only: gsm_raw_arithmetic.basefit, gsm_arithmetic_deploy.packbase",
+  "decoder": "pretrain_native_learned_reorder_deploy_20261231.py",
+  "decoder_dependencies": [
+    "pretrain_native_shared_normalizer_deploy_20261231.py",
+    "pretrain_native_learned_reorder_20261231.py",
+    "pretrain_native_learned_reorder_compiled_20261231.py",
+    "pretrain_native_learned_reorder_literals_20261231.py"
+  ],
+  "arms": {
+    "off": {
+      "bytes": 0,
+      "sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "wire_note": null
+    },
+    "independent_rank": {
+      "raw": 491136.5016541376,
+      "net": 431403.85022220376,
+      "bytes": 10772,
+      "sha": "adb686a0551413ac0b3ab380c55ed3b7a0b0f9cd7f37b36d78e07b38708619ac",
+      "teacher_hits": [
+        11227,
+        12746,
+        10303,
+        12588
+      ],
+      "active": [
+        12778,
+        12778,
+        12778,
+        12778
+      ],
+      "sites_exact": 51112,
+      "full_law_checks": 1,
+      "next_law": true,
+      "free_joint_exact": 8741,
+      "free_role_hits": [
+        11227,
+        11358,
+        8753,
+        8884
+      ],
+      "free_unresolved": 0,
+      "init_s": 0.008120469999994384,
+      "native_mode_s": 0.33431024700075795,
+      "invocations": 51112,
+      "wire_note": "pretrain_native_learned_reorder_nested_independent_stable_topology_20261231.hex"
+    },
+    "shared_rank": {
+      "raw": 493346.523078071,
+      "net": 434368.0157785864,
+      "bytes": 10636,
+      "sha": "b78ab33c7b7db880d8467b498e97d1abf2ad3b3c551e230fc05299b90c6e7664",
+      "teacher_hits": [
+        11227,
+        12771,
+        10303,
+        12659
+      ],
+      "active": [
+        12778,
+        12778,
+        12778,
+        12778
+      ],
+      "sites_exact": 51112,
+      "full_law_checks": 1,
+      "next_law": true,
+      "free_joint_exact": 8752,
+      "free_role_hits": [
+        11227,
+        11380,
+        8753,
+        8906
+      ],
+      "free_unresolved": 0,
+      "init_s": 0.003308842000478762,
+      "native_mode_s": 0.3289234940002643,
+      "invocations": 51112,
+      "wire_note": "pretrain_native_learned_reorder_nested_shared_stable_topology_20261231.hex"
+    },
+    "independent_literal": {
+      "raw": 477017.0754221443,
+      "net": 426489.41854804655,
+      "bytes": 9112,
+      "sha": "bc65c02003e856c0c4b864bbaefb9003886e942ea79891740d8c3f06ee006d35",
+      "teacher_hits": [
+        10395,
+        12738,
+        10303,
+        12622
+      ],
+      "active": [
+        12778,
+        12778,
+        12778,
+        12778
+      ],
+      "sites_exact": 51112,
+      "full_law_checks": 1,
+      "next_law": true,
+      "free_joint_exact": 7912,
+      "free_role_hits": [
+        10395,
+        10525,
+        7921,
+        8055
+      ],
+      "free_unresolved": 0,
+      "init_s": 0.004125340999962646,
+      "native_mode_s": 0.33021140200071386,
+      "invocations": 51112,
+      "wire_note": "pretrain_native_learned_reorder_nested_independent_literal_topology_20261231.hex"
+    },
+    "shared_literal": {
+      "raw": 477845.53490014415,
+      "net": 428587.7236608322,
+      "bytes": 8883,
+      "sha": "da32ca7c96dd26dbcfca67b140892ffd4e8d914147afce62dc91cf6d657cdbef",
+      "teacher_hits": [
+        10395,
+        12753,
+        10303,
+        12638
+      ],
+      "active": [
+        12778,
+        12778,
+        12778,
+        12778
+      ],
+      "sites_exact": 51112,
+      "full_law_checks": 1,
+      "next_law": true,
+      "free_joint_exact": 7919,
+      "free_role_hits": [
+        10395,
+        10536,
+        7921,
+        8062
+      ],
+      "free_unresolved": 0,
+      "init_s": 0.00321403999987524,
+      "native_mode_s": 0.3262331099995208,
+      "invocations": 51112,
+      "wire_note": "pretrain_native_learned_reorder_nested_shared_literal_topology_20261231.hex"
+    },
+    "independent_pair": {
+      "raw": 491136.5016541376,
+      "net": 419747.8872339077,
+      "bytes": 12874,
+      "sha": "eb2bc1a98940b397a5c8a32f163c39b5f757a618b7207e8d3b70489e370b6965",
+      "teacher_hits": [
+        11227,
+        12746,
+        10303,
+        12588
+      ],
+      "active": [
+        12778,
+        12778,
+        12778,
+        12778
+      ],
+      "sites_exact": 51112,
+      "full_law_checks": 1,
+      "next_law": true,
+      "free_joint_exact": 8741,
+      "free_role_hits": [
+        11227,
+        11353,
+        8753,
+        8879
+      ],
+      "free_unresolved": 0,
+      "init_s": 0.01103949899879808,
+      "native_mode_s": 0.2674602600000071,
+      "invocations": 51112,
+      "wire_note": "pretrain_native_learned_reorder_nested_independent_pair_20261231.hex"
+    },
+    "shared_pair": {
+      "raw": 493346.523078071,
+      "net": 422645.5106609566,
+      "bytes": 12750,
+      "sha": "d098882f760d30e09d35ed69397bf909691352b0d66f2e2777afad0eccff97dd",
+      "teacher_hits": [
+        11227,
+        12771,
+        10303,
+        12659
+      ],
+      "active": [
+        12778,
+        12778,
+        12778,
+        12778
+      ],
+      "sites_exact": 51112,
+      "full_law_checks": 1,
+      "next_law": true,
+      "free_joint_exact": 8752,
+      "free_role_hits": [
+        11227,
+        11375,
+        8753,
+        8901
+      ],
+      "free_unresolved": 0,
+      "init_s": 0.009095966999666416,
+      "native_mode_s": 0.3373219519999111,
+      "invocations": 51112,
+      "wire_note": "pretrain_native_learned_reorder_nested_shared_pair_20261231.hex"
+    },
+    "copy": {
+      "raw": 336278.2311680509,
+      "net": 335967.70123116,
+      "bytes": 56,
+      "sha": "d1b44465701652166c760d7e978d1a596cf1e3999b2be3caf54c8c1c20807d63",
+      "teacher_hits": [
+        10374,
+        4103,
+        10303,
+        10303
+      ],
+      "active": [
+        12778,
+        12778,
+        12778,
+        12778
+      ],
+      "sites_exact": 51112,
+      "full_law_checks": 1,
+      "next_law": true,
+      "free_joint_exact": 0,
+      "free_role_hits": [
+        10374,
+        0,
+        0,
+        0
+      ],
+      "free_unresolved": 12778,
+      "init_s": 0.00014984799963713158,
+      "native_mode_s": 0.11188223299905076,
+      "invocations": 51112,
+      "wire_note": "pretrain_native_learned_reorder_nested_copy_20261231.hex"
+    },
+    "independent_token": {
+      "raw": 462236.93494706857,
+      "net": 367403.3102915791,
+      "bytes": 17102,
+      "sha": "7228839dafa7c6987c693349b0b682c59d371cb35cb88d9d678dc4a552f7f961",
+      "sort_roles": [],
+      "sorts": {},
+      "providers": [
+        {
+          "role": 1,
+          "source": 0,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 208,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 2,
+          "source": 1,
+          "kind": 1,
+          "map": 0,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 248,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 3,
+          "source": 1,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 206,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 4,
+          "source": 3,
+          "kind": 1,
+          "map": 1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 246,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        }
+      ],
+      "detail": {},
+      "meta": {},
+      "wire_note": "pretrain_native_learned_reorder_nested_independent_token_20261231.hex"
+    },
+    "shared_token": {
+      "raw": 465159.3135711546,
+      "net": 371351.5467428939,
+      "bytes": 16917,
+      "sha": "4fc8caa95596ddfe43d0b23fd490468a3e582c21a7ce3bb24f1d5c79052b755b",
+      "sort_roles": [],
+      "sorts": {},
+      "providers": [
+        {
+          "role": 1,
+          "source": 0,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 208,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 2,
+          "source": 1,
+          "kind": 1,
+          "map": 0,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 248,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 3,
+          "source": 1,
+          "kind": 0,
+          "map": -1,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 206,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        },
+        {
+          "role": 4,
+          "source": 3,
+          "kind": 1,
+          "map": 0,
+          "adapter": -1,
+          "fallback": -1,
+          "mode": 0,
+          "gate": 248,
+          "pre": "",
+          "sep": "20",
+          "post": "",
+          "side": 0,
+          "start": 0,
+          "length": 0
+        }
+      ],
+      "detail": {
+        "1": {
+          "raw": 94538.44002059229,
+          "active": 12778,
+          "hits": 10374,
+          "gate": 208
+        },
+        "2": {
+          "raw": 137842.07589062568,
+          "active": 12778,
+          "hits": 12395,
+          "gate": 248
+        },
+        "3": {
+          "raw": 93406.2955374793,
+          "active": 12778,
+          "hits": 10303,
+          "gate": 206
+        },
+        "4": {
+          "raw": 139372.50212245737,
+          "active": 12778,
+          "hits": 12389,
+          "gate": 248
+        }
+      },
+      "meta": {
+        "encoding": "gzip-T",
+        "wire_bytes": 16917,
+        "raw_literal_bytes": 153386,
+        "raw_forest_bytes": 65015,
+        "map_roots": 1,
+        "map_entries": [
+          7835
+        ],
+        "states": 877,
+        "roots": 1,
+        "edges": 8698
+      },
+      "wire_note": "pretrain_native_learned_reorder_nested_shared_token_20261231.hex"
+    }
+  },
+  "selected": "shared_rank",
+  "strongest_no_rank": "shared_literal",
+  "matched_pair": "shared_pair",
+  "exact_fit_compare": {
+    "method": "integer_log_bound",
+    "count": 25574,
+    "lo_bits": 20057,
+    "hi_bits": 45631,
+    "bits": 14024,
+    "log_net": 5780.292117754196
+  },
+  "rank_pair_exact_factors_equal": {
+    "independent": true,
+    "shared": true
+  },
+  "evaluation": "All nested diagnostic 3174 raw records, all four complete source-conditioned raw fields, actual code and raw likelihood, every frozen arm. Exact whole marked output, teacher-forced prior fields vs free exact bytewise greedy from observed first field. Main selected/rank/literal/pair gates>1/2, native atom greedy proof; lower gate fallback exact or explicitly unresolved. Whole-input disjoint inside prior FIT only (prior full FIT had previously been used by team); constituent OOV/known, variable length, multiset-compatibility/reorder strata if available. Optional conditional rank output-identification using FIT-only matched constraint families fixed anchor policy, query diagnostic input tokens only (pretrain_native_learned_reorder_nested_verify_20261231.py identifiers/query_ident); not general semantic correctness. No known Unicode API/properties, no old official reserve or score reuse, no retune."
+}

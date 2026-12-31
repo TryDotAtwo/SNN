@@ -1,0 +1,26 @@
+{
+  "format": "GBG1 gzip base64 ordered chunks, concatenate then decode",
+  "bytes": 593507,
+  "sha256": "012f4ae41036710feb86831b4e3d3635b8e78024cb92089ac78ddbc1d3b1168d",
+  "base64_chars": 791344,
+  "parts": [
+    "pretrain_native_learned_reorder_nested_base_20261231_part1.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part2.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part3.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part4.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part5.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part6.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part7.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part8.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part9.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part10.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part11.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part12.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part13.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part14.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part15.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part16.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part17.b64",
+    "pretrain_native_learned_reorder_nested_base_20261231_part18.b64"
+  ]
+}

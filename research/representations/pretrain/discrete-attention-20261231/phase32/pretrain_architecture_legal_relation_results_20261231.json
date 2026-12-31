@@ -1,0 +1,653 @@
+{
+  "direct_logs_partial": [
+    {
+      "kind": "SOURCE",
+      "raw_size": 3804194,
+      "raw_sha256": "042e0b1370d69d6b76cdd10ec705ae7a95cd4a9000b4998770628788a492f933",
+      "body_size": 3784137,
+      "body_sha256": "b52c85a77b4c81f6eac027d0adad7f24bfeb5628a16a232f5c950a4b1d0ad8d8",
+      "base_sha256": "e680412020569f66a1e7e9543451c56272a73e115e89ae95b65419cae959d562",
+      "fit_sha256": "375602b2de6511b770f28949b182307859ab740a0401b5068e866c0ae71b7b18",
+      "base_bytes": 262144,
+      "fit_bytes": 65536,
+      "url": "https://www.gutenberg.org/cache/epub/18637/pg18637.txt",
+      "sec": 5.800042763999954
+    },
+    {
+      "kind": "CHECK",
+      "exact_direct_counts": 1008
+    },
+    {
+      "kind": "BASE",
+      "wire": 2158710,
+      "cp_sha256": "b0339e689a2f0918b2eefb6de11149d5d361ae3dc02a7da91560a3f922dbd246",
+      "blend": 55,
+      "contexts": 505815,
+      "depth": 200,
+      "stat_nats": 111234.3246076735,
+      "adaptive_nats": 161644.27612256462,
+      "mixed_nats": 93632.5121374199,
+      "max_context": 60,
+      "online_contexts_peak": 25637,
+      "wall": 16.287830956998732
+    },
+    {
+      "kind": "GRAPH",
+      "eligible_starts": 64420,
+      "compared_end_pairs": 8291960,
+      "matching_end_pairs": 1031786,
+      "max_matching_payload": 462,
+      "total_each_source_lcp_lengths": 1632141,
+      "matching_edges": 203977,
+      "sec": 7.716308319997552,
+      "wall": 24.032950349999737,
+      "peak_RSS_KiB": 314856
+    },
+    {
+      "kind": "EM",
+      "q": [
+        52,
+        51,
+        51,
+        51,
+        51
+      ],
+      "h": 128,
+      "nats": 128914.47355103487,
+      "expected_branch": [
+        27936.97733642338,
+        9669.727432917754,
+        5426.508807337253,
+        4356.507235389352,
+        4086.261932891624
+      ],
+      "hazard_stop": 23496.279074051112,
+      "hazard_continue": 12944.017254481201,
+      "posterior": {
+        "native_expected_bytes": 36483.02266301718,
+        "native_events": 23539.005408535977,
+        "native_len_ge2": 8201.064565603734,
+        "native_len_ge8": 25.488751509127173
+      },
+      "time": 4.922814637000556
+    },
+    {
+      "kind": "EM",
+      "q": [
+        139,
+        48,
+        27,
+        22,
+        20
+      ],
+      "h": 165,
+      "nats": 102770.15944742589,
+      "expected_branch": [
+        41441.39987221006,
+        8515.349164181094,
+        3507.5428451083453,
+        2510.451131899427,
+        2288.9323896087603
+      ],
+      "hazard_stop": 16799.788794746426,
+      "hazard_continue": 6156.324596680627,
+      "posterior": {
+        "native_expected_bytes": 22978.60012747825,
+        "native_events": 16822.275530797633,
+        "native_len_ge2": 4426.7053071894725,
+        "native_len_ge8": 3.1564646637095306
+      },
+      "time": 9.978112245000375
+    },
+    {
+      "kind": "EM",
+      "q": [
+        182,
+        38,
+        15,
+        11,
+        10
+      ],
+      "h": 187,
+      "nats": 96334.20299792982,
+      "expected_branch": [
+        48361.381483806595,
+        7397.059805939526,
+        2242.6978826358763,
+        1534.4039655418048,
+        1381.092753542035
+      ],
+      "hazard_stop": 12542.457260015493,
+      "hazard_continue": 3503.364109196551,
+      "posterior": {
+        "native_expected_bytes": 16058.618516855795,
+        "native_events": 12555.25440765924,
+        "native_len_ge2": 2695.608095914128,
+        "native_len_ge8": 0.6800142210810833
+      },
+      "time": 15.020969981000235
+    },
+    {
+      "kind": "EM",
+      "q": [
+        230,
+        20,
+        2,
+        2,
+        2
+      ],
+      "h": 224,
+      "nats": 92541.58347945893,
+      "expected_branch": [
+        57556.2995874013,
+        4889.384473493845,
+        372.9304120501095,
+        407.2022477013877,
+        366.8246165123378
+      ],
+      "hazard_stop": 6033.114508837416,
+      "hazard_continue": 827.3586628321872,
+      "posterior": {
+        "native_expected_bytes": 6863.700412589863,
+        "native_events": 6036.341749757675,
+        "native_len_ge2": 719.43742260841,
+        "native_len_ge8": 0.009512092850369625
+      },
+      "time": 64.9241771220004
+    },
+    {
+      "kind": "EM",
+      "q": [
+        230,
+        20,
+        2,
+        2,
+        2
+      ],
+      "h": 225,
+      "nats": 92540.52095597971,
+      "expected_branch": [
+        57577.3751846833,
+        4894.2757065279175,
+        373.5070241460323,
+        407.7568415888727,
+        367.385775202005
+      ],
+      "hazard_stop": 6039.740640408847,
+      "hazard_continue": 799.699467842213,
+      "posterior": {
+        "native_expected_bytes": 6842.624815307038,
+        "native_events": 6042.925347464822,
+        "native_len_ge2": 698.5333862256084,
+        "native_len_ge8": 0.007727164827777169
+      },
+      "time": 70.66807785899982
+    },
+    {
+      "kind": "EM",
+      "q": [
+        230,
+        20,
+        2,
+        2,
+        2
+      ],
+      "h": 226,
+      "nats": 92539.4902590872,
+      "expected_branch": [
+        57598.38867210099,
+        4899.123406386614,
+        374.07922563272086,
+        408.30681455296764,
+        367.94240607650215
+      ],
+      "hazard_stop": 6046.309703240112,
+      "hazard_continue": 772.1594752449845,
+      "posterior": {
+        "native_expected_bytes": 6821.611327893793,
+        "native_events": 6049.451852648807,
+        "native_len_ge2": 677.5239941099907,
+        "native_len_ge8": 0.006230677670041449
+      },
+      "time": 76.34424907900029
+    },
+    {
+      "kind": "EM",
+      "q": [
+        230,
+        20,
+        2,
+        2,
+        2
+      ],
+      "h": 227,
+      "nats": 92538.49094174523,
+      "expected_branch": [
+        57619.33971937204,
+        4903.927919453855,
+        374.64704987628835,
+        408.8521796842767,
+        368.4945431889254
+      ],
+      "hazard_stop": 6052.822124240518,
+      "hazard_continue": 744.7385884145683,
+      "posterior": {
+        "native_expected_bytes": 6800.660280617914,
+        "native_events": 6055.921692203345,
+        "native_len_ge2": 656.4096757876221,
+        "native_len_ge8": 0.004984327098136569
+      },
+      "time": 81.67530542399982
+    },
+    {
+      "kind": "EM",
+      "q": [
+        230,
+        20,
+        2,
+        2,
+        2
+      ],
+      "h": 228,
+      "nats": 92537.5225685727,
+      "expected_branch": [
+        57640.22801834334,
+        4908.689592567394,
+        375.2105305479095,
+        409.392949648581,
+        369.0422210601173
+      ],
+      "hazard_stop": 6059.278331114533,
+      "hazard_continue": 717.4366878256413,
+      "posterior": {
+        "native_expected_bytes": 6779.771981649642,
+        "native_events": 6062.335293823997,
+        "native_len_ge2": 635.1908546606104,
+        "native_len_ge8": 0.003953634268277336
+      },
+      "time": 86.64585872700081
+    },
+    {
+      "kind": "EM",
+      "q": [
+        230,
+        20,
+        2,
+        2,
+        2
+      ],
+      "h": 229,
+      "nats": 92536.58471583447,
+      "expected_branch": [
+        57661.053283281035,
+        4913.408773057248,
+        375.76970162025134,
+        409.9291366348009,
+        369.5854746854263
+      ],
+      "hazard_stop": 6065.678752351294,
+      "hazard_continue": 690.2536307157907,
+      "posterior": {
+        "native_expected_bytes": 6758.946716713516,
+        "native_events": 6068.693085997728,
+        "native_len_ge2": 613.8679474162271,
+        "native_len_ge8": 0.003107719867191738
+      },
+      "time": 91.67438572799983
+    },
+    {
+      "kind": "EM",
+      "q": [
+        230,
+        20,
+        2,
+        2,
+        2
+      ],
+      "h": 230,
+      "nats": 92535.67697143815,
+      "expected_branch": [
+        57681.815251253945,
+        4918.0858087914485,
+        376.3245973642246,
+        410.4607522983802,
+        370.12433954308045
+      ],
+      "hazard_stop": 6072.023817218823,
+      "hazard_continue": 663.1892507439552,
+      "posterior": {
+        "native_expected_bytes": 6738.184748741087,
+        "native_events": 6074.995497997135,
+        "native_len_ge2": 592.4413634032788,
+        "native_len_ge8": 0.0024190764453328323
+      },
+      "time": 96.5652867560002
+    },
+    {
+      "kind": "EM",
+      "q": [
+        230,
+        20,
+        2,
+        2,
+        2
+      ],
+      "h": 231,
+      "nats": 92534.79893493738,
+      "expected_branch": [
+        57702.513682486715,
+        4922.72104821941,
+        376.87525234534115,
+        410.9878076987125,
+        370.65885160364974
+      ],
+      "hazard_stop": 6078.313955750635,
+      "hazard_continue": 636.2433576412521,
+      "posterior": {
+        "native_expected_bytes": 6717.486317508368,
+        "native_events": 6081.242959867121,
+        "native_len_ge2": 570.9115039721354,
+        "native_len_ge8": 0.001863340291413889
+      },
+      "time": 101.43483944800028
+    },
+    {
+      "kind": "DIRECT_FINAL",
+      "q": [
+        230,
+        20,
+        2,
+        2,
+        2
+      ],
+      "h": 232,
+      "head_b64": "VVNBMRQCAgLo",
+      "base_nats": 93632.51213741982,
+      "fit_nats": 92533.95021754192,
+      "fit_sec": 102.7216583820009,
+      "iterations": 20,
+      "stop_reason": "wall",
+      "drop_trials": [],
+      "wire": 9,
+      "cp_sha256": "5b6f52c94030580ce89b2cc1f68267ec2edee128f94f06f92e91ae3b540d67a1",
+      "legend": [
+        "base",
+        "all-suffix counts",
+        "longest counts",
+        "all-suffix latest",
+        "longest latest"
+      ],
+      "wall": 126.75523573099963,
+      "peak_RSS_KiB": 314856
+    }
+  ],
+  "relational_final": {
+    "best": {
+      "B": "0d0a",
+      "C": "61",
+      "E": "20",
+      "all_capture_modes": {
+        "all-close all-key count": [
+          3.3273722715525107,
+          1,
+          {
+            "available": 6806,
+            "key_len_max": 30,
+            "longest_matched_value": 16,
+            "matching_edges": 192,
+            "matching_starts": 183,
+            "oldest_delay_max": 4071,
+            "total_old_values": 1939128
+          }
+        ],
+        "all-close longest-key count": [
+          -6.713110427790381e-13,
+          0,
+          {
+            "available": 6806,
+            "key_len_max": 30,
+            "longest_matched_value": 16,
+            "matching_edges": 144,
+            "matching_starts": 135,
+            "oldest_delay_max": 4071,
+            "total_old_values": 1939128
+          }
+        ],
+        "all-close no-key count": [
+          -6.713110427790381e-13,
+          0,
+          {
+            "available": 9369,
+            "key_len_max": 1,
+            "longest_matched_value": 20,
+            "matching_edges": 1384,
+            "matching_starts": 1291,
+            "oldest_delay_max": 4083,
+            "total_old_values": 24987546
+          }
+        ],
+        "first all-key count": [
+          55.35301905195432,
+          1,
+          {
+            "available": 6806,
+            "key_len_max": 30,
+            "longest_matched_value": 16,
+            "matching_edges": 183,
+            "matching_starts": 183,
+            "oldest_delay_max": 4071,
+            "total_old_values": 25533
+          }
+        ],
+        "first all-key latest": [
+          54.359491279735394,
+          1,
+          {
+            "available": 6806,
+            "key_len_max": 30,
+            "longest_matched_value": 12,
+            "matching_edges": 97,
+            "matching_starts": 97,
+            "oldest_delay_max": 4071,
+            "total_old_values": 25533
+          }
+        ],
+        "first longest-key count": [
+          37.93682756366323,
+          1,
+          {
+            "available": 6806,
+            "key_len_max": 30,
+            "longest_matched_value": 16,
+            "matching_edges": 135,
+            "matching_starts": 135,
+            "oldest_delay_max": 4071,
+            "total_old_values": 25533
+          }
+        ],
+        "first longest-key latest": [
+          38.27751815313786,
+          1,
+          {
+            "available": 6806,
+            "key_len_max": 30,
+            "longest_matched_value": 12,
+            "matching_edges": 83,
+            "matching_starts": 83,
+            "oldest_delay_max": 4071,
+            "total_old_values": 25533
+          }
+        ],
+        "first no-key count": [
+          80.17901581262042,
+          2,
+          {
+            "available": 9369,
+            "key_len_max": 1,
+            "longest_matched_value": 16,
+            "matching_edges": 1354,
+            "matching_starts": 1291,
+            "oldest_delay_max": 4083,
+            "total_old_values": 333938
+          }
+        ],
+        "first no-key latest": [
+          1.261232780106407,
+          1,
+          {
+            "available": 9369,
+            "key_len_max": 1,
+            "longest_matched_value": 12,
+            "matching_edges": 73,
+            "matching_starts": 73,
+            "oldest_delay_max": 4083,
+            "total_old_values": 333938
+          }
+        ]
+      },
+      "control_diag": {
+        "available": 9369,
+        "key_len_max": 1,
+        "longest_matched_value": 16,
+        "matching_edges": 1354,
+        "matching_starts": 1291,
+        "oldest_delay_max": 4083,
+        "total_old_values": 333938
+      },
+      "cp_b64": "UkxNMQABAg0KASABYQ==",
+      "criterion": -24.8259967606661,
+      "gate": 1,
+      "hit_ops": 603986,
+      "lengths": [
+        2,
+        1,
+        1
+      ],
+      "mode": "first all-key count",
+      "net": -16.734287726279987,
+      "no_address_gate": 2,
+      "no_address_mode": "first no-key count",
+      "no_address_raw_gain": 80.17901581262042,
+      "proposal_delay": 138,
+      "proposal_shared_key": 10,
+      "proposal_value_len": 12,
+      "proposal_witness_count": 4,
+      "raw_gain": 55.35301905195432,
+      "replay_address": 55.35301905195444,
+      "replay_no_address": 80.17901581262046,
+      "source_diag": {
+        "available": 6806,
+        "key_len_max": 30,
+        "longest_matched_value": 16,
+        "matching_edges": 183,
+        "matching_starts": 183,
+        "oldest_delay_max": 4071,
+        "total_old_values": 25533
+      },
+      "strong_control": null,
+      "strong_table": [],
+      "wire": 13
+    },
+    "completed": 982,
+    "fit_sec": 100.08205364200148,
+    "partial": {
+      "modes_done": 0,
+      "wire": 25
+    },
+    "peak_RSS_KiB": 518020,
+    "preflight": {
+      "closure_missing": 8,
+      "considered_raw_starts": 65536,
+      "distinct_query_anchors": 18179,
+      "eligible_new_starts": 24009,
+      "endpoint_pair_visits": 8362257,
+      "key_missing": 3061,
+      "prep_s": 9.859785807000662,
+      "proposal_count": 50369,
+      "witness_starts": 20940
+    },
+    "remaining": 49387,
+    "strong_done": 0,
+    "strong_incomplete": 0
+  },
+  "individual_visible_rows_aggregate": [
+    {
+      "lengths": [
+        3,
+        3,
+        2
+      ],
+      "raw_gain": 14.74133713343275,
+      "no_address_raw_gain": 13.2936444481149,
+      "net": -79.52667942271981,
+      "criterion": -79.52667942271981
+    },
+    {
+      "lengths": [
+        2,
+        5,
+        1
+      ],
+      "raw_gain": 12.167858489377739,
+      "no_address_raw_gain": 11.828293259807513,
+      "net": -82.10015806677482,
+      "criterion": -82.10015806677482
+    },
+    {
+      "lengths": [
+        7,
+        8,
+        1
+      ],
+      "raw_gain": 10.200177009802918,
+      "no_address_raw_gain": 10.200177009802918,
+      "net": -128.42925910218614,
+      "criterion": -128.42925910218614
+    },
+    {
+      "lengths": [
+        7,
+        5,
+        1
+      ],
+      "raw_gain": 11.416231649914309,
+      "no_address_raw_gain": 11.416231649914309,
+      "net": -110.57767212863607,
+      "criterion": -110.57767212863607
+    },
+    {
+      "lengths": [
+        1,
+        9,
+        1
+      ],
+      "raw_gain": 10.15248479074708,
+      "no_address_raw_gain": 6.268046080744944,
+      "net": -100.75106409884417,
+      "criterion": -100.75106409884417
+    },
+    {
+      "lengths": [
+        3,
+        6,
+        2
+      ],
+      "raw_gain": 11.878802218306813,
+      "no_address_raw_gain": 10.222501272506937,
+      "net": -99.02474667128443,
+      "criterion": -99.02474667128443
+    },
+    {
+      "lengths": [
+        9,
+        17,
+        2
+      ],
+      "raw_gain": 11.966751125894751,
+      "no_address_raw_gain": 11.966751125894751,
+      "net": -193.20481431984905,
+      "criterion": -193.20481431984905
+    }
+  ],
+  "notes": "No reserve; authoritative final aggregate all 982 complete, individual tool stdout partial. Synthetic exact tiny checks22322."
+}

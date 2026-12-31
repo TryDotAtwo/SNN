@@ -1,0 +1,11 @@
+# Phase 32 — learned stable ordering, exact concentration hierarchy, shared binding negative
+
+Independent nested conditional diagnostic within prior Unicode FIT only: 3174 records, all ten frozen CPs + common593507B byte model verified. Shared learned rank gives 1751/3174 fully exact free output; strongest compact literal1677, equivalent learned pair swap table1682, independent rank1736. Shared rank10636B vs pair12750B; +1499.110 raw nat and +13221.615 priced nat. Against strongest literal8883B, +1408.956 raw nat but −8311.740 priced nat. Role1 same-multiset wrong-order cohort209: rank fixes81, repeated pairs10, literal6. Known symbols recombined, not unseen symbol semantics. Prior full FIT exposed; no new independent holdout, official reserve never reopened. Exact frozen manifests, matched controls, compiled source and full model chunks.
+
+General predictable-state causal Bayesian concentration hierarchy: exact polynomial integration over latent table counts, mandatory tables factored out and degree counts repeats; exact all posterior means, finite shared concentration mixtures/effective posterior α, global/local reset laws, actual code-priced selector. Independent exact controls, no claim of invention of Dirichlet conjugacy or real model quality.
+
+Real legal annotation raw source: exact relational template key failed in paid quality vs same cue ignoring key, 982 fully fitted proposals out of50369; best +55.35nat vs no-address+80.18, price72.09; no reserve. Not global impossibility.
+
+Shared canonical query-span binding on SQUALL evaluator FIT: 898×4 worlds, 52578 spans,3932 quotient pairs vs50.6m naive pair-operators; fixed total grammar union support1908/3592, one shared binding+operation hits all4 in340/898. Actual standalone raw fallback weak. Entire frozen strong WMP independent predictor used as residual base, exact marginal NLL13068.481→13016.567nat (74.897bits gain), additional47B=376bits fails. Tied joint NLL12665.267 vs old product13068.481, standalone13453.867 worsens. No reserve/MAP rerun, no universal bound. Only aggregate metadata, no raw source or derived matrices.
+
+All work only research/repr-pretrain. No GPU spent, 70B/10k tok/s not established.

@@ -1,0 +1,757 @@
+{
+  "arm_shas": {
+    "copy": "d1b44465701652166c760d7e978d1a596cf1e3999b2be3caf54c8c1c20807d63",
+    "independent_literal": "bc65c02003e856c0c4b864bbaefb9003886e942ea79891740d8c3f06ee006d35",
+    "independent_pair": "eb2bc1a98940b397a5c8a32f163c39b5f757a618b7207e8d3b70489e370b6965",
+    "independent_rank": "adb686a0551413ac0b3ab380c55ed3b7a0b0f9cd7f37b36d78e07b38708619ac",
+    "independent_token": "7228839dafa7c6987c693349b0b682c59d371cb35cb88d9d678dc4a552f7f961",
+    "off": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "shared_literal": "da32ca7c96dd26dbcfca67b140892ffd4e8d914147afce62dc91cf6d657cdbef",
+    "shared_pair": "d098882f760d30e09d35ed69397bf909691352b0d66f2e2777afad0eccff97dd",
+    "shared_rank": "b78ab33c7b7db880d8467b498e97d1abf2ad3b3c551e230fc05299b90c6e7664",
+    "shared_token": "4fc8caa95596ddfe43d0b23fd490468a3e582c21a7ce3bb24f1d5c79052b755b"
+  },
+  "base_bpb": 1.9374577524376464,
+  "base_bytes": 593507,
+  "base_field_nll_nat": {
+    "1": 57819.590064518125,
+    "2": 48291.974102618355,
+    "3": 51760.19220296332,
+    "4": 47435.46091022631
+  },
+  "base_full_nll_nat": 603203.162629179,
+  "base_sha": "012f4ae41036710feb86831b4e3d3635b8e78024cb92089ac78ddbc1d3b1168d",
+  "bytes": 449165,
+  "diagnostic_components": 2648,
+  "diagnostic_sha_len8le": "50292465d539e7e2197cdf35e34921f4fd4ec309f01ce1d25203f7bb1602ee4e",
+  "evaluator_source_sha": "04f0255c67873616b542aa71008354b451064ec27a273c2d72f9f291e1375d3e",
+  "exact_priced_rank_vs": {
+    "copy": {
+      "certificate": {
+        "bits": 84640,
+        "count": 9522,
+        "hi_bits": 43588,
+        "lo_bits": 34066,
+        "log_net": -32694.414549482615,
+        "method": "integer_log_bound"
+      },
+      "strict_rank_priced_better": false
+    },
+    "independent_literal": {
+      "certificate": {
+        "bits": 12192,
+        "count": 6365,
+        "hi_bits": 8781,
+        "lo_bits": 2416,
+        "log_net": -6259.920848822952,
+        "method": "integer_log_bound"
+      },
+      "strict_rank_priced_better": false
+    },
+    "independent_pair": {
+      "certificate": {
+        "bits": -17904,
+        "count": 3268,
+        "hi_bits": 6149,
+        "lo_bits": 3320,
+        "log_net": 14771.839916362942,
+        "method": "integer_log_bound"
+      },
+      "strict_rank_priced_better": true
+    },
+    "independent_rank": {
+      "certificate": {
+        "bits": -1088,
+        "count": 3195,
+        "hi_bits": 3947,
+        "lo_bits": 1191,
+        "log_net": 1616.7668020809997,
+        "method": "integer_log_bound"
+      },
+      "strict_rank_priced_better": true
+    },
+    "independent_token": {
+      "certificate": {
+        "bits": -51728,
+        "count": 9522,
+        "hi_bits": 85183,
+        "lo_bits": 76041,
+        "log_net": 90412.40583755722,
+        "method": "integer_log_bound"
+      },
+      "strict_rank_priced_better": true
+    },
+    "off": {
+      "certificate": {
+        "bits": 85088,
+        "count": 12696,
+        "hi_bits": 240034,
+        "lo_bits": 228157,
+        "log_net": 103583.16463781384,
+        "method": "integer_log_bound"
+      },
+      "strict_rank_priced_better": true
+    },
+    "shared_literal": {
+      "certificate": {
+        "bits": 14024,
+        "count": 6349,
+        "hi_bits": 7652,
+        "lo_bits": 1303,
+        "log_net": -8311.739869369912,
+        "method": "integer_log_bound"
+      },
+      "strict_rank_priced_better": false
+    },
+    "shared_pair": {
+      "certificate": {
+        "bits": -16912,
+        "count": 73,
+        "hi_bits": 2202,
+        "lo_bits": 2129,
+        "log_net": 13221.615243615697,
+        "method": "integer_log_bound"
+      },
+      "strict_rank_priced_better": true
+    },
+    "shared_token": {
+      "certificate": {
+        "bits": -50248,
+        "count": 9522,
+        "hi_bits": 83780,
+        "lo_bits": 75020,
+        "log_net": 88479.2241360769,
+        "method": "integer_log_bound"
+      },
+      "strict_rank_priced_better": true
+    }
+  },
+  "fit_checks": 40,
+  "fit_sha_len8le": "24d3a153dbb58a1b28736fd52d1bc475b6b086c62ee32b568d5302b0c5b7d71f",
+  "fit_unique_raw_tokens": 13370,
+  "free_scope": "unrestricted deterministic bytewise greedy to four complete semicolon fields or provable base-context cycle; observed first field only",
+  "freeze_note_sha": "36bb45622af188a3b4b8763216b437ee467034bff1b13f36406f1b3c9bdd9ea8",
+  "mask_sha": "f74c37078183a4ae6288da626bd247955da5f13220ce2db777d44b762d239460",
+  "maxrss_KiB": 228020,
+  "numerical_scope": "exact rational normalized factors and exact selected-price certificate; displayed logs are floating evaluations",
+  "paired_rank_vs": {
+    "copy": {
+      "control_win": 441,
+      "rank_win": 2733
+    },
+    "independent_literal": {
+      "control_win": 838,
+      "rank_win": 2336
+    },
+    "independent_pair": {
+      "control_win": 441,
+      "rank_win": 2733
+    },
+    "independent_rank": {
+      "control_win": 439,
+      "rank_win": 2735
+    },
+    "independent_token": {
+      "control_win": 749,
+      "rank_win": 2425
+    },
+    "off": {
+      "control_win": 65,
+      "rank_win": 3109
+    },
+    "shared_literal": {
+      "control_win": 842,
+      "rank_win": 2332
+    },
+    "shared_pair": {
+      "control_win": 2,
+      "rank_win": 71,
+      "tie": 3101
+    },
+    "shared_token": {
+      "control_win": 756,
+      "rank_win": 2418
+    }
+  },
+  "parent_fit_sha_len8le": "c2c5d66b9baa5bb1981a8e79e51c24529c05610972b722737ba2b3f23595e476",
+  "records": 3174,
+  "reorder_strata": "fixed selected shared-rank pre-sort expanded-token multiset relative to observed target, evaluator only; all arms same cohort",
+  "source_scope": "new nested conditional split of previously used FIT, no official reserve access and no source fetch",
+  "wall_s": 18.3748781230006,
+  "arms": {
+    "copy": {
+      "bpb": 1.4987437215628774,
+      "full_nll_nat": 466615.05350499164,
+      "raw_gain_nat": 136588.10912418732,
+      "standalone_net_nat": 136277.57918729648,
+      "teacher": {
+        "all_four_teacher_mode_exact": 12,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 56,
+      "wire_price_nat": 310.5299368908555,
+      "full_checkpoint_bytes": 593563,
+      "roles_all": {
+        "1/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2546,
+          "exact_token_sequence": 2546,
+          "gain_nat": 43893.85559913217,
+          "matched_position_tokens": 3243,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 1037,
+          "exact_token_sequence": 1037,
+          "gain_nat": 17960.330414977896,
+          "matched_position_tokens": 2220,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 39283.55716394704,
+          "matched_position_tokens": 4032,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 35450.36594612908,
+          "matched_position_tokens": 8098,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 12,
+        "all_four_exact_tokens": 12,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_exact_mixture": 3174,
+        "steps_majority_atom": 9522
+      }
+    },
+    "independent_literal": {
+      "bpb": 1.4223551181996414,
+      "full_nll_nat": 442832.42026844434,
+      "raw_gain_nat": 160370.74236073458,
+      "standalone_net_nat": 109843.08548663682,
+      "teacher": {
+        "all_four_teacher_mode_exact": 1665,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 9112,
+      "wire_price_nat": 50527.656874097775,
+      "full_checkpoint_bytes": 602619,
+      "roles_all": {
+        "1/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2552,
+          "exact_token_sequence": 2552,
+          "gain_nat": 44012.912236448545,
+          "matched_position_tokens": 3260,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2777,
+          "exact_token_sequence": 2777,
+          "gain_nat": 39502.35090407782,
+          "matched_position_tokens": 7596,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 39283.55716394704,
+          "matched_position_tokens": 4032,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2713,
+          "exact_token_sequence": 2713,
+          "gain_nat": 37571.922056259704,
+          "matched_position_tokens": 7817,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 1665,
+        "all_four_exact_tokens": 1665,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_majority_atom": 12696
+      }
+    },
+    "independent_pair": {
+      "bpb": 1.4229037294162252,
+      "full_nll_nat": 443003.2234874982,
+      "raw_gain_nat": 160199.93914168078,
+      "standalone_net_nat": 88811.32472145089,
+      "teacher": {
+        "all_four_teacher_mode_exact": 1667,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 12874,
+      "wire_price_nat": 71388.61442022989,
+      "full_checkpoint_bytes": 606381,
+      "roles_all": {
+        "1/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2556,
+          "exact_token_sequence": 2556,
+          "gain_nat": 44041.8752968029,
+          "matched_position_tokens": 3623,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2773,
+          "exact_token_sequence": 2773,
+          "gain_nat": 39422.01007120613,
+          "matched_position_tokens": 7582,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 39283.55716394704,
+          "matched_position_tokens": 4032,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2700,
+          "exact_token_sequence": 2700,
+          "gain_nat": 37452.49660972519,
+          "matched_position_tokens": 7774,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 1667,
+        "all_four_exact_tokens": 1667,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_majority_atom": 12696
+      }
+    },
+    "independent_rank": {
+      "bpb": 1.4180886642519621,
+      "full_nll_nat": 441504.1133615123,
+      "raw_gain_nat": 161699.04926766668,
+      "standalone_net_nat": 101966.39783573283,
+      "teacher": {
+        "all_four_teacher_mode_exact": 1736,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 10772,
+      "wire_price_nat": 59732.651431933846,
+      "full_checkpoint_bytes": 604279,
+      "roles_all": {
+        "1/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2625,
+          "exact_token_sequence": 2625,
+          "gain_nat": 45540.98542278872,
+          "matched_position_tokens": 3762,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2773,
+          "exact_token_sequence": 2773,
+          "gain_nat": 39422.01007120613,
+          "matched_position_tokens": 7582,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 39283.55716394704,
+          "matched_position_tokens": 4032,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2700,
+          "exact_token_sequence": 2700,
+          "gain_nat": 37452.49660972519,
+          "matched_position_tokens": 7774,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 1736,
+        "all_four_exact_tokens": 1736,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_majority_atom": 12696
+      }
+    },
+    "independent_token": {
+      "bpb": 1.5905531886228457,
+      "full_nll_nat": 495198.77917343285,
+      "raw_gain_nat": 108004.38345574612,
+      "standalone_net_nat": 13170.758800256648,
+      "teacher": {
+        "all_four_teacher_mode_exact": 21,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 17102,
+      "wire_price_nat": 94833.62465548948,
+      "full_checkpoint_bytes": 610609,
+      "roles_all": {
+        "1/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2546,
+          "exact_token_sequence": 2546,
+          "gain_nat": 43893.85559913217,
+          "matched_position_tokens": 3243,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 1048,
+          "exact_token_sequence": 1048,
+          "gain_nat": 12809.172409255474,
+          "matched_position_tokens": 2540,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 39283.55716394704,
+          "matched_position_tokens": 4032,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 1031,
+          "exact_token_sequence": 1031,
+          "gain_nat": 12017.79828341038,
+          "matched_position_tokens": 2789,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 21,
+        "all_four_exact_tokens": 21,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_majority_atom": 12696
+      }
+    },
+    "off": {
+      "bpb": 1.9374577524376464,
+      "full_nll_nat": 603203.162629179,
+      "raw_gain_nat": 0,
+      "standalone_net_nat": 0,
+      "teacher": {
+        "all_four_teacher_mode_exact": 0,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 0,
+      "wire_price_nat": 0,
+      "full_checkpoint_bytes": 593507,
+      "roles_all": {
+        "1/all": {
+          "count": 3174,
+          "gain_nat": 0,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "count": 3174,
+          "gain_nat": 0,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "count": 3174,
+          "gain_nat": 0,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "count": 3174,
+          "gain_nat": 0,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 0,
+        "all_four_exact_tokens": 0,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_base": 12696
+      }
+    },
+    "shared_literal": {
+      "bpb": 1.4198434596204008,
+      "full_nll_nat": 442050.44688268326,
+      "raw_gain_nat": 161152.7157464957,
+      "standalone_net_nat": 111894.90450718375,
+      "teacher": {
+        "all_four_teacher_mode_exact": 1677,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 8883,
+      "wire_price_nat": 49257.81123931195,
+      "full_checkpoint_bytes": 602390,
+      "roles_all": {
+        "1/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2552,
+          "exact_token_sequence": 2552,
+          "gain_nat": 44012.912236448545,
+          "matched_position_tokens": 3260,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2793,
+          "exact_token_sequence": 2793,
+          "gain_nat": 39818.728967228686,
+          "matched_position_tokens": 7636,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 39283.55716394704,
+          "matched_position_tokens": 4032,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2734,
+          "exact_token_sequence": 2734,
+          "gain_nat": 38037.51737886999,
+          "matched_position_tokens": 7866,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 1677,
+        "all_four_exact_tokens": 1677,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_majority_atom": 12696
+      }
+    },
+    "shared_pair": {
+      "bpb": 1.4201330294559964,
+      "full_nll_nat": 442140.6008178664,
+      "raw_gain_nat": 161062.56181131257,
+      "standalone_net_nat": 90361.54939419815,
+      "teacher": {
+        "all_four_teacher_mode_exact": 1682,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 12750,
+      "wire_price_nat": 70701.01241711441,
+      "full_checkpoint_bytes": 606257,
+      "roles_all": {
+        "1/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2556,
+          "exact_token_sequence": 2556,
+          "gain_nat": 44041.8752968029,
+          "matched_position_tokens": 3623,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2794,
+          "exact_token_sequence": 2794,
+          "gain_nat": 39843.32888831393,
+          "matched_position_tokens": 7638,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 39283.55716394704,
+          "matched_position_tokens": 4032,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2735,
+          "exact_token_sequence": 2735,
+          "gain_nat": 37893.80046224851,
+          "matched_position_tokens": 7868,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 1682,
+        "all_four_exact_tokens": 1682,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_majority_atom": 12696
+      }
+    },
+    "shared_rank": {
+      "bpb": 1.415317964291733,
+      "full_nll_nat": 440641.49069188046,
+      "raw_gain_nat": 162561.67193729847,
+      "standalone_net_nat": 103583.16463781384,
+      "teacher": {
+        "all_four_teacher_mode_exact": 1751,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 10636,
+      "wire_price_nat": 58978.50729948463,
+      "full_checkpoint_bytes": 604143,
+      "roles_all": {
+        "1/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2625,
+          "exact_token_sequence": 2625,
+          "gain_nat": 45540.98542278872,
+          "matched_position_tokens": 3762,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2794,
+          "exact_token_sequence": 2794,
+          "gain_nat": 39843.32888831393,
+          "matched_position_tokens": 7638,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 39283.55716394704,
+          "matched_position_tokens": 4032,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2735,
+          "exact_token_sequence": 2735,
+          "gain_nat": 37893.80046224851,
+          "matched_position_tokens": 7868,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 1751,
+        "all_four_exact_tokens": 1751,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_majority_atom": 12696
+      }
+    },
+    "shared_token": {
+      "bpb": 1.5876389106762938,
+      "full_nll_nat": 494291.4552991812,
+      "raw_gain_nat": 108911.70732999772,
+      "standalone_net_nat": 15103.940501736972,
+      "teacher": {
+        "all_four_teacher_mode_exact": 47,
+        "raw_rows": 3174
+      },
+      "wire_bytes": 16917,
+      "wire_price_nat": 93807.76682826075,
+      "full_checkpoint_bytes": 610424,
+      "roles_all": {
+        "1/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2546,
+          "exact_token_sequence": 2546,
+          "gain_nat": 43893.85559913217,
+          "matched_position_tokens": 3243,
+          "target_tokens": 4682
+        },
+        "2/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 1081,
+          "exact_token_sequence": 1081,
+          "gain_nat": 13384.97593575256,
+          "matched_position_tokens": 2625,
+          "target_tokens": 8751
+        },
+        "3/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 2530,
+          "exact_token_sequence": 2530,
+          "gain_nat": 39283.55716394704,
+          "matched_position_tokens": 4032,
+          "target_tokens": 4954
+        },
+        "4/all": {
+          "active": 3174,
+          "count": 3174,
+          "exact_raw": 1076,
+          "exact_token_sequence": 1076,
+          "gain_nat": 12349.318631164837,
+          "matched_position_tokens": 2908,
+          "target_tokens": 9045
+        }
+      },
+      "free_all": {
+        "all_four_exact_raw": 47,
+        "all_four_exact_tokens": 47,
+        "completed_four": 3174,
+        "rows": 3174,
+        "steps_majority_atom": 12696
+      }
+    }
+  },
+  "result_scratch_sha256": "5a36f718dafbf71c9dd930d330812af9328402a09e4b9aab1646f5f6309e35d2",
+  "role_strata_notes": [
+    "/agent_notes/pretrain_critic_unicode17_nested_reorder_eval_strata1_20261231.json",
+    "/agent_notes/pretrain_critic_unicode17_nested_reorder_eval_strata2_20261231.json",
+    "/agent_notes/pretrain_critic_unicode17_nested_reorder_eval_strata3_20261231.json",
+    "/agent_notes/pretrain_critic_unicode17_nested_reorder_eval_strata4_20261231.json",
+    "/agent_notes/pretrain_critic_unicode17_nested_reorder_eval_strata5_20261231.json"
+  ],
+  "free_strata_note": "/agent_notes/pretrain_critic_unicode17_nested_reorder_eval_free_strata_20261231.json"
+}

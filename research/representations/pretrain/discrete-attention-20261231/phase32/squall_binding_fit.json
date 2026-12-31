@@ -1,0 +1,39 @@
+{
+  "groups": 898,
+  "worlds": 3592,
+  "span_occurrences": 52578,
+  "row_classes": 2007,
+  "col_classes": 1764,
+  "quotient_pairs": 3932,
+  "unquotiented_pairs_times_ops": 50573138,
+  "ops": [
+    "cell_first_first",
+    "cell_first_last",
+    "cell_last_first",
+    "cell_last_last",
+    "count_rows",
+    "count_cols",
+    "count_cells",
+    "numeric_sum",
+    "numeric_min",
+    "numeric_max",
+    "numeric_mean"
+  ],
+  "per_op_world_support": [
+    848,
+    778,
+    854,
+    778,
+    668,
+    190,
+    283,
+    209,
+    209,
+    217,
+    174
+  ],
+  "union_world_support": 1908,
+  "joint_all4_support": 340,
+  "seconds": 3.3265020460003143,
+  "scope": "FIT support only; no heldout; all query spans and operators enumerated independent of targets; target compares only post-execution outcomes"
+}

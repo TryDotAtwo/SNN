@@ -1,0 +1,1888 @@
+{
+  "copy": {
+    "all": {
+      "all_four_exact_raw": 12,
+      "all_four_exact_tokens": 12,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_exact_mixture": 3174,
+      "steps_majority_atom": 9522
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 2546,
+      "exact_tokens": 2546,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 371,
+      "exact_tokens": 371,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 1903,
+      "exact_tokens": 1903,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 13,
+      "exact_tokens": 13,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 10,
+      "all_four_exact_tokens": 10,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_exact_mixture": 432,
+      "steps_majority_atom": 1296
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 73,
+      "exact_tokens": 73,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 13,
+      "exact_tokens": 13,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 68,
+      "exact_tokens": 68,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 11,
+      "exact_tokens": 11,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 2,
+      "all_four_exact_tokens": 2,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_exact_mixture": 2742,
+      "steps_majority_atom": 8226
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 2473,
+      "exact_tokens": 2473,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 358,
+      "exact_tokens": 358,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 1835,
+      "exact_tokens": 1835,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 2,
+      "exact_tokens": 2,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_exact_mixture": 2680,
+      "steps_majority_atom": 8040
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 2506,
+      "exact_tokens": 2506,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 355,
+      "exact_tokens": 355,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 1869,
+      "exact_tokens": 1869,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_exact_mixture": 98,
+      "steps_majority_atom": 294
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 7,
+      "exact_tokens": 7,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 3,
+      "exact_tokens": 3,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 1,
+      "exact_tokens": 1,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 12,
+      "all_four_exact_tokens": 12,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_exact_mixture": 396,
+      "steps_majority_atom": 1188
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 33,
+      "exact_tokens": 33,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 13,
+      "exact_tokens": 13,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 33,
+      "exact_tokens": 33,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 13,
+      "exact_tokens": 13,
+      "rows": 396
+    }
+  },
+  "independent_literal": {
+    "all": {
+      "all_four_exact_raw": 1665,
+      "all_four_exact_tokens": 1665,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_majority_atom": 12696
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 2552,
+      "exact_tokens": 2552,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 2345,
+      "exact_tokens": 2345,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 1909,
+      "exact_tokens": 1909,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 1705,
+      "exact_tokens": 1705,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 40,
+      "all_four_exact_tokens": 40,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_majority_atom": 1728
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 78,
+      "exact_tokens": 78,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 84,
+      "exact_tokens": 84,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 73,
+      "exact_tokens": 73,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 80,
+      "exact_tokens": 80,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 1625,
+      "all_four_exact_tokens": 1625,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_majority_atom": 10968
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 2474,
+      "exact_tokens": 2474,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 2261,
+      "exact_tokens": 2261,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 1836,
+      "exact_tokens": 1836,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 1625,
+      "exact_tokens": 1625,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 1632,
+      "all_four_exact_tokens": 1632,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_majority_atom": 10720
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 2506,
+      "exact_tokens": 2506,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 2267,
+      "exact_tokens": 2267,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 1869,
+      "exact_tokens": 1869,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 1633,
+      "exact_tokens": 1633,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_majority_atom": 392
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 7,
+      "exact_tokens": 7,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 38,
+      "exact_tokens": 38,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 1,
+      "exact_tokens": 1,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 32,
+      "exact_tokens": 32,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 33,
+      "all_four_exact_tokens": 33,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_majority_atom": 1584
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 39,
+      "exact_tokens": 39,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 40,
+      "exact_tokens": 40,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 39,
+      "exact_tokens": 39,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 40,
+      "exact_tokens": 40,
+      "rows": 396
+    }
+  },
+  "independent_pair": {
+    "all": {
+      "all_four_exact_raw": 1667,
+      "all_four_exact_tokens": 1667,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_majority_atom": 12696
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 2556,
+      "exact_tokens": 2556,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 2346,
+      "exact_tokens": 2346,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 1913,
+      "exact_tokens": 1913,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 1705,
+      "exact_tokens": 1705,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 42,
+      "all_four_exact_tokens": 42,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_majority_atom": 1728
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 82,
+      "exact_tokens": 82,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 85,
+      "exact_tokens": 85,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 77,
+      "exact_tokens": 77,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 80,
+      "exact_tokens": 80,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 1625,
+      "all_four_exact_tokens": 1625,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_majority_atom": 10968
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 2474,
+      "exact_tokens": 2474,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 2261,
+      "exact_tokens": 2261,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 1836,
+      "exact_tokens": 1836,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 1625,
+      "exact_tokens": 1625,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 1631,
+      "all_four_exact_tokens": 1631,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_majority_atom": 10720
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 2506,
+      "exact_tokens": 2506,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 2266,
+      "exact_tokens": 2266,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 1869,
+      "exact_tokens": 1869,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 1631,
+      "exact_tokens": 1631,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_majority_atom": 392
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 7,
+      "exact_tokens": 7,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 38,
+      "exact_tokens": 38,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 1,
+      "exact_tokens": 1,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 32,
+      "exact_tokens": 32,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 36,
+      "all_four_exact_tokens": 36,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_majority_atom": 1584
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 43,
+      "exact_tokens": 43,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 42,
+      "exact_tokens": 42,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 43,
+      "exact_tokens": 43,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 42,
+      "exact_tokens": 42,
+      "rows": 396
+    }
+  },
+  "independent_rank": {
+    "all": {
+      "all_four_exact_raw": 1736,
+      "all_four_exact_tokens": 1736,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_majority_atom": 12696
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 2625,
+      "exact_tokens": 2625,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 2422,
+      "exact_tokens": 2422,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 1982,
+      "exact_tokens": 1982,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 1781,
+      "exact_tokens": 1781,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 112,
+      "all_four_exact_tokens": 112,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_majority_atom": 1728
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 152,
+      "exact_tokens": 152,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 162,
+      "exact_tokens": 162,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 147,
+      "exact_tokens": 147,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 157,
+      "exact_tokens": 157,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 1624,
+      "all_four_exact_tokens": 1624,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_majority_atom": 10968
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 2473,
+      "exact_tokens": 2473,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 2260,
+      "exact_tokens": 2260,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 1835,
+      "exact_tokens": 1835,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 1624,
+      "exact_tokens": 1624,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 1631,
+      "all_four_exact_tokens": 1631,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_majority_atom": 10720
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 2506,
+      "exact_tokens": 2506,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 2266,
+      "exact_tokens": 2266,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 1869,
+      "exact_tokens": 1869,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 1631,
+      "exact_tokens": 1631,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_majority_atom": 392
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 7,
+      "exact_tokens": 7,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 38,
+      "exact_tokens": 38,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 1,
+      "exact_tokens": 1,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 32,
+      "exact_tokens": 32,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 105,
+      "all_four_exact_tokens": 105,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_majority_atom": 1584
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 112,
+      "exact_tokens": 112,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 118,
+      "exact_tokens": 118,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 112,
+      "exact_tokens": 112,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 118,
+      "exact_tokens": 118,
+      "rows": 396
+    }
+  },
+  "independent_token": {
+    "all": {
+      "all_four_exact_raw": 21,
+      "all_four_exact_tokens": 21,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_majority_atom": 12696
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 2546,
+      "exact_tokens": 2546,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 699,
+      "exact_tokens": 699,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 1903,
+      "exact_tokens": 1903,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 58,
+      "exact_tokens": 58,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 19,
+      "all_four_exact_tokens": 19,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_majority_atom": 1728
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 73,
+      "exact_tokens": 73,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 61,
+      "exact_tokens": 61,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 68,
+      "exact_tokens": 68,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 56,
+      "exact_tokens": 56,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 2,
+      "all_four_exact_tokens": 2,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_majority_atom": 10968
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 2473,
+      "exact_tokens": 2473,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 638,
+      "exact_tokens": 638,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 1835,
+      "exact_tokens": 1835,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 2,
+      "exact_tokens": 2,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_majority_atom": 10720
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 2506,
+      "exact_tokens": 2506,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 635,
+      "exact_tokens": 635,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 1869,
+      "exact_tokens": 1869,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_majority_atom": 392
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 7,
+      "exact_tokens": 7,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 37,
+      "exact_tokens": 37,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 1,
+      "exact_tokens": 1,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 31,
+      "exact_tokens": 31,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 21,
+      "all_four_exact_tokens": 21,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_majority_atom": 1584
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 33,
+      "exact_tokens": 33,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 27,
+      "exact_tokens": 27,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 33,
+      "exact_tokens": 33,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 27,
+      "exact_tokens": 27,
+      "rows": 396
+    }
+  },
+  "off": {
+    "all": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_base": 12696
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_base": 1728
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_base": 10968
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_base": 10720
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_base": 392
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_base": 1584
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 0,
+      "exact_tokens": 0,
+      "rows": 396
+    }
+  },
+  "shared_literal": {
+    "all": {
+      "all_four_exact_raw": 1677,
+      "all_four_exact_tokens": 1677,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_majority_atom": 12696
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 2552,
+      "exact_tokens": 2552,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 2357,
+      "exact_tokens": 2357,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 1909,
+      "exact_tokens": 1909,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 1716,
+      "exact_tokens": 1716,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 51,
+      "all_four_exact_tokens": 51,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_majority_atom": 1728
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 78,
+      "exact_tokens": 78,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 95,
+      "exact_tokens": 95,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 73,
+      "exact_tokens": 73,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 90,
+      "exact_tokens": 90,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 1626,
+      "all_four_exact_tokens": 1626,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_majority_atom": 10968
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 2474,
+      "exact_tokens": 2474,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 2262,
+      "exact_tokens": 2262,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 1836,
+      "exact_tokens": 1836,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 1626,
+      "exact_tokens": 1626,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 1643,
+      "all_four_exact_tokens": 1643,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_majority_atom": 10720
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 2506,
+      "exact_tokens": 2506,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 2278,
+      "exact_tokens": 2278,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 1869,
+      "exact_tokens": 1869,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 1643,
+      "exact_tokens": 1643,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_majority_atom": 392
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 7,
+      "exact_tokens": 7,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 38,
+      "exact_tokens": 38,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 1,
+      "exact_tokens": 1,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 32,
+      "exact_tokens": 32,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 34,
+      "all_four_exact_tokens": 34,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_majority_atom": 1584
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 39,
+      "exact_tokens": 39,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 41,
+      "exact_tokens": 41,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 39,
+      "exact_tokens": 39,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 41,
+      "exact_tokens": 41,
+      "rows": 396
+    }
+  },
+  "shared_pair": {
+    "all": {
+      "all_four_exact_raw": 1682,
+      "all_four_exact_tokens": 1682,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_majority_atom": 12696
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 2556,
+      "exact_tokens": 2556,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 2362,
+      "exact_tokens": 2362,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 1913,
+      "exact_tokens": 1913,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 1721,
+      "exact_tokens": 1721,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 56,
+      "all_four_exact_tokens": 56,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_majority_atom": 1728
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 82,
+      "exact_tokens": 82,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 100,
+      "exact_tokens": 100,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 77,
+      "exact_tokens": 77,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 95,
+      "exact_tokens": 95,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 1626,
+      "all_four_exact_tokens": 1626,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_majority_atom": 10968
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 2474,
+      "exact_tokens": 2474,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 2262,
+      "exact_tokens": 2262,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 1836,
+      "exact_tokens": 1836,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 1626,
+      "exact_tokens": 1626,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 1643,
+      "all_four_exact_tokens": 1643,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_majority_atom": 10720
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 2506,
+      "exact_tokens": 2506,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 2278,
+      "exact_tokens": 2278,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 1869,
+      "exact_tokens": 1869,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 1643,
+      "exact_tokens": 1643,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 1,
+      "all_four_exact_tokens": 1,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_majority_atom": 392
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 7,
+      "exact_tokens": 7,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 39,
+      "exact_tokens": 39,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 1,
+      "exact_tokens": 1,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 33,
+      "exact_tokens": 33,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 38,
+      "all_four_exact_tokens": 38,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_majority_atom": 1584
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 43,
+      "exact_tokens": 43,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 45,
+      "exact_tokens": 45,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 43,
+      "exact_tokens": 43,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 45,
+      "exact_tokens": 45,
+      "rows": 396
+    }
+  },
+  "shared_rank": {
+    "all": {
+      "all_four_exact_raw": 1751,
+      "all_four_exact_tokens": 1751,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_majority_atom": 12696
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 2625,
+      "exact_tokens": 2625,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 2438,
+      "exact_tokens": 2438,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 1982,
+      "exact_tokens": 1982,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 1797,
+      "exact_tokens": 1797,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 126,
+      "all_four_exact_tokens": 126,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_majority_atom": 1728
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 152,
+      "exact_tokens": 152,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 177,
+      "exact_tokens": 177,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 147,
+      "exact_tokens": 147,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 172,
+      "exact_tokens": 172,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 1625,
+      "all_four_exact_tokens": 1625,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_majority_atom": 10968
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 2473,
+      "exact_tokens": 2473,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 2261,
+      "exact_tokens": 2261,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 1835,
+      "exact_tokens": 1835,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 1625,
+      "exact_tokens": 1625,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 1643,
+      "all_four_exact_tokens": 1643,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_majority_atom": 10720
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 2506,
+      "exact_tokens": 2506,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 2278,
+      "exact_tokens": 2278,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 1869,
+      "exact_tokens": 1869,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 1643,
+      "exact_tokens": 1643,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 1,
+      "all_four_exact_tokens": 1,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_majority_atom": 392
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 7,
+      "exact_tokens": 7,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 39,
+      "exact_tokens": 39,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 1,
+      "exact_tokens": 1,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 33,
+      "exact_tokens": 33,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 107,
+      "all_four_exact_tokens": 107,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_majority_atom": 1584
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 112,
+      "exact_tokens": 112,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 121,
+      "exact_tokens": 121,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 112,
+      "exact_tokens": 112,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 121,
+      "exact_tokens": 121,
+      "rows": 396
+    }
+  },
+  "shared_token": {
+    "all": {
+      "all_four_exact_raw": 47,
+      "all_four_exact_tokens": 47,
+      "completed_four": 3174,
+      "rows": 3174,
+      "steps_majority_atom": 12696
+    },
+    "all/role1": {
+      "completed": 3174,
+      "exact_raw": 2546,
+      "exact_tokens": 2546,
+      "rows": 3174
+    },
+    "all/role2": {
+      "completed": 3174,
+      "exact_raw": 726,
+      "exact_tokens": 726,
+      "rows": 3174
+    },
+    "all/role3": {
+      "completed": 3174,
+      "exact_raw": 1903,
+      "exact_tokens": 1903,
+      "rows": 3174
+    },
+    "all/role4": {
+      "completed": 3174,
+      "exact_raw": 85,
+      "exact_tokens": 85,
+      "rows": 3174
+    },
+    "all_fit_tokens": {
+      "all_four_exact_raw": 45,
+      "all_four_exact_tokens": 45,
+      "completed_four": 432,
+      "rows": 432,
+      "steps_majority_atom": 1728
+    },
+    "all_fit_tokens/role1": {
+      "completed": 432,
+      "exact_raw": 73,
+      "exact_tokens": 73,
+      "rows": 432
+    },
+    "all_fit_tokens/role2": {
+      "completed": 432,
+      "exact_raw": 88,
+      "exact_tokens": 88,
+      "rows": 432
+    },
+    "all_fit_tokens/role3": {
+      "completed": 432,
+      "exact_raw": 68,
+      "exact_tokens": 68,
+      "rows": 432
+    },
+    "all_fit_tokens/role4": {
+      "completed": 432,
+      "exact_raw": 83,
+      "exact_tokens": 83,
+      "rows": 432
+    },
+    "first_input_oov": {
+      "all_four_exact_raw": 2,
+      "all_four_exact_tokens": 2,
+      "completed_four": 2742,
+      "rows": 2742,
+      "steps_majority_atom": 10968
+    },
+    "first_input_oov/role1": {
+      "completed": 2742,
+      "exact_raw": 2473,
+      "exact_tokens": 2473,
+      "rows": 2742
+    },
+    "first_input_oov/role2": {
+      "completed": 2742,
+      "exact_raw": 638,
+      "exact_tokens": 638,
+      "rows": 2742
+    },
+    "first_input_oov/role3": {
+      "completed": 2742,
+      "exact_raw": 1835,
+      "exact_tokens": 1835,
+      "rows": 2742
+    },
+    "first_input_oov/role4": {
+      "completed": 2742,
+      "exact_raw": 2,
+      "exact_tokens": 2,
+      "rows": 2742
+    },
+    "first_length_1": {
+      "all_four_exact_raw": 22,
+      "all_four_exact_tokens": 22,
+      "completed_four": 2680,
+      "rows": 2680,
+      "steps_majority_atom": 10720
+    },
+    "first_length_1/role1": {
+      "completed": 2680,
+      "exact_raw": 2506,
+      "exact_tokens": 2506,
+      "rows": 2680
+    },
+    "first_length_1/role2": {
+      "completed": 2680,
+      "exact_raw": 657,
+      "exact_tokens": 657,
+      "rows": 2680
+    },
+    "first_length_1/role3": {
+      "completed": 2680,
+      "exact_raw": 1869,
+      "exact_tokens": 1869,
+      "rows": 2680
+    },
+    "first_length_1/role4": {
+      "completed": 2680,
+      "exact_raw": 22,
+      "exact_tokens": 22,
+      "rows": 2680
+    },
+    "first_length_2": {
+      "all_four_exact_raw": 0,
+      "all_four_exact_tokens": 0,
+      "completed_four": 98,
+      "rows": 98,
+      "steps_majority_atom": 392
+    },
+    "first_length_2/role1": {
+      "completed": 98,
+      "exact_raw": 7,
+      "exact_tokens": 7,
+      "rows": 98
+    },
+    "first_length_2/role2": {
+      "completed": 98,
+      "exact_raw": 37,
+      "exact_tokens": 37,
+      "rows": 98
+    },
+    "first_length_2/role3": {
+      "completed": 98,
+      "exact_raw": 1,
+      "exact_tokens": 1,
+      "rows": 98
+    },
+    "first_length_2/role4": {
+      "completed": 98,
+      "exact_raw": 31,
+      "exact_tokens": 31,
+      "rows": 98
+    },
+    "first_length_3+": {
+      "all_four_exact_raw": 25,
+      "all_four_exact_tokens": 25,
+      "completed_four": 396,
+      "rows": 396,
+      "steps_majority_atom": 1584
+    },
+    "first_length_3+/role1": {
+      "completed": 396,
+      "exact_raw": 33,
+      "exact_tokens": 33,
+      "rows": 396
+    },
+    "first_length_3+/role2": {
+      "completed": 396,
+      "exact_raw": 32,
+      "exact_tokens": 32,
+      "rows": 396
+    },
+    "first_length_3+/role3": {
+      "completed": 396,
+      "exact_raw": 33,
+      "exact_tokens": 33,
+      "rows": 396
+    },
+    "first_length_3+/role4": {
+      "completed": 396,
+      "exact_raw": 32,
+      "exact_tokens": 32,
+      "rows": 396
+    }
+  }
+}

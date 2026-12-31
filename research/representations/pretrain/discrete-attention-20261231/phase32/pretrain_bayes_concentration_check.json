@@ -1,0 +1,28 @@
+{
+  "flat": {
+    "finite_priced_alpha_optima": 70,
+    "flat_histo_vs_path_cells": 1190,
+    "nonconcave_true_ticket": true
+  },
+  "hierarchy": {
+    "brute_table_posteriors": 400,
+    "endpoints": 100,
+    "mandatory_shift_200_to_degree0": true,
+    "pooled_not_sufficient": true,
+    "predictive_evidence_ratios": 3460
+  },
+  "mode": {
+    "feasible_costed_candidates": 60,
+    "joint_choice_exact": true
+  },
+  "parameter": {
+    "monotone_in_N_fixed_posterior": true,
+    "posterior_mixture_reads": 7
+  },
+  "reset": {
+    "all_hazard_path_cells": 520,
+    "joint_priced_optimum": true,
+    "reset_predictive_ratios": 256,
+    "state_local_path_cells": 512
+  }
+}
