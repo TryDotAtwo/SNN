@@ -1,0 +1,30 @@
+{
+  "fixture": "constructed random short dictionary / mixed edit and unrelated queries, not actual PCFG",
+  "keys": 10000,
+  "queries": 120,
+  "reference_setup": 0.05954958000074839,
+  "reference_query": 18.250228569002502,
+  "reference_full": 18.30977814900325,
+  "native_compile": 12.053407580999192,
+  "native_setup": 0.022449935000622645,
+  "native_query": 0.054467892998218304,
+  "native_full": 12.130325408998033,
+  "identical_outputs": true,
+  "ledger": {
+    "keys": 10000,
+    "tokens": 95363,
+    "alphabet": 12,
+    "nodes": 65061,
+    "native_payload": 2951908,
+    "seconds": 0.022449935000622645,
+    "compile_seconds": 0.0,
+    "calls": 115,
+    "exact_hits": 5,
+    "visited": 455965,
+    "generated": 839328,
+    "pruned": 384484,
+    "work": 840485,
+    "stack_peak": 42
+  },
+  "peak_rss_kib": 34980
+}

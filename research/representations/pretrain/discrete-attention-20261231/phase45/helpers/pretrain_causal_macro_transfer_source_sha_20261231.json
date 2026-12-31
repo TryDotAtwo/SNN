@@ -1,0 +1,29 @@
+{
+  "source": "exact restored audited durable note texts, no local stale import",
+  "files": {
+    "causal_macro_factored": {
+      "bytes": 7042,
+      "sha256": "d4c309d1f2a963ea1c1f14043209629c41b6fdfadecb45f8ceae56af440bea24"
+    },
+    "causal_macro_natural": {
+      "bytes": 13928,
+      "sha256": "839a9201e8dd9950ff87a8799b4eb05ef4076a9210365e333f9ba19bd5a0982f"
+    },
+    "causal_macro_transfer": {
+      "bytes": 4623,
+      "sha256": "d87866db3eb5c3b27d309cc35979957a1db88a120bcaccb79499f66c8048ab29"
+    },
+    "expert_dyadic": {
+      "bytes": 5198,
+      "sha256": "ebf141a08c90beb2b2231ed2b1fb9bb9652ab1ca4a6e008294cae9d4500b620d"
+    },
+    "raw_macro_core": {
+      "bytes": 10405,
+      "sha256": "2bcf2c5fb31992765d5bed627654e66873f1f0f9cc56301561f515100d0498ad"
+    },
+    "raw_macro_fit": {
+      "bytes": 9775,
+      "sha256": "b642cecabc9aa52b54f35d9b1585f3d5bf154924885cdb837c01ea7837f9856e"
+    }
+  }
+}

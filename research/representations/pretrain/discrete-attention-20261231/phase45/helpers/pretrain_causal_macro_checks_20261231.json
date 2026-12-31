@@ -1,0 +1,9 @@
+{
+  "causal_fullprefix": 810,
+  "censored_tuples": 1929,
+  "exact_match_tuples": 297,
+  "ppm_scalar": 31,
+  "shapes": 25,
+  "suffix_keys": 114,
+  "wire": 27
+}

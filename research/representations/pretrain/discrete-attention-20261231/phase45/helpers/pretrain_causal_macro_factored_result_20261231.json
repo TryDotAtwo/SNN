@@ -1,0 +1,93 @@
+{
+  "arms": [
+    {
+      "M": 23,
+      "full_wire_bytes": 25,
+      "gate": 1,
+      "lower": [
+        "1035420804304939",
+        32
+      ],
+      "lower_work": {
+        "kernel_transitions": 424047,
+        "seconds": 2.304694856000424
+      },
+      "paid_bits_display": [
+        -46.12086136558011,
+        -46.120861365386276
+      ],
+      "raw_bits_display": [
+        81.87913863441989,
+        81.87913863461372
+      ],
+      "status": "paid_rejected",
+      "suffix_hex": "",
+      "upper": [
+        "8283366435552343",
+        29
+      ],
+      "upper_work": {
+        "kernel_transitions": 424047,
+        "seconds": 2.2964630060014315
+      },
+      "wire_bytes": 16,
+      "wire_hex": "434d4731011700040100010101020101"
+    },
+    {
+      "M": 23,
+      "full_wire_bytes": 26,
+      "gate": 1,
+      "lower": [
+        "3621560350482559",
+        479
+      ],
+      "lower_work": {
+        "kernel_transitions": 422920,
+        "seconds": 1.7832193780013768
+      },
+      "paid_bits_display": [
+        394.6855328402012,
+        394.68553284029804
+      ],
+      "raw_bits_display": [
+        530.6855328402012,
+        530.685532840298
+      ],
+      "status": "paid_positive",
+      "suffix_hex": "20",
+      "upper": [
+        "3621560350725651",
+        479
+      ],
+      "upper_work": {
+        "kernel_transitions": 422920,
+        "seconds": 1.8685908549996384
+      },
+      "wire_bytes": 17,
+      "wire_hex": "434d473101170120040100010101020101"
+    }
+  ],
+  "base_bits": 656934.7085834711,
+  "base_records": {
+    "contexts": 42445,
+    "distinct_context_symbols": 111486,
+    "reference_records": 196376
+  },
+  "kernels": [
+    {
+      "censored_tail_events": 12696,
+      "complete_tail_events": 427350,
+      "kernel_bytes": 293601280,
+      "kernel_seconds": 1.8794414359981602,
+      "max_coefficient": 35.178415827564066,
+      "nonzero": 424056,
+      "removed_free_prefix": 1,
+      "span_bytes": 100659264,
+      "tail": "(('ref', 0), ('ref', 1), ('ref', 0))",
+      "tail_length_tuples": 529
+    }
+  ],
+  "peak_rss_kib": 500856,
+  "scope": "only caller-supplied frozen wires, no support scan or retune",
+  "total_seconds": 11.470223896998505
+}

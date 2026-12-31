@@ -1,0 +1,56 @@
+{
+  "controls": 15,
+  "old_code_bytes": 15,
+  "correct_code_bytes": 19,
+  "correct_code": "52475007085247310301010100000600020001",
+  "extra_code_bits": 32,
+  "probes": [
+    {
+      "first_length": 2,
+      "second_length": 2,
+      "native_TV": "0",
+      "full_reserve_TV": "0",
+      "mode": "structural",
+      "stats": {
+        "expression_nodes": 14
+      }
+    },
+    {
+      "first_length": 0,
+      "second_length": 2,
+      "native_TV": "1",
+      "full_reserve_TV": "7/8",
+      "mode": "prefix",
+      "stats": {
+        "expression_nodes": 14,
+        "evaluations": 32,
+        "matrix_products": 84,
+        "expanded_prefixes": 1
+      }
+    },
+    {
+      "first_length": 0,
+      "second_length": 0,
+      "native_TV": "0",
+      "full_reserve_TV": "0",
+      "mode": "structural",
+      "stats": {
+        "expression_nodes": 14
+      }
+    }
+  ],
+  "certified_ml_example_plan": {
+    "repeats": [
+      0,
+      3,
+      0
+    ],
+    "cost": "3",
+    "goal": "1/64"
+  },
+  "small_plan_status": "exact",
+  "small_plan_cost": "None",
+  "small_plan_repeats": null,
+  "source": "constructed fixed-policy probes only",
+  "peak_RSS_KiB": 14580
+}

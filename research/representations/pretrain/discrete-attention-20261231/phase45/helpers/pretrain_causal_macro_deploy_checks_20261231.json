@@ -1,0 +1,9 @@
+{
+  "batch": 12,
+  "drop": 18,
+  "ppm": 18,
+  "refusal": 1,
+  "reset": 3,
+  "sample": 3,
+  "stream": 54
+}

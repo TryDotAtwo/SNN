@@ -1,0 +1,91 @@
+{
+  "PPM_arena_bytes": 40894488,
+  "PPM_base_seconds": 1.404195457998867,
+  "PPM_reference": {
+    "contexts": 32000,
+    "distinct_context_symbols": 82054,
+    "reference_records": 146054
+  },
+  "PPM_slots": 3407874,
+  "PPM_used_packed_bytes": 1752648,
+  "PPM_used_records": 146054,
+  "base_cp_sha256": "20f2acece66d1ed05fef091fbe0c23410852c98dc68b2afbbee628a794bdea35",
+  "base_model_plus_stream_bits_display": 484096.32130517974,
+  "base_raw_bits_display": 484024.32130517974,
+  "base_wire_bytes": 9,
+  "base_wire_hex": "50504d310402003400",
+  "dyadic_index_payload_bytes": 8175152,
+  "eligible_count": 32714,
+  "explicit_array_estimate_bytes": 307393536,
+  "extension_bytes": 17,
+  "full_cp_sha256": "bf1c2309234523450670d4178c81f17dab74661ec74a846a985b68e1108b876f",
+  "full_wire_bytes": 26,
+  "full_wire_hex": "50504d310402003400434d473101170120040100010101020101",
+  "host_preflight_available_kib": 7425668,
+  "kernel_total_seconds": 2.4654672970027605,
+  "lower_work": {
+    "kernel_transitions": 333968,
+    "seconds": 2.3337266310009
+  },
+  "macro_model_plus_stream_bits_display": [
+    484036.25306871644,
+    484036.25306871656
+  ],
+  "macro_raw_bits_display": [
+    483828.25306871644,
+    483828.25306871656
+  ],
+  "macro_wire_hex": "434d473101170120040100010101020101",
+  "old_fit_discovery_seconds": 215.20877525299875,
+  "old_fit_verification_seconds": 11.470223896998505,
+  "order": 4,
+  "paid_gain_bits_display": [
+    60.06823646319228,
+    60.06823646326882
+  ],
+  "peak_RSS_kib": 405664,
+  "price_bits": 136,
+  "ratio_lower": [
+    "2360864169949335",
+    145
+  ],
+  "ratio_upper": [
+    "2360864170074613",
+    145
+  ],
+  "raw_gain_bits_display": [
+    196.06823646319228,
+    196.06823646326882
+  ],
+  "removed_free_prefix": 1,
+  "scope": "one full prospective independent PG35 file; no fitting or additional arm; exact ratio endpoints, log displays only",
+  "source": {
+    "bytes": 204384,
+    "content_type": "text/plain; charset=utf-8",
+    "fetch_seconds": 3.560456510000222,
+    "last_modified": "Thu, 01 Oct 2026 07:41:17 GMT",
+    "sha256": "2892e919000e17c83e1dac51b30f4675db50536b644d7579fe8a89bb399a9bdc",
+    "url": "https://www.gutenberg.org/cache/epub/35/pg35.txt"
+  },
+  "status": "paid_positive",
+  "tail": "(('ref', 0), ('ref', 1), ('ref', 0))",
+  "tail_kernel": {
+    "censored_tail_events": 12699,
+    "complete_tail_events": 336625,
+    "kernel_bytes": 228910080,
+    "kernel_seconds": 2.422104668999964,
+    "max_coefficient": 32.22331994217188,
+    "nonzero": 334824,
+    "span_bytes": 78479424,
+    "tail_length_tuples": 529
+  },
+  "threshold": [
+    1,
+    136
+  ],
+  "total_evaluation_seconds": 12.102473216000362,
+  "upper_work": {
+    "kernel_transitions": 333968,
+    "seconds": 2.2793116930006363
+  }
+}
