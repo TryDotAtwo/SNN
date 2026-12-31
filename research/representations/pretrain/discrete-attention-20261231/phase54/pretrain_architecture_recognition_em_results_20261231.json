@@ -1,0 +1,50 @@
+{
+ "checks": 181,
+ "wall": 0.2845136910036672,
+ "horizon": 16,
+ "base_wire": 12,
+ "candidate_wire": 18,
+ "unrestricted_info_gain": 56,
+ "paid_gain": 8,
+ "raw_probability_ratio_per_doc": 16384,
+ "recognition_inference_bytes": 0,
+ "witness_prediction": [
+  "44361419555836499802702855773248/693147180559945309417232121459",
+  "44361419555836499802702855773376/693147180559945309417232121457"
+ ],
+ "witness_transition_penalty": [
+  "0",
+  "0"
+ ],
+ "witness_start_penalty": [
+  "5545177444479562475337856971640/693147180559945309417232121459",
+  "5545177444479562475337856971720/693147180559945309417232121457"
+ ],
+ "adjacent_information_zero": true,
+ "global_grid_plan": {
+  "nodes": 9,
+  "edges": 18,
+  "peak_layer": 3,
+  "sizes": [
+   [
+    3,
+    3,
+    3
+   ]
+  ]
+ },
+ "zero_cross_coordinate_accepted": 0,
+ "global_DP_gain_bits": 2,
+ "zero_cross_DP_plan": {
+  "nodes": 6,
+  "edges": 8,
+  "peak_layer": 2,
+  "sizes": [
+   [
+    2,
+    2,
+    2
+   ]
+  ]
+ }
+}

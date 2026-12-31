@@ -1,0 +1,52 @@
+{
+  "main": {
+    "checks": {
+      "posterior_steps": 720,
+      "raw_cells": 2472,
+      "dyadic_score": 30,
+      "moment_cells": 391,
+      "neutral_gradient": 30,
+      "jensen": 30,
+      "stable_defaults": 50,
+      "dyadic_round": 120
+    },
+    "nonvacuity_only": {
+      "length": 1242,
+      "wire_bytes": 43,
+      "certified_lower_nat": "1975699/8192",
+      "fee_upper_nat": "1204/5",
+      "score_sign": "certified_paid",
+      "wire_hex": "524c5331020200010300010102080300000103000001080300010003000001030001000300030503000503",
+      "sha256": "bb80ecba9ed8f31ee72d0805c9d4a2c9ff7e1732fc721959b2f09be911c7e4fc"
+    },
+    "wall_s": 1.048227756000415,
+    "peak_rss_kib": 28520
+  },
+  "precision": {
+    "plan": {
+      "ratio": "3605/3333",
+      "kappa": "2884/3333",
+      "status": "contractive",
+      "posterior_total": "2048",
+      "error_bits": "11",
+      "score_bits": "12",
+      "requested_log_width": "1/10"
+    },
+    "actual_interval_log_width": "0.02040424449723074576174513500999011243832262202420867150010281511729286907738600",
+    "wall_s": 0.0046941159962443635,
+    "peak_rss_kib": 14820
+  },
+  "proposal": {
+    "proposal_default_controls": 100,
+    "zero_signal_control": 1,
+    "wall_s": 0.11883123200095724,
+    "peak_rss_kib": 26076
+  },
+  "static": {
+    "static_coordinate_cases": 30,
+    "factor_bounds": 240,
+    "wall_s": 0.489846900003613,
+    "peak_rss_kib": 15540
+  },
+  "scope": "source-only mathematical controls and one fixed nonvacuity witness, no synthetic fit, no actual corpus or raw signal preflight"
+}

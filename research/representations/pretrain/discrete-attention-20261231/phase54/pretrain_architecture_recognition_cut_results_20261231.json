@@ -1,0 +1,56 @@
+{
+ "checks": 14,
+ "total_wall": 0.10494902200298384,
+ "stress_old_wire": 50,
+ "stress_new_wire": 230,
+ "stress_dp_plan": {
+  "nodes": 131072,
+  "edges": 4294967296,
+  "peak_layer": 65536,
+  "sizes": [
+   [
+    65536,
+    65536
+   ]
+  ]
+ },
+ "stress_cut_plan": {
+  "nodes": 50,
+  "arc_upper": 656,
+  "free_variables": 16,
+  "forced_variables": 0,
+  "positive_bilinear_pairs": 64,
+  "hard_implications": 0,
+  "gauge_constraints": 64,
+  "arc_consistency_rounds": 1,
+  "actual_arcs": 656
+ },
+ "stress_flow": {
+  "augmentations": 224,
+  "comparisons": 480,
+  "certificate": true
+ },
+ "stress_cut_wall": 0.04907298799662385,
+ "stress_paid_ELBO": [
+  "-2075964742561022570853270620256593472211759668210197/1441359041754604274001307073849639050510375625469",
+  "-296566391794431795836179783357386270733861067148919/205908434536372039143043867692805578644339375067"
+ ],
+ "stress_actual_paid_bits": -1440,
+ "stress_raw_exact_equal": true,
+ "triangle_dp_plan": {
+  "nodes": 16,
+  "edges": 64,
+  "peak_layer": 8,
+  "sizes": [
+   [
+    8,
+    8
+   ]
+  ]
+ },
+ "triangle_expected_prime_terms": {
+  "2": "-843",
+  "3": "5/6"
+ },
+ "one_step_status": "not_improving_candidate"
+}

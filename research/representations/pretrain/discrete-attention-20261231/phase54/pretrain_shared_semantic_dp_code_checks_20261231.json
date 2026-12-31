@@ -1,0 +1,32 @@
+{
+  "independent": {
+    "actual_header_bytes": 7,
+    "actual_prefix_bits": 147,
+    "actual_wire_bytes": 26,
+    "decode_work": {
+      "cdf_calls": 3400
+    },
+    "ideal_bits": 146.57542475402533,
+    "runtime_work": {
+      "actual_count_keys": 4,
+      "cdf_calls": 200
+    },
+    "seconds": 0.04297991000203183,
+    "wire_hex": "534450310193019e3779b99e3779b99e3779b99e3779b99e3760"
+  },
+  "shared": {
+    "actual_header_bytes": 6,
+    "actual_prefix_bits": 40,
+    "actual_wire_bytes": 11,
+    "decode_work": {
+      "cdf_calls": 3400
+    },
+    "ideal_bits": 38.64385618803544,
+    "runtime_work": {
+      "actual_count_keys": 1,
+      "cdf_calls": 200
+    },
+    "seconds": 0.04179103999922518,
+    "wire_hex": "5344503100289e3779b99d"
+  }
+}

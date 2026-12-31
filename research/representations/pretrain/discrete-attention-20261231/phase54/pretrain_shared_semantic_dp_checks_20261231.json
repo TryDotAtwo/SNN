@@ -1,0 +1,229 @@
+{
+  "core": {
+    "ewens_dm_checks": 30,
+    "finite": {
+      "exact_conversions": 192,
+      "normalization": "2",
+      "raw_pairs": 64
+    },
+    "implicit": {
+      "adaptive_history": [
+        {
+          "cluster_conversion_records": 1,
+          "count_plan": {
+            "classes": 2,
+            "expansion_records": 1
+          },
+          "preferred": "count",
+          "single_class_constraints": true,
+          "tried": [
+            {
+              "backend": "count",
+              "backend_log": {
+                "class_tests": 20,
+                "count_terms": 10
+              },
+              "conversion": {
+                "dm_laws": 0,
+                "states": 1
+              },
+              "forward": {
+                "forward_terms": 10,
+                "peak_pending_states": 1,
+                "source_states": 10
+              },
+              "seconds": 0.00009921899618348107,
+              "states": 1
+            }
+          ]
+        },
+        {
+          "cluster_conversion_records": 42,
+          "count_plan": {
+            "classes": 4294967296,
+            "reason": "class cap"
+          },
+          "preferred": "count",
+          "single_class_constraints": false,
+          "tried": [
+            {
+              "backend": "cluster",
+              "backend_log": {
+                "join_terms": 97,
+                "join_tests": 97,
+                "new_terms": 42
+              },
+              "conversion": {
+                "conditional_partition_laws": 1,
+                "expansion_records": 42,
+                "states": 42
+              },
+              "forward": {
+                "forward_terms": 139,
+                "peak_pending_states": 139,
+                "source_states": 42
+              },
+              "seconds": 0.006602205001399852,
+              "states": 139
+            }
+          ]
+        }
+      ],
+      "base_work": {
+        "mass_coordinates": 132,
+        "mass_queries": 10,
+        "projected_classes_materialized": 4
+      },
+      "conditional_count_to_cluster_records": 42,
+      "exact_next_evidence": "1711577/27021597764222976",
+      "full_programs": 4294967296,
+      "repeat_cluster_seconds": 0.006305374001385644,
+      "repeat_cluster_states": 42,
+      "repeat_count_seconds": 0.00017017900245264173,
+      "repeat_projected_classes": 2,
+      "repeat_states": 1,
+      "switch_seconds": 0.00663622299907729,
+      "switched_states": 139,
+      "wide_probability": "1/4294967296",
+      "wide_projection_classes": 4294967296,
+      "wide_seconds": 0.00021970999659970403,
+      "wide_states": 2
+    },
+    "peak_RSS_KiB": 15576,
+    "regret": {
+      "N": 100,
+      "contexts": 4,
+      "independent_bits": 146.57542475402533,
+      "shared_bits": 38.64385618803544,
+      "shared_upper_bits": 38.64385618977472
+    },
+    "seconds": 0.2844190549949417
+  },
+  "groups": {
+    "comparators": {
+      "conflict": {
+        "complete_mixture": "3/16",
+        "per_architecture": [
+          "1/8",
+          "1/4"
+        ]
+      },
+      "shared": {
+        "complete_mixture": "5/16",
+        "per_architecture": [
+          "3/8",
+          "1/4"
+        ]
+      }
+    },
+    "context_partitions": 5,
+    "latent_graph_likelihood": "11/64",
+    "latent_graph_states": 10,
+    "partition_priors": 18
+  },
+  "peak_RSS_KiB": 15576,
+  "regions": {
+    "finite": {
+      "coarsest_event_checks": 64,
+      "exact_event_roundtrips": 64,
+      "full_count_mixture_checks": 128,
+      "max_observable_cells": 4,
+      "normalization": "2",
+      "raw_pairs": 64
+    },
+    "peak_RSS_KiB": 15576,
+    "resource": {
+      "alternative_events": 20,
+      "alternative_evidence": "1/2",
+      "alternative_initial_seconds": 0.0006216239999048412,
+      "alternative_initial_states": 20,
+      "alternative_log": [
+        {
+          "independence_cell_lower": 8192,
+          "independence_witness": 13,
+          "preferred": "counts",
+          "tries": [
+            {
+              "backend": "clusters",
+              "backend_log": {
+                "new_terms": 20
+              },
+              "conversion": {
+                "conditional_partition_laws": 0,
+                "expansion_records": 1,
+                "states": 1
+              },
+              "forward": {
+                "forward_terms": 20,
+                "peak_pending_states": 20,
+                "source_states": 1
+              },
+              "preparation": {},
+              "seconds": 0.0005400609952630475,
+              "states": 20
+            }
+          ]
+        },
+        {
+          "independence_cell_lower": 1,
+          "independence_witness": 0,
+          "preferred": "clusters",
+          "tries": [
+            {
+              "backend": "clusters",
+              "backend_log": {
+                "join_terms": 20,
+                "join_tests": 20,
+                "new_terms": 40
+              },
+              "conversion": {},
+              "forward": {
+                "forward_terms": 40,
+                "peak_pending_states": 40,
+                "source_states": 20
+              },
+              "preparation": {},
+              "seconds": 0.0010861330010811798,
+              "states": 40
+            }
+          ]
+        }
+      ],
+      "alternative_post_evidence": "1/4",
+      "alternative_region_log": {
+        "peak_region_terms": 1,
+        "region_count_terms": 41,
+        "region_mass_terms": 41,
+        "region_term_pairs": 20
+      },
+      "alternative_states": 40,
+      "alternatives_theoretical_event_classes": 1048576,
+      "base_work": {
+        "mass_coordinates": 125,
+        "mass_queries": 44
+      },
+      "program_carrier": 4294967296,
+      "repeat_cluster_seconds": 0.006446726001740899,
+      "repeat_cluster_states": 42,
+      "repeat_count_seconds": 0.00015318399528041482,
+      "repeat_event_classes": 2,
+      "repeat_event_states": 1,
+      "roundtrip_exact_states": 1,
+      "roundtrip_expansion_records": 42,
+      "wide_cluster_seconds": 0.00009461699664825574,
+      "wide_cluster_states": 2,
+      "wide_coordinate_classes": 4294967296,
+      "wide_event_classes": 4,
+      "wide_event_seconds": 0.00034662499820115045,
+      "wide_event_states": 4,
+      "wide_prob": "1/4294967296",
+      "wide_region_log": {
+        "peak_region_terms": 4,
+        "region_mass_terms": 4,
+        "region_term_pairs": 4
+      }
+    },
+    "seconds": 0.1550439160055248
+  },
+  "wall_seconds": 0.45312640499469126
+}
