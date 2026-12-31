@@ -1,0 +1,52 @@
+{
+  "sha": "dadf76064ebe9d8d7a65a6bd96c92f87a3050961dd41969b1f020e03c7969c38",
+  "rows": [
+    {
+      "src": 0,
+      "bytes": 282,
+      "offers": 8,
+      "dag_positions": 13,
+      "document_sha256": "bc2f0faadb7cfe47dd2f2c5320514f8b2c6929fa2d9cf4ac41d3d552771a3558",
+      "batch_logprob": -325.28844612325156,
+      "online_logprob": -325.28844612325184,
+      "error": -2.8421709430404007e-13,
+      "perbyte_max": 0,
+      "norm_max": 2.220446049250313e-16
+    },
+    {
+      "src": 1,
+      "bytes": 4336,
+      "offers": 349,
+      "dag_positions": 382,
+      "document_sha256": "3f8d47a9618471c920dbfc0cc23f399d567ec979640dbc67ac28183d9dcdc4c4",
+      "batch_logprob": -2819.3569530714117,
+      "online_logprob": -2819.3569530714153,
+      "error": -3.637978807091713e-12,
+      "perbyte_max": 0,
+      "norm_max": 1.1102230246251565e-16
+    },
+    {
+      "src": 2,
+      "bytes": 4096,
+      "offers": 0,
+      "dag_positions": 1,
+      "document_sha256": "be5207245aad58cfb36c3f2e315ff0c2a30c79a07c2cf617e718ec9f8fdf481d",
+      "batch_logprob": -4470.306339646406,
+      "online_logprob": -4470.3063396464095,
+      "error": -3.637978807091713e-12,
+      "perbyte_max": 0,
+      "norm_max": 0
+    }
+  ],
+  "hypothetical": {
+    "before": {
+      "boundary_log": -3155.7566403144224,
+      "pending": 1,
+      "mismatch_logp": -3164.5601281628533,
+      "norm": 1
+    },
+    "mismatch_observe": -3164.5601281628533,
+    "norm_after": 1
+  },
+  "elapsed_actual_docs": 0.6542656379997425
+}

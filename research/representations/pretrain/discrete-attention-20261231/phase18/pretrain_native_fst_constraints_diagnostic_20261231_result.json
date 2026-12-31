@@ -1,0 +1,226 @@
+{
+  "selected_interface": [
+    "2b",
+    "3d",
+    "3c"
+  ],
+  "orientation": 7,
+  "inner_fit_activations": 2863,
+  "inner_val_activations": 594,
+  "exact_error": 333,
+  "solver": {
+    "K": 2,
+    "binary_encoding": true,
+    "variables": 6034,
+    "constraints": 50453,
+    "nnz": 154484,
+    "prep_s": 0.10468243699961022,
+    "solver_s": 122.11103980200005,
+    "numerical_status": 1,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "numerical_objective": 1109,
+    "numerical_gap": 0.8899909828674475,
+    "verified": true,
+    "exact_error": 333,
+    "exact_extra": 192,
+    "used_states": 2,
+    "meets_noise_scale": false
+  },
+  "learned_shared_repr": {
+    "mode_iterations": 1,
+    "complete_coordinate_loop": true,
+    "global_emission_gate_256": 246,
+    "dense_bytes": 212,
+    "sparse_bytes": 486,
+    "chosen_bytes": 212,
+    "cell_bits": 5
+  },
+  "simple_shared_repr": {
+    "mode_iterations": 1,
+    "complete_coordinate_loop": true,
+    "global_emission_gate_256": 215,
+    "dense_bytes": 104,
+    "sparse_bytes": 285,
+    "chosen_bytes": 104,
+    "cell_bits": 4
+  },
+  "simple_shared_screen": {
+    "candidates": 64,
+    "seconds": 18.75895899399984
+  },
+  "simple_row_screen_s": 19.766840303999743,
+  "prefix_upper": {
+    "raw_gain_upper_nats": 13507.065856337069,
+    "min_model_wire_bytes": 8238,
+    "cannot_pay": true,
+    "overlap": 0,
+    "events": {
+      "whole": 2863
+    }
+  },
+  "model_results": {
+    "simple_row": {
+      "states": 1,
+      "model_kind": "U",
+      "orientation": 7,
+      "wire_bytes": 511,
+      "wire_sha256": "deb3acfe28f09e9f1354deaf4c750fceb6350c9a01eacb7632a9c360139e58bf",
+      "gate_256": 246,
+      "conditional_fit_ll": -5390.781442006516,
+      "raw_fit_gain_nats": 8639.457417027439,
+      "raw_fit_net_nats": 5805.871742898383,
+      "raw_fit_pays": true,
+      "raw_fit_counts": {
+        "whole": 2863
+      },
+      "raw_fit_overlap": 0,
+      "gate_checks": 14,
+      "fit_score_s": 0.6924669600002744,
+      "conditional_val_ll": -1373.3353085688625,
+      "raw_val_gain_nats": 1892.7797986847372,
+      "raw_val_net_nats": -940.8058754443191,
+      "raw_val_counts": {
+        "whole": 594
+      },
+      "raw_val_overlap": 0,
+      "val_score_s": 0.0445278959996358
+    },
+    "simple_shared": {
+      "states": 1,
+      "model_kind": "U",
+      "orientation": 7,
+      "wire_bytes": 117,
+      "wire_sha256": "0ee2a247980993ec64ac0759831a9115c6a7db04160fed6f3858a5ce597ef133",
+      "gate_256": 230,
+      "conditional_fit_ll": -7099.711971150463,
+      "raw_fit_gain_nats": 7000.271844410686,
+      "raw_fit_net_nats": 6351.486083406577,
+      "raw_fit_pays": true,
+      "raw_fit_counts": {
+        "whole": 2863
+      },
+      "raw_fit_overlap": 0,
+      "gate_checks": 14,
+      "fit_score_s": 0.5764893180003128,
+      "conditional_val_ll": -1682.8401674783963,
+      "raw_val_gain_nats": 1564.054860077907,
+      "raw_val_net_nats": 915.2690990737983,
+      "raw_val_counts": {
+        "whole": 594
+      },
+      "raw_val_overlap": 0,
+      "val_score_s": 0.021347054000216303
+    },
+    "learned_row": {
+      "states": 2,
+      "model_kind": "M",
+      "orientation": 7,
+      "wire_bytes": 869,
+      "wire_sha256": "acb4f6307882834c0c0e7f2d54a20c2c7685110298eb6794ee098199172c1cc9",
+      "gate_256": 250,
+      "conditional_fit_ll": -2442.2029830185365,
+      "raw_fit_gain_nats": 11712.682970997672,
+      "raw_fit_net_nats": 6893.923771744932,
+      "raw_fit_pays": true,
+      "raw_fit_counts": {
+        "whole": 2863
+      },
+      "raw_fit_overlap": 0,
+      "gate_checks": 14,
+      "fit_score_s": 0.6264278039998317,
+      "conditional_val_ll": -575.9307208158637,
+      "raw_val_gain_nats": 2716.7703745609333,
+      "raw_val_net_nats": -2101.9888246918063,
+      "raw_val_counts": {
+        "whole": 594
+      },
+      "raw_val_overlap": 0,
+      "val_score_s": 0.020163965000392636
+    },
+    "learned_shared": {
+      "states": 2,
+      "model_kind": "M",
+      "orientation": 7,
+      "wire_bytes": 226,
+      "wire_sha256": "71dcaa0f52b6b9e48c27a97559403ef8e373d21d7878638747ecbd2dd112a50f",
+      "gate_256": 250,
+      "conditional_fit_ll": -2244.983861367384,
+      "raw_fit_gain_nats": 12011.275983161164,
+      "raw_fit_net_nats": 10758.065880708782,
+      "raw_fit_pays": true,
+      "raw_fit_counts": {
+        "whole": 2863
+      },
+      "raw_fit_overlap": 0,
+      "gate_checks": 14,
+      "fit_score_s": 0.6196536179995746,
+      "conditional_val_ll": -503.7830193168377,
+      "raw_val_gain_nats": 2791.521480455406,
+      "raw_val_net_nats": 1538.311378003025,
+      "raw_val_counts": {
+        "whole": 594
+      },
+      "raw_val_overlap": 0,
+      "val_score_s": 0.020718264999231906
+    },
+    "literal_row": {
+      "states": 1,
+      "model_kind": "literal",
+      "orientation": 7,
+      "wire_bytes": 518,
+      "wire_sha256": "06f03dd77b7346d7727d516be3159fefda6aa5753ff7a8a2672a07d0a9d9cab3",
+      "gate_256": 246,
+      "conditional_fit_ll": -5390.781442006514,
+      "raw_fit_gain_nats": 8639.457417027439,
+      "raw_fit_net_nats": 5767.055500787026,
+      "raw_fit_pays": true,
+      "raw_fit_counts": {
+        "whole": 2863
+      },
+      "raw_fit_overlap": 0,
+      "gate_checks": 14,
+      "fit_score_s": 0.836464638000507,
+      "conditional_val_ll": -1373.3353085688602,
+      "raw_val_gain_nats": 1892.7797986847372,
+      "raw_val_net_nats": -979.6221175556761,
+      "raw_val_counts": {
+        "whole": 594
+      },
+      "raw_val_overlap": 0,
+      "val_score_s": 0.024770689999968454
+    },
+    "literal_shared": {
+      "states": 1,
+      "model_kind": "literal",
+      "orientation": 7,
+      "wire_bytes": 171,
+      "wire_sha256": "2964337445623288baa18694f5f5fd701f69da833ce1dd25aad126208163c349",
+      "gate_256": 235,
+      "conditional_fit_ll": -6762.814957005921,
+      "raw_fit_gain_nats": 7309.0826958071075,
+      "raw_fit_net_nats": 6360.857352801102,
+      "raw_fit_pays": true,
+      "raw_fit_counts": {
+        "whole": 2863
+      },
+      "raw_fit_overlap": 0,
+      "gate_checks": 14,
+      "fit_score_s": 0.6420109620003132,
+      "conditional_val_ll": -1682.8401674783943,
+      "raw_val_gain_nats": 1563.635270022302,
+      "raw_val_net_nats": 615.4099270162968,
+      "raw_val_counts": {
+        "whole": 594
+      },
+      "raw_val_overlap": 0,
+      "val_score_s": 0.022982946000411175
+    }
+  },
+  "fit_selected": "learned_shared",
+  "artifact_hex": {
+    "learned_shared": "4e465452012b013d013c3efad4014e464d314d07f6bf0cef07d906ba04b704c3058c04e902df02f0013caf1602002088418a39283110c420c51c949a0a6290620e4acd3131483107a5e61e1ba4988352730f3252e641a9b907a32ae6a0d4dc83513273506aeec128273b2835f760949332949a7b30ca492b4b8a31c618638ca9cb8218a4b083925a410c520c638c31260629e6a0c41c138314c3506ae19d418a392881ec1823c51cc4107b30b2c20e4a803d1825330c25905f666cb28352760fb23c294309b80ba39c6cb104dc83914dc62c038c31c618638ce5cbc420c53084180b"
+  },
+  "scope": "Inner FIT pair hash within prior FIT; old validation closed; structural state partition from raw counts, no arithmetic filter or operation library; gate/model selected before inner val",
+  "wall_s": 44.836259470000186,
+  "rss_kib": 124468
+}

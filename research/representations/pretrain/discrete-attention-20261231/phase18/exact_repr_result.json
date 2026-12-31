@@ -1,0 +1,129 @@
+{
+  "rows": 127155,
+  "unique_normalized_q": 44474,
+  "unique_full_row": 48315,
+  "candidates": [
+    {
+      "mode": "direct",
+      "wire": 892930,
+      "encode_s": 0.5671311850001075,
+      "sha": "48ac0bbb386a8745e9f2981a9eeeac640619840b599e2d2b25c79949cec50b8d"
+    },
+    {
+      "mode": 0,
+      "packed_choice": 0,
+      "delta": 0,
+      "wire": 989466,
+      "encode_s": 1.7331117099993207,
+      "decode_s": 1.3618425600006958,
+      "sha": "afd2ea872e200809835152b2e809098c5df71a905ffd5034765649aedd0aab59"
+    },
+    {
+      "mode": 0,
+      "packed_choice": 0,
+      "delta": 1,
+      "wire": 803451,
+      "encode_s": 1.5267016959996909,
+      "decode_s": 1.4909223190006742,
+      "sha": "4713c04328a1075a24136e45b86ffa736f3d57eb1ae70aaec511add3e772efab"
+    },
+    {
+      "mode": 0,
+      "packed_choice": 1,
+      "delta": 0,
+      "wire": 1003867,
+      "encode_s": 1.3371466989992769,
+      "decode_s": 1.3053776449996803,
+      "sha": "df309a97be831bd81fd52bb57751b12e3bc4bca797b731578f42568593ea93e1"
+    },
+    {
+      "mode": 0,
+      "packed_choice": 1,
+      "delta": 1,
+      "wire": 817279,
+      "encode_s": 1.4561313260001043,
+      "decode_s": 1.2587731719995645,
+      "sha": "35c1b8a54302f104ef560ce35916244eefcaaecb762960c44fd7241e1249b086"
+    },
+    {
+      "mode": 1,
+      "packed_choice": 0,
+      "delta": 0,
+      "wire": 919943,
+      "encode_s": 1.4176283830001921,
+      "decode_s": 1.4187748009999268,
+      "sha": "a3818b21c67a66257626f21cbaa62d06a507d689f6ff669bdfbc3ba3c21f1d47"
+    },
+    {
+      "mode": 1,
+      "packed_choice": 0,
+      "delta": 1,
+      "wire": 776063,
+      "encode_s": 1.4862614410003516,
+      "decode_s": 1.5235667199995078,
+      "sha": "6d31ffaae6f4b5065e7cf15b379e261262bf554b9a029666c3d25fb57d9b8b8b"
+    },
+    {
+      "mode": 1,
+      "packed_choice": 1,
+      "delta": 0,
+      "wire": 927006,
+      "encode_s": 1.5766858080005477,
+      "decode_s": 1.3707744359999197,
+      "sha": "53c7b90921b1a7bdb64e3b23c9570364e773d492ce91ef3cf5914b486e0cc2aa"
+    },
+    {
+      "mode": 1,
+      "packed_choice": 1,
+      "delta": 1,
+      "wire": 782934,
+      "encode_s": 1.4044334069994875,
+      "decode_s": 1.4112244130001272,
+      "sha": "329cde7ada1e11a53eb6922ef12fbbc9f50885a78df6a0c7395576b12264ed0c"
+    },
+    {
+      "mode": 2,
+      "packed_choice": 0,
+      "delta": 0,
+      "wire": 986302,
+      "encode_s": 1.4934014360005676,
+      "decode_s": 1.4305718810001053,
+      "sha": "81e5fe21e0eb3fe7518f1fdf04f3163fb3e9b73e2ff523764d56190b691c1aa9"
+    },
+    {
+      "mode": 2,
+      "packed_choice": 0,
+      "delta": 1,
+      "wire": 842286,
+      "encode_s": 1.591868307000368,
+      "decode_s": 1.367477303000669,
+      "sha": "13a0e604c18f7b1d913e2111280b38aa147c06e2df01aece84f6f10f56dc6530"
+    },
+    {
+      "mode": 2,
+      "packed_choice": 1,
+      "delta": 0,
+      "wire": 1000979,
+      "encode_s": 1.453315563000615,
+      "decode_s": 1.2470080409993898,
+      "sha": "5fb560a2b119304d9df6ead856ecf68b6151fe44f26f8a2e3ac3644a7e4a4b09"
+    },
+    {
+      "mode": 2,
+      "packed_choice": 1,
+      "delta": 1,
+      "wire": 857494,
+      "encode_s": 1.708049519999804,
+      "decode_s": 1.4197923040001115,
+      "sha": "339ceaa2d59fddf696e1711fd33e5e80b026817983359cd469643f1b4f03747a"
+    }
+  ],
+  "winner": [
+    1,
+    0,
+    1
+  ],
+  "wire_bytes": 776063,
+  "sha": "6d31ffaae6f4b5065e7cf15b379e261262bf554b9a029666c3d25fb57d9b8b8b",
+  "scope": "exact trained WB background, native outer modules unchanged; no corpus evaluation"
+}

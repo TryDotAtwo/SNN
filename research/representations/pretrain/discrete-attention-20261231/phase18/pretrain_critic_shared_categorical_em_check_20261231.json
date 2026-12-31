@@ -1,0 +1,8 @@
+{
+  "fixtures": 24,
+  "assignments": 272,
+  "greedy_exhaustive_comparisons": 272,
+  "strict_marginal_certificate": 272,
+  "finite_collapsed_but_infinite_row_certificate": 196,
+  "scope": "exact rational small algebraic controls only, no corpus or training"
+}

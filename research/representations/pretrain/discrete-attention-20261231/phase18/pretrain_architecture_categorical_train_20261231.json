@@ -1,0 +1,352 @@
+{
+  "Shakespeare": {
+    "cell": {
+      "sha": "6ecb14ae69476c437037abfd1a16b348e2ff0dc994c04a08a5f9970a4492034f",
+      "base_sha": "d69d345ca574fc413176b08738272343605a6953ead88bf4bdc59af0fdaf0fa2",
+      "source": "Shakespeare",
+      "bytes": 65536,
+      "results": {
+        "off": {
+          "wire": "",
+          "bytes": 0,
+          "gain": 0,
+          "priced": 0,
+          "rate": 0,
+          "diagonal": 0,
+          "rectangles": 0,
+          "value_rows": 0
+        },
+        "cache": {
+          "wire": "4341543101000000",
+          "bytes": 8,
+          "gain": 12.48446849537946,
+          "priced": -31.87695106045704,
+          "rate": 1,
+          "diagonal": 0,
+          "rectangles": 0,
+          "value_rows": 0
+        },
+        "eq_best": {
+          "wire": "434154311d1e0000",
+          "bytes": 8,
+          "gain": 580.7447344090227,
+          "priced": 536.3833148531862,
+          "rate": 29,
+          "diagonal": 15,
+          "rectangles": 0,
+          "value_rows": 0
+        },
+        "fitted_keys": {
+          "wire": "434154311d1e0000",
+          "bytes": 8,
+          "gain": 580.7447344090227,
+          "priced": 536.3833148531862,
+          "rate": 29,
+          "diagonal": 15,
+          "rectangles": 0,
+          "value_rows": 0
+        },
+        "fitted_values": {
+          "wire": "434154311d1e0000",
+          "bytes": 8,
+          "gain": 580.7447344090227,
+          "priced": 536.3833148531862,
+          "rate": 29,
+          "diagonal": 15,
+          "rectangles": 0,
+          "value_rows": 0
+        }
+      },
+      "structure": {
+        "steps": [],
+        "tested_rectangles": 2
+      },
+      "values": {
+        "scanned": 53,
+        "accepted": 0,
+        "moves": []
+      },
+      "trace_count_bytes": 67371008,
+      "train_seconds": 2.5629983130002074,
+      "process_peak_RSS_KiB": 285092
+    },
+    "partition": {
+      "controls": {
+        "equality": {
+          "wire": "435041311d8f0000",
+          "gain": 580.7447344090227
+        },
+        "K": {
+          "wire": "435041311d8f0000",
+          "gain": 580.7447344090227
+        },
+        "V": {
+          "wire": "43504131288e00027305204e55666f73026168",
+          "gain": 810.9682668234595
+        },
+        "joint": {
+          "wire": "435041312c8f00027307202c2e4e55666f73044561686c",
+          "gain": 851.5137662972178
+        }
+      },
+      "merges": [
+        {
+          "phase": "V",
+          "axis": "V",
+          "delta": 110.18286598982652,
+          "delta_bytes": 4,
+          "net": 88.00215621190827
+        },
+        {
+          "phase": "V",
+          "axis": "V",
+          "delta": 24.866823599600245,
+          "delta_bytes": 1,
+          "net": 19.321646155120682
+        },
+        {
+          "phase": "V",
+          "axis": "V",
+          "delta": 33.97892204274638,
+          "delta_bytes": 4,
+          "net": 11.798212264828134
+        },
+        {
+          "phase": "V",
+          "axis": "V",
+          "delta": 8.885108535871382,
+          "delta_bytes": 1,
+          "net": 3.3399310913918194
+        },
+        {
+          "phase": "V",
+          "axis": "V",
+          "delta": 6.276946751594757,
+          "delta_bytes": 1,
+          "net": 0.7317693071151945
+        },
+        {
+          "phase": "joint",
+          "axis": "V",
+          "delta": 11.900057015862785,
+          "delta_bytes": 1,
+          "net": 6.354879571383223
+        },
+        {
+          "phase": "joint",
+          "axis": "V",
+          "delta": 8.605627998873164,
+          "delta_bytes": 1,
+          "net": 3.0604505543936016
+        },
+        {
+          "phase": "joint",
+          "axis": "V",
+          "delta": 7.0415849765222625,
+          "delta_bytes": 1,
+          "net": 1.4964075320427002
+        },
+        {
+          "phase": "joint",
+          "axis": "V",
+          "delta": 6.990060221214245,
+          "delta_bytes": 1,
+          "net": 1.4448827767346826
+        }
+      ],
+      "train_seconds": 11.137469618999603,
+      "name": "Shakespeare",
+      "raw_sha": "6ecb14ae69476c437037abfd1a16b348e2ff0dc994c04a08a5f9970a4492034f",
+      "base_cp_sha": "d69d345ca574fc413176b08738272343605a6953ead88bf4bdc59af0fdaf0fa2"
+    },
+    "tree": {
+      "wire": "434854312d8f0167658c027307202c2e4e55666f73044561686c",
+      "bytes": 26,
+      "gain": 874.7475259444548,
+      "priced": 730.5729123879862,
+      "nodes": [
+        [
+          103,
+          101,
+          12
+        ]
+      ],
+      "steps": [
+        {
+          "gain": 23.177193572736186,
+          "net": 6.5416612392975,
+          "cost": 3,
+          "score": 12
+        }
+      ],
+      "candidates_bound": 3481,
+      "candidates_explicit": 2155,
+      "rate": 45,
+      "diagonal": 15,
+      "seconds": 6.069429866999599,
+      "source": "Shakespeare"
+    },
+    "wb": {
+      "name": "Shakespeare",
+      "tickets": [
+        18,
+        113
+      ],
+      "train_bpb": [
+        3.7164738744944823,
+        3.466117958946435
+      ]
+    }
+  },
+  "Wiki": {
+    "cell": {
+      "sha": "e0404e5b3f3a0c963e5acf1c20711622a919ece654af2bfe23ff28fe05f9a1ef",
+      "base_sha": "013507c5d74282dcc074496216b2d26c2183a6837759a677320fb3a3f7d09752",
+      "source": "Wiki",
+      "bytes": 65536,
+      "results": {
+        "off": {
+          "wire": "",
+          "bytes": 0,
+          "gain": 0,
+          "priced": 0,
+          "rate": 0,
+          "diagonal": 0,
+          "rectangles": 0,
+          "value_rows": 0
+        },
+        "cache": {
+          "wire": "4341543101000000",
+          "bytes": 8,
+          "gain": 7.080666968166856,
+          "priced": -37.28075258766964,
+          "rate": 1,
+          "diagonal": 0,
+          "rectangles": 0,
+          "value_rows": 0
+        },
+        "eq_best": {
+          "wire": "4341543121580000",
+          "bytes": 8,
+          "gain": 831.3781330067462,
+          "priced": 787.0167134509097,
+          "rate": 33,
+          "diagonal": 44,
+          "rectangles": 0,
+          "value_rows": 0
+        },
+        "fitted_keys": {
+          "wire": "4341543121580000",
+          "bytes": 8,
+          "gain": 831.3781330067462,
+          "priced": 787.0167134509097,
+          "rate": 33,
+          "diagonal": 44,
+          "rectangles": 0,
+          "value_rows": 0
+        },
+        "fitted_values": {
+          "wire": "4341543121580000",
+          "bytes": 8,
+          "gain": 831.3781330067463,
+          "priced": 787.0167134509098,
+          "rate": 33,
+          "diagonal": 44,
+          "rectangles": 0,
+          "value_rows": 0
+        }
+      },
+      "structure": {
+        "steps": [],
+        "tested_rectangles": 2
+      },
+      "values": {
+        "scanned": 92,
+        "accepted": 0,
+        "moves": []
+      },
+      "trace_count_bytes": 67371008,
+      "train_seconds": 3.8116859070005376,
+      "process_peak_RSS_KiB": 474356
+    },
+    "partition": {
+      "controls": {
+        "equality": {
+          "wire": "4350413121ac0000",
+          "gain": 831.3781330067462
+        },
+        "K": {
+          "wire": "4350413121ac0000",
+          "gain": 831.3781330067462
+        },
+        "V": {
+          "wire": "435041312a9200027303202d6f73026873",
+          "gain": 1027.7999724371732
+        },
+        "joint": {
+          "wire": "435041312a9200027304202d6f7873026873",
+          "gain": 1034.733854024358
+        }
+      },
+      "merges": [
+        {
+          "phase": "V",
+          "axis": "V",
+          "delta": 124.58608411655834,
+          "delta_bytes": 4,
+          "net": 102.40537433864009
+        },
+        {
+          "phase": "V",
+          "axis": "V",
+          "delta": 16.37789764347727,
+          "delta_bytes": 1,
+          "net": 10.832720198997706
+        },
+        {
+          "phase": "V",
+          "axis": "V",
+          "delta": 24.863094492874765,
+          "delta_bytes": 4,
+          "net": 2.682384714956516
+        },
+        {
+          "phase": "joint",
+          "axis": "V",
+          "delta": 6.93388158718467,
+          "delta_bytes": 1,
+          "net": 1.388704142705108
+        }
+      ],
+      "train_seconds": 12.483982394999657,
+      "name": "Wiki",
+      "raw_sha": "e0404e5b3f3a0c963e5acf1c20711622a919ece654af2bfe23ff28fe05f9a1ef",
+      "base_cp_sha": "013507c5d74282dcc074496216b2d26c2183a6837759a677320fb3a3f7d09752"
+    },
+    "tree": {
+      "wire": "434854312a9200027304202d6f7873026873",
+      "bytes": 18,
+      "gain": 1034.733854024358,
+      "priced": 934.9206600237258,
+      "nodes": [],
+      "steps": [],
+      "candidates_bound": 8256,
+      "candidates_explicit": 1516,
+      "rate": 42,
+      "diagonal": 18,
+      "seconds": 4.813755123000192,
+      "source": "Wiki"
+    },
+    "wb": {
+      "name": "Wiki",
+      "tickets": [
+        25,
+        100
+      ],
+      "train_bpb": [
+        3.8129845730875123,
+        3.638750206596039
+      ]
+    }
+  }
+}

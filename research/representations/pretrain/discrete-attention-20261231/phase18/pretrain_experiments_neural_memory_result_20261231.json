@@ -1,0 +1,535 @@
+{
+  "source": {
+    "url": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+    "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+    "train": {
+      "range": [
+        0,
+        262144
+      ],
+      "sha256": "914254d0d618067092c9db4a5673f7483ba764af82d916bfd55928a09fd953c2"
+    },
+    "prior_dev_excluded": [
+      327680,
+      393216
+    ],
+    "new_heldout": {
+      "range": [
+        524288,
+        589824
+      ],
+      "sha256": "b59a0197d385eb29c17b43664a6801eea5c13c20d3f07da9236ae8fefc4fc407"
+    }
+  },
+  "protocol": {
+    "base_reset": 256,
+    "memory_reset": 4096,
+    "extra_cap_sec": 45,
+    "total_cp_cap": 9330,
+    "base_wall": 91.80026866600019,
+    "compile_sec": 0.4048029730001872
+  },
+  "train": [
+    {
+      "type": "PREP",
+      "base_wire": 9293,
+      "base_sha256": "896c2dc5e0116a1c20838fc57af4a0973b689b872f18132a6d523a396e3a1580",
+      "base_bits": 780900.8257885892,
+      "base_bpb": 2.9789002448600357,
+      "common_sec": 2.059064181999929,
+      "spare": 37,
+      "trace_bytes": 9961472,
+      "payload_lower_bound": 16252928
+    },
+    {
+      "type": "FIT",
+      "mode": "tree",
+      "wire": 9293,
+      "module_bytes": 0,
+      "module_hex": "",
+      "sha256": "896c2dc5e0116a1c20838fc57af4a0973b689b872f18132a6d523a396e3a1580",
+      "train_bits": 780900.8257885892,
+      "train_bpb": 2.9789002448600357,
+      "train_gain": 0,
+      "base_wall": 91.80026866600019,
+      "extra_wall": 4.973503344999699,
+      "total_wall": 96.77377201099989,
+      "model": {
+        "mode": "off"
+      },
+      "detail": {
+        "history": [],
+        "raw_gain": 0,
+        "attempts": 1,
+        "fit_sec": 2.5094294740001715
+      },
+      "counters": {
+        "tree_surrogate_candidates": 532
+      },
+      "exact_counters": {},
+      "rss_highwater_kb": 126220
+    },
+    {
+      "type": "FIT",
+      "mode": "raw",
+      "wire": 9329,
+      "module_bytes": 36,
+      "module_hex": "4d434d31010a01000c0200050300030400030500050600030700030800040900030b0003",
+      "sha256": "309289583b94c8911be23d08c0d3b49735901807175df19cd950e566be3885ee",
+      "train_bits": 732843.1007274367,
+      "train_bpb": 2.7955745724770993,
+      "train_gain": 48057.72506115248,
+      "base_wall": 91.80026866600019,
+      "extra_wall": 18.822949400999278,
+      "total_wall": 110.62321806699947,
+      "model": {
+        "mode": "raw",
+        "levels": [
+          [
+            1,
+            12
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            3
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            11,
+            3
+          ]
+        ]
+      },
+      "detail": {
+        "history": [
+          {
+            "depth": 1,
+            "alpha": 12,
+            "gain": 646.0606200565283,
+            "wire": 9
+          },
+          {
+            "depth": 2,
+            "alpha": 5,
+            "gain": 19972.765212852293,
+            "wire": 12
+          },
+          {
+            "depth": 3,
+            "alpha": 3,
+            "gain": 22148.162376592016,
+            "wire": 15
+          },
+          {
+            "depth": 4,
+            "alpha": 3,
+            "gain": 3557.042788388465,
+            "wire": 18
+          },
+          {
+            "depth": 5,
+            "alpha": 5,
+            "gain": 130.80786261746164,
+            "wire": 21
+          },
+          {
+            "depth": 6,
+            "alpha": 3,
+            "gain": 1005.673675271994,
+            "wire": 24
+          },
+          {
+            "depth": 7,
+            "alpha": 3,
+            "gain": 403.70243710027813,
+            "wire": 27
+          },
+          {
+            "depth": 8,
+            "alpha": 4,
+            "gain": 71.08875469499841,
+            "wire": 30
+          },
+          {
+            "depth": 9,
+            "alpha": 3,
+            "gain": 89.03787458044445,
+            "wire": 33
+          },
+          {
+            "depth": 11,
+            "alpha": 3,
+            "gain": 33.38345899796883,
+            "wire": 36
+          }
+        ],
+        "raw_gain": 48057.725061152436,
+        "tried_depths": 12,
+        "stop": "wire",
+        "fit_sec": 10.714213539999946
+      },
+      "counters": {
+        "mantissa_intervals": 10,
+        "mantissa_certified": 10,
+        "cert_ns": 2302109142
+      },
+      "exact_counters": {},
+      "rss_highwater_kb": 184460
+    },
+    {
+      "type": "FIT",
+      "mode": "dense",
+      "wire": 9301,
+      "module_bytes": 8,
+      "module_hex": "4d434d3102030200",
+      "sha256": "e89b70f49680c5304d8ab6f15dc806a18834e65fcf7ac03a0e13953ad3254e88",
+      "train_bits": 754778.9135332103,
+      "train_bpb": 2.8792530576065456,
+      "train_gain": 26121.912255378906,
+      "base_wall": 91.80026866600019,
+      "extra_wall": 20.798594609000247,
+      "total_wall": 112.59886327500044,
+      "model": {
+        "mode": "dense",
+        "alpha": 3,
+        "penalty": 2
+      },
+      "detail": {
+        "rank": [
+          [
+            -60840.97164563916,
+            12,
+            0
+          ],
+          [
+            21102.72997461116,
+            3,
+            1
+          ],
+          [
+            26121.912255378913,
+            3,
+            2
+          ],
+          [
+            24369.0125585601,
+            3,
+            4
+          ],
+          [
+            23422.136566334993,
+            3,
+            8
+          ],
+          [
+            23319.393978319335,
+            3,
+            16
+          ],
+          [
+            23318.912512023577,
+            3,
+            32
+          ],
+          [
+            23318.912504665772,
+            3,
+            64
+          ],
+          [
+            23318.912504665772,
+            3,
+            128
+          ],
+          [
+            23318.912504665772,
+            3,
+            256
+          ],
+          [
+            23318.912504665772,
+            3,
+            65535
+          ]
+        ],
+        "selected": [
+          3,
+          2
+        ],
+        "raw_gain": 26121.91225537891,
+        "pair_prep": 3.170027328999822,
+        "fit_sec": 13.38484738599982
+      },
+      "counters": {
+        "mantissa_intervals": 1,
+        "mantissa_certified": 1,
+        "cert_ns": 1253703362
+      },
+      "exact_counters": {},
+      "rss_highwater_kb": 454916
+    },
+    {
+      "type": "STE",
+      "mode": "continue",
+      "wall": 46.4384428530002,
+      "updates": 470,
+      "total_updates": 470,
+      "gradient_bytes": 1925120,
+      "total_gradient_bytes": 1925120,
+      "epoch_counter": 7,
+      "position": 352,
+      "train_bits": 741961.766138222,
+      "train_bpb": 2.830359520485771,
+      "rss_kb": 111688,
+      "wire": 9293,
+      "hidden": 38,
+      "parameters": 17679,
+      "master_Adam_bytes": 212148,
+      "head_exp": 2,
+      "sha256": "27acf8d65f7ef4a582f5712654eb8abccb42959c1728162ed8f0cc7bd950410a"
+    }
+  ],
+  "tree_joint": {
+    "type": "TREE_JOINT",
+    "wire": 9293,
+    "module_bytes": 0,
+    "module_hex": "",
+    "sha256": "896c2dc5e0116a1c20838fc57af4a0973b689b872f18132a6d523a396e3a1580",
+    "train_bits": 780900.8257885892,
+    "train_bpb": 2.9789002448600357,
+    "train_gain": 0,
+    "prior_extra": 4.973503344999699,
+    "reprep": 5.455209925999952,
+    "extra_wall": 36.763934558000074,
+    "total_wall": 128.56420322400027,
+    "model": {
+      "mode": "off"
+    },
+    "history": [],
+    "rank": [
+      {
+        "leaf_records": 262144,
+        "alpha": 3,
+        "candidates": 532,
+        "best_gain": -346883.8565613855,
+        "time": 3.0499022419999164
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 2,
+        "candidates": 532,
+        "best_gain": -360222.1603715956,
+        "time": 1.8471376050001709
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 4,
+        "candidates": 532,
+        "best_gain": -328821.28881852137,
+        "time": 1.8310788069993578
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 1,
+        "candidates": 532,
+        "best_gain": -370435.72674844845,
+        "time": 1.8198519869993106
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 5,
+        "candidates": 532,
+        "best_gain": -304200.02577706287,
+        "time": 2.7380743569992774
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 0,
+        "candidates": 532,
+        "best_gain": -378721.07349538663,
+        "time": 2.2975860070000635
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 6,
+        "candidates": 532,
+        "best_gain": -271440.2354625794,
+        "time": 2.123537452999699
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 7,
+        "candidates": 532,
+        "best_gain": -230099.2818645173,
+        "time": 1.9274536370003261
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 8,
+        "candidates": 532,
+        "best_gain": -181963.4287114633,
+        "time": 1.8326609920004557
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 9,
+        "candidates": 532,
+        "best_gain": -131677.90800114645,
+        "time": 2.0086795919996803
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 10,
+        "candidates": 532,
+        "best_gain": -85834.58790478649,
+        "time": 1.9021024400008173
+      },
+      {
+        "leaf_records": 262144,
+        "alpha": 11,
+        "candidates": 532,
+        "best_gain": -50134.32871489522,
+        "time": 2.912580473000162
+      }
+    ],
+    "center_alpha": 3,
+    "counters": {},
+    "rss_highwater_kb": 124620
+  },
+  "decoder_checks": [
+    {
+      "type": "DECODER_CHECK",
+      "mode": "off",
+      "raw_normalizations": 256,
+      "stream_bits": 912.1320623639429,
+      "batch_bits": 912.1320623639432,
+      "storage": {
+        "mode": "off",
+        "observed_records": 4095,
+        "history_bytes": 56
+      },
+      "sec": 4.201945193999563
+    },
+    {
+      "type": "DECODER_CHECK",
+      "mode": "raw",
+      "raw_normalizations": 256,
+      "stream_bits": 883.0136922436617,
+      "batch_bits": 883.0136922436617,
+      "storage": {
+        "mode": "raw",
+        "observed_records": 4095,
+        "history_bytes": 4420,
+        "keys": 23108,
+        "pairs": 26550,
+        "reachable_python_bytes_upper": 10541078
+      },
+      "sec": 4.037180876000093
+    },
+    {
+      "type": "DECODER_CHECK",
+      "mode": "dense",
+      "raw_normalizations": 256,
+      "stream_bits": 891.1198575437764,
+      "batch_bits": 891.1198575437769,
+      "storage": {
+        "mode": "dense",
+        "observed_records": 4095,
+        "history_bytes": 56,
+        "allocated_key_value_bytes": 102400,
+        "used_key_value_bytes": 102375
+      },
+      "sec": 2.921680114999617
+    }
+  ],
+  "heldout": [
+    {
+      "type": "EVAL",
+      "wire": 9293,
+      "module_bytes": 0,
+      "sha256": "896c2dc5e0116a1c20838fc57af4a0973b689b872f18132a6d523a396e3a1580",
+      "bits": 200108.48146131303,
+      "bpb": 3.0534131082353673,
+      "sec": 0.9824444120004046,
+      "base_bits": 200108.48146131303,
+      "rss_kb": 50272
+    },
+    {
+      "type": "EVAL",
+      "wire": 9329,
+      "module_bytes": 36,
+      "sha256": "309289583b94c8911be23d08c0d3b49735901807175df19cd950e566be3885ee",
+      "bits": 188782.55569883337,
+      "bpb": 2.8805931960881557,
+      "sec": 3.9810812380001153,
+      "base_bits": 200108.48146131303,
+      "rss_kb": 58612
+    },
+    {
+      "type": "EVAL",
+      "wire": 9301,
+      "module_bytes": 8,
+      "sha256": "e89b70f49680c5304d8ab6f15dc806a18834e65fcf7ac03a0e13953ad3254e88",
+      "bits": 193665.64308097528,
+      "bpb": 2.9551031964260144,
+      "sec": 5.557920338000258,
+      "base_bits": 200108.48146131303,
+      "rss_kb": 88508
+    },
+    {
+      "type": "EVAL",
+      "wire": 9293,
+      "module_bytes": 0,
+      "sha256": "27acf8d65f7ef4a582f5712654eb8abccb42959c1728162ed8f0cc7bd950410a",
+      "bits": 191516.8817875618,
+      "bpb": 2.9223157011041536,
+      "sec": 0.7462095929995485,
+      "base_bits": 191516.8817875618,
+      "rss_kb": 50436
+    },
+    {
+      "type": "EVAL",
+      "size": 65536,
+      "wire": 8896,
+      "nll_bits": 193439.62209048227,
+      "bpb": 2.9516543898083842,
+      "sec": 0.15331104100005177,
+      "rss": 23376,
+      "sha256": "d9ab515da97ccd2923dbe6dc7c0423278edd7fbebf1ae2234607f3c2c542d8b6"
+    }
+  ],
+  "heldout_label": [
+    "base_tree",
+    "raw",
+    "dense",
+    "continue",
+    "prior_gru"
+  ]
+}

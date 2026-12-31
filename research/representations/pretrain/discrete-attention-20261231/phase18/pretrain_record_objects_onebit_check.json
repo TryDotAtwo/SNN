@@ -1,0 +1,46 @@
+{
+  "results": [
+    {
+      "bytes": 4426,
+      "active": 146,
+      "arms": {
+        "address": {
+          "loggain": 27.760130165428563,
+          "sufficient_stat_gain": 27.760130165428514,
+          "largest_normalization_error": 2.220446049250313e-16,
+          "address_count": 140,
+          "payload_bytes": 18
+        },
+        "no_key": {
+          "loggain": 17.29875302647133,
+          "sufficient_stat_gain": 17.298753026471278,
+          "largest_normalization_error": 2.220446049250313e-16,
+          "address_count": 140,
+          "payload_bytes": 18
+        }
+      }
+    },
+    {
+      "bytes": 4327,
+      "active": 137,
+      "arms": {
+        "address": {
+          "loggain": 24.123423557630304,
+          "sufficient_stat_gain": 24.123423557630733,
+          "largest_normalization_error": 2.220446049250313e-16,
+          "address_count": 144,
+          "payload_bytes": 18
+        },
+        "no_key": {
+          "loggain": 14.698851317169101,
+          "sufficient_stat_gain": 14.698851317169261,
+          "largest_normalization_error": 2.220446049250313e-16,
+          "address_count": 144,
+          "payload_bytes": 18
+        }
+      }
+    }
+  ],
+  "seconds": 11.741273143999933,
+  "peak_kib": 74268
+}

@@ -1,0 +1,29 @@
+{
+  "snapshot_sha": "e7277a0f3be16f9e0ee3477ced3648584dd93ff9001469e2715ec0952528398c",
+  "initial_wire": 854809,
+  "exact_reference_wire": 679422,
+  "factored_equivalent_modes": [
+    781086,
+    820800
+  ],
+  "candidate_modes": [
+    453742,
+    496164
+  ],
+  "baseline_nll": 3151483.381208645,
+  "candidate_nll": 3559559.9831056967,
+  "baseline_priced": 6918998.930891838,
+  "candidate_priced": 6075639.887118742,
+  "accepted": true,
+  "stats": {
+    "templates": 44590,
+    "removed": 41435,
+    "raw_dict_bytes_removed": 587396,
+    "complete_nll_delta": 525646.6676955726,
+    "compared_candidates": 5032703,
+    "context_rows": 127154
+  },
+  "time": 150.12991250599953,
+  "candidate_sha": "3e6a4f07796252a5384c28b0f19d76a5690a33f85801173f2b71327bb680b436",
+  "scope": "FIT only; no external or conditional DEV"
+}

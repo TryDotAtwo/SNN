@@ -1,0 +1,226 @@
+{
+  "Shakespeare": {
+    "eval": {
+      "name": "Shakespeare",
+      "eval_sha": "785369eea47842b9b7ea68554df50622c6c3b9525b18b76e6ee251e6d15a8f16",
+      "results": {
+        "native": {
+          "gain": 0,
+          "bytes": 65536,
+          "bpb": 3.9872368764177817,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.08451091200004157
+        },
+        "unigram_cache": {
+          "gain": 3313.4009861614322,
+          "bytes": 65536,
+          "bpb": 3.914296398341431,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.17208410400053253
+        },
+        "exact_key": {
+          "gain": 18340.757649510633,
+          "bytes": 65536,
+          "bpb": 3.5834874851351994,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.16303015799985587
+        },
+        "new_key": {
+          "gain": 18340.757649510633,
+          "bytes": 65536,
+          "bpb": 3.5834874851351994,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.16303015799985587
+        },
+        "value": {
+          "gain": 18011.323357906804,
+          "bytes": 65536,
+          "bpb": 3.590739578927857,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.16883680200044182
+        },
+        "partition": {
+          "bytes": 65536,
+          "gain": 16708.7058401127,
+          "nats": 164415.88981379804,
+          "bpb": 3.619415113490489,
+          "direct_exact_targets": 65536,
+          "peak_key_class_value_class_pairs": 460,
+          "seconds": 6.675827965999815
+        },
+        "tree": {
+          "gain": 16796.24093147338,
+          "bytes": 65536,
+          "bpb": 3.617488135307356,
+          "direct_exact_targets": 65536,
+          "peak_stored_node_outcome_cells": 485,
+          "seconds": 8.681391616000838
+        }
+      },
+      "witten_bell": {
+        "1": {
+          "ticket": 18,
+          "pure_bpb": 3.773171046489685,
+          "learned_bpb": 3.613381902917469
+        },
+        "2": {
+          "ticket": 113,
+          "pure_bpb": 3.5184284407553896,
+          "learned_bpb": 3.2483316679395338
+        }
+      }
+    },
+    "sampler": {
+      "name": "Shakespeare",
+      "shared_bits_reference": {
+        "raw_samples": 4096,
+        "sample_digest": "203edc54419e14393df3f3629b738551c53a41ba1ffa8168f12c0c447b65bcb3",
+        "cold_prepare_seconds": 0.05065608700078883,
+        "generation_seconds": 0.27132259199970576,
+        "raw_bytes_per_second": 15096.420721221924,
+        "peak_node_fenwick_count": 0
+      },
+      "shared_bits_fast": {
+        "raw_samples": 4096,
+        "sample_digest": "203edc54419e14393df3f3629b738551c53a41ba1ffa8168f12c0c447b65bcb3",
+        "cold_prepare_seconds": 0.04120091400000092,
+        "generation_seconds": 0.025177689999509312,
+        "raw_bytes_per_second": 162683.70927117727,
+        "peak_node_fenwick_count": 69
+      },
+      "complete_sampled": {
+        "raw_samples": 65536,
+        "sample_digest": "b51d99861ac3781f59c710412f830018ff21fd3bfb02229de6ba7a5f7323c56a",
+        "cold_prepare_seconds": 0.01707594900017284,
+        "generation_seconds": 0.3873388960000739,
+        "raw_bytes_per_second": 169195.50470342513,
+        "peak_node_fenwick_count": 74
+      },
+      "same_source_without_attention": {
+        "raw_samples": 65536,
+        "sample_digest": "68c4ca21c3e2b14a2e0dfec991e5b842b6cbb35ddf25c8e77eb8ad3a6bd2c625",
+        "cold_prepare_seconds": 0.014979008000409522,
+        "generation_seconds": 0.09179805599978863,
+        "raw_bytes_per_second": 713914.9003346094,
+        "peak_node_fenwick_count": 0
+      }
+    }
+  },
+  "Wiki": {
+    "eval": {
+      "name": "Wiki",
+      "eval_sha": "22be9d2bd7365147c1e1a183681177a727a60b99c206d906bf93438d2dbecad7",
+      "results": {
+        "native": {
+          "gain": 0,
+          "bytes": 65536,
+          "bpb": 3.497900749784391,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.10917877199972281
+        },
+        "unigram_cache": {
+          "gain": 371.26883230166277,
+          "bytes": 65536,
+          "bpb": 3.489727719645258,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.18348088999937318
+        },
+        "exact_key": {
+          "gain": 2760.9506651122356,
+          "bytes": 65536,
+          "bpb": 3.437121791155599,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.20101099899966357
+        },
+        "new_key": {
+          "gain": 2760.9506651122356,
+          "bytes": 65536,
+          "bpb": 3.437121791155599,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.20101099899966357
+        },
+        "value": {
+          "gain": 2841.0711788736226,
+          "bytes": 65536,
+          "bpb": 3.435358035847417,
+          "direct_exact_targets": 0,
+          "peak_stored_node_outcome_cells": 0,
+          "seconds": 0.19663322799988237
+        },
+        "partition": {
+          "bytes": 65536,
+          "gain": 2817.9066596593475,
+          "nats": 156078.06029162175,
+          "bpb": 3.4358679744612326,
+          "direct_exact_targets": 65536,
+          "peak_key_class_value_class_pairs": 532,
+          "seconds": 10.621665634000237
+        },
+        "tree": {
+          "gain": 2817.9066596593475,
+          "bytes": 65536,
+          "bpb": 3.4358679744612326,
+          "direct_exact_targets": 65536,
+          "peak_stored_node_outcome_cells": 532,
+          "seconds": 10.60678349600039
+        }
+      },
+      "witten_bell": {
+        "1": {
+          "ticket": 25,
+          "pure_bpb": 3.8418383054357967,
+          "learned_bpb": 3.4430763689494515
+        },
+        "2": {
+          "ticket": 100,
+          "pure_bpb": 3.660584217381662,
+          "learned_bpb": 3.268513438753699
+        }
+      }
+    },
+    "sampler": {
+      "name": "Wiki",
+      "shared_bits_reference": {
+        "raw_samples": 4096,
+        "sample_digest": "fe8f10796251d3b158de0bd2a553884b75ed0ff442b204728decb3e688a51008",
+        "cold_prepare_seconds": 0.04462079099994298,
+        "generation_seconds": 0.19476659199972346,
+        "raw_bytes_per_second": 21030.30072018622,
+        "peak_node_fenwick_count": 0
+      },
+      "shared_bits_fast": {
+        "raw_samples": 4096,
+        "sample_digest": "fe8f10796251d3b158de0bd2a553884b75ed0ff442b204728decb3e688a51008",
+        "cold_prepare_seconds": 0.01906436599983863,
+        "generation_seconds": 0.025312660000054166,
+        "raw_bytes_per_second": 161816.26111168225,
+        "peak_node_fenwick_count": 98
+      },
+      "complete_sampled": {
+        "raw_samples": 65536,
+        "sample_digest": "63d215d3e26a17505269075296123ff88485f4bc8326210d9748593ee87f7fcf",
+        "cold_prepare_seconds": 0.015058095000313187,
+        "generation_seconds": 0.37140765499952977,
+        "raw_bytes_per_second": 176453.0136032952,
+        "peak_node_fenwick_count": 102
+      },
+      "same_source_without_attention": {
+        "raw_samples": 65536,
+        "sample_digest": "09f711f24818a372dd42ec6569a3c79e66180347bbf854a4055d0f126c871890",
+        "cold_prepare_seconds": 0.04120971800057305,
+        "generation_seconds": 0.1323115589993904,
+        "raw_bytes_per_second": 495315.7569574246,
+        "peak_node_fenwick_count": 0
+      }
+    }
+  }
+}
