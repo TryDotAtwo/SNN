@@ -1,0 +1,60 @@
+{
+  "fit": {
+    "docs": 1499,
+    "bytes": 1643406,
+    "sha256": "55fd09ed1cce63ae6beba114e26dd60e2d10acddaa28a5d541db6e1c4fd1ffb5"
+  },
+  "internal_reserved": {
+    "docs": 523,
+    "bytes": 510579,
+    "sha256": "8df99fb33d8b9f97bd2b1bffade4cfbb9679a60c5c4215961b9b74bbe2a49493"
+  },
+  "summary": {
+    "all_keys": 8450,
+    "bool_best_pair_support_candidates": 5328,
+    "bool_ops_support": {
+      "and": 287,
+      "divisible": 485,
+      "eq": 351,
+      "even": 920,
+      "le": 369,
+      "lt": 503,
+      "ne": 319,
+      "nonzero": 486,
+      "odd": 800,
+      "or": 139,
+      "xor": 125,
+      "zero": 544
+    },
+    "boolean_distinct_surface_groups": 506,
+    "boolean_support_pair_union": 2049,
+    "constant_best_summed_hits_processed": 1415,
+    "copy_best_summed_hits_processed": 476,
+    "eligible_keys": 672,
+    "eligible_pairs": 3010,
+    "max_record_bytes": 521,
+    "numeric_distinct_noncopy_groups": 21,
+    "numeric_ops_support": {
+      "add": 11,
+      "dec": 6,
+      "div": 1,
+      "gcd": 1,
+      "inc": 16,
+      "mod": 2,
+      "neg": 1,
+      "pow": 5,
+      "sign": 2,
+      "square": 1,
+      "sub": 18
+    },
+    "numeric_pairs": 11664,
+    "numeric_support_pair_union": 94,
+    "numerical_rule_support_candidates": 64,
+    "pairs": 53313,
+    "processed_eligible_groups": 672,
+    "timed_incomplete": false,
+    "unique_train_operator_output_vectors": 31306,
+    "wall_sec": 3.3614601570000104
+  },
+  "per_group_output_omitted": "Large stdout truncated in transfer, aggregate complete. No recomputation; source reproduces exact groups."
+}

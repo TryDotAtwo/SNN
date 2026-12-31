@@ -1,0 +1,127 @@
+{
+  "eligible": 3,
+  "raw_len": 2153985,
+  "results": [
+    {
+      "shape": [
+        "",
+        "203d20",
+        "",
+        "",
+        null,
+        "0a"
+      ],
+      "evidence": {
+        "methods": {
+          "0": {
+            "active": 2805,
+            "hits": 1340,
+            "hit_docs": 750,
+            "full_gain": null,
+            "tick": null
+          },
+          "1": {
+            "active": 2777,
+            "hits": 1327,
+            "hit_docs": 748,
+            "full_gain": null,
+            "tick": null
+          }
+        },
+        "changed": {
+          "changed": 65,
+          "new_support_events": 17,
+          "lost_literal_hit": 13
+        },
+        "per_doc_peak": {
+          "arena0": 1489,
+          "history0": 365,
+          "binding0": 0,
+          "arena1": 1517,
+          "history1": 365,
+          "binding1": 27
+        }
+      }
+    },
+    {
+      "shape": [
+        "3e3e3e20",
+        "203d20",
+        "3e3e3e20",
+        "",
+        null,
+        "0a"
+      ],
+      "evidence": {
+        "methods": {
+          "0": {
+            "active": 474,
+            "hits": 146,
+            "hit_docs": 74,
+            "full_gain": null,
+            "tick": null
+          },
+          "1": {
+            "active": 196,
+            "hits": 53,
+            "hit_docs": 38,
+            "full_gain": null,
+            "tick": null
+          }
+        },
+        "changed": {
+          "changed": 307,
+          "lost_literal_hit": 101,
+          "genuine_new_topic_hit": 8,
+          "new_support_events": 14
+        },
+        "per_doc_peak": {
+          "arena0": 487,
+          "history0": 100,
+          "binding0": 0,
+          "arena1": 519,
+          "history1": 100,
+          "binding1": 22
+        }
+      }
+    },
+    {
+      "shape": [
+        "3e3e3e2066726f6d2073796d707920696d706f727420",
+        "2c20",
+        "3e3e3e20",
+        "2e6765745f6669656c642829",
+        null,
+        "0a"
+      ],
+      "evidence": {
+        "methods": {
+          "0": {
+            "active": 0,
+            "hits": 0,
+            "hit_docs": 0,
+            "full_gain": null,
+            "tick": null
+          },
+          "1": {
+            "active": 0,
+            "hits": 0,
+            "hit_docs": 0,
+            "full_gain": null,
+            "tick": null
+          }
+        },
+        "changed": {},
+        "per_doc_peak": {
+          "arena0": 2,
+          "history0": 2,
+          "binding0": 0,
+          "arena1": 12,
+          "history1": 2,
+          "binding1": 5
+        }
+      }
+    }
+  ],
+  "wall_s": 6.184932849000006
+}

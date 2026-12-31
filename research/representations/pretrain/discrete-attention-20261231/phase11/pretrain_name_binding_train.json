@@ -1,0 +1,329 @@
+{
+  "docs": 2022,
+  "raw_bytes": 2153985,
+  "lines": 72260,
+  "candidate_witness_triples": 423,
+  "proposed_shapes": 374,
+  "witness_multikey": 3,
+  "n_contexts": 154485,
+  "initial_base_ll": -2950638.4772842554,
+  "best": {
+    "0": {
+      "net": 413.8795513633959,
+      "raw_gain": 535.8734551419462,
+      "wire": "4e4231000b0100000003203d2000000000000000010a",
+      "bytes": 22,
+      "events": 356,
+      "hits": 15,
+      "distinct_keys": 14,
+      "distinct_out": 15,
+      "doc_hits": 14,
+      "rate": 11
+    },
+    "1": {
+      "net": 677.7712866177242,
+      "raw_gain": 844.126609952111,
+      "wire": "4e423101010100043e3e3e200003203d2000043e3e3e200000000000010a",
+      "bytes": 30,
+      "events": 8420,
+      "hits": 36,
+      "distinct_keys": 35,
+      "distinct_out": 35,
+      "doc_hits": 36,
+      "rate": 1
+    },
+    "2": {
+      "net": 426.4752154606572,
+      "raw_gain": 548.4691192392075,
+      "wire": "4e4231020b0100000003203d2000000000000000010a",
+      "bytes": 22,
+      "events": 356,
+      "hits": 15,
+      "distinct_keys": 15,
+      "distinct_out": 15,
+      "doc_hits": 14,
+      "rate": 11
+    },
+    "0/vary": {
+      "net": 413.8795513633959,
+      "raw_gain": 535.8734551419462,
+      "wire": "4e4231000b0100000003203d2000000000000000010a",
+      "bytes": 22,
+      "events": 356,
+      "hits": 15,
+      "distinct_keys": 14,
+      "distinct_out": 15,
+      "doc_hits": 14,
+      "rate": 11
+    },
+    "1/vary": {
+      "net": 677.7712866177242,
+      "raw_gain": 844.126609952111,
+      "wire": "4e423101010100043e3e3e200003203d2000043e3e3e200000000000010a",
+      "bytes": 30,
+      "events": 8420,
+      "hits": 36,
+      "distinct_keys": 35,
+      "distinct_out": 35,
+      "doc_hits": 36,
+      "rate": 1
+    },
+    "2/vary": {
+      "net": 426.4752154606572,
+      "raw_gain": 548.4691192392075,
+      "wire": "4e4231020b0100000003203d2000000000000000010a",
+      "bytes": 22,
+      "events": 356,
+      "hits": 15,
+      "distinct_keys": 15,
+      "distinct_out": 15,
+      "doc_hits": 14,
+      "rate": 11
+    }
+  },
+  "top": [
+    {
+      "shape_visible": [
+        "b''",
+        "b' = '",
+        "b''",
+        "b''"
+      ],
+      "result": {
+        "net": 413.8795513633959,
+        "raw_gain": 535.8734551419462,
+        "wire": "4e4231000b0100000003203d2000000000000000010a",
+        "bytes": 22,
+        "events": 356,
+        "hits": 15,
+        "distinct_keys": 14,
+        "distinct_out": 15,
+        "doc_hits": 14,
+        "rate": 11
+      }
+    },
+    {
+      "shape_visible": [
+        "b'>>> '",
+        "b' = '",
+        "b'>>> '",
+        "b''"
+      ],
+      "result": {
+        "net": 369.51813180755937,
+        "raw_gain": 535.8734551419462,
+        "wire": "4e4231000b0100043e3e3e200003203d2000043e3e3e200000000000010a",
+        "bytes": 30,
+        "events": 356,
+        "hits": 15,
+        "distinct_keys": 14,
+        "distinct_out": 15,
+        "doc_hits": 14,
+        "rate": 11
+      }
+    },
+    {
+      "shape_visible": [
+        "b''",
+        "b'_'",
+        "b'Two generalized speeds used for the '",
+        "b' translation velocity.'"
+      ],
+      "result": {
+        "net": 0,
+        "raw_gain": 0,
+        "wire": "",
+        "bytes": 0,
+        "events": 1,
+        "hits": 0,
+        "distinct_keys": 0,
+        "distinct_out": 0,
+        "doc_hits": 0,
+        "rate": 0
+      }
+    },
+    {
+      "shape_visible": [
+        "b''",
+        "b'  \\\\e '",
+        "b''",
+        "b''"
+      ],
+      "result": {
+        "net": -132.79459244776103,
+        "raw_gain": 22.47037599766672,
+        "wire": "4e423100ab000000000520205c65200000000000042020202000010a",
+        "bytes": 28,
+        "events": 3,
+        "hits": 2,
+        "distinct_keys": 1,
+        "distinct_out": 1,
+        "doc_hits": 1,
+        "rate": 171
+      }
+    },
+    {
+      "shape_visible": [
+        "b'>>> '",
+        "b' = '",
+        "b'>>> '",
+        "b'[:2]'"
+      ],
+      "result": {
+        "net": -173.6527936318759,
+        "raw_gain": 14.883239480429209,
+        "wire": "4e423100ff0100043e3e3e200003203d2000043e3e3e2000045b3a325d000000010a",
+        "bytes": 34,
+        "events": 1,
+        "hits": 1,
+        "distinct_keys": 1,
+        "distinct_out": 1,
+        "doc_hits": 1,
+        "rate": 255
+      }
+    },
+    {
+      "shape_visible": [
+        "b'>>> '",
+        "b' = '",
+        "b'>>> '",
+        "b'.aseries(x)'"
+      ],
+      "result": {
+        "net": -178.47748764616625,
+        "raw_gain": 48.874787577495795,
+        "wire": "4e423100800100043e3e3e200003203d2000043e3e3e20000b2e61736572696573287829000000010a",
+        "bytes": 41,
+        "events": 2,
+        "hits": 1,
+        "distinct_keys": 1,
+        "distinct_out": 1,
+        "doc_hits": 1,
+        "rate": 128
+      }
+    },
+    {
+      "shape_visible": [
+        "b'>>> b.'",
+        "b' = '",
+        "b'>>> b.'",
+        "b''"
+      ],
+      "result": {
+        "net": -178.81962794805645,
+        "raw_gain": 9.716405164248668,
+        "wire": "4e423100800100063e3e3e20622e0003203d2000063e3e3e20622e0000000000010a",
+        "bytes": 34,
+        "events": 2,
+        "hits": 1,
+        "distinct_keys": 1,
+        "distinct_out": 1,
+        "doc_hits": 1,
+        "rate": 128
+      }
+    },
+    {
+      "shape_visible": [
+        "b'>>> '",
+        "b'2 = e1'",
+        "b'>>> '",
+        "b'-q'"
+      ],
+      "result": {
+        "net": -179.72643088162792,
+        "raw_gain": 14.35477967515674,
+        "wire": "4e423100ff0100043e3e3e20000632203d20653100043e3e3e2000022d71000000010a",
+        "bytes": 35,
+        "events": 1,
+        "hits": 1,
+        "distinct_keys": 1,
+        "distinct_out": 1,
+        "doc_hits": 1,
+        "rate": 255
+      }
+    },
+    {
+      "shape_visible": [
+        "b'>>> '",
+        "b' = '",
+        "b'>>> '",
+        "b'.cse()'"
+      ],
+      "result": {
+        "net": -188.9621229364033,
+        "raw_gain": 10.664265064860961,
+        "wire": "4e423100ff0100043e3e3e200003203d2000043e3e3e2000062e6373652829000000010a",
+        "bytes": 36,
+        "events": 1,
+        "hits": 1,
+        "distinct_keys": 1,
+        "distinct_out": 1,
+        "doc_hits": 1,
+        "rate": 255
+      }
+    },
+    {
+      "shape_visible": [
+        "b'>>> '",
+        "b' = Mul'",
+        "b'>>> '",
+        "b'.args'"
+      ],
+      "result": {
+        "net": -190.65864830903038,
+        "raw_gain": 20.058094581193,
+        "wire": "4e423100ff0100043e3e3e200006203d204d756c00043e3e3e2000052e61726773000000010a",
+        "bytes": 38,
+        "events": 1,
+        "hits": 1,
+        "distinct_keys": 1,
+        "distinct_out": 1,
+        "doc_hits": 1,
+        "rate": 255
+      }
+    },
+    {
+      "shape_visible": [
+        "b'>>> '",
+        "b' = '",
+        "b'>>> '",
+        "b'[:, 0]'"
+      ],
+      "result": {
+        "net": -191.0715285247367,
+        "raw_gain": 8.554859476527549,
+        "wire": "4e423100ff0100043e3e3e200003203d2000043e3e3e2000065b3a2c20305d000000010a",
+        "bytes": 36,
+        "events": 1,
+        "hits": 1,
+        "distinct_keys": 1,
+        "distinct_out": 1,
+        "doc_hits": 1,
+        "rate": 255
+      }
+    },
+    {
+      "shape_visible": [
+        "b'>>> thet'",
+        "b' = '",
+        "b'>>> '",
+        "b'.root'"
+      ],
+      "result": {
+        "net": -195.2852950557656,
+        "raw_gain": 20.97662527893732,
+        "wire": "4e423100ff0100083e3e3e20746865740003203d2000043e3e3e2000052e726f6f74000000010a",
+        "bytes": 39,
+        "events": 1,
+        "hits": 1,
+        "distinct_keys": 1,
+        "distinct_out": 1,
+        "doc_hits": 1,
+        "rate": 255
+      }
+    }
+  ],
+  "proposal_s": 3.4775089520001075,
+  "base_s": 34.501426079999874,
+  "eval_s": 5.946899751000046
+}
