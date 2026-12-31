@@ -1,0 +1,118 @@
+{
+  "actual": {
+    "actual_wire_bytes": 70,
+    "actual_wire_hex": "53484e3102050001020304060f0207020106040704080406040613011300060f0207000101010102030000000000000200000002030100000000000000020002030000010000",
+    "all_prefix_gauge_checks": 156,
+    "code_cap_from_incumbent": 77,
+    "contraction_pass": true,
+    "cutoff": {
+      "bounds": 1,
+      "cap": 70,
+      "complete": false,
+      "confidence_restricted": false,
+      "congruence_edges": 10,
+      "congruence_passes": 1,
+      "history_groups": 6,
+      "queued": 1
+    },
+    "exact_search": {
+      "bounds": 15,
+      "cap": 70,
+      "complete": true,
+      "confidence_restricted": false,
+      "congruence_edges": 10,
+      "congruence_passes": 1,
+      "full_candidates": 7,
+      "history_groups": 6,
+      "nodes": 7,
+      "paid_excluded": 8,
+      "queued": 0
+    },
+    "finite_wire_field_controls": 126,
+    "finite_wire_field_domain": 128,
+    "interval_exact_projected": true,
+    "lawful_proposal_sizes": [
+      103,
+      90,
+      156,
+      131,
+      70,
+      77,
+      87,
+      70,
+      70,
+      70
+    ],
+    "measured_probe_menus": 3,
+    "metric_exclusion": true,
+    "recenter_bytes": 70,
+    "reflection": [
+      {
+        "entry_error": "13/145",
+        "epsilon": "1/10",
+        "reflections": 2
+      },
+      {
+        "entry_error": "157/19405",
+        "epsilon": "1/100",
+        "reflections": 2
+      },
+      {
+        "entry_error": "1597/1994005",
+        "epsilon": "1/1000",
+        "reflections": 2
+      }
+    ],
+    "strict_isometry_scope": true
+  },
+  "dual": {
+    "dual_feasible_points": 28,
+    "dual_gap_bits": 0.6868670060263917,
+    "dual_grid": 6,
+    "dual_log": {
+      "accepts": 8,
+      "derivative_calls": 128,
+      "dual_optimum": false
+    },
+    "waterfill_grid_comparisons": 172
+  },
+  "equivalence": {
+    "actual_prefix_linear_checks": 156,
+    "changed_basis": 2,
+    "changed_wire_bytes": 75,
+    "changed_witness": [
+      0
+    ],
+    "equal_gauge": true,
+    "reachable_difference_basis": 3,
+    "risk_squared_affinity_bound": "1/5697116953585955265167392205372986086563748656161203891988415044818045366191487603055952483616580422252029600262037389589888882670089243971773760103640204825072034538861422059415819421132649704777826816974377997414033653035278776529156428962601350885340929214830953988397941235780311003151633377053768116744472294409650801053706381321830400"
+  },
+  "peak_RSS_KiB": 13440,
+  "seconds": 0.5913205739998375,
+  "stats": {
+    "KT_document_pairs": 49,
+    "confidence_projection_checks": 49,
+    "docs": 14,
+    "exact_KT_mass": "1",
+    "tied_MLE_witnesses": 36,
+    "visits": 38
+  },
+  "topology": {
+    "actual_cap": 28,
+    "actual_incumbent_bytes": 25,
+    "complete_topology_templates": 1,
+    "ledger": {
+      "cap": 28,
+      "complete": true,
+      "congruence_edges": 54,
+      "congruence_passes": 9,
+      "history_groups": 44,
+      "nodes": 4,
+      "paid_or_code_excluded": 5,
+      "queued": 0,
+      "structural_bounds": 9,
+      "templates": 1
+    }
+  },
+  "total_seconds": 0.6160291390042403
+}

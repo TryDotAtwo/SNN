@@ -1,0 +1,14 @@
+{
+ "checks": 55,
+ "wall": 0.0018694899990805425,
+ "cp": "52534f31610608050102",
+ "wire": 10,
+ "rank_minor": "-2197/10000000",
+ "expected_length": "36/65",
+ "norm": "40/13",
+ "initial_stop": "13/20",
+ "tail_N": 4,
+ "tail_mass": "289/10000",
+ "one_sided_regret_factor": "21047/20000",
+ "one_state_dominance": "10/13"
+}

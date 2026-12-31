@@ -1,0 +1,50 @@
+{
+  "main": {
+    "checks": {
+      "alluse": 120,
+      "log_jensen": 24,
+      "full_dict_cases": 32,
+      "brute_assignments": 21545,
+      "positive_math_optima": 22,
+      "caps": 4,
+      "rounded_optimum": 1,
+      "logs": 80
+    },
+    "search": {
+      "nodes": 1048,
+      "dp_edges": 1598,
+      "dictionaries": 177,
+      "lookup_modes": 572,
+      "dominated_dp_states": 0,
+      "pruned_nodes": 670,
+      "final_pack_trials": 780
+    },
+    "runtime": {
+      "raw_events": 256,
+      "states": 4,
+      "alphabet": 8,
+      "candidates": 64,
+      "direct_s": 0.5292897100007394,
+      "backward_prep_s": 0.00805097400007071,
+      "all_query_s": 0.015322031002142467,
+      "full_ratio": 22.645342776875342,
+      "scope": "exact same neutral signed linear functional, not full marginal NLL"
+    },
+    "wall_s": 6.34865470600198,
+    "peak_rss_kib": 20340
+  },
+  "boundary": {
+    "varuint_boundary": {
+      "dictionary_records": 130,
+      "wire_bytes": 1845,
+      "nodes": 131,
+      "dp_edges": 8774,
+      "lookup_modes": 131,
+      "final_pack_trials": 1
+    },
+    "gamma1_control": 1,
+    "wall_s": 0.195455959001265,
+    "peak_rss_kib": 17184
+  },
+  "scope": "exact rational neutral Jensen certificate optimizer under fixed tilt/gamma/operation maps and finite reset/initial menus; source-only no corpus or fit"
+}

@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "all_candidates": 160,
+    "cases": 40,
+    "hits": 676,
+    "fallback": 4,
+    "refused": 4,
+    "neutral_scope": 2
+  },
+  "runtime": {
+    "N": 512,
+    "K": 16,
+    "A": 8,
+    "hits": 70,
+    "direct_all_s": 1.4235750139996526,
+    "exact_prep_s": 0.14436102200124878,
+    "exact_queries_s": 0.029535561996453907,
+    "common_all_cp_s": 0.04564834699704079,
+    "full_exact_ratio": 6.69213064651386,
+    "exact_stats": {
+      "potential_hits": "70",
+      "prep_updates": "8192",
+      "source_terms": "8208",
+      "candidate_hit_updates": "1120",
+      "logical_hit_successors": "1120",
+      "max_A_width_bits": "387",
+      "max_discount_width_bits": "385",
+      "precision": "None",
+      "uniform_error": "0"
+    },
+    "rounded_prep_s": 0.17301418300485238,
+    "rounded_queries_s": 0.020344696997199208,
+    "rounded_stats": {
+      "potential_hits": "70",
+      "prep_updates": "8192",
+      "source_terms": "8208",
+      "candidate_hit_updates": "1120",
+      "logical_hit_successors": "1120",
+      "max_A_width_bits": "22",
+      "max_discount_width_bits": "21",
+      "precision": "1048576",
+      "uniform_error": "45537/6815744"
+    },
+    "actual_max_rounded_error": 0.00024085405968892859
+  },
+  "wall_s": 2.701624424000329,
+  "peak_rss_kib": 19316
+}
