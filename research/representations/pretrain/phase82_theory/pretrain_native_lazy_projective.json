@@ -1,0 +1,1541 @@
+{
+  "final": {
+    "checks": 31,
+    "parameter_groups": 7,
+    "domain_assignments": 128,
+    "raw_observed_bytes": 19,
+    "observed_stop": true,
+    "eager": {
+      "arena": {
+        "arena_nodes": 521,
+        "apply_records": 1078,
+        "apply_cache_hits": 541,
+        "hist_entries": 0,
+        "hist_lane_ops": 0,
+        "care_records": 20,
+        "care_cache_hits": 10,
+        "domain_assignments": 128
+      },
+      "work": {
+        "matching_pairs": 142,
+        "projected_records": 252,
+        "indexed_records": 274,
+        "peak_factor_records": 4,
+        "planned_contractions": 34,
+        "direct": 6,
+        "elimination": 11,
+        "compacted_components": 0
+      },
+      "peak_state_wire": 1038,
+      "final_state_wire": 118,
+      "event_scopes": [
+        [
+          0
+        ],
+        [],
+        [],
+        [
+          1
+        ],
+        [],
+        [
+          2
+        ],
+        [],
+        [
+          3
+        ],
+        [],
+        [
+          4
+        ],
+        [],
+        [
+          5
+        ],
+        [],
+        [
+          6
+        ],
+        [],
+        [],
+        [],
+        [
+          1,
+          6
+        ],
+        [
+          1
+        ],
+        []
+      ]
+    },
+    "lazy": {
+      "report": {
+        "raw_bytes": 19,
+        "observations": 20,
+        "terms": 0,
+        "likelihood_roots": 10,
+        "wire_bytes": 118,
+        "trace_records": 20,
+        "ratio_cache_entries": 13,
+        "arena": {
+          "arena_nodes": 96,
+          "apply_records": 151,
+          "apply_cache_hits": 489,
+          "hist_entries": 0,
+          "hist_lane_ops": 0,
+          "care_records": 0,
+          "care_cache_hits": 0,
+          "domain_assignments": 128
+        },
+        "ledger": {
+          "ratio_pairs": 47,
+          "ratio_hits": 7,
+          "offcare_clipped": 0,
+          "offcare_zero": 0,
+          "canceled_records": 18,
+          "canceled_occurrences": 18,
+          "stripped_records": 8,
+          "stripped_occurrences": 8,
+          "full_materializations": 0,
+          "local_products": 49,
+          "local_sums": 9,
+          "cache_reuses": 0,
+          "norm_builds": 14,
+          "norm_reuses": 32,
+          "arm_visits": 25,
+          "bundled": 0,
+          "coalesced": 0,
+          "peak_terms": 2,
+          "peak_scalar_records": 2,
+          "partial_nodes": 51,
+          "peak_partial_nodes": 8,
+          "scope_pairs": 11,
+          "scope_removed": 4,
+          "scope_blocked": 3,
+          "scope_refused": 0,
+          "direct_successors": 23,
+          "projected_successors": 0,
+          "stop_query_paths": 2,
+          "ratio_domain_snapshots": 2,
+          "ratio_domain_snapshot_payload_bytes": 43
+        },
+        "factor_work": {
+          "matching_pairs": 142,
+          "projected_records": 252,
+          "indexed_records": 274,
+          "peak_factor_records": 4,
+          "planned_contractions": 34,
+          "direct": 6,
+          "elimination": 11,
+          "compacted_components": 0
+        },
+        "prior_support": {
+          "allowed": [
+            [
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "dead": false,
+          "arc_consistent": true,
+          "projections": 20,
+          "visited_records": 70,
+          "decision_edges": 44,
+          "removed_options": 1,
+          "queue_pushes": 20,
+          "refusals": 0,
+          "derived_cache_payload_bytes": 51,
+          "reverse_index_records": 9
+        }
+      },
+      "peak_state_wire": 558,
+      "final_state_wire": 118,
+      "event_scopes": [
+        [
+          0
+        ],
+        [],
+        [],
+        [
+          1
+        ],
+        [],
+        [
+          2
+        ],
+        [],
+        [
+          3
+        ],
+        [],
+        [
+          4
+        ],
+        [],
+        [
+          5
+        ],
+        [],
+        [
+          6
+        ],
+        [],
+        [],
+        [],
+        [
+          1,
+          6
+        ],
+        [
+          1
+        ],
+        []
+      ],
+      "scopes": [
+        {
+          "partial_scope": [
+            0
+          ],
+          "completed_scope": [
+            0
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0
+          ],
+          "completed_scope": [],
+          "removed": [
+            0
+          ],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            1
+          ],
+          "completed_scope": [
+            1
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            2
+          ],
+          "completed_scope": [
+            2
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            3
+          ],
+          "completed_scope": [
+            3
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            4
+          ],
+          "completed_scope": [
+            4
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            5
+          ],
+          "completed_scope": [
+            5
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            6
+          ],
+          "completed_scope": [
+            6
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0,
+            1,
+            6
+          ],
+          "completed_scope": [
+            1,
+            6
+          ],
+          "removed": [
+            0
+          ],
+          "blocked": [
+            1,
+            6
+          ],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0,
+            1
+          ],
+          "completed_scope": [
+            1
+          ],
+          "removed": [
+            0
+          ],
+          "blocked": [
+            1
+          ],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0
+          ],
+          "completed_scope": [],
+          "removed": [
+            0
+          ],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        }
+      ]
+    },
+    "prefix_audit": {
+      "arena_nodes": 199,
+      "apply_records": 222,
+      "apply_cache_hits": 2,
+      "hist_entries": 0,
+      "hist_lane_ops": 0,
+      "care_records": 0,
+      "care_cache_hits": 0,
+      "domain_assignments": 128
+    },
+    "live_snapshot_bytes": 475,
+    "restore_report": {
+      "raw_bytes": 19,
+      "observations": 20,
+      "terms": 0,
+      "likelihood_roots": 10,
+      "wire_bytes": 118,
+      "trace_records": 0,
+      "ratio_cache_entries": 4,
+      "arena": {
+        "arena_nodes": 94,
+        "apply_records": 129,
+        "apply_cache_hits": 302,
+        "hist_entries": 0,
+        "hist_lane_ops": 0,
+        "care_records": 0,
+        "care_cache_hits": 0,
+        "domain_assignments": 128
+      },
+      "ledger": {
+        "ratio_pairs": 23,
+        "ratio_hits": 0,
+        "offcare_clipped": 0,
+        "offcare_zero": 0,
+        "canceled_records": 3,
+        "canceled_occurrences": 3,
+        "stripped_records": 0,
+        "stripped_occurrences": 0,
+        "full_materializations": 0,
+        "local_products": 16,
+        "local_sums": 8,
+        "cache_reuses": 0,
+        "norm_builds": 6,
+        "norm_reuses": 6,
+        "arm_visits": 8,
+        "bundled": 0,
+        "coalesced": 0,
+        "peak_terms": 2,
+        "peak_scalar_records": 2,
+        "partial_nodes": 18,
+        "peak_partial_nodes": 8,
+        "scope_pairs": 10,
+        "scope_removed": 3,
+        "scope_blocked": 3,
+        "scope_refused": 0,
+        "direct_successors": 6,
+        "projected_successors": 0,
+        "stop_query_paths": 2,
+        "ratio_domain_snapshots": 1,
+        "ratio_domain_snapshot_payload_bytes": 21
+      },
+      "factor_work": {
+        "matching_pairs": 114,
+        "projected_records": 186,
+        "indexed_records": 218,
+        "peak_factor_records": 4,
+        "planned_contractions": 24,
+        "direct": 6,
+        "elimination": 6,
+        "compacted_components": 0
+      },
+      "prior_support": {
+        "allowed": [
+          [
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "dead": false,
+        "arc_consistent": true,
+        "projections": 13,
+        "visited_records": 56,
+        "decision_edges": 44,
+        "removed_options": 1,
+        "queue_pushes": 13,
+        "refusals": 0,
+        "derived_cache_payload_bytes": 51,
+        "reverse_index_records": 9
+      }
+    },
+    "raw_score": "2560/177147",
+    "selected_cp_bytes": 54,
+    "direct": {
+      "assignment": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "fee_bytes": 54,
+      "dp_nodes": 50
+    },
+    "local_map": {
+      "certified": true,
+      "assignment": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "fee_bytes": 54,
+      "positive": true,
+      "powers": [
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          -9
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          9,
+          -1
+        ]
+      ],
+      "score_known": true,
+      "reason": null,
+      "plan": {
+        "order": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1,
+          6
+        ],
+        "initial_cells": 20,
+        "dense_peak_factor_rows": 4,
+        "dense_join_pair_upper": 6,
+        "full_domain_assignments": 128,
+        "planner_profile_evaluations": 28,
+        "planner_scope_scans": 168
+      },
+      "actual_order": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        1,
+        6
+      ],
+      "inspection": {
+        "event_roots": 10,
+        "source_decision_nodes": 17,
+        "global_product_width_upper": 34
+      },
+      "work": {
+        "local_assignment_cells": 20,
+        "decision_edges": 40,
+        "matching_join_pairs": 6,
+        "projected_rows": 15,
+        "score_merge_terms": 119,
+        "indexed_rows": 10,
+        "eliminated_groups": 7,
+        "peak_live_rows": 20,
+        "peak_factor_rows": 4,
+        "peak_logical_score_row_payload_bytes": 169,
+        "peak_grouped_power_terms": 4,
+        "last_live_rows_before_discard": 0,
+        "last_factor_payload_bytes": 0,
+        "scalar_payload_bytes": 25,
+        "seed_payload_bytes": 21,
+        "replay_peak_score_bytes": 25,
+        "replay_events": 20
+      },
+      "comparison": {
+        "comparisons": 7,
+        "gcd_checks": 16,
+        "gcd_splits": 2,
+        "dyadic_rounds": 1,
+        "power_mul_upper": 8,
+        "exact_product_fallbacks": 0,
+        "peak_mantissa_bits": 6,
+        "peak_exact_product_width_upper": 0
+      },
+      "seconds": 0.004472442997212056,
+      "route": "VE"
+    },
+    "seconds": 0.09907180900336243
+  },
+  "earlier_no_support": {
+    "lazy": {
+      "report": {
+        "raw_bytes": 19,
+        "observations": 20,
+        "terms": 0,
+        "likelihood_roots": 10,
+        "wire_bytes": 126,
+        "trace_records": 20,
+        "ratio_cache_entries": 13,
+        "arena": {
+          "arena_nodes": 114,
+          "apply_records": 171,
+          "apply_cache_hits": 507,
+          "hist_entries": 0,
+          "hist_lane_ops": 0,
+          "care_records": 0,
+          "care_cache_hits": 0,
+          "domain_assignments": 128
+        },
+        "ledger": {
+          "ratio_pairs": 49,
+          "ratio_hits": 7,
+          "offcare_clipped": 0,
+          "offcare_zero": 1,
+          "canceled_records": 18,
+          "canceled_occurrences": 18,
+          "stripped_records": 8,
+          "stripped_occurrences": 8,
+          "full_materializations": 0,
+          "local_products": 49,
+          "local_sums": 9,
+          "cache_reuses": 1,
+          "norm_builds": 0,
+          "norm_reuses": 46,
+          "arm_visits": 25,
+          "bundled": 0,
+          "coalesced": 0,
+          "peak_terms": 2,
+          "peak_scalar_records": 2,
+          "partial_nodes": 51,
+          "peak_partial_nodes": 8,
+          "scope_pairs": 3,
+          "scope_removed": 1,
+          "scope_blocked": 1,
+          "scope_refused": 0
+        },
+        "factor_work": {
+          "matching_pairs": 150,
+          "projected_records": 252,
+          "indexed_records": 278,
+          "peak_factor_records": 8,
+          "planned_contractions": 104,
+          "direct": 34,
+          "elimination": 18,
+          "compacted_components": 0
+        }
+      },
+      "peak_state_wire": 566,
+      "final_state_wire": 126,
+      "event_scopes": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [],
+        [
+          1
+        ],
+        [],
+        [
+          2
+        ],
+        [],
+        [
+          3
+        ],
+        [],
+        [
+          4
+        ],
+        [],
+        [
+          5
+        ],
+        [],
+        [
+          6
+        ],
+        [],
+        [],
+        [],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          1
+        ],
+        []
+      ],
+      "scopes": [
+        {
+          "partial_scope": [
+            0
+          ],
+          "completed_scope": [
+            0
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0
+          ],
+          "completed_scope": [
+            0
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            1
+          ],
+          "completed_scope": [
+            1
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            2
+          ],
+          "completed_scope": [
+            2
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            3
+          ],
+          "completed_scope": [
+            3
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            4
+          ],
+          "completed_scope": [
+            4
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            5
+          ],
+          "completed_scope": [
+            5
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            6
+          ],
+          "completed_scope": [
+            6
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0,
+            1,
+            6
+          ],
+          "completed_scope": [
+            0,
+            1,
+            6
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0,
+            1
+          ],
+          "completed_scope": [
+            1
+          ],
+          "removed": [
+            0
+          ],
+          "blocked": [
+            1
+          ],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        }
+      ]
+    },
+    "map": {
+      "certified": true,
+      "assignment": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "fee_bytes": 54,
+      "positive": true,
+      "powers": [
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          -9
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          9,
+          -1
+        ]
+      ],
+      "score_known": true,
+      "reason": null,
+      "plan": {
+        "order": [
+          2,
+          3,
+          4,
+          5,
+          1,
+          6,
+          0
+        ],
+        "initial_cells": 25,
+        "dense_peak_factor_rows": 8,
+        "dense_join_pair_upper": 16,
+        "full_domain_assignments": 128,
+        "planner_profile_evaluations": 28,
+        "planner_scope_scans": 196
+      },
+      "actual_order": [
+        2,
+        3,
+        4,
+        5,
+        1,
+        6,
+        0
+      ],
+      "inspection": {
+        "event_roots": 10,
+        "source_decision_nodes": 19,
+        "global_product_width_upper": 34
+      },
+      "work": {
+        "local_assignment_cells": 25,
+        "decision_edges": 54,
+        "matching_join_pairs": 14,
+        "projected_rows": 21,
+        "score_merge_terms": 136,
+        "indexed_rows": 22,
+        "eliminated_groups": 7,
+        "peak_live_rows": 25,
+        "peak_factor_rows": 8,
+        "peak_logical_score_row_payload_bytes": 249,
+        "peak_grouped_power_terms": 4,
+        "last_live_rows_before_discard": 0,
+        "last_factor_payload_bytes": 0,
+        "scalar_payload_bytes": 25,
+        "seed_payload_bytes": 21,
+        "replay_peak_score_bytes": 25,
+        "replay_events": 20
+      },
+      "comparison": {
+        "comparisons": 10,
+        "gcd_checks": 16,
+        "gcd_splits": 2,
+        "dyadic_rounds": 1,
+        "power_mul_upper": 8,
+        "exact_product_fallbacks": 0,
+        "peak_mantissa_bits": 6,
+        "peak_exact_product_width_upper": 0
+      },
+      "seconds": 0.00857537300180411,
+      "route": "VE"
+    },
+    "seconds": 0.09033802799967816
+  },
+  "earlier_query_prepared": {
+    "lazy": {
+      "report": {
+        "raw_bytes": 19,
+        "observations": 20,
+        "terms": 0,
+        "likelihood_roots": 10,
+        "wire_bytes": 118,
+        "trace_records": 20,
+        "ratio_cache_entries": 13,
+        "arena": {
+          "arena_nodes": 113,
+          "apply_records": 171,
+          "apply_cache_hits": 507,
+          "hist_entries": 0,
+          "hist_lane_ops": 0,
+          "care_records": 0,
+          "care_cache_hits": 0,
+          "domain_assignments": 128
+        },
+        "ledger": {
+          "ratio_pairs": 47,
+          "ratio_hits": 7,
+          "offcare_clipped": 0,
+          "offcare_zero": 0,
+          "canceled_records": 18,
+          "canceled_occurrences": 18,
+          "stripped_records": 8,
+          "stripped_occurrences": 8,
+          "full_materializations": 0,
+          "local_products": 49,
+          "local_sums": 9,
+          "cache_reuses": 1,
+          "norm_builds": 0,
+          "norm_reuses": 46,
+          "arm_visits": 25,
+          "bundled": 0,
+          "coalesced": 0,
+          "peak_terms": 2,
+          "peak_scalar_records": 2,
+          "partial_nodes": 51,
+          "peak_partial_nodes": 8,
+          "scope_pairs": 11,
+          "scope_removed": 4,
+          "scope_blocked": 3,
+          "scope_refused": 0,
+          "ratio_domain_snapshots": 2,
+          "ratio_domain_snapshot_payload_bytes": 43
+        },
+        "factor_work": {
+          "matching_pairs": 150,
+          "projected_records": 252,
+          "indexed_records": 278,
+          "peak_factor_records": 8,
+          "planned_contractions": 104,
+          "direct": 34,
+          "elimination": 18,
+          "compacted_components": 0
+        },
+        "prior_support": {
+          "allowed": [
+            [
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "dead": false,
+          "arc_consistent": true,
+          "projections": 20,
+          "visited_records": 70,
+          "decision_edges": 44,
+          "removed_options": 1,
+          "queue_pushes": 20,
+          "refusals": 0,
+          "derived_cache_payload_bytes": 51,
+          "reverse_index_records": 9
+        }
+      },
+      "peak_state_wire": 558,
+      "final_state_wire": 118,
+      "event_scopes": [
+        [
+          0
+        ],
+        [],
+        [],
+        [
+          1
+        ],
+        [],
+        [
+          2
+        ],
+        [],
+        [
+          3
+        ],
+        [],
+        [
+          4
+        ],
+        [],
+        [
+          5
+        ],
+        [],
+        [
+          6
+        ],
+        [],
+        [],
+        [],
+        [
+          1,
+          6
+        ],
+        [
+          1
+        ],
+        []
+      ],
+      "scopes": [
+        {
+          "partial_scope": [
+            0
+          ],
+          "completed_scope": [
+            0
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0
+          ],
+          "completed_scope": [],
+          "removed": [
+            0
+          ],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            1
+          ],
+          "completed_scope": [
+            1
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            2
+          ],
+          "completed_scope": [
+            2
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            3
+          ],
+          "completed_scope": [
+            3
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            4
+          ],
+          "completed_scope": [
+            4
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            5
+          ],
+          "completed_scope": [
+            5
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            6
+          ],
+          "completed_scope": [
+            6
+          ],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [],
+          "completed_scope": [],
+          "removed": [],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0,
+            1,
+            6
+          ],
+          "completed_scope": [
+            1,
+            6
+          ],
+          "removed": [
+            0
+          ],
+          "blocked": [
+            1,
+            6
+          ],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0,
+            1
+          ],
+          "completed_scope": [
+            1
+          ],
+          "removed": [
+            0
+          ],
+          "blocked": [
+            1
+          ],
+          "reason": null,
+          "inclusion_minimal": true
+        },
+        {
+          "partial_scope": [
+            0
+          ],
+          "completed_scope": [],
+          "removed": [
+            0
+          ],
+          "blocked": [],
+          "reason": null,
+          "inclusion_minimal": true
+        }
+      ]
+    },
+    "map": {
+      "certified": true,
+      "assignment": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "fee_bytes": 54,
+      "positive": true,
+      "powers": [
+        [
+          2,
+          9
+        ],
+        [
+          3,
+          -9
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          9,
+          -1
+        ]
+      ],
+      "score_known": true,
+      "reason": null,
+      "plan": {
+        "order": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1,
+          6
+        ],
+        "initial_cells": 20,
+        "dense_peak_factor_rows": 4,
+        "dense_join_pair_upper": 6,
+        "full_domain_assignments": 128,
+        "planner_profile_evaluations": 28,
+        "planner_scope_scans": 168
+      },
+      "actual_order": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        1,
+        6
+      ],
+      "inspection": {
+        "event_roots": 10,
+        "source_decision_nodes": 17,
+        "global_product_width_upper": 34
+      },
+      "work": {
+        "local_assignment_cells": 20,
+        "decision_edges": 40,
+        "matching_join_pairs": 6,
+        "projected_rows": 15,
+        "score_merge_terms": 119,
+        "indexed_rows": 10,
+        "eliminated_groups": 7,
+        "peak_live_rows": 20,
+        "peak_factor_rows": 4,
+        "peak_logical_score_row_payload_bytes": 169,
+        "peak_grouped_power_terms": 4,
+        "last_live_rows_before_discard": 0,
+        "last_factor_payload_bytes": 0,
+        "scalar_payload_bytes": 25,
+        "seed_payload_bytes": 21,
+        "replay_peak_score_bytes": 25,
+        "replay_events": 20
+      },
+      "comparison": {
+        "comparisons": 7,
+        "gcd_checks": 16,
+        "gcd_splits": 2,
+        "dyadic_rounds": 1,
+        "power_mul_upper": 8,
+        "exact_product_fallbacks": 0,
+        "peak_mantissa_bits": 6,
+        "peak_exact_product_width_upper": 0
+      },
+      "seconds": 0.0014596649998566136,
+      "route": "VE"
+    },
+    "seconds": 0.05799767300050007
+  }
+}
