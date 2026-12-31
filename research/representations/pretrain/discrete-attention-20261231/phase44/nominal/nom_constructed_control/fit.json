@@ -1,0 +1,59 @@
+{
+  "rows": 27,
+  "unique_inputs": 27,
+  "vocab": 6,
+  "mobile": 4,
+  "orbit_unique": 9,
+  "train_src_sha256": "97c16dccbc4d6ee3a76b2704bf95a120435e6d5e5da5f1d81f623c3cf5054fd0",
+  "train_tgt_sha256": "2776e8691e054716750ce7963f4c4301234bd79df07b76a2327b4d6dd87f7d24",
+  "max_input_len": 6,
+  "max_output_len": 8,
+  "status": "fit_exact",
+  "literal_wire": 330,
+  "orbit_wire": 129,
+  "wire": 50,
+  "raw_pairs": 27,
+  "orbit_pairs": 9,
+  "literals": 0,
+  "rules": 2,
+  "copies": true,
+  "encoding": "gamma",
+  "source_rows_visited": 9,
+  "source_groups": 2,
+  "source_menu_complete": true,
+  "proposals": "one minimum source-wire teacher-or-copy decomposition per parent",
+  "trials": 3,
+  "unresolved": 0,
+  "rounds": [
+    {
+      "wire": 66,
+      "literals": 3,
+      "rules": 1,
+      "arity": 1,
+      "atom_count": 2
+    },
+    {
+      "wire": 50,
+      "literals": 0,
+      "rules": 2,
+      "arity": 1,
+      "atom_count": 1
+    }
+  ],
+  "seconds": 0.006885422000777908,
+  "baseline_wires": {
+    "raw": 333,
+    "orbit": 129,
+    "orbit_copy": 129,
+    "copy_only": 27
+  },
+  "complete_fit_seconds": 0.011844812997878762,
+  "peak_rss_kib": 14592,
+  "frozen_files": {
+    "nominal.ngp": "0f7318464778065b6a210ab52d553b7bbc140ad7a71fe67356c75d8ff5ea1508",
+    "orbit.ngp": "a9b4f3398a0700ceb7a65308d94159b80d53be9f3845fbe712d071d121752e0b",
+    "orbit_copy.ngp": "7d8add804b1cb8b062178e487470fde0227ba764d06ea4f7420acc50d0b53c04",
+    "raw.ngp": "6fe554cf2a31c3fe77efc8637b769ca874e29bc788409fc3284161a6d9f64e51",
+    "copy_only.ngp": "d6bfae9f20296005cdaaa5594d7d546aacb56d9a66f91d61b38e31fb04a7d58c"
+  }
+}

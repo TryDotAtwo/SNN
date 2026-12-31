@@ -1,0 +1,38 @@
+{
+  "raw": {
+    "none": 1,
+    "seconds": 1.8445000023348257e-05
+  },
+  "orbit": {
+    "none": 1,
+    "seconds": 1.4201999874785542e-05
+  },
+  "orbit_copy": {
+    "none": 1,
+    "seconds": 2.9486000130418688e-05
+  },
+  "copy_only": {
+    "none": 1,
+    "seconds": 6.378002581186593e-06
+  },
+  "nominal": {
+    "exact": 1,
+    "seconds": 6.284600021899678e-05
+  },
+  "orbit_nearest": {
+    "wrong": 1,
+    "seconds": 5.176199920242652e-05
+  },
+  "raw_mobile_copy": {
+    "wrong": 1,
+    "seconds": 4.565001290757209e-06
+  },
+  "rows": 1,
+  "unique_raw_input": 1,
+  "train_overlap": 0,
+  "oov_input_rows": 0,
+  "oov_output_rows": 0,
+  "test_src_sha256": "2477a71744b343117cc87a8b0eeef7bf3d7556dcc0c5152f019b13737332b1d2",
+  "test_tgt_sha256": "e675ddef3d5d812775c07780b0db368d5ae4e3dd528cda3028b88a059e3d4c40",
+  "rss_kib": 14464
+}

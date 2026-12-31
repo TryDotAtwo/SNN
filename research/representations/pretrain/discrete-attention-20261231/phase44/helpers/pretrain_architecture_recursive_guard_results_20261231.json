@@ -1,0 +1,78 @@
+{
+  "controls": 27,
+  "typed_certificate": {
+    "closure_graphs": 5,
+    "compositions": 19
+  },
+  "union_certificate": {
+    "closure_graphs": 15,
+    "compositions": 408
+  },
+  "union_solver": {
+    "2": {
+      "sat_calls": 23,
+      "fm_work": 105,
+      "sat_cache_hits": 23
+    }
+  },
+  "actual_nodes": 176,
+  "actual_tag_counts": {
+    "(0, 0, 1)": 74,
+    "(0, 0, 0)": 45,
+    "(0, 1, 0)": 28,
+    "(1, 0, 1)": 28,
+    "(1, 1, 1)": 1
+  },
+  "dag_seconds": 0.019937166001909645,
+  "raw_examples": 6,
+  "raw_output_bytes": 39,
+  "raw_sha": "6581755b5c7e61a2af76bdca7ebb425d1b19b214b9e40297bdf1b670ff50fe4e",
+  "recursive": {
+    "status": "exact",
+    "raw_nll": 0.8011838896610186,
+    "paid_log": -83.97884555685445,
+    "cp": "524750070852473103010100060001",
+    "code_bytes": 15,
+    "policy": {
+      "(0, 0, 1)": 6,
+      "(0, 0, 0)": 6,
+      "(0, 1, 0)": 1,
+      "(1, 0, 1)": 6,
+      "(1, 1, 1)": 1
+    },
+    "stats": {
+      "search_nodes": 531,
+      "evaluations": 112246,
+      "matrix_products": 737996,
+      "changed_upper_matrices": 22555,
+      "pruned": 28,
+      "leaves": 450
+    },
+    "paid_upper_log": -83.97884555685445
+  },
+  "direct": {
+    "status": "exact",
+    "raw_nll": 85.25710320887327,
+    "paid_log": -85.25710320887327,
+    "cp": "",
+    "code_bytes": 0,
+    "policy": {},
+    "stats": {
+      "search_nodes": 1,
+      "evaluations": 180,
+      "pruned": 1
+    },
+    "paid_upper_log": -85.25710320887327
+  },
+  "recursive_seconds": 4.757770992000587,
+  "direct_seconds": 0.005660578000970418,
+  "extra_length_target_probability": "1",
+  "paid_gain_vs_direct": 1.278257652018823,
+  "peak_RSS_KiB": 23916,
+  "source": "constructed only",
+  "additional_scope": {
+    "development_abandoned_first_naive": "stopped after approximately one minute before result, code optimization semantics-preserving; no seed or data change",
+    "learned_counterexample": "empty first argument, nonempty second: selected native output empty, rather than alternating merge (second full); proven by actual decoder",
+    "paid_scope": "incremental RGP module given shared primitive/feature/base interpreter, not full architecture/deployment price"
+  }
+}

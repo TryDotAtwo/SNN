@@ -1,0 +1,96 @@
+{
+  "controls": 113,
+  "benchmark": {
+    "raw_sha": "2a3e6a32cd2a1ff15ed8b02a127893965587efb118338e4f53be9a9309d7dd87",
+    "rows": 18,
+    "events": 216,
+    "alphabet": 4,
+    "row_spec_beta": [
+      "1/4",
+      "1/4",
+      "1/4",
+      "1/4"
+    ],
+    "row_share": "1",
+    "Dg": 8,
+    "Dw": 8,
+    "eta": "1",
+    "initial_atoms": [
+      [
+        3,
+        0,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        2
+      ]
+    ],
+    "initial_weights": [
+      4,
+      4
+    ],
+    "baseline_atom": [
+      2,
+      2,
+      4,
+      0
+    ],
+    "baseline_checkpoint": "465731040108080101020204",
+    "baseline_bytes": 12,
+    "baseline_seconds": 0.04487588499978301,
+    "baseline_negative_log": 185.06647429954802,
+    "learned_atoms": [
+      [
+        2,
+        1,
+        5,
+        0
+      ],
+      [
+        2,
+        2,
+        4,
+        0
+      ]
+    ],
+    "learned_weights": [
+      3,
+      5
+    ],
+    "learned_checkpoint": "46573104020808010102010502020403",
+    "learned_bytes": 16,
+    "learned_seconds": 0.39200604600046063,
+    "learned_negative_log": 185.0470602688759,
+    "raw_gain_nats": 0.019414030672123772,
+    "price_nats": 22.18070977791825,
+    "paid_gain_nats": -22.161295747246125,
+    "exact_paid_positive": false,
+    "fit_history": [
+      [
+        7.955053283198367,
+        16,
+        2
+      ],
+      [
+        0,
+        16,
+        2
+      ]
+    ],
+    "stop": "fixed_point",
+    "stats": {
+      "rank_elimination_ops": 7982,
+      "outer_terms": 10476,
+      "peak_outer_coefficients": 614,
+      "marginal_comparisons": 108,
+      "log_series_terms": 9134,
+      "ticket_steps": 44
+    },
+    "peak_RSS_KiB": 15524,
+    "source": "constructed only"
+  }
+}
