@@ -1,0 +1,112 @@
+{
+  "scope": "explicit known Q/A frame control source, no learner/oracle, same base/modules and actual code",
+  "source": {
+    "active": 25411,
+    "matched": 25411,
+    "simultaneous": 6801
+  },
+  "best": {
+    "gate": [
+      1,
+      16383
+    ],
+    "bytes": 1002,
+    "paid_exact": [
+      "1260136977693031/2147483648",
+      "2520273955386063/4294967296"
+    ],
+    "paid_gain": [
+      586797.0072166207,
+      586797.007216621
+    ],
+    "sha": "10376136b4ca9de23cbfdae1551f8610848476da9854529eea46d526fb68ad87"
+  },
+  "rows": [
+    {
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 1001,
+      "paid_exact": [
+        "1208117672497733/2147483648",
+        "604058836248867/1073741824"
+      ],
+      "paid_gain": [
+        562573.6305945241,
+        562573.6305945246
+      ],
+      "sha": "6f9473660eeca5ccd2ecfaf7461b0c1fe72908aa74ba77f8317f3fff1e9021ae"
+    },
+    {
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 1001,
+      "paid_exact": [
+        "1259568959292653/2147483648",
+        "2519137918585307/4294967296"
+      ],
+      "paid_gain": [
+        586532.5030370862,
+        586532.5030370865
+      ],
+      "sha": "c21ec5de9b8eb41768c31f19f675efeab44ed01eeed979d96e744dede366a532"
+    },
+    {
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 1002,
+      "paid_exact": [
+        "1260136977693031/2147483648",
+        "2520273955386063/4294967296"
+      ],
+      "paid_gain": [
+        586797.0072166207,
+        586797.007216621
+      ],
+      "sha": "10376136b4ca9de23cbfdae1551f8610848476da9854529eea46d526fb68ad87"
+    },
+    {
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 1001,
+      "paid_exact": [
+        "456464386845121/1073741824",
+        "1825857547380485/4294967296"
+      ],
+      "paid_gain": [
+        425115.58797687385,
+        425115.5879768741
+      ],
+      "sha": "4d7305a0c92965bd7589a8fde820431782adcd0aa4b6b0f086b830fda3bf7e77"
+    }
+  ],
+  "batch": {
+    "candidates": 4,
+    "heads": 1,
+    "ports": 50822,
+    "passive_blocks": 50822,
+    "transfer_blocks": 56,
+    "direct_blocks": 50766,
+    "positions": 1740851,
+    "old_coeffs": 19316083,
+    "inverse_steps": 19385835,
+    "semantic_coeffs": 25411,
+    "propagations": 77077911,
+    "transfer_cells": 1201,
+    "max_frontier": 38,
+    "named_bytes": 10581280,
+    "packet_seconds": 0.030376803,
+    "score_seconds": 12.381444044,
+    "total_seconds": 12.41182132
+  },
+  "ledger_seconds": 7.514514435999445,
+  "prepare_seconds": 21.183806399007153,
+  "seconds": 41.21951388800517
+}

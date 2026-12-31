@@ -1,0 +1,74 @@
+{
+  "learned": {
+    "all": {
+      "active": 49462,
+      "false_active": 23446,
+      "requested": 26016,
+      "active_at_true": 26016,
+      "positive_correct_native": 26016,
+      "certain_correct_native": 17824,
+      "native_mode_lower": 18619,
+      "native_mode_upper": 24640,
+      "mean_correct_native": 0.8161899941216141
+    },
+    "natural": {
+      "active": 2570,
+      "requested": 2570,
+      "active_at_true": 2570,
+      "positive_correct_native": 2570,
+      "certain_correct_native": 0,
+      "native_mode_lower": 795,
+      "native_mode_upper": 1194,
+      "mean_correct_native": 0.23307349691358423
+    },
+    "arithmetic": {
+      "active": 24518,
+      "false_active": 12259,
+      "requested": 12259,
+      "active_at_true": 12259,
+      "positive_correct_native": 12259,
+      "certain_correct_native": 9251,
+      "native_mode_lower": 9251,
+      "native_mode_upper": 12259,
+      "mean_correct_native": 0.8773146259890693
+    },
+    "composition": {
+      "active": 22374,
+      "false_active": 11187,
+      "requested": 11187,
+      "active_at_true": 11187,
+      "positive_correct_native": 11187,
+      "certain_correct_native": 8573,
+      "native_mode_lower": 8573,
+      "native_mode_upper": 11187,
+      "mean_correct_native": 0.8831679628139805
+    },
+    "natural_natural": {
+      "requested": 2570,
+      "active_at_true": 2570,
+      "positive_correct_native": 2570,
+      "certain_correct_native": 0,
+      "native_mode_lower": 795,
+      "native_mode_upper": 1194,
+      "mean_correct_native": 0.23307349691358423
+    },
+    "arithmetic_arithmetic": {
+      "requested": 12259,
+      "active_at_true": 12259,
+      "positive_correct_native": 12259,
+      "certain_correct_native": 9251,
+      "native_mode_lower": 9251,
+      "native_mode_upper": 12259,
+      "mean_correct_native": 0.8773146259890693
+    },
+    "composition_composition": {
+      "requested": 11187,
+      "active_at_true": 11187,
+      "positive_correct_native": 11187,
+      "certain_correct_native": 8573,
+      "native_mode_lower": 8573,
+      "native_mode_upper": 11187,
+      "mean_correct_native": 0.8831679628139805
+    }
+  }
+}

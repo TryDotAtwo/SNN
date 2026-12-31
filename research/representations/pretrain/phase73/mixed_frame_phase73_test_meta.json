@@ -1,0 +1,51 @@
+{
+  "scope": "new independently generated official arithmetic samples, official CLUTRR built-in template shift (AMT URL unavailable), different public-domain raw text; evaluator-only unannotated tape",
+  "raw_bytes": 339119,
+  "raw_sha": "6213a2cfa1b081a13fb5397175cd284078848701f9a542a94ad7a7bbd23b6fb4",
+  "domains": {
+    "arithmetic": {
+      "bytes": 84790,
+      "chunks": 2000,
+      "strata": {
+        "test": 1000,
+        "extra": 1000
+      }
+    },
+    "composition": {
+      "bytes": 84786,
+      "chunks": 1542,
+      "strata": {
+        "test": 771,
+        "extra": 771
+      }
+    },
+    "natural": {
+      "bytes": 84753,
+      "chunks": 718,
+      "strata": {
+        "default_template_length_2": 359,
+        "default_template_length_3": 359
+      }
+    },
+    "text": {
+      "bytes": 84790,
+      "chunks": 736,
+      "strata": {
+        "plain_public_domain": 736
+      }
+    }
+  },
+  "cap_per_domain": 84790,
+  "attempts": [
+    1000,
+    1000,
+    1000,
+    1000,
+    501,
+    500
+  ],
+  "text_source": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+  "text_sha": "2d5bb2ad5f422765e714617e21fa31bbaf8958aa79682c86fca6660fcc5d1b2b",
+  "oracle_sha": "c4c8449103ad34faad5c2dd1b899207573e7ca6ec2dd6363a68cd5a5077630b5",
+  "prior_data_not_reused": true
+}

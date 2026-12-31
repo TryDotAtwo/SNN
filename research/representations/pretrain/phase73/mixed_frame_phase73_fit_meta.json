@@ -1,0 +1,30 @@
+{
+  "scope": "unannotated artificial source mixture, original bytes, prior learned module transfer, no heldout",
+  "raw_bytes": 1740851,
+  "raw_sha": "0d776cd6518328ef3b7f4098ab980b56271ce78d4401e02366b857cfe4b16960",
+  "cap_per_domain": 435216,
+  "domains": {
+    "arithmetic": {
+      "source_sha": "7bd37d1c22738cfa86088f92021251191b4f7ec8406bf64e984500f978d72652",
+      "offered_bytes": 435215,
+      "chunks": 12259
+    },
+    "composition": {
+      "source_sha": "abbeca33914e209820db290ea34f0cf8676c90be6ffc95693dd034f45dd1f9fb",
+      "offered_bytes": 435216,
+      "chunks": 11187
+    },
+    "natural": {
+      "source_sha": "79d3fb236d3b2cacfaa751573309309d59aadd76a24c8c153d357dd9504481b3",
+      "offered_bytes": 435204,
+      "chunks": 2570
+    },
+    "text": {
+      "source_sha": "53ebfcbc85db1181bc5f15edfb00682148080ec846714f28e66431bda55f6b46",
+      "offered_bytes": 435216,
+      "chunks": 763
+    }
+  },
+  "source_chunks": 26779,
+  "oracle_sha": "76df7d9b27e44792197d2eb9a740a377dc1d456b0ff610c4620208e952438178"
+}
