@@ -1,0 +1,1 @@
+{"type": "EVAL", "size": 65536, "wire": 9235, "bpb": 3.9677850350903037, "nll_bits": 260032.76005967814, "oov": 6, "exact_counter": {"dot_fp32_exact": 1024, "partition_i64_rows": 65536}, "sec": 0.8066057199994248, "peak_rss_kb": 27596, "sha256": "17cb9dad6cc6c06ca27064d631279d4a52bd59390567240d800ee8379e1852c8"}

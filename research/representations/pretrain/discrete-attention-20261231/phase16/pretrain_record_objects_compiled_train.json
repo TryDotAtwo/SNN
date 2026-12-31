@@ -1,0 +1,55 @@
+{
+  "checks": [
+    [
+      75,
+      false,
+      4603,
+      0,
+      0,
+      0
+    ],
+    [
+      91,
+      false,
+      4603,
+      0,
+      0,
+      0
+    ],
+    [
+      91,
+      true,
+      4603,
+      0,
+      0,
+      0
+    ]
+  ],
+  "paired_chronological": [
+    {
+      "head_bytes": 75,
+      "bytes": 149052,
+      "docs": 30,
+      "max_perdoc_log_law_delta": 0,
+      "ref_cpu_wall": 76.3316349630004,
+      "compiler_cpu_wall": 90.2976815879997,
+      "ref_peak_cells": 3869,
+      "compiled_peak_cells": 11,
+      "ref_address_field_writes": 350262,
+      "compiled_address_field_writes": 16697
+    },
+    {
+      "head_bytes": 91,
+      "bytes": 149052,
+      "docs": 30,
+      "max_perdoc_log_law_delta": 0,
+      "ref_cpu_wall": 58.648648288000004,
+      "compiler_cpu_wall": 46.55925015699995,
+      "ref_peak_cells": 3869,
+      "compiled_peak_cells": 180,
+      "ref_address_field_writes": 350262,
+      "compiled_address_field_writes": 23241
+    }
+  ],
+  "process_peak_kib_including_fit_and_both_runtimes": 64020
+}

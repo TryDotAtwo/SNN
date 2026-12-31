@@ -1,0 +1,157 @@
+{
+  "arms": [
+    {
+      "background": "common",
+      "arm": "off",
+      "a": 0,
+      "b": 0,
+      "order": 0,
+      "wire_bytes": 977004,
+      "wire_sha256": "0c09c0b5eeba64bf0deec3950832d504105d632730682b3aa5cc0ffb6f800427",
+      "train_base_nll": {
+        "0": 3769921.471242322,
+        "1": 87573.64780601411,
+        "2": 317204.0871662733
+      },
+      "train_gain": 0.0,
+      "train_events": 0,
+      "priced_train_nll": 9592359.750180919
+    },
+    {
+      "background": "common",
+      "arm": "arithmetic",
+      "a": 256,
+      "b": 0,
+      "order": 0,
+      "wire_bytes": 978355,
+      "wire_sha256": "810f8805793786bcf2553b16e82beaffc8fa63d3fbef6d7e97b55b0d741860f3",
+      "train_base_nll": {
+        "0": 3769921.471242322,
+        "1": 87573.64780601411,
+        "2": 317204.0871662733
+      },
+      "train_gain": 186209.3469131856,
+      "train_events": 68522,
+      "priced_train_nll": 9413641.937995227
+    },
+    {
+      "background": "common",
+      "arm": "object",
+      "a": 0,
+      "b": 256,
+      "order": 0,
+      "wire_bytes": 977148,
+      "wire_sha256": "8da72c05bd971748a54bea82ac4d6af5c2862db979a7094e8e05928d8032a6af",
+      "train_base_nll": {
+        "0": 3769921.471242322,
+        "1": 87573.64780601411,
+        "2": 317204.0871662733
+      },
+      "train_gain": 7014.151223894691,
+      "train_events": 9793,
+      "priced_train_nll": 9586144.10450903
+    },
+    {
+      "background": "common",
+      "arm": "both",
+      "a": 256,
+      "b": 256,
+      "order": 1,
+      "wire_bytes": 978499,
+      "wire_sha256": "4c63e2d633e3d8482614e72466a48e1b0195e8677b462958226e811b81d5b198",
+      "train_base_nll": {
+        "0": 3769921.471242322,
+        "1": 87573.64780601411,
+        "2": 317204.0871662733
+      },
+      "train_gain": 193223.49813708029,
+      "train_events": 78315,
+      "priced_train_nll": 9407426.292323336
+    },
+    {
+      "background": "universal",
+      "arm": "off",
+      "a": 0,
+      "b": 0,
+      "order": 0,
+      "wire_bytes": 1126420,
+      "wire_sha256": "54d81cb0d357dc8d0b1a82f58d795fa05763547451ef612b8a5a6dc070888ce7",
+      "train_base_nll": {
+        "0": 3742747.243025307,
+        "1": 70712.34447921996,
+        "2": 242443.87127576373
+      },
+      "train_gain": 0.0,
+      "train_events": 0,
+      "priced_train_nll": 10302102.23579096
+    },
+    {
+      "background": "universal",
+      "arm": "arithmetic",
+      "a": 256,
+      "b": 0,
+      "order": 0,
+      "wire_bytes": 1127771,
+      "wire_sha256": "2a46c3947e53c3403b82e89c2862680d31d16decc21db3735961a07a79298164",
+      "train_base_nll": {
+        "0": 3742747.243025307,
+        "1": 70712.34447921996,
+        "2": 242443.87127576373
+      },
+      "train_gain": 186141.79750077793,
+      "train_events": 68522,
+      "priced_train_nll": 10123451.973017674
+    },
+    {
+      "background": "universal",
+      "arm": "object",
+      "a": 0,
+      "b": 256,
+      "order": 0,
+      "wire_bytes": 1126564,
+      "wire_sha256": "2ff8620e8a759880137b6595c9286c9cb69acff5255fbeb388bfad4b9a836f67",
+      "train_base_nll": {
+        "0": 3742747.243025307,
+        "1": 70712.34447921996,
+        "2": 242443.87127576373
+      },
+      "train_gain": 6336.527159100236,
+      "train_events": 9793,
+      "priced_train_nll": 10296564.214183863
+    },
+    {
+      "background": "universal",
+      "arm": "both",
+      "a": 256,
+      "b": 256,
+      "order": 1,
+      "wire_bytes": 1127915,
+      "wire_sha256": "7b3749339aee7aa61fed59d91993fae41fe05d32c89da9c3604703be8354f69e",
+      "train_base_nll": {
+        "0": 3742747.243025307,
+        "1": 70712.34447921996,
+        "2": 242443.87127576373
+      },
+      "train_gain": 192478.32465987816,
+      "train_events": 78315,
+      "priced_train_nll": 10117913.951410577
+    }
+  ],
+  "winner": {
+    "background": "common",
+    "arm": "both",
+    "a": 256,
+    "b": 256,
+    "order": 1,
+    "wire_bytes": 978499,
+    "wire_sha256": "4c63e2d633e3d8482614e72466a48e1b0195e8677b462958226e811b81d5b198",
+    "train_base_nll": {
+      "0": 3769921.471242322,
+      "1": 87573.64780601411,
+      "2": 317204.0871662733
+    },
+    "train_gain": 193223.49813708029,
+    "train_events": 78315,
+    "priced_train_nll": 9407426.292323336
+  }
+}

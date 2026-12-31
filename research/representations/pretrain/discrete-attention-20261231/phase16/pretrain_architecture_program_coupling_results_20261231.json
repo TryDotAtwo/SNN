@@ -1,0 +1,41 @@
+{
+  "pages": 16,
+  "active_both": 16,
+  "priors": [
+    [
+      9,
+      17
+    ],
+    [
+      47,
+      85
+    ]
+  ],
+  "feasible_covariance": [
+    [
+      -304,
+      1445
+    ],
+    [
+      342,
+      1445
+    ]
+  ],
+  "opt_cov_interval": [
+    [
+      -154124979,
+      3030384640
+    ],
+    [
+      -616499593,
+      12121538560
+    ]
+  ],
+  "gain_lower_nats": 0.23155144141910544,
+  "gain_upper_nats": 0.23155209839960286,
+  "iterations": 24,
+  "gain_ge_one_bit_cert": false,
+  "gain_lt_one_bit_cert": true,
+  "source_blind_nats_upper": 12.060348838022083,
+  "evidence_dependent_tangent_upper_nats": 1.8892220281317773
+}

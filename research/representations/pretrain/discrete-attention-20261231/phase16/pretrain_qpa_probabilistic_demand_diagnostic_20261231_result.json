@@ -1,0 +1,145 @@
+{
+  "policy_sha256": "4400e18115198ee8ef1a415e7a48ee98485cbce27fd12ead55249537d151e70a",
+  "policy_bytes": 300554,
+  "question_sha256": "3f23a7d4df7cb484dc2414bb2632f29e51a580a202d5968f1dbca00ed0f210bc",
+  "scope": "First admitted FIT question in source order; exact frozen native law; no model fit/test; no answer used for resource/selection.",
+  "source_s": 2.03336765900076,
+  "common_plan_s": 0.000838236000163306,
+  "greedy_s": 0.005536500000744127,
+  "greedy_defined": true,
+  "greedy_correct": false,
+  "deadline_seconds_per_backend": 30,
+  "resource_limits": {
+    "feature_action": 2018,
+    "control_action": 25,
+    "native_apply": 90000,
+    "reference_reveal": 91950,
+    "joint_record": 181950,
+    "cache_records": 90000
+  },
+  "budget_rationale": "Complete chronological one-operation native support envelope from actual model alphabet/reference support, separate explicit CPU deadline; full horizon retained, unresolved mass not failure.",
+  "common_completed_schedules_exact_equal": 2,
+  "common_partial_vs_complete_bound_controls": 0,
+  "input": {
+    "question_numeric_refs": 2,
+    "distinct_static_values": 150,
+    "op_actions": 5,
+    "literal_actions": 150,
+    "maxsteps": 14
+  },
+  "backends": {
+    "forward": {
+      "wall_s": 0.9109234469997318,
+      "known_valid": {
+        "exact": "27/319",
+        "decimal": 0.08463949843260188
+      },
+      "known_fail": {
+        "exact": "0",
+        "decimal": 0
+      },
+      "unknown": {
+        "exact": "292/319",
+        "decimal": 0.9153605015673981
+      },
+      "target_lower": {
+        "exact": "1523941/5011665450",
+        "decimal": 0.00030407875689308033
+      },
+      "target_upper": {
+        "exact": "417182231/455605950",
+        "decimal": 0.9156645803242912
+      },
+      "valid_map_correct": false,
+      "valid_map_certified": false,
+      "valid_map_lower": {
+        "exact": "1093889/99240900",
+        "decimal": 0.011022562270193036
+      },
+      "valid_map_upper": {
+        "exact": "91935089/99240900",
+        "decimal": 0.9263830638375912
+      },
+      "full_map_is_fail": false,
+      "full_map_certified": false,
+      "distinct_known_values": 3540,
+      "complete": false,
+      "full_schedules": 2,
+      "partial_schedules": 1,
+      "expanded_prefixes": 3,
+      "exhausted": "native_apply",
+      "work": {
+        "feature_action": 1091,
+        "control_action": 15,
+        "reference_reveal": 5044,
+        "native_apply": 90000
+      },
+      "feature_action_evals": 1091,
+      "op_compiles": 3,
+      "ref_compiles": 7,
+      "schedule_depths": [
+        0,
+        1,
+        2
+      ]
+    },
+    "subset": {
+      "wall_s": 1.4157771199998024,
+      "known_valid": {
+        "exact": "4789/55825",
+        "decimal": 0.08578593819973131
+      },
+      "known_fail": {
+        "exact": "0",
+        "decimal": 0
+      },
+      "unknown": {
+        "exact": "51036/55825",
+        "decimal": 0.9142140618002687
+      },
+      "target_lower": {
+        "exact": "268233547/877041453750",
+        "decimal": 0.0003058390750552365
+      },
+      "target_upper": {
+        "exact": "802071863347/877041453750",
+        "decimal": 0.914519900875324
+      },
+      "valid_map_correct": false,
+      "valid_map_certified": false,
+      "valid_map_lower": {
+        "exact": "196300463/17367157500",
+        "decimal": 0.011302970160776166
+      },
+      "valid_map_upper": {
+        "exact": "16073600063/17367157500",
+        "decimal": 0.9255170319610448
+      },
+      "full_map_is_fail": false,
+      "full_map_certified": false,
+      "distinct_known_values": 3540,
+      "complete": false,
+      "full_schedules": 2,
+      "partial_schedules": 1,
+      "expanded_prefixes": 3,
+      "exhausted": "native_apply",
+      "work": {
+        "feature_action": 1091,
+        "control_action": 15,
+        "reference_reveal": 45617,
+        "joint_record": 90001,
+        "native_apply": 90000
+      },
+      "feature_action_evals": 1091,
+      "op_compiles": 3,
+      "ref_compiles": 7,
+      "schedule_depths": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "rss_kib": 86552,
+  "whole_wall_s": 4.455429732999619
+}

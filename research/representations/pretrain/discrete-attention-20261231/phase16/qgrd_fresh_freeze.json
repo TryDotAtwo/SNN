@@ -1,0 +1,20 @@
+{
+  "plateau": {
+    "sha256": "67baac47d07f4630747cc02347f6c8b0878c1f7eb1c1033268b3f82d6afba8d5",
+    "bytes": 9235,
+    "train_bpb": 4.753935528868203,
+    "updates": 196
+  },
+  "exact": {
+    "sha256": "67baac47d07f4630747cc02347f6c8b0878c1f7eb1c1033268b3f82d6afba8d5",
+    "bytes": 9235,
+    "train_bpb": 4.753935528868203,
+    "updates": 186
+  },
+  "ste": {
+    "sha256": "17cb9dad6cc6c06ca27064d631279d4a52bd59390567240d800ee8379e1852c8",
+    "bytes": 9235,
+    "train_bpb": 3.954599837621396,
+    "updates": 658
+  }
+}

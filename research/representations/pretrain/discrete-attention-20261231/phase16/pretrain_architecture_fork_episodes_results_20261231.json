@@ -1,0 +1,222 @@
+{
+  "finite_checks": {
+    "whole_stream_cases": 9,
+    "normalized_full_vectors": 270,
+    "worst_log_discrepancy": 3.552713678800501e-14,
+    "grid_rate_cases": 5
+  },
+  "result": {
+    "Shakespeare": {
+      "name": "Shakespeare",
+      "previously_used_eval": true,
+      "bytes": 65536,
+      "sha": "785369eea47842b9b7ea68554df50622c6c3b9525b18b76e6ee251e6d15a8f16",
+      "preparation_and_checks_seconds": 3.8104596260000108,
+      "comparisons": {
+        "fixed": {
+          "score": {
+            "nats": 181124.59565391074,
+            "bpb": 3.9872368764177817,
+            "gain_vs_native": 0,
+            "group_gains": {},
+            "group_episodes": {}
+          },
+          "online": {
+            "nll": 181124.59565391074,
+            "prefixes": 65536,
+            "active_two_distinct_states": 0,
+            "peak_stored_posterior_payload_bits": 0,
+            "peak_persisted_groups": 0
+          },
+          "forced_fresh": 0
+        },
+        "fresh": {
+          "score": {
+            "nats": 180678.48354025936,
+            "bpb": 3.9774162628001464,
+            "gain_vs_native": 446.1121136513892,
+            "group_gains": {
+              "72": 56.853063767378984,
+              "80": -21.416747612005732,
+              "98": 19.39209116471383,
+              "99": 79.0871099175765,
+              "112": 60.23855960692236,
+              "113": 67.30778180584709,
+              "115": 70.14575136689506,
+              "117": 114.50450363406108
+            },
+            "group_episodes": {
+              "72": 194,
+              "80": 27,
+              "98": 668,
+              "99": 900,
+              "112": 585,
+              "113": 62,
+              "115": 2893,
+              "117": 1493
+            }
+          },
+          "online": {
+            "nll": 180678.48354026314,
+            "prefixes": 65536,
+            "active_two_distinct_states": 9418,
+            "peak_stored_posterior_payload_bits": 0,
+            "peak_persisted_groups": 0
+          },
+          "forced_fresh": 446.1121136513892
+        },
+        "shared": {
+          "score": {
+            "nats": 181124.59565391074,
+            "bpb": 3.9872368764177817,
+            "gain_vs_native": 0,
+            "group_gains": {},
+            "group_episodes": {}
+          },
+          "online": {
+            "nll": 181124.59565391074,
+            "prefixes": 65536,
+            "active_two_distinct_states": 0,
+            "peak_stored_posterior_payload_bits": 0,
+            "peak_persisted_groups": 0
+          },
+          "forced_fresh": 0
+        },
+        "joint": {
+          "score": {
+            "nats": 180678.48354025936,
+            "bpb": 3.9774162628001464,
+            "gain_vs_native": 446.1121136513892,
+            "group_gains": {
+              "72": 56.853063767378984,
+              "80": -21.416747612005732,
+              "98": 19.39209116471383,
+              "99": 79.0871099175765,
+              "112": 60.23855960692236,
+              "113": 67.30778180584709,
+              "115": 70.14575136689506,
+              "117": 114.50450363406108
+            },
+            "group_episodes": {
+              "72": 194,
+              "80": 27,
+              "98": 668,
+              "99": 900,
+              "112": 585,
+              "113": 62,
+              "115": 2893,
+              "117": 1493
+            }
+          },
+          "online": {
+            "nll": 180678.48354026314,
+            "prefixes": 65536,
+            "active_two_distinct_states": 9418,
+            "peak_stored_posterior_payload_bits": 0,
+            "peak_persisted_groups": 0
+          },
+          "forced_fresh": 446.1121136513892
+        }
+      }
+    },
+    "Wiki": {
+      "name": "Wiki",
+      "previously_used_eval": true,
+      "bytes": 65536,
+      "sha": "22be9d2bd7365147c1e1a183681177a727a60b99c206d906bf93438d2dbecad7",
+      "preparation_and_checks_seconds": 3.863972516999638,
+      "comparisons": {
+        "fixed": {
+          "score": {
+            "nats": 158895.9669512811,
+            "bpb": 3.497900749784391,
+            "gain_vs_native": 0,
+            "group_gains": {},
+            "group_episodes": {}
+          },
+          "online": {
+            "nll": 158895.9669512811,
+            "prefixes": 65536,
+            "active_two_distinct_states": 0,
+            "peak_stored_posterior_payload_bits": 0,
+            "peak_persisted_groups": 0
+          },
+          "forced_fresh": 0
+        },
+        "fresh": {
+          "score": {
+            "nats": 158551.9352391995,
+            "bpb": 3.490327311598834,
+            "gain_vs_native": 344.03171208161723,
+            "group_gains": {
+              "32": 164.93068247689652,
+              "67": 122.93914370000579,
+              "87": 56.16188590471493
+            },
+            "group_episodes": {
+              "32": 12408,
+              "67": 178,
+              "87": 64
+            }
+          },
+          "online": {
+            "nll": 158551.9352392008,
+            "prefixes": 65536,
+            "active_two_distinct_states": 27980,
+            "peak_stored_posterior_payload_bits": 0,
+            "peak_persisted_groups": 0
+          },
+          "forced_fresh": 344.03171208161723
+        },
+        "shared": {
+          "score": {
+            "nats": 158782.08633459755,
+            "bpb": 3.495393807020983,
+            "gain_vs_native": 113.88061668353137,
+            "group_gains": {
+              "67": 67.04598304374458,
+              "87": 46.83463363978679
+            },
+            "group_episodes": {
+              "67": 178,
+              "87": 64
+            }
+          },
+          "online": {
+            "nll": 158782.08633459764,
+            "prefixes": 65536,
+            "active_two_distinct_states": 444,
+            "peak_stored_posterior_payload_bits": 1011,
+            "peak_persisted_groups": 2
+          },
+          "forced_fresh": 173.00363479156337
+        },
+        "joint": {
+          "score": {
+            "nats": 158561.2624914644,
+            "bpb": 3.490532639671767,
+            "gain_vs_native": 334.70445981668905,
+            "group_gains": {
+              "32": 164.93068247689652,
+              "67": 122.93914370000579,
+              "87": 46.83463363978679
+            },
+            "group_episodes": {
+              "32": 12408,
+              "67": 178,
+              "87": 64
+            }
+          },
+          "online": {
+            "nll": 158561.2624914657,
+            "prefixes": 65536,
+            "active_two_distinct_states": 27980,
+            "peak_stored_posterior_payload_bits": 480,
+            "peak_persisted_groups": 1
+          },
+          "forced_fresh": 342.15355511368534
+        }
+      }
+    }
+  }
+}
