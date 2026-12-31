@@ -1,0 +1,114 @@
+{
+  "all_candidates": [
+    {
+      "v": -7,
+      "active_rows": 5697,
+      "gain_bits": -24.734037959948182,
+      "exact_vs_old": -1,
+      "score_sha": "1374a776ae29e44c4a1abc4343beacbaf39e3c07f70f950a76b680a71874e076"
+    },
+    {
+      "v": -6,
+      "active_rows": 3962,
+      "gain_bits": 4.8451904123649,
+      "exact_vs_old": 1,
+      "score_sha": "17fb71cd03e2703fc2a9ea4223c7a723c5d7dd5e06170f77662c78760e6045e4"
+    },
+    {
+      "v": -5,
+      "active_rows": 3402,
+      "gain_bits": 2.4680697531439364,
+      "exact_vs_old": 1,
+      "score_sha": "3e662bf3f7b04e351398db3983e31b66a35bc727686a86f57357b1e1c2ec13d6"
+    },
+    {
+      "v": -4,
+      "active_rows": 2910,
+      "gain_bits": 4.735032739583403,
+      "exact_vs_old": 1,
+      "score_sha": "78f76392369cceed30758a26b85f4aa9bafd26fe8c98670297dbd7bfdc3f694a"
+    },
+    {
+      "v": -3,
+      "active_rows": 2911,
+      "gain_bits": 4.456624683458358,
+      "exact_vs_old": 1,
+      "score_sha": "105233062c0fb22ccaa2f17774fea77911e1d6d3ce961546fe6f46f9c426a0ab"
+    },
+    {
+      "v": -2,
+      "active_rows": 2869,
+      "gain_bits": 7.925153494812548,
+      "exact_vs_old": 1,
+      "score_sha": "daf14208a339d1d43f94cf7b96bfdef4c0558c888a403e3564b5eea6a58069ba"
+    },
+    {
+      "v": -1,
+      "active_rows": 1023,
+      "gain_bits": 12.993043602444232,
+      "exact_vs_old": 1,
+      "score_sha": "59fcf96fa1750a34ffffedf12559285c3065f6b58de4988e6c87a3a0f844584a"
+    },
+    {
+      "v": 1,
+      "active_rows": 960,
+      "gain_bits": 9.061821984592825,
+      "exact_vs_old": 1,
+      "score_sha": "6b19f32c169fc2a62e48093d40218973629cfe4703cbff4fa286f155a70deae2"
+    },
+    {
+      "v": 2,
+      "active_rows": 3405,
+      "gain_bits": -5.701499434188008,
+      "exact_vs_old": -1,
+      "score_sha": "705111ed9691ad1480e358958d7df75cca564d479718b03a46d77eb507200db0"
+    },
+    {
+      "v": 3,
+      "active_rows": 31573,
+      "gain_bits": 29.4865120803006,
+      "exact_vs_old": 1,
+      "score_sha": "3165b349ec10df8f144201a044206b5ebe01fc37741b3c88db4ef2adbd1a589d"
+    },
+    {
+      "v": 4,
+      "active_rows": 154197,
+      "gain_bits": 38.2675027390942,
+      "exact_vs_old": 1,
+      "score_sha": "2e364ec93defa296ac6317cde03e5e7dbde5acd1d466388d105b905177ae07eb"
+    },
+    {
+      "v": 5,
+      "active_rows": 154265,
+      "gain_bits": 37.511613751295954,
+      "exact_vs_old": 1,
+      "score_sha": "b78360f1438d057c12d7e7be4924877f59b9e987245316d0d7df748ad33a81a7"
+    },
+    {
+      "v": 6,
+      "active_rows": 154293,
+      "gain_bits": 36.01945565780625,
+      "exact_vs_old": 1,
+      "score_sha": "d1bcf90c72b8251e825c54cc23fc5605c17fb9ed4107ce4ee23c12c356695232"
+    },
+    {
+      "v": 7,
+      "active_rows": 154333,
+      "gain_bits": 37.99161924235523,
+      "exact_vs_old": 1,
+      "score_sha": "30e9039bf0bc72b9692b20db9539320e80837a135e5e608a76248b98084aa5a5"
+    }
+  ],
+  "candidates": 14,
+  "ungrouped_active": 675800,
+  "unique_transitions": 87242,
+  "group_seconds": 0.9985238619919983,
+  "transition_seconds": 1.1518853580018913,
+  "score_update_seconds": 3.6267343040053674,
+  "baseline_seconds": 12.239792995002063,
+  "pre_direct_seconds": 19.04525158799879,
+  "complete_seconds": 24.723177603002114,
+  "best_v": 4,
+  "exact_chosen_direct_parity": true,
+  "prior_display_and_sign_parity_all": true
+}

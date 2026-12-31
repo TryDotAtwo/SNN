@@ -1,0 +1,16 @@
+{
+  "checks": 778,
+  "synthetic_trace_events": 100,
+  "vocabulary": 24,
+  "max_live_rank": 24,
+  "max_posterior_support": 24,
+  "explicit_state_reference_entries": 300,
+  "rank_name_entries": 24,
+  "rank_teacher_seconds": 0.13907823100089445,
+  "explicit_teacher_seconds": 0.1437661140007549,
+  "nextlaw_direct_seconds": 0.025104278000071645,
+  "nextlaw_compiled_seconds_including_prep": 0.004549729001155356,
+  "final_posterior_max_bits": 820,
+  "compiled_correction_entries": 24,
+  "compiled_trie_nodes": 25
+}

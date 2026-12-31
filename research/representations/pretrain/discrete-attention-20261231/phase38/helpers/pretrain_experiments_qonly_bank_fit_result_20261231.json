@@ -1,0 +1,73 @@
+{
+ "scope": "existing nested QPA FIT only, full raw answer stopped likelihood and free output; no diagnostic",
+ "membership": {
+  "official_train_rows": 7473,
+  "eligible": 4844,
+  "distinct_normalized_questions": 4844,
+  "repeated_normalized_groups": 0,
+  "repeated_normalized_rows": 0
+ },
+ "acquired": {
+  "arithmetic_ids": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "arithmetic_names": [
+   "add",
+   "sub",
+   "mul",
+   "div"
+  ],
+  "grammar_bytes": 1267,
+  "precedence_bytes": 54
+ },
+ "prior_support_s": 28.84460727500118,
+ "total_cap": 321.9534518579999,
+ "free_reserve": 90,
+ "module_cap": 300554,
+ "library": {
+  "done": 4844,
+  "all_native_witnesses": 4456,
+  "recurrent_native": 885,
+  "max_native_atoms": 9,
+  "counts": {
+   "native": 885,
+   "copy": 9470,
+   "literal": 56387
+  },
+  "wall": 26.66709364399867,
+  "closure_stats": {
+   "queue_pops": 59558,
+   "semantic_applications": 3697576,
+   "aligned_combinations": 1526845,
+   "strict_improvements": 57273
+  }
+ },
+ "base": {
+  "order": 5,
+  "bytes": 1412192,
+  "sha": "4b4972bb44978492daa72e93185f123514d69975817749125c51057aea1b5845",
+  "wall": 4.782770324000012,
+  "contexts": 259399
+ },
+ "score_compile": {
+  "done": 712,
+  "wall": 200.27948283099977,
+  "base_nll": 186612.961363982,
+  "stats": {
+   "source_semantic_dag_nodes": 645072,
+   "matched_atom_cache": 1105088,
+   "prefix_sequence_cache": 2481157
+  },
+  "positive_cells": {
+   "native": 28270,
+   "copy": 416236,
+   "literal": 1162138
+  }
+ },
+ "status": "common exact source matrix unresolved",
+ "wall": 232.12520163900263,
+ "peak_rss_kib": 846620
+}

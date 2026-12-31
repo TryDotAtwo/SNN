@@ -1,0 +1,270 @@
+{
+ "scope": "compiler-only actual same FIT preflight; conditional full exact-paid learning only if cost fits",
+ "membership": {
+  "official_train_rows": 7473,
+  "eligible": 4844,
+  "distinct_normalized_questions": 4844,
+  "repeated_normalized_groups": 0,
+  "repeated_normalized_rows": 0
+ },
+ "acquired": {
+  "arithmetic_ids": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "arithmetic_names": [
+   "add",
+   "sub",
+   "mul",
+   "div"
+  ],
+  "grammar_bytes": 1267,
+  "precedence_bytes": 54
+ },
+ "old_exact_bank_s": 232.12520163900263,
+ "old_support_s": 28.84460727500118,
+ "new_cap": 321.9534518579999,
+ "free_reserve": 90,
+ "module_cap": 300554,
+ "library": {
+  "done": 4844,
+  "all_native_witnesses": 4456,
+  "recurrent_native": 885,
+  "max_native_atoms": 9,
+  "counts": {
+   "native": 885,
+   "copy": 9470,
+   "literal": 56387
+  },
+  "wall": 41.282629669000016,
+  "closure_stats": {
+   "queue_pops": 59558,
+   "semantic_applications": 3697576,
+   "aligned_combinations": 1526845,
+   "strict_improvements": 57273
+  }
+ },
+ "base": {
+  "bytes": 1412192,
+  "sha": "4b4972bb44978492daa72e93185f123514d69975817749125c51057aea1b5845",
+  "wall": 4.7620843130025605
+ },
+ "features": 24760,
+ "preflight": [
+  {
+   "start": 0,
+   "end": 484,
+   "wall": 10.572724358000414,
+   "base_nll": 127317.64058282359,
+   "stats": {
+    "copy_edges": 435934,
+    "literal_edges": 1083452,
+    "matched_patterns": 7047,
+    "native_dag_nodes": 438504
+   },
+   "positive": {
+    "native": 20063,
+    "copy": 290871,
+    "literal": 789396
+   },
+   "payload": {
+    "native": 240756,
+    "copy": 3490452,
+    "literal": 9472752
+   }
+  },
+  {
+   "start": 484,
+   "end": 712,
+   "wall": 5.151959193000948,
+   "base_nll": 59295.320781158494,
+   "stats": {
+    "copy_edges": 186257,
+    "literal_edges": 509488,
+    "matched_patterns": 3321,
+    "native_dag_nodes": 206568
+   },
+   "positive": {
+    "native": 28270,
+    "copy": 416236,
+    "literal": 1162138
+   },
+   "payload": {
+    "native": 339240,
+    "copy": 4994832,
+    "literal": 13945656
+   }
+  }
+ ],
+ "forecast": {
+  "max_observed_sec_per_row": 0.02259631225000416,
+  "remaining_source_s": 93.3679622170172,
+  "source_ratio_speedup_old": 12.736630418120292,
+  "after_source_remaining": 74.20862633598459,
+  "full_proposal_s": 38.16409260518429,
+  "one_exact_replay_per_arm_s": 1.3660092245852742,
+  "projected_remaining_fit_s": 132.89806404678674,
+  "actual_remaining_fit_s": 161.7652707060006
+ },
+ "proposal_pilot": {
+  "native": {
+   "providers_done": 885,
+   "total": 885,
+   "proposals": 642,
+   "gates_scored": 533356,
+   "wall": 1.3240264029991522
+  },
+  "copy": {
+   "providers_done": 9470,
+   "total": 9470,
+   "proposals": 34,
+   "gates_scored": 125079,
+   "wall": 0.3911588019982446
+  },
+  "literal": {
+   "providers_done": 56387,
+   "total": 56387,
+   "proposals": 1128,
+   "gates_scored": 1361950,
+   "wall": 3.8944006609999633
+  }
+ },
+ "replay_pilot": {
+  "native": {
+   "provider": 8,
+   "positive_in_prefix": 245,
+   "done": 712,
+   "max_display_log_difference": 1.6275869541004795e-13,
+   "wall": 0.040048718998150434
+  },
+  "copy": {
+   "provider": 0,
+   "positive_in_prefix": 681,
+   "done": 712,
+   "max_display_log_difference": 1.3677947663381929e-13,
+   "wall": 0.07511630999943009
+  },
+  "literal": {
+   "provider": 1,
+   "positive_in_prefix": 660,
+   "done": 712,
+   "max_display_log_difference": 1.9317880628477724e-13,
+   "wall": 0.0856191509992641
+  }
+ },
+ "remaining_compile": {
+  "start": 712,
+  "end": 4844,
+  "wall": 83.37100176400054,
+  "base_nll": 1085762.4706174366,
+  "stats": {
+   "copy_edges": 3691285,
+   "literal_edges": 9462280,
+   "matched_patterns": 61130,
+   "native_dag_nodes": 3743592
+  },
+  "positive": {
+   "native": 204403,
+   "copy": 2912816,
+   "literal": 8088179
+  },
+  "payload": {
+   "native": 2452836,
+   "copy": 34953792,
+   "literal": 97058148
+  }
+ },
+ "base_nll": 1272375.4319814187,
+ "proposal": {
+  "native": {
+   "providers_done": 885,
+   "total": 885,
+   "proposals": 1258,
+   "gates_scored": 3663349,
+   "wall": 9.707689031001792
+  },
+  "copy": {
+   "providers_done": 9470,
+   "total": 9470,
+   "proposals": 150,
+   "gates_scored": 1033704,
+   "wall": 3.700361908002378
+  },
+  "literal": {
+   "providers_done": 56387,
+   "total": 56387,
+   "proposals": 3988,
+   "gates_scored": 11940384,
+   "wall": 40.79377534499872
+  }
+ },
+ "train": {
+  "native": {
+   "components": 0,
+   "module_bytes": 7,
+   "complete_bytes": 1412211,
+   "extra_bytes": 0,
+   "sha": "d7ef7836453deb6d65efba5ca094499f91749e8ec1477d3490805503cfc66775",
+   "gross_gain_nats": 0,
+   "paid_gain_nats": 0,
+   "exact_paid_sign": 0,
+   "attempts": {
+    "proposals": 1258,
+    "surrogate_not_admitted": 925
+   },
+   "accept": [],
+   "processed_proposals": 1258,
+   "proposal_count": 1258,
+   "train_wall": 1.8486563599071815,
+   "full_nll": 1272375.4319814187
+  },
+  "copy": {
+   "components": 0,
+   "module_bytes": 7,
+   "complete_bytes": 1412211,
+   "extra_bytes": 0,
+   "sha": "d7ef7836453deb6d65efba5ca094499f91749e8ec1477d3490805503cfc66775",
+   "gross_gain_nats": 0,
+   "paid_gain_nats": 0,
+   "exact_paid_sign": 0,
+   "attempts": {
+    "proposals": 150,
+    "surrogate_not_admitted": 101
+   },
+   "accept": [],
+   "processed_proposals": 150,
+   "proposal_count": 150,
+   "train_wall": 0.18559331402138923,
+   "full_nll": 1272375.4319814187
+  },
+  "literal": {
+   "components": 0,
+   "module_bytes": 7,
+   "complete_bytes": 1412211,
+   "extra_bytes": 0,
+   "sha": "d7ef7836453deb6d65efba5ca094499f91749e8ec1477d3490805503cfc66775",
+   "gross_gain_nats": 0,
+   "paid_gain_nats": 0,
+   "exact_paid_sign": 0,
+   "attempts": {
+    "proposals": 3988,
+    "surrogate_not_admitted": 2306
+   },
+   "accept": [],
+   "processed_proposals": 3988,
+   "proposal_count": 3988,
+   "train_wall": 14.339622738076287,
+   "full_nll": 1272375.4319814187
+  }
+ },
+ "before_free_wall": 224.23326251400067,
+ "free": {
+  "done": 0,
+  "reason": "no paid branch or no time"
+ },
+ "status": "bounded full FIT with exact paid replay and paired free evaluation, no heldout",
+ "wall": 224.2346923619989,
+ "peak_rss_kib": 425332
+}
