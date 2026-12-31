@@ -1,0 +1,11 @@
+{
+  "source_sha256": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9",
+  "body_sha256": "7124fc713f7da52adf8a10fda02eaa9a9a3e1f16cd622e4abe85f9d6e3d97686",
+  "source_bytes": 970611,
+  "body_bytes": 950692,
+  "offsets": [
+    978,
+    951670
+  ],
+  "raw_no_normalization": true
+}

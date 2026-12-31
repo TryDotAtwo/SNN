@@ -1,0 +1,36 @@
+{
+  "brute_all_effect_assignments": 400,
+  "effect_checks": 13140,
+  "random_max_effect_count": 23,
+  "strong_brute_seconds": 2.5584033230006753,
+  "synthesis": {
+    "best": [
+      "78",
+      "78"
+    ],
+    "score": "301/285",
+    "stats": {
+      "capped_frontier": 0,
+      "coarse_bounds": 0,
+      "effects": {
+        "complete": true,
+        "effect_count": 20,
+        "letter_effects": 5,
+        "literal_cap": null,
+        "max_representative": 3,
+        "original_states": 15,
+        "quotient_states": 14,
+        "work": 75
+      },
+      "exact_complete": 40,
+      "nodes": 61,
+      "pruned": 18,
+      "unknown": 0,
+      "wire_cap": null
+    },
+    "status": "optimal_declared",
+    "upper": "301/285"
+  },
+  "synthesis_seconds": 0.9794729870009178,
+  "wire_bytes": 24
+}

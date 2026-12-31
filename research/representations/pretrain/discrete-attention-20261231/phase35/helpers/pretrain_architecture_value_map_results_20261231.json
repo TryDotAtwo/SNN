@@ -1,0 +1,10 @@
+{
+  "checks": 1616,
+  "gain": "9",
+  "individual_wires": [
+    20,
+    20
+  ],
+  "min_nonidentity_onebyte_empty": 7,
+  "shared_map_wire": 24
+}

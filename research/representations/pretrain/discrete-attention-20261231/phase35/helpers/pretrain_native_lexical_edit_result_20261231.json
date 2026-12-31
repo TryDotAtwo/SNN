@@ -1,0 +1,295 @@
+{
+  "generic": {
+    "lu_transpose_controls": 110,
+    "random_chain_cases": 100,
+    "exact_boundary_edits": 400,
+    "nonproductive_union_cases": 301,
+    "support_birth_edits": 232,
+    "work_bound_controls": 400,
+    "symbolic_exact_count_controls": 400,
+    "explicit_singular_birth": true
+  },
+  "union": {
+    "random_union_cases": 14,
+    "exact_candidate_moment_controls": 56,
+    "within_shape_support_birth_candidates": 35,
+    "potential_actual_difference_candidates": 48,
+    "explicit_unreachable_closed_source_birth": true,
+    "explicit_union_states": 10
+  },
+  "batch": {
+    "initial_upper_selector_run": [
+      {
+        "all_use_candidates": 7,
+        "independent_event_checks": 28,
+        "shape_birth": true,
+        "global_exact_rank": true,
+        "code_winner": 3,
+        "code_bytes": [
+          57,
+          53,
+          57,
+          53,
+          53,
+          57,
+          62
+        ],
+        "fallback_equal": true,
+        "auto_modes": {
+          "direct": 13,
+          "independent": 10
+        }
+      },
+      {
+        "structural_benchmark": {
+          "mode": "independent",
+          "total_seconds": 0.2218726989995048,
+          "moments": 0.18991605200062622,
+          "score": 0.031918227003188804,
+          "backends": {
+            "independent": 6
+          },
+          "states": 0,
+          "potential_affected": 0,
+          "actual_changed_rows": 0,
+          "base_generated_rows": 0,
+          "candidate_regenerated_rows": 0,
+          "boundary_basis_records": 0,
+          "fixed_factor_records": 0,
+          "direct_work_upper": 0,
+          "boundary_work_upper": 0,
+          "union_compile_seconds": 0,
+          "selection_seconds": 0,
+          "basis_seconds": 0,
+          "solve_seconds": 0,
+          "exact_solver_ops": 0,
+          "best": 6,
+          "wire_bytes": [
+            143,
+            147,
+            147,
+            147,
+            147,
+            147,
+            143
+          ]
+        }
+      },
+      {
+        "structural_benchmark": {
+          "mode": "union_direct",
+          "total_seconds": 0.09269327599758981,
+          "moments": 0.06096911200074828,
+          "score": 0.03163397100070142,
+          "backends": {
+            "direct": 6
+          },
+          "states": 174,
+          "potential_affected": 24,
+          "actual_changed_rows": 144,
+          "base_generated_rows": 174,
+          "candidate_regenerated_rows": 144,
+          "boundary_basis_records": 0,
+          "fixed_factor_records": 0,
+          "direct_work_upper": 74674,
+          "boundary_work_upper": 0,
+          "union_compile_seconds": 0.02130414198836661,
+          "selection_seconds": 0.00857185700442642,
+          "basis_seconds": 0.0000015020013961475343,
+          "solve_seconds": 0.029433065999910468,
+          "exact_solver_ops": 7398,
+          "best": 6,
+          "wire_bytes": [
+            143,
+            147,
+            147,
+            147,
+            147,
+            147,
+            143
+          ]
+        }
+      },
+      {
+        "structural_benchmark": {
+          "mode": "union_boundary",
+          "total_seconds": 0.09522579400072573,
+          "moments": 0.06399061399861239,
+          "score": 0.03115233599964995,
+          "backends": {
+            "boundary": 6
+          },
+          "states": 174,
+          "potential_affected": 24,
+          "actual_changed_rows": 144,
+          "base_generated_rows": 174,
+          "candidate_regenerated_rows": 144,
+          "boundary_basis_records": 154,
+          "fixed_factor_records": 150,
+          "direct_work_upper": 74674,
+          "boundary_work_upper": 5520,
+          "union_compile_seconds": 0.023089717000402743,
+          "selection_seconds": 0.014306330998806516,
+          "basis_seconds": 0.005083204996481072,
+          "solve_seconds": 0.01942711200172198,
+          "exact_solver_ops": 4940,
+          "best": 6,
+          "wire_bytes": [
+            143,
+            147,
+            147,
+            147,
+            147,
+            147,
+            143
+          ]
+        }
+      },
+      {
+        "structural_benchmark": {
+          "mode": "auto",
+          "total_seconds": 0.09653296100077569,
+          "moments": 0.06439796999984537,
+          "score": 0.03204900100172381,
+          "backends": {
+            "boundary": 6
+          },
+          "states": 174,
+          "potential_affected": 24,
+          "actual_changed_rows": 144,
+          "base_generated_rows": 174,
+          "candidate_regenerated_rows": 144,
+          "boundary_basis_records": 154,
+          "fixed_factor_records": 150,
+          "direct_work_upper": 74674,
+          "boundary_work_upper": 5520,
+          "union_compile_seconds": 0.021554950002609985,
+          "selection_seconds": 0.015049900001031347,
+          "basis_seconds": 0.005425728006230202,
+          "solve_seconds": 0.02052766799897654,
+          "exact_solver_ops": 4940,
+          "best": 6,
+          "wire_bytes": [
+            143,
+            147,
+            147,
+            147,
+            147,
+            147,
+            143
+          ]
+        }
+      },
+      {
+        "dense_selector_control": {
+          "candidates": 4,
+          "backend_counts": {
+            "boundary": 3
+          },
+          "auto_seconds": 0.04447764300130075,
+          "independent_seconds": 0.051627766002638964,
+          "all_exact": true
+        }
+      }
+    ],
+    "final_exact_selector_run": {
+      "all_use_candidates": 7,
+      "independent_event_checks": 28,
+      "shape_birth": true,
+      "global_exact_rank": true,
+      "code_winner": 3,
+      "code_bytes": [
+        57,
+        53,
+        57,
+        53,
+        53,
+        57,
+        62
+      ],
+      "fallback_equal": true,
+      "auto_modes": {
+        "direct": 13,
+        "independent": 10
+      },
+      "sparse_controls": [
+        {
+          "mode": "independent",
+          "total_seconds": 0.11684231400067802,
+          "moment_seconds": 0.09972921000007773,
+          "score_seconds": 0.017076885000278708
+        },
+        {
+          "mode": "union_direct",
+          "total_seconds": 0.055701845998555655,
+          "moment_seconds": 0.036539666001772275,
+          "score_seconds": 0.019094043000222882,
+          "union_compile_seconds": 0.01333593699746416,
+          "selection_seconds": 0.004934722994221374,
+          "solve_seconds": 0.017044117998011643,
+          "actual_solver_ops": 7398
+        },
+        {
+          "mode": "union_boundary",
+          "total_seconds": 0.05189596000127494,
+          "moment_seconds": 0.03415128699998604,
+          "score_seconds": 0.01765986200189218,
+          "union_compile_seconds": 0.012102765009331051,
+          "selection_seconds": 0.006889037998917047,
+          "basis_seconds": 0.0029653689998667687,
+          "solve_seconds": 0.011120211001980351,
+          "actual_solver_ops": 4940
+        },
+        {
+          "mode": "auto",
+          "total_seconds": 0.06367090999992797,
+          "moment_seconds": 0.046250425999460276,
+          "score_seconds": 0.01733409699954791,
+          "union_compile_seconds": 0.0122097310013487,
+          "selection_seconds": 0.01841630800481653,
+          "symbolic_seconds": 0.010920158001681557,
+          "basis_seconds": 0.0028566590081027243,
+          "solve_seconds": 0.011302860002615489,
+          "planned_direct_exact_ops": 7398,
+          "planned_boundary_exact_ops": 4940,
+          "planned_symbolic_updates": 6992,
+          "actual_solver_ops": 4940
+        }
+      ],
+      "sparse_common": {
+        "groups": 6,
+        "candidates": 7,
+        "states": 174,
+        "potential_affected": 24,
+        "actual_changed_rows": 144,
+        "base_generated_rows": 174,
+        "candidate_regenerated_rows": 144,
+        "boundary_basis_records": 154,
+        "fixed_factor_records": 150,
+        "direct_work_upper": 74674,
+        "boundary_work_upper": 5520,
+        "best": 6,
+        "wire_bytes": [
+          143,
+          147,
+          147,
+          147,
+          147,
+          147,
+          143
+        ]
+      },
+      "dense_selector_control": {
+        "candidates": 4,
+        "backends": {
+          "direct": 1,
+          "boundary": 2
+        },
+        "auto_seconds": 0.029677426999114687,
+        "independent_seconds": 0.0319298920003348,
+        "all_exact": true
+      }
+    }
+  },
+  "scope": "Synthetic structural exact controls only, CPU wall single runs and environment variation; no corpus or GPU, no robust wall superiority of boundary or auto over shared union/direct."
+}

@@ -1,0 +1,75 @@
+{
+  "models": [
+    {
+      "path": "warpeace_scale_base_model.bin",
+      "sha256": "a0a93b1faf099a426b61bad36d9050b3a92dbd97b98813a8550846ba7ca496d5",
+      "bytes": 29560
+    },
+    {
+      "path": "warpeace_scale_program_mix.bin",
+      "sha256": "a7355046f68f1cc00e32660cb6e7bef4d4b479f84a4ed006f2b6f9f6cb1f1285",
+      "bytes": 59
+    },
+    {
+      "path": "warpeace_scale_temporal.bin",
+      "sha256": "966899d73d223f6f5fad1687d7812e8548b90fe7859753df9343204005caf3ce",
+      "bytes": 68
+    },
+    {
+      "path": "warpeace_scale_program_mix_q8_full.bin",
+      "sha256": "9ce11771a6fafcb5fdc5808fab44b1eb975abb360b011ecf6fe6cf842d4f3d7a",
+      "bytes": 29629
+    },
+    {
+      "path": "warpeace_scale_program_mix_q8_prior_full.bin",
+      "sha256": "86161c2fe660cdd1e6ca03178004a593fcb3c9ab1c381cc65d5be0cf25147f3c",
+      "bytes": 29629
+    },
+    {
+      "path": "warpeace_scale_ppm_capped.bin",
+      "sha256": "b28dcd795ed824bbdb3b1af845d9ba14b921de8d2e74a9fbc1e8359da8972b02",
+      "bytes": 9
+    },
+    {
+      "path": "warpeace_scale_gru.bin",
+      "sha256": "c8534eb24f06d8dd61b6d55631ffd5767c6992c21f66326238bd5d592425cd63",
+      "bytes": 36621
+    }
+  ],
+  "assets": [
+    {
+      "path": "integer_attention_events.py",
+      "sha256": "33ee9f563916ae77b5a8e2cf69fd29c97efb5fbe59162c66c38b49cb6da5c60b"
+    },
+    {
+      "path": "temporal_mixture_certlog.cpp",
+      "sha256": "fb588c746431f4a9faf288d899850c6b57d0a324fb1984c1b155d267aa8dfa66"
+    },
+    {
+      "path": "aex_native_quantized_certlog.cpp",
+      "sha256": "a3f1ce5f4a5a3eb251e981e9eb6a37c21ff000ebbf1d5a5ae5a55d02495c9d26"
+    },
+    {
+      "path": "integer_log_bounds.h",
+      "sha256": "fbbc663466fb8549ca43dba57519dbcb78645da63810cdac041e285973057751"
+    },
+    {
+      "path": "ppm_control.cpp",
+      "sha256": "4c4168ddb4accdb9c03b62c0fcfa6e621bc039269edf52f0742fc0cc34468aeb"
+    },
+    {
+      "path": "gru_continuous_eval.py",
+      "sha256": "1fb360cb514abc4522a31c44669b7529633b1bc89c85b2b88924b85dcee3d6dd"
+    },
+    {
+      "path": "warpeace_scale_apx.abi",
+      "sha256": "e4389cc4c91035f7811cfed3b2de56d2ca3d62b6df7588d5e9c929ddffff54fc"
+    },
+    {
+      "path": "/workspace/scratch/d8164a286e1c/apq_crossdomain_eval.py",
+      "sha256": "d7859a0148f8492f77396ef58fd2bd890d8dd19fd7335df0c1706656086b84cd"
+    }
+  ],
+  "source": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+  "scope": "whole body; no fit or second test"
+}

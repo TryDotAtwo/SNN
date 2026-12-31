@@ -1,0 +1,326 @@
+{
+  "scope": "actual existing FIT only, no reserve",
+  "compile": {
+    "base": {
+      "exact": 892,
+      "original": 243,
+      "altered": 649,
+      "all_group": 170
+    },
+    "stats": {
+      "world_sec": 12.822181000137789,
+      "top_contenders": 7209,
+      "top_output_cells": 306637,
+      "ranking_sec": 3.5226163638544676
+    },
+    "complete": true,
+    "wall": 17.56613983599891
+  },
+  "baseline_nll_nats": 13067.012420181029,
+  "donors": {
+    "1": {
+      "map_budget": 35,
+      "possible_groups": 898,
+      "old_private_fee": 41
+    },
+    "3": {
+      "map_budget": 8,
+      "possible_groups": 392,
+      "old_private_fee": 14
+    }
+  },
+  "master": {
+    "eta": "0",
+    "nu": "-515596871888192700703825987960295403944751163519093311406151251437607113387462905432336873372360642470413173516895401844361377249893534923738620542984315126626449887554281395892738875123809096794994186593432663104512133639091267613044569572925971010858257829073607969055235883190260996989899207508339108896979894650258112375160971497362704601762890932039463883981781465576303283992685535861/21982487442060221246677238738471746565121938690139423224316931362809263252299086968715501595597320652358955219425440954860287778116305047178035410818804081258238413751589242315581301577604822764057795228781358012003106918187850950713144868770985836140430538862394411630572348442113379406559791321346957652138778949476101123298596735586745827169527827132683318858618337791189251489005568000000",
+    "upper": "76594847358463677143539521588466829209430189061488410610102303950289132095893870984699660241544267452647463386664544828166559558276572789281387085180567562929678528568296488481061262633798909476029823713387980001898356855925430689672046327278120859030122182877617237712341981167523791370048209218178629052152344920588062930076766956031677670328662106433043831486653915993330193456239035714139/85869091570547739244832963822155260020007573008357121969988013135973684579293308471544928107802033798277168825880628729922999133266816590539200823510953442414993803717145477795239459287518838922100762612427179734387136399171292776223222143636663422423556792431228170431923236102005388306874184849011553328667105271391020012885143498385725887380968074737044214291477881996833013628928000000",
+    "float_obj": 891.9955475264783,
+    "lp_status": 0,
+    "nonzero_dual": 904,
+    "wall": 2.8326519900001585,
+    "anchor_mu": "0",
+    "rows": 4492,
+    "nnz": 51210,
+    "anchor_epsilon": "3592"
+  },
+  "sources_completed": 6,
+  "source_menu": 6,
+  "best": null,
+  "status": "no paid proposal found",
+  "complete_source_pricing": true,
+  "wall": 48.56467864700244,
+  "peak_rss_kib": 290696,
+  "original_result_sha256": "109b5cd0d3b8c270b2a6462d8d7e15cb2ee2237b7f1c9458229e1d2b227bab6c",
+  "measured_fit_source_sha256": "b24d0d1088be8a97c738c1f5f2408c732b5b42c57087ed66281c2e088ee24865",
+  "priced_summary": [
+    {
+      "source": 0,
+      "donor": 1,
+      "wire": 35,
+      "price_approx": 0.09750106897757552,
+      "unrestricted_upper_approx": 0.8814316806739774,
+      "wall": 31.646974799001327,
+      "mapping_entries": 7,
+      "mapping_sha256": "fd0eb66aeed57fa9faab6cea62a4add19a86f970914d398d12945c594005e9db"
+    },
+    {
+      "source": 0,
+      "donor": 3,
+      "wire": 8,
+      "price_approx": 0.047886199686361285,
+      "unrestricted_upper_approx": 0.8814316806739774,
+      "wall": 32.368518975999905,
+      "mapping_entries": 1,
+      "mapping_sha256": "23e3ff33e1c87c286a5472bb6b8fbcc8e63f922b6ba127c05915e4a9dcec15a3"
+    },
+    {
+      "source": 1,
+      "donor": 1,
+      "wire": 35,
+      "price_approx": -0.09609308662791277,
+      "unrestricted_upper_approx": 0.2382920898382356,
+      "wall": 33.35039198600134,
+      "mapping_entries": 9,
+      "mapping_sha256": "c8201c1c8c35412b99f8e5eac72e34137e0c837a82a13dc1c201506f6acb256c"
+    },
+    {
+      "source": 1,
+      "donor": 3,
+      "wire": 8,
+      "price_approx": -0.3985089237274153,
+      "unrestricted_upper_approx": 0.2382920898382356,
+      "wall": 33.350545590001275,
+      "mapping_entries": 1,
+      "mapping_sha256": "23e3ff33e1c87c286a5472bb6b8fbcc8e63f922b6ba127c05915e4a9dcec15a3"
+    },
+    {
+      "source": 2,
+      "donor": 1,
+      "wire": 34,
+      "price_approx": 0.07000734173897477,
+      "unrestricted_upper_approx": 0.9687040651996901,
+      "wall": 38.0893214280004,
+      "mapping_entries": 7,
+      "mapping_sha256": "0f006eded90807fbfb7accf0c9eec0f536c4b4537ee958a94f998ec430f308a1"
+    },
+    {
+      "source": 2,
+      "donor": 3,
+      "wire": 8,
+      "price_approx": 0.024179262609063317,
+      "unrestricted_upper_approx": 0.9687040651996901,
+      "wall": 38.808215527002176,
+      "mapping_entries": 1,
+      "mapping_sha256": "a7b50459a6e0b02b1ae81e8b47804526be020297769228a5b54231807417117c"
+    },
+    {
+      "source": 4,
+      "donor": 1,
+      "wire": 35,
+      "price_approx": 0.09518724927611358,
+      "unrestricted_upper_approx": 0.10858293359915583,
+      "wall": 39.76341498900001,
+      "mapping_entries": 7,
+      "mapping_sha256": "d660eef2bfd649fefc96161edf83b91db6ae2d13124456a78d14e354eea79651"
+    },
+    {
+      "source": 4,
+      "donor": 3,
+      "wire": 8,
+      "price_approx": 0.05785623845805657,
+      "unrestricted_upper_approx": 0.10858293359915583,
+      "wall": 40.610283412999706,
+      "mapping_entries": 1,
+      "mapping_sha256": "23e3ff33e1c87c286a5472bb6b8fbcc8e63f922b6ba127c05915e4a9dcec15a3"
+    },
+    {
+      "source": 6,
+      "donor": 1,
+      "wire": 35,
+      "price_approx": 0.09530675582791631,
+      "unrestricted_upper_approx": 1.0832995204333218,
+      "wall": 42.836128801001905,
+      "mapping_entries": 7,
+      "mapping_sha256": "7dea47bb4edd33b6d3200e9f1610501c35324df243236c44706c037c587c72ed"
+    },
+    {
+      "source": 6,
+      "donor": 3,
+      "wire": 8,
+      "price_approx": 0.03200494029792044,
+      "unrestricted_upper_approx": 1.0832995204333218,
+      "wall": 43.56558793400109,
+      "mapping_entries": 1,
+      "mapping_sha256": "23e3ff33e1c87c286a5472bb6b8fbcc8e63f922b6ba127c05915e4a9dcec15a3"
+    },
+    {
+      "source": 7,
+      "donor": 1,
+      "wire": 35,
+      "price_approx": 0.12265658824549786,
+      "unrestricted_upper_approx": 1.0639795302033668,
+      "wall": 46.091561029999866,
+      "mapping_entries": 7,
+      "mapping_sha256": "efc10abb635461a3ff116f9f9cedde5066b10a1a2b235f4548a3bc064bd9f318"
+    },
+    {
+      "source": 7,
+      "donor": 3,
+      "wire": 8,
+      "price_approx": 0.034051667001635776,
+      "unrestricted_upper_approx": 1.0639795302033668,
+      "wall": 46.88354279000123,
+      "mapping_entries": 1,
+      "mapping_sha256": "23e3ff33e1c87c286a5472bb6b8fbcc8e63f922b6ba127c05915e4a9dcec15a3"
+    }
+  ],
+  "candidates": [
+    {
+      "source": 0,
+      "donor": 1,
+      "wire": 8783,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -426.9558199363842,
+        "joint_sign": -1,
+        "joint_gain_nats": -102.32499817730529,
+        "wall": 0.7195812770005432
+      },
+      "sha": "d368583a814a382cc3e149acf563e60d1d327760f009c7b5dbeb8b96dd0ab096",
+      "price_approx": 0.09750106897757552
+    },
+    {
+      "source": 0,
+      "donor": 3,
+      "wire": 8783,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -129.18737228384387,
+        "joint_sign": -1,
+        "joint_gain_nats": -430.57476182254607,
+        "wall": 0.7534783020018949
+      },
+      "sha": "59c24453d1a9c2b2e896249e19d34f0c201578efef27bf7d2cecf26f7a16f264",
+      "price_approx": 0.047886199686361285
+    },
+    {
+      "source": 2,
+      "donor": 1,
+      "wire": 8782,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -5352.83816727159,
+        "joint_sign": -1,
+        "joint_gain_nats": -5772.042604006374,
+        "wall": 0.7146611809985188
+      },
+      "sha": "60448f49b9552431f2742cb0b1f4c6126db4864c780ccc92b20de70e5060c376",
+      "price_approx": 0.07000734173897477
+    },
+    {
+      "source": 2,
+      "donor": 3,
+      "wire": 8783,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -19.06280064985015,
+        "joint_sign": 1,
+        "joint_gain_nats": 4.319291455088127,
+        "wall": 0.7219127759999537
+      },
+      "sha": "4c218b3fe0efb6bb0df502c2e4ced8231d6c39b495cdc0dfd90471590d2e12a5",
+      "price_approx": 0.024179262609063317
+    },
+    {
+      "source": 4,
+      "donor": 1,
+      "wire": 8783,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -7572.263865321941,
+        "joint_sign": -1,
+        "joint_gain_nats": -6436.512642688004,
+        "wall": 0.8419651059994067
+      },
+      "sha": "0bc1adbfd26e4fd7fff85ac3507feda028e76b734bc28ff367f306260261118e",
+      "price_approx": 0.09518724927611358
+    },
+    {
+      "source": 4,
+      "donor": 3,
+      "wire": 8783,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -214.0627372617298,
+        "joint_sign": -1,
+        "joint_gain_nats": -461.209272795233,
+        "wall": 0.8426251970013254
+      },
+      "sha": "1f19b134915ac4492e85af643ba3076229a8c407d1d59e27fe5067df799d0c6e",
+      "price_approx": 0.05785623845805657
+    },
+    {
+      "source": 6,
+      "donor": 1,
+      "wire": 8783,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -6464.969333673634,
+        "joint_sign": -1,
+        "joint_gain_nats": -6269.163083869801,
+        "wall": 0.723528411002917
+      },
+      "sha": "54400aa1e6470af67cd3142c3908767f49134bd84faefb51f6b443ce94c84d70",
+      "price_approx": 0.09530675582791631
+    },
+    {
+      "source": 6,
+      "donor": 3,
+      "wire": 8783,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -168.65422986894364,
+        "joint_sign": -1,
+        "joint_gain_nats": -456.8734509672845,
+        "wall": 0.999862928998482
+      },
+      "sha": "e822d9c247e6044fa327952086fe3d7e13bdf5d204f190509524ef692fd2c1fa",
+      "price_approx": 0.03200494029792044
+    },
+    {
+      "source": 7,
+      "donor": 1,
+      "wire": 8783,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -6386.646172557598,
+        "joint_sign": -1,
+        "joint_gain_nats": -6252.835793248362,
+        "wall": 0.7871016159988358
+      },
+      "sha": "9c180fb3192d4678075870456e388be730a1ec59e27ac2bf445b15491c63615e",
+      "price_approx": 0.12265658824549786
+    },
+    {
+      "source": 7,
+      "donor": 3,
+      "wire": 8783,
+      "nll": {
+        "sign": -1,
+        "gain_nats": -163.03472283095599,
+        "joint_sign": -1,
+        "joint_gain_nats": -459.2056863033194,
+        "wall": 1.6748439789989789
+      },
+      "sha": "9005a5593b56984b0bd69041dd2434849d96c4c94051eb3ad5f65cbe18ff0d8f",
+      "price_approx": 0.034051667001635776
+    }
+  ],
+  "detail_files": [
+    "/agent_notes/pretrain_experiments_robust_operation_source_0_20261231.json",
+    "/agent_notes/pretrain_experiments_robust_operation_source_1_20261231.json",
+    "/agent_notes/pretrain_experiments_robust_operation_source_2_20261231.json",
+    "/agent_notes/pretrain_experiments_robust_operation_source_4_20261231.json",
+    "/agent_notes/pretrain_experiments_robust_operation_source_6_20261231.json",
+    "/agent_notes/pretrain_experiments_robust_operation_source_7_20261231.json"
+  ]
+}

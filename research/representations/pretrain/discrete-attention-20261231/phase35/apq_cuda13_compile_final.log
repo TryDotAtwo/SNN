@@ -1,0 +1,41 @@
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z17apq_resume_kernelIdmEv9APQModelDP7APQSeqDIT_T0_EjmhPKhPi' for 'sm_80'
+ptxas info    : Function properties for _Z17apq_resume_kernelIdmEv9APQModelDP7APQSeqDIT_T0_EjmhPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 464 bytes cmem[0]
+ptxas info    : Compile time = 34.513 ms
+ptxas info    : Compiling entry function '_Z17apq_resume_kernelIfmEv9APQModelDP7APQSeqDIT_T0_EjmhPKhPi' for 'sm_80'
+ptxas info    : Function properties for _Z17apq_resume_kernelIfmEv9APQModelDP7APQSeqDIT_T0_EjmhPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 464 bytes cmem[0]
+ptxas info    : Compile time = 30.595 ms
+ptxas info    : Compiling entry function '_Z17apq_resume_kernelIdjEv9APQModelDP7APQSeqDIT_T0_EjmhPKhPi' for 'sm_80'
+ptxas info    : Function properties for _Z17apq_resume_kernelIdjEv9APQModelDP7APQSeqDIT_T0_EjmhPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 464 bytes cmem[0]
+ptxas info    : Compile time = 29.634 ms
+ptxas info    : Compiling entry function '_Z17apq_resume_kernelIfjEv9APQModelDP7APQSeqDIT_T0_EjmhPKhPi' for 'sm_80'
+ptxas info    : Function properties for _Z17apq_resume_kernelIfjEv9APQModelDP7APQSeqDIT_T0_EjmhPKhPi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, used 0 barriers, 464 bytes cmem[0]
+ptxas info    : Compile time = 29.663 ms
+ptxas info    : Compiling entry function '_Z19apq_generate_kernelIdmEv9APQModelDP7APQSeqDIT_T0_Ej' for 'sm_80'
+ptxas info    : Function properties for _Z19apq_generate_kernelIdmEv9APQModelDP7APQSeqDIT_T0_Ej
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 72 registers, used 1 barriers, 4 bytes smem, 428 bytes cmem[0]
+ptxas info    : Compile time = 448.925 ms
+ptxas info    : Compiling entry function '_Z19apq_generate_kernelIfmEv9APQModelDP7APQSeqDIT_T0_Ej' for 'sm_80'
+ptxas info    : Function properties for _Z19apq_generate_kernelIfmEv9APQModelDP7APQSeqDIT_T0_Ej
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 4 bytes smem, 428 bytes cmem[0]
+ptxas info    : Compile time = 419.001 ms
+ptxas info    : Compiling entry function '_Z19apq_generate_kernelIdjEv9APQModelDP7APQSeqDIT_T0_Ej' for 'sm_80'
+ptxas info    : Function properties for _Z19apq_generate_kernelIdjEv9APQModelDP7APQSeqDIT_T0_Ej
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 74 registers, used 1 barriers, 4 bytes smem, 428 bytes cmem[0]
+ptxas info    : Compile time = 490.259 ms
+ptxas info    : Compiling entry function '_Z19apq_generate_kernelIfjEv9APQModelDP7APQSeqDIT_T0_Ej' for 'sm_80'
+ptxas info    : Function properties for _Z19apq_generate_kernelIfjEv9APQModelDP7APQSeqDIT_T0_Ej
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 1 barriers, 4 bytes smem, 428 bytes cmem[0]
+ptxas info    : Compile time = 398.523 ms

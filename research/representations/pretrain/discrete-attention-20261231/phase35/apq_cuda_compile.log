@@ -1,0 +1,23 @@
+/usr/include/x86_64-linux-gnu/bits/mathcalls.h(79): error: exception specification is incompatible with that of previous function "cospi" (declared at line 2601 of /tmp/asta_cuda/toolkit/bin/..//include/crt/math_functions.h)
+   extern double cospi (double __x) noexcept (true); extern double __cospi (double __x) noexcept (true);
+                                    ^
+
+/usr/include/x86_64-linux-gnu/bits/mathcalls.h(81): error: exception specification is incompatible with that of previous function "sinpi" (declared at line 2556 of /tmp/asta_cuda/toolkit/bin/..//include/crt/math_functions.h)
+   extern double sinpi (double __x) noexcept (true); extern double __sinpi (double __x) noexcept (true);
+                                    ^
+
+/usr/include/x86_64-linux-gnu/bits/mathcalls.h(79): error: exception specification is incompatible with that of previous function "cospif" (declared at line 2623 of /tmp/asta_cuda/toolkit/bin/..//include/crt/math_functions.h)
+   extern float cospif (float __x) noexcept (true); extern float __cospif (float __x) noexcept (true);
+                                   ^
+
+/usr/include/x86_64-linux-gnu/bits/mathcalls.h(81): error: exception specification is incompatible with that of previous function "sinpif" (declared at line 2579 of /tmp/asta_cuda/toolkit/bin/..//include/crt/math_functions.h)
+   extern float sinpif (float __x) noexcept (true); extern float __sinpif (float __x) noexcept (true);
+                                   ^
+
+aex_native_quantized_ppm_int.cpp(129): warning #940-D: missing return statement at end of non-void function "old_main"
+  }
+  ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+4 errors detected in the compilation of "apq_device_driver.cu".

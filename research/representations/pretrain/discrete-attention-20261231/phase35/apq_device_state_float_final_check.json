@@ -1,0 +1,1 @@
+{"precision":24,"count_bytes":4,"prefill":256,"generated":1024,"complete_state_every_step":true,"arena_records_final_exact":true,"rank_cert":1024,"posterior_cert":1113,"rank_fallback":0,"posterior_fallback":167,"forced":167,"arena_used_bytes":35496,"seconds_with_exact_oracle":0.0782675}
