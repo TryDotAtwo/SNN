@@ -1,0 +1,26 @@
+{
+  "raw_sha": "88e6b46a18ba624d3f36f5d131901e3f35f057a93b4d0ca951cc3121981d8dd6",
+  "base_sha": "43ff66f6aba496765393a8786a12168d913888713dac3662cf36fc7145702e14",
+  "candidates": [
+    {
+      "arm": "continuous",
+      "id": 0,
+      "path": "clutrr_phase71_continuous_selected.head",
+      "module": "clutrr_phase71_sparse_edges",
+      "class": "SparseEdge",
+      "sha": "6a21b668a220f937b2822e53d98a917a65b2ebf52a1cee3dbcc2d51d8db906b6",
+      "nsl": "clutrr_phase71_continuous_selected.nsl",
+      "nsl_sha": "a1649b45c401fd330839943847ff9bc250557c3ffe9757050a896a818943c4d7"
+    },
+    {
+      "arm": "refined",
+      "id": 0,
+      "path": "clutrr_phase71_refined_selected.head",
+      "module": "clutrr_phase71_sparse_edges",
+      "class": "SparseEdge",
+      "sha": "59399745849e14b7263d2fd2735bb2ee3d12693db05725da0a5b1a74635acab3",
+      "nsl": "clutrr_phase71_refined_selected.nsl",
+      "nsl_sha": "62a01ef1027ddf054459343735ed84a1aa0348478913276e3e144f325a7c2d11"
+    }
+  ]
+}

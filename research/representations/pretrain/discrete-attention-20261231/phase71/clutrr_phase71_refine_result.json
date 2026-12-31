@@ -1,0 +1,35 @@
+{
+  "scope": "exact low-bit all-use replacement from accepted joint row birth, source only",
+  "updates": [
+    {
+      "status": "exact accepted unit edit",
+      "features": 15919,
+      "offers": 440064,
+      "safe_pruned": 435312,
+      "float_ranked": 4752,
+      "seconds": 2.2700557940042927,
+      "paid_proxy": 0.6305137518316004,
+      "bytes": 260,
+      "active_features": 1,
+      "active_weights": 4,
+      "ratio_bits": [
+        4942,
+        4941
+      ]
+    },
+    {
+      "status": "no positive offered proxy",
+      "features": 15919,
+      "offers": 440064,
+      "safe_pruned": 435312,
+      "float_ranked": 4752,
+      "seconds": 1.9663202080046176
+    }
+  ],
+  "bytes": 260,
+  "matched": 2570,
+  "mode": 1,
+  "active_features": 1,
+  "active_weights": 4,
+  "seconds": 5.392190466001921
+}

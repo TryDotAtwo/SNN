@@ -1,0 +1,34 @@
+{
+  "phase69": {
+    "checkpoint_bytes": 218,
+    "records": 12260,
+    "active": 12260,
+    "source_exact": 12260,
+    "input_bytes": 310860,
+    "output_bytes": 124402,
+    "prepare_seconds": 0.03465327100275317,
+    "consumer_seconds": 0.7107906099990942,
+    "records_per_second": 17248.39893427352,
+    "output_bytes_per_second": 175019.19447157375,
+    "input_bytes_per_second": 437343.98798599234,
+    "RSS_before_KiB": 62404,
+    "RSS_after_KiB": 62404,
+    "scope": "source-only CPU fresh prompt full scan/parse/render/certificate, in-memory input and output word; no repeated native PPM base work; not general sampling or tokenizer throughput"
+  },
+  "phase70": {
+    "checkpoint_bytes": 316,
+    "records": 11187,
+    "active": 11187,
+    "source_exact": 11187,
+    "input_bytes": 375649,
+    "output_bytes": 59567,
+    "prepare_seconds": 0.02459486900625052,
+    "consumer_seconds": 1.8904178619995946,
+    "records_per_second": 5917.739260126817,
+    "output_bytes_per_second": 31509.964647177447,
+    "input_bytes_per_second": 198712.15118685784,
+    "RSS_before_KiB": 63044,
+    "RSS_after_KiB": 63044,
+    "scope": "source-only CPU fresh prompt full scan/parse/render/certificate, in-memory input and output word; no repeated native PPM base work; not general sampling or tokenizer throughput"
+  }
+}

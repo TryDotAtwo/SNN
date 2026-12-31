@@ -1,0 +1,34 @@
+{
+  "scope": "source-only exact all-use sparse low-bit lexical odds replacements, projection candidate routing, no test",
+  "first": [
+    {
+      "status": "no positive offered proxy",
+      "features": 15919,
+      "offers": 433872,
+      "safe_pruned": 428724,
+      "float_ranked": 5148,
+      "seconds": 1.7893478129990399,
+      "mode": 0
+    },
+    {
+      "status": "no positive offered proxy",
+      "features": 15919,
+      "offers": 440064,
+      "safe_pruned": 435312,
+      "float_ranked": 4752,
+      "seconds": 2.0561787449987605,
+      "mode": 1
+    },
+    {
+      "status": "no positive offered proxy",
+      "features": 15919,
+      "offers": 573084,
+      "safe_pruned": 564300,
+      "float_ranked": 8784,
+      "seconds": 2.942953582998598,
+      "mode": 2
+    }
+  ],
+  "updates": [],
+  "seconds": 7.330103799002245
+}

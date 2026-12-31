@@ -1,0 +1,23 @@
+{
+  "scope": "source joint finite-state lexical-type birth, proper fallback, exact acceptance; no test",
+  "records": 2570,
+  "edge_signatures": 2080,
+  "features": 15919,
+  "offer": {
+    "offers": 15919,
+    "offered": 15919,
+    "rows": 51,
+    "seconds": 42.23346560900245,
+    "status": "exact positive joint",
+    "paid_log2_proposal": 206.9930848931159,
+    "bytes": 292,
+    "types": 2,
+    "states": 2,
+    "ratio_numerator_bits": 7464,
+    "ratio_denominator_bits": 7257
+  },
+  "baseline_bytes": 239,
+  "seconds": 42.598443418006354,
+  "matched": 2570,
+  "bytes": 292
+}

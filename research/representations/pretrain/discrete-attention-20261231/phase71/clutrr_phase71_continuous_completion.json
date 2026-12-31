@@ -1,0 +1,17 @@
+[
+  {
+    "mode": 0,
+    "complete_active_features": 12052,
+    "witness": "prior sparse run all 15919 features; offered unit coordinates 36\u00d7active features"
+  },
+  {
+    "mode": 1,
+    "complete_active_features": 12224,
+    "witness": "prior sparse run all 15919 features; offered unit coordinates 36\u00d7active features"
+  },
+  {
+    "mode": 2,
+    "complete_active_features": 15919,
+    "witness": "prior sparse run all 15919 features; offered unit coordinates 36\u00d7active features"
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "raw_sha": "88e6b46a18ba624d3f36f5d131901e3f35f057a93b4d0ca951cc3121981d8dd6",
+  "base_sha": "43ff66f6aba496765393a8786a12168d913888713dac3662cf36fc7145702e14",
+  "candidates": [
+    {
+      "arm": "edge",
+      "id": 0,
+      "path": "clutrr_phase71_edge_composed.bin",
+      "module": "clutrr_phase71_edge",
+      "class": "EdgeHead",
+      "sha": "a49076a5a8646620721b65d070660f0f86b31e786413a648eac4a34451cba10f",
+      "nsl": "clutrr_phase71_edge_composed.nsl",
+      "nsl_sha": "d99118bc0be7696ec993d1f181062fb19b611b2bef9b88cac64935f2e15d17a7"
+    },
+    {
+      "arm": "off",
+      "id": 0,
+      "path": "clutrr_phase71_joint_off.head",
+      "module": "clutrr_phase71_joint_birth",
+      "class": "Typed",
+      "sha": "3c76fe0604f12d7fd95f38eea8cf37e56ba6e72a35a3049904ea0a48d39932aa",
+      "nsl": "clutrr_phase71_joint_off.nsl",
+      "nsl_sha": "dd7b406fc36211d1ddd35a747a0fbfe5432c8861c16f049d48dbea9c84adab9e"
+    },
+    {
+      "arm": "joint",
+      "id": 0,
+      "path": "clutrr_phase71_joint_selected.head",
+      "module": "clutrr_phase71_joint_birth",
+      "class": "Typed",
+      "sha": "734e5951ce4b3c26b19bbc66f08836960a1bc1f0e10073f601fb353c17ce6c96",
+      "nsl": "clutrr_phase71_joint_selected.nsl",
+      "nsl_sha": "92c641fdd40fa8a96c0318f76ccc3cd50b16b1865607eddbeb0f94e8faa59c2e"
+    }
+  ]
+}

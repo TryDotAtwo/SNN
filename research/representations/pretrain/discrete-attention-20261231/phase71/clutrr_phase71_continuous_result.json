@@ -1,0 +1,94 @@
+{
+  "scope": "source neutral projection joint categorical odds relaxation; exact concave bound; no test",
+  "modes": [
+    {
+      "status": "bounded feature scan / inactive features may be omitted",
+      "seen": 12052,
+      "available": 15919,
+      "pre_oracle_excluded": 11531,
+      "relaxed": 521,
+      "concave_cert_excluded": 495,
+      "unresolved_positive_upper": 26,
+      "numerical_success": 521,
+      "seconds": 12.709642674999486,
+      "max_relaxed_paid_upper": 77708.73837223303,
+      "best_quantized_upper": 159.57398751657456,
+      "best_paid": [
+        159.5739875161089,
+        159.57398751657456
+      ],
+      "best_bytes": 262,
+      "best_log_exact": [
+        "342682528837/2147483648",
+        "171341264419/1073741824"
+      ],
+      "best_ratio_bits": [
+        5653,
+        5494
+      ],
+      "best_feature_hist": 10,
+      "mode": 0
+    },
+    {
+      "status": "bounded feature scan / inactive features may be omitted",
+      "seen": 12224,
+      "available": 15919,
+      "pre_oracle_excluded": 11686,
+      "relaxed": 538,
+      "concave_cert_excluded": 494,
+      "unresolved_positive_upper": 44,
+      "numerical_success": 538,
+      "seconds": 11.103340056004527,
+      "max_relaxed_paid_upper": 86959.6086182559,
+      "best_quantized_upper": 224.69182080682367,
+      "best_paid": [
+        224.69182080612518,
+        224.69182080682367
+      ],
+      "best_bytes": 260,
+      "best_log_exact": [
+        "965044022041/4294967296",
+        "241261005511/1073741824"
+      ],
+      "best_ratio_bits": [
+        4854,
+        4629
+      ],
+      "best_feature_hist": 7,
+      "mode": 1
+    },
+    {
+      "status": "complete feature list",
+      "seen": 15919,
+      "available": 15919,
+      "pre_oracle_excluded": 15214,
+      "relaxed": 705,
+      "concave_cert_excluded": 665,
+      "unresolved_positive_upper": 40,
+      "numerical_success": 705,
+      "seconds": 12.998936016003427,
+      "max_relaxed_paid_upper": 220.96124951051658,
+      "best_quantized_upper": 104.91008625179529,
+      "best_paid": [
+        104.91008625132963,
+        104.91008625179529
+      ],
+      "best_bytes": 262,
+      "best_log_exact": [
+        "225292694735/2147483648",
+        "14080793421/134217728"
+      ],
+      "best_ratio_bits": [
+        6094,
+        5989
+      ],
+      "best_feature_hist": 19,
+      "mode": 2
+    }
+  ],
+  "seconds": 37.3868304419957,
+  "bytes": 260,
+  "matched": 2570,
+  "mode": 1,
+  "weights": 4
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "source-only shared lexical edge categorical composition, no test",
+  "length": {
+    "2": 1904,
+    "1": 337,
+    "0": 329
+  },
+  "direct_single": 336,
+  "multi": 1904,
+  "labels": 18,
+  "tree": {
+    "proposals": 3702,
+    "events": [],
+    "leaves": 1,
+    "bytes": 38,
+    "scope": "positive physical code exact ratio verified; rank float proposal only, not global optimizer"
+  },
+  "composition": {
+    "groups": 5,
+    "group_labels": 48,
+    "offers": 324,
+    "updates": [],
+    "seconds": 0.19373211600031937,
+    "scope": "exact all-use accepted row replacement; budget-limited proposal menu"
+  },
+  "code_bytes": 277,
+  "matched": 2570,
+  "seconds": 1.358475807996001
+}

@@ -1,0 +1,25 @@
+{
+  "scope": "source-only neutral projection routing, marked all-use lexical splits, no relation algebra or test",
+  "first": [
+    {
+      "offers": 12052,
+      "seconds": 5.361046117002843,
+      "status": "no positive posterior Jensen proposal",
+      "mode": 0
+    },
+    {
+      "offers": 12224,
+      "seconds": 6.9706869709989405,
+      "status": "no positive posterior Jensen proposal",
+      "mode": 1
+    },
+    {
+      "offers": 15919,
+      "seconds": 7.041459489999397,
+      "status": "no positive posterior Jensen proposal",
+      "mode": 2
+    }
+  ],
+  "updates": [],
+  "seconds": 19.950389352001366
+}

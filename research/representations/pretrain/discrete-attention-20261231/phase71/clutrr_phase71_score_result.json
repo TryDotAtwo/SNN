@@ -1,0 +1,358 @@
+{
+  "scope": "source-only all provided candidate arms; exact native paid and positive path ratio bounds; no global optimum",
+  "status": "complete offered source candidate gates",
+  "best": {
+    "edge": {
+      "arm": "edge",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 277,
+      "paid_exact": [
+        "-2150065835061/4294967296",
+        "-537516458765/1073741824"
+      ],
+      "paid_gain": [
+        -500.6012122754473,
+        -500.6012122752145
+      ],
+      "seconds": 1.458404433,
+      "reused": false,
+      "sha": "6d400876fb79b5694cb75d9cecbec061b6da0c981312d2c7e5d7c2ff265ab66b",
+      "module": "clutrr_phase71_edge",
+      "class_name": "EdgeHead"
+    },
+    "off": {
+      "arm": "off",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 239,
+      "paid_exact": [
+        "-901101475555/4294967296",
+        "-901101475553/4294967296"
+      ],
+      "paid_gain": [
+        -209.80403655092232,
+        -209.80403655045666
+      ],
+      "seconds": 1.604507864,
+      "reused": false,
+      "sha": "0324a64dd03aef9b51f9f232dbe59c057f045493d3fed0c4c82ab0eab120c04f",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    },
+    "joint": {
+      "arm": "joint",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 292,
+      "paid_exact": [
+        "-753280281423/4294967296",
+        "-753280281421/4294967296"
+      ],
+      "paid_gain": [
+        -175.38673277548514,
+        -175.38673277501948
+      ],
+      "seconds": 1.477800211,
+      "reused": false,
+      "sha": "0835a4408ac5e6c44296d866c6bf921a87519f2efed65195fdb75dd8ee848574",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    }
+  },
+  "rows": [
+    {
+      "arm": "edge",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 277,
+      "paid_exact": [
+        "-2150065835061/4294967296",
+        "-537516458765/1073741824"
+      ],
+      "paid_gain": [
+        -500.6012122754473,
+        -500.6012122752145
+      ],
+      "seconds": 1.458404433,
+      "reused": false,
+      "sha": "6d400876fb79b5694cb75d9cecbec061b6da0c981312d2c7e5d7c2ff265ab66b",
+      "module": "clutrr_phase71_edge",
+      "class_name": "EdgeHead"
+    },
+    {
+      "arm": "edge",
+      "id": 0,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 278,
+      "paid_exact": [
+        "-548567100197/1073741824",
+        "-2194268400787/4294967296"
+      ],
+      "paid_gain": [
+        -510.8929241048172,
+        -510.8929241045844
+      ],
+      "seconds": 1.749600712,
+      "reused": false,
+      "sha": "c59dc5f86981f550e065665f8f9c79ec2d69b922f891e218c669b97261ce0697",
+      "module": "clutrr_phase71_edge",
+      "class_name": "EdgeHead"
+    },
+    {
+      "arm": "edge",
+      "id": 0,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 277,
+      "paid_exact": [
+        "-663199301041/1073741824",
+        "-2652797204163/4294967296"
+      ],
+      "paid_gain": [
+        -617.6524805286899,
+        -617.6524805284571
+      ],
+      "seconds": 1.988917651,
+      "reused": false,
+      "sha": "a49076a5a8646620721b65d070660f0f86b31e786413a648eac4a34451cba10f",
+      "module": "clutrr_phase71_edge",
+      "class_name": "EdgeHead"
+    },
+    {
+      "arm": "edge",
+      "id": 0,
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 277,
+      "paid_exact": [
+        "-444278807427/268435456",
+        "-7108460918831/4294967296"
+      ],
+      "paid_gain": [
+        -1655.067531120032,
+        -1655.0675311197992
+      ],
+      "seconds": 2.015094553,
+      "reused": false,
+      "sha": "aa3dc9b4da3a423cd52a2b01f5ce8e0778d643847a1ce30ad0d5c549382259e4",
+      "module": "clutrr_phase71_edge",
+      "class_name": "EdgeHead"
+    },
+    {
+      "arm": "off",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 239,
+      "paid_exact": [
+        "-901101475555/4294967296",
+        "-901101475553/4294967296"
+      ],
+      "paid_gain": [
+        -209.80403655092232,
+        -209.80403655045666
+      ],
+      "seconds": 1.604507864,
+      "reused": false,
+      "sha": "0324a64dd03aef9b51f9f232dbe59c057f045493d3fed0c4c82ab0eab120c04f",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    },
+    {
+      "arm": "off",
+      "id": 0,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 240,
+      "paid_exact": [
+        "-236213136405/1073741824",
+        "-472426272809/2147483648"
+      ],
+      "paid_gain": [
+        -219.99062635470182,
+        -219.99062635423616
+      ],
+      "seconds": 1.54832189,
+      "reused": false,
+      "sha": "98bee149fcc0cbae78ecbf4c14fb731ea3527eaea471edc611908a9993e69c87",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    },
+    {
+      "arm": "off",
+      "id": 0,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 239,
+      "paid_exact": [
+        "-21905372111/67108864",
+        "-700971907551/2147483648"
+      ],
+      "paid_gain": [
+        -326.4154808372259,
+        -326.41548083676025
+      ],
+      "seconds": 1.856631236,
+      "reused": false,
+      "sha": "3c76fe0604f12d7fd95f38eea8cf37e56ba6e72a35a3049904ea0a48d39932aa",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    },
+    {
+      "arm": "off",
+      "id": 0,
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 239,
+      "paid_exact": [
+        "-363083561931/268435456",
+        "-5809336990895/4294967296"
+      ],
+      "paid_gain": [
+        -1352.5916707925498,
+        -1352.591670792317
+      ],
+      "seconds": 2.121300098,
+      "reused": false,
+      "sha": "43c183525dbb6f232914dd0b64c338dfc3cca9f4b6182e2bf8e1043e1c55621b",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    },
+    {
+      "arm": "joint",
+      "id": 0,
+      "gate": [
+        1,
+        127
+      ],
+      "bytes": 292,
+      "paid_exact": [
+        "-753280281423/4294967296",
+        "-753280281421/4294967296"
+      ],
+      "paid_gain": [
+        -175.38673277548514,
+        -175.38673277501948
+      ],
+      "seconds": 1.477800211,
+      "reused": false,
+      "sha": "0835a4408ac5e6c44296d866c6bf921a87519f2efed65195fdb75dd8ee848574",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    },
+    {
+      "arm": "joint",
+      "id": 0,
+      "gate": [
+        1,
+        16383
+      ],
+      "bytes": 293,
+      "paid_exact": [
+        "-196264422717/1073741824",
+        "-785057690867/4294967296"
+      ],
+      "paid_gain": [
+        -182.78548747021705,
+        -182.78548746998422
+      ],
+      "seconds": 1.530368454,
+      "reused": false,
+      "sha": "3ddb03addc3c94905ee791bf4d34ccf991ce7ba201746a31d2de1beab5cc1702",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    },
+    {
+      "arm": "joint",
+      "id": 0,
+      "gate": [
+        1,
+        1
+      ],
+      "bytes": 292,
+      "paid_exact": [
+        "-1946839269613/4294967296",
+        "-486709817403/1073741824"
+      ],
+      "paid_gain": [
+        -453.2838402346242,
+        -453.2838402343914
+      ],
+      "seconds": 1.72046576,
+      "reused": false,
+      "sha": "734e5951ce4b3c26b19bbc66f08836960a1bc1f0e10073f601fb353c17ce6c96",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    },
+    {
+      "arm": "joint",
+      "id": 0,
+      "gate": [
+        127,
+        1
+      ],
+      "bytes": 292,
+      "paid_exact": [
+        "-3757633653389/2147483648",
+        "-7515267306777/4294967296"
+      ],
+      "paid_gain": [
+        -1749.784524268005,
+        -1749.7845242677722
+      ],
+      "seconds": 1.705917737,
+      "reused": false,
+      "sha": "444fa6908a9fb6f3cc7eb4dbf07a5f7ce7e11fb7b62cac731af3aa687e2bbfe4",
+      "module": "clutrr_phase71_joint_birth",
+      "class_name": "Typed"
+    }
+  ],
+  "bounds": [
+    {
+      "arm": "edge",
+      "id": 0,
+      "upper": "7859865042581/1073741824"
+    },
+    {
+      "arm": "off",
+      "id": 0,
+      "upper": "8186282557077/1073741824"
+    },
+    {
+      "arm": "joint",
+      "id": 0,
+      "upper": "7731016023701/1073741824"
+    }
+  ],
+  "excluded": [],
+  "actual_new_scores": 12,
+  "seconds": 28.707868696001242
+}
