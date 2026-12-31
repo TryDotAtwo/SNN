@@ -1,0 +1,8 @@
+{
+  "scope": "new active training observation by private evaluator, not previous heldout",
+  "input_bytes": 9,
+  "output_bytes": 2,
+  "input_sha": "f8f2b95211f1593e9c3c5fe82851f6c2aa6745dc9e02910d745262b4c958d790",
+  "output_sha": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+  "seconds": 6.512003892567009e-06
+}

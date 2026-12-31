@@ -1,0 +1,51 @@
+{
+  "scope": "prospective active identification training query from source-only version space, all outcomes resolve",
+  "pair": [
+    0,
+    9
+  ],
+  "possible_rank_answers": [
+    4,
+    5
+  ],
+  "counterfactual_resolutions": {
+    "4": {
+      "unclipped": {
+        "feasible_classes": 2,
+        "remaining_ambiguities": 0
+      },
+      "clipped": {
+        "feasible_classes": 2,
+        "remaining_ambiguities": 0
+      }
+    },
+    "5": {
+      "unclipped": {
+        "feasible_classes": 2,
+        "remaining_ambiguities": 0
+      },
+      "clipped": {
+        "feasible_classes": 2,
+        "remaining_ambiguities": 0
+      }
+    }
+  },
+  "arity": 2,
+  "query_bytes": 9,
+  "source_sha": {
+    "learned_quantile_version_cert.py": "c436bb2bfc65826fca525d0f4d3ae38e8216b8bb687677b0b2dca59730301420",
+    "learned_quantile_version_cert.json": "31508fac96cdb99e74755c9eff83c07affe4203a314d9d0cb6bc94a584f8c97c",
+    "learned_quantile_active_plan.py": "77af8280488047b9e5ce2c314636221947451e9c0b7c084e3c802d9a2fdb6593",
+    "prereg_quantile_active_identification.md": "2cd6ec776b96a97047b3b69b8e89974e698d2b5a66975774f98715596af165b5",
+    "learned_constraint_phase66_private.json": "17641effaaefc684fb610d98db8654406c50e95186ebac1477d8ec6f78fee722",
+    "learned_joint_phase67.bin": "298ff6fba9c0007c5764f9d39d9f901979d9c7b07899362fb03ea086d3d5d34d",
+    "learned_quantile_active_private.prompt": "f8f2b95211f1593e9c3c5fe82851f6c2aa6745dc9e02910d745262b4c958d790",
+    "learned_quantile_active_preflight.py": "7577228307060d8b790c55af424d223a18781371e10c95c33df23ec44bdf8c5f"
+  },
+  "oracle_not_called": true,
+  "exclude_prior_ids": 3373,
+  "candidates_checked": 2,
+  "source_expression_ids": 373,
+  "selected_expression_sha": "cf2ac7c4887360b4d0ff923b9600dd4230065eb946bdcb277ffd4a8097d38f1d",
+  "dedup_policy": "all exact operand permutations at increasing equal multiplicities, first novel minimum raw bytes"
+}

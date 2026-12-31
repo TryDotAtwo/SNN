@@ -1,0 +1,32 @@
+{
+  "scope": "one new active training observation, not passive fit, no new test or previous test score replay",
+  "observed_rank": 5,
+  "prior_possible": [
+    4,
+    5
+  ],
+  "arity": 2,
+  "input_bytes": 9,
+  "output_bytes": 2,
+  "oracle_seconds": 6.512003892567009e-06,
+  "version_classes": {
+    "unclipped": {
+      "feasible": 2,
+      "identified_pairs": [
+        55,
+        55
+      ],
+      "ambiguous": 0
+    },
+    "clipped": {
+      "feasible": 2,
+      "identified_pairs": [
+        55,
+        55
+      ],
+      "ambiguous": 0
+    }
+  },
+  "deployed_cp_matches": true,
+  "checkpoint_unchanged": true
+}
