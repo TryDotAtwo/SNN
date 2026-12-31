@@ -1,0 +1,39 @@
+{
+  "controls": 355,
+  "benchmark": {
+    "alphabet": 6,
+    "rows": 12,
+    "events": 48,
+    "candidates": 24,
+    "preparation_seconds": 0.0035264930011180695,
+    "compiled_parent_means_seconds": 0.007298403001186671,
+    "separate_parent_means_seconds": 0.013879658999940148,
+    "persistent_update_total_seconds": 0.06761416700101108,
+    "complete_rebuild_seconds": 0.0854958469972189,
+    "actual_update_stats": {
+      "edit": 63,
+      "coefficient_touches": 989,
+      "rebuild": 1
+    },
+    "all_exact": true,
+    "parent_storage": {
+      "degree": 48,
+      "distinct_offsets": 24,
+      "root_count_payload_bits": 139,
+      "axis_polynomial_payload_bits": 659,
+      "tree_payload_bits": 14715
+    },
+    "root_generic_bytes": 32,
+    "root_profile_bytes": 24,
+    "root_profile_events": 39,
+    "root_profile_storage": {
+      "degree": 39,
+      "distinct_offsets": 8,
+      "root_count_payload_bits": 56,
+      "axis_polynomial_payload_bits": 1379,
+      "tree_payload_bits": 10525
+    },
+    "process_peak_rss_KiB": 12672,
+    "source": "constructed, no corpus"
+  }
+}

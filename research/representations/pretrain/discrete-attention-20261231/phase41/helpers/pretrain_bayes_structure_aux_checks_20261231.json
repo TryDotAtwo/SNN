@@ -1,0 +1,10 @@
+{
+  "count_marginal": 59500,
+  "cover": 100,
+  "defer": 1,
+  "exact_option": 1,
+  "lazy_box": 8,
+  "prior_mass": 1,
+  "robust_option": 1,
+  "sharp_envelope": 300
+}

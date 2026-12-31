@@ -1,0 +1,196 @@
+{
+  "all_reconstructed_exact": true,
+  "bas_blocks": 2,
+  "base_contexts": 701,
+  "controller_states": [
+    1,
+    2,
+    8
+  ],
+  "fine_masks": {
+    "extra_group_mask_bytes": 701,
+    "metadata_bytes": 1402,
+    "reach_mask_bytes": 701,
+    "reachable_rows": 3684,
+    "rep": 2,
+    "sha256": "6493b0c7fb65976019e1345ceb724504be21d2fb376709aae755a0e89a1e0c3a",
+    "width": 1
+  },
+  "frontier": [
+    {
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "potential_count_cells": 946788,
+      "potential_rows": 3684,
+      "row_updates_per_raw": 1,
+      "worst_distinct_row_reads": 8,
+      "worst_row_contributions": 16
+    },
+    {
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "potential_count_cells": 1306845,
+      "potential_rows": 5085,
+      "row_updates_per_raw": 2,
+      "worst_distinct_row_reads": 3,
+      "worst_row_contributions": 4
+    },
+    {
+      "groups": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "potential_count_cells": 1126945,
+      "potential_rows": 4385,
+      "row_updates_per_raw": 2,
+      "worst_distinct_row_reads": 8,
+      "worst_row_contributions": 9
+    },
+    {
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "potential_count_cells": 1487002,
+      "potential_rows": 5786,
+      "row_updates_per_raw": 3,
+      "worst_distinct_row_reads": 3,
+      "worst_row_contributions": 3
+    }
+  ],
+  "largest_point_module_bytes": 211,
+  "layouts": [
+    {
+      "groups": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "potential_count_cells": 946788,
+      "potential_rows": 3684,
+      "row_updates_per_raw": 1,
+      "worst_distinct_row_reads": 8,
+      "worst_row_contributions": 16
+    },
+    {
+      "groups": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "potential_count_cells": 1306845,
+      "potential_rows": 5085,
+      "row_updates_per_raw": 2,
+      "worst_distinct_row_reads": 3,
+      "worst_row_contributions": 4
+    },
+    {
+      "groups": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "potential_count_cells": 1306845,
+      "potential_rows": 5085,
+      "row_updates_per_raw": 2,
+      "worst_distinct_row_reads": 9,
+      "worst_row_contributions": 10
+    },
+    {
+      "groups": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "potential_count_cells": 1126945,
+      "potential_rows": 4385,
+      "row_updates_per_raw": 2,
+      "worst_distinct_row_reads": 8,
+      "worst_row_contributions": 9
+    },
+    {
+      "groups": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "potential_count_cells": 1487002,
+      "potential_rows": 5786,
+      "row_updates_per_raw": 3,
+      "worst_distinct_row_reads": 3,
+      "worst_row_contributions": 3
+    }
+  ],
+  "library_bytes": 288,
+  "naive_module_bytes": 354,
+  "reach": {
+    "edge_visits": 943104,
+    "product_bound": 11216,
+    "reachable": 3684
+  },
+  "row_determines": [
+    [
+      true,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      false
+    ],
+    [
+      true,
+      true,
+      true
+    ]
+  ],
+  "scope": "source-only exact potential count rows; no actual occupied RAM, distribution, likelihood or throughput",
+  "seconds": 0.397873284000525,
+  "shared_library_hex": "424d4c3103024241533105000e000100080013000a001c0008002e000a00350009003d000900450008004600090096000000bc000800230108004a010800e901fefff601020042415331040019000100080013000a001c0008001f00070023000700250007002c0007002e000a00350009003d00090045000800460009004a000800bb000600bc000800cb000100cd0001003f01d5ff440100004a01060054010100dc01feff170200006f0207009102ffff0001000200015f0101015f00010800060a03200328025f016202720701015f0000015f01030928025f01610562026507680669026f04700004050a03200328025f01620205060a03200328025f016202720406060a03200328025f016202720507060a03200328025f0162027206",
+  "shared_library_sha": "6752801ad3ae404dbe5d02617e35439663447e6444bb511e6a1cb107f892508a"
+}
