@@ -28,3 +28,20 @@ class Directional:
   for a,b in self.mapping:lut[a]=NIL if b==256 else b
   query=donor.copy();query[1:]=lut[w[:-1]]
   return query,donor
+
+@dataclass(frozen=True)
+class DirectionalCompact(Directional):
+ """Same law with one canonical envelope, KAT2 replaces KAT1 magic."""
+ def wire(self):
+  q=ContextAttention.read(self.base)
+  if q.depth!=1:raise ValueError("byte-state table")
+  # Reuse exact row validation.
+  super().wire()
+  return b'KAT2'+field(q.base)+put(q.depth)+put(q.ticket)+put(len(self.mapping))+b''.join(bytes([a])+put(b) for a,b in self.mapping)
+ @classmethod
+ def read(cls,z):
+  assert z[:4]==b'KAT2';b,p=readfield(z,4);d,p=get(z,p);u,p=get(z,p);n,p=get(z,p);rows=[]
+  for _ in range(n):
+   a=z[p];v,p=get(z,p+1);rows.append((a,v))
+  x=cls(ContextAttention(b,d,u).wire(),tuple(rows));assert p==len(z) and x.wire()==z
+  return x

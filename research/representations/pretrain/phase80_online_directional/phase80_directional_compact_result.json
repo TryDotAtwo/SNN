@@ -1,0 +1,85 @@
+{
+  "scope": "same exact previously scored laws, canonical KAT2 compact envelope; no new raw read, no holdout",
+  "rows": [
+    {
+      "count": 1,
+      "compact_bytes": 29,
+      "saved_bytes": 5,
+      "paid_gain_vs_equality": [
+        13.971493577547335,
+        13.971493577547335
+      ],
+      "wire_hex": "4b41543211414950430950504d320598f6e516100f0101802001989c01"
+    },
+    {
+      "count": 2,
+      "compact_bytes": 31,
+      "saved_bytes": 5,
+      "paid_gain_vs_equality": [
+        21.090979203645475,
+        21.090979203646384
+      ],
+      "wire_hex": "4b41543211414950430950504d320598f6e516100f01018020023b2c989c01"
+    },
+    {
+      "count": 3,
+      "compact_bytes": 33,
+      "saved_bytes": 5,
+      "paid_gain_vs_equality": [
+        17.779010343902883,
+        17.779010343902883
+      ],
+      "wire_hex": "4b41543211414950430950504d320598f6e516100f0101802003213f3b2c989c01"
+    },
+    {
+      "count": 4,
+      "compact_bytes": 35,
+      "saved_bytes": 5,
+      "paid_gain_vs_equality": [
+        10.00041472042085,
+        10.00041472042085
+      ],
+      "wire_hex": "4b41543211414950430950504d320598f6e516100f0101802004213f36333b2c989c01"
+    },
+    {
+      "count": 5,
+      "compact_bytes": 37,
+      "saved_bytes": 5,
+      "paid_gain_vs_equality": [
+        -3.687441657197269,
+        -3.687441657197269
+      ],
+      "wire_hex": "4b41543211414950430950504d320598f6e516100f0101802005213f36333a2c3b2c989c01"
+    },
+    {
+      "count": 6,
+      "compact_bytes": 39,
+      "saved_bytes": 5,
+      "paid_gain_vs_equality": [
+        -13.74237998445642,
+        -13.74237998445551
+      ],
+      "wire_hex": "4b41543211414950430950504d320598f6e516100f0101802006213f363337313a2c3b2c989c01"
+    },
+    {
+      "count": 7,
+      "compact_bytes": 41,
+      "saved_bytes": 5,
+      "paid_gain_vs_equality": [
+        -18.736694289040315,
+        -18.736694289039406
+      ],
+      "wire_hex": "4b41543211414950430950504d320598f6e516100f0101802007213f3431363337313a2c3b2c989c01"
+    }
+  ],
+  "best": {
+    "count": 2,
+    "compact_bytes": 31,
+    "saved_bytes": 5,
+    "paid_gain_vs_equality": [
+      21.090979203645475,
+      21.090979203646384
+    ],
+    "wire_hex": "4b41543211414950430950504d320598f6e516100f01018020023b2c989c01"
+  }
+}
