@@ -1,0 +1,888 @@
+{
+  "original_bytes": 85,
+  "original_sha": "a6b976a9b3ce2ae304ddd8ed3ae549a3353389de268c177826b75d1c409e0d85",
+  "states": 11,
+  "finite_bound": 12,
+  "exact_min_states": 9,
+  "partitions": 10759,
+  "closures": 179622,
+  "status": "exact_menu",
+  "stats": {
+    "quotients": 10759,
+    "row_feasibility_checks": 75498,
+    "envelopes": 48,
+    "frontier_candidates": 274522
+  },
+  "frontier": [
+    [
+      0,
+      14,
+      1,
+      "783/3112",
+      "separate"
+    ],
+    [
+      0,
+      15,
+      1,
+      "87/320",
+      "separate"
+    ],
+    [
+      0,
+      17,
+      1,
+      "1139/4128",
+      "separate"
+    ],
+    [
+      0,
+      18,
+      1,
+      "6097/22016",
+      "separate"
+    ],
+    [
+      0,
+      19,
+      1,
+      "221067/796672",
+      "separate"
+    ],
+    [
+      0,
+      20,
+      1,
+      "582291/2097152",
+      "separate"
+    ],
+    [
+      0,
+      21,
+      1,
+      "295713/1064960",
+      "separate"
+    ],
+    [
+      0,
+      22,
+      1,
+      "1769841/6373376",
+      "separate"
+    ],
+    [
+      0,
+      23,
+      1,
+      "24455/88064",
+      "separate"
+    ],
+    [
+      0,
+      24,
+      1,
+      "14158989/50987008",
+      "separate"
+    ],
+    [
+      0,
+      25,
+      1,
+      "149088159/536870912",
+      "separate"
+    ],
+    [
+      0,
+      26,
+      1,
+      "50084309/180355072",
+      "separate"
+    ],
+    [
+      0,
+      27,
+      1,
+      "596352897/2147483648",
+      "separate"
+    ],
+    [
+      0,
+      28,
+      1,
+      "1202023885/4328521728",
+      "separate"
+    ],
+    [
+      0,
+      29,
+      1,
+      "14498831097/52210696192",
+      "separate"
+    ],
+    [
+      0,
+      30,
+      1,
+      "19232382763/69256347648",
+      "separate"
+    ],
+    [
+      0,
+      31,
+      1,
+      "13552425/48802661",
+      "separate"
+    ],
+    [
+      1,
+      21,
+      2,
+      "783/2048",
+      "separate"
+    ],
+    [
+      1,
+      22,
+      2,
+      "1827/4096",
+      "separate"
+    ],
+    [
+      1,
+      23,
+      2,
+      "7569/16384",
+      "separate"
+    ],
+    [
+      1,
+      24,
+      2,
+      "15399/32768",
+      "separate"
+    ],
+    [
+      1,
+      26,
+      2,
+      "246645/524288",
+      "separate"
+    ],
+    [
+      1,
+      27,
+      2,
+      "987363/2097152",
+      "separate"
+    ],
+    [
+      1,
+      28,
+      2,
+      "3857/8192",
+      "separate"
+    ],
+    [
+      1,
+      29,
+      2,
+      "7899687/16777216",
+      "separate"
+    ],
+    [
+      1,
+      30,
+      2,
+      "15799635/33554432",
+      "separate"
+    ],
+    [
+      1,
+      31,
+      2,
+      "63198925/134217728",
+      "separate"
+    ],
+    [
+      1,
+      32,
+      2,
+      "31599531/67108864",
+      "separate"
+    ],
+    [
+      1,
+      33,
+      2,
+      "505592757/1073741824",
+      "separate"
+    ],
+    [
+      1,
+      34,
+      2,
+      "509542705/1082130432",
+      "separate"
+    ],
+    [
+      1,
+      35,
+      2,
+      "2038171021/4328521728",
+      "separate"
+    ],
+    [
+      1,
+      36,
+      2,
+      "2022371289/4294967296",
+      "separate"
+    ],
+    [
+      1,
+      37,
+      2,
+      "64715881509/137438953472",
+      "separate"
+    ],
+    [
+      1,
+      38,
+      2,
+      "129431763279/274877906944",
+      "separate"
+    ],
+    [
+      1,
+      39,
+      2,
+      "65221474481/138512695296",
+      "separate"
+    ],
+    [
+      1,
+      40,
+      2,
+      "521771795915/1108101562368",
+      "separate"
+    ],
+    [
+      1,
+      41,
+      2,
+      "517727053377/1099511627776",
+      "separate"
+    ],
+    [
+      1,
+      42,
+      2,
+      "2087087183995/4432406249472",
+      "separate"
+    ],
+    [
+      1,
+      43,
+      2,
+      "3604945050/7655924051",
+      "separate"
+    ],
+    [
+      2,
+      26,
+      3,
+      "261/520",
+      "separate"
+    ],
+    [
+      2,
+      27,
+      3,
+      "261/416",
+      "separate"
+    ],
+    [
+      2,
+      28,
+      3,
+      "1305/2048",
+      "separate"
+    ],
+    [
+      2,
+      29,
+      3,
+      "2697/4160",
+      "separate"
+    ],
+    [
+      2,
+      30,
+      3,
+      "11049/16640",
+      "separate"
+    ],
+    [
+      2,
+      31,
+      3,
+      "132327/199168",
+      "separate"
+    ],
+    [
+      2,
+      32,
+      3,
+      "2/3",
+      "separate"
+    ],
+    [
+      3,
+      45,
+      7,
+      "737/1032",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      46,
+      7,
+      "3875/5152",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      47,
+      7,
+      "783/1040",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      48,
+      7,
+      "2349/3112",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      49,
+      7,
+      "783/1024",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      50,
+      7,
+      "19375/20608",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      51,
+      7,
+      "783/832",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      52,
+      7,
+      "11745/12448",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      53,
+      7,
+      "3915/4096",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      54,
+      7,
+      "3953/4128",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      55,
+      7,
+      "8091/8320",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      56,
+      7,
+      "24273/24896",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      57,
+      7,
+      "10075/10304",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      58,
+      7,
+      "8091/8192",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      59,
+      7,
+      "41075/41216",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      61,
+      7,
+      "2747/2752",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      64,
+      7,
+      "99441/99584",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      65,
+      7,
+      "16617/16640",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      66,
+      7,
+      "264047/264192",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      68,
+      7,
+      "704237/704512",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      69,
+      7,
+      "65511/65536",
+      "identical_envelope_shared"
+    ],
+    [
+      3,
+      70,
+      7,
+      "17822/17827",
+      "identical_envelope_shared"
+    ],
+    [
+      4,
+      74,
+      9,
+      "1",
+      "identical_envelope_shared"
+    ]
+  ],
+  "max_coverage_by_bits": [
+    {
+      "bits": 0,
+      "bytes": 31,
+      "d": "13552425/48802661",
+      "partition": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wire": "4351310601000100000001caadc52e116c1e4673bca6c7c63c858b94cc7be3",
+      "states": 1,
+      "format": "CQ1",
+      "layout": "separate",
+      "denominators": [
+        null
+      ],
+      "all_use": {
+        "negative_cycle": true,
+        "all_length_lower": "0"
+      },
+      "effect": {
+        "edge_coverage": "13552425/48802661",
+        "checked_edges": 396,
+        "private_bits": 0,
+        "public_bits": 3
+      },
+      "public_semiring_map": null,
+      "sharp_power": {
+        "status": "not_certified"
+      }
+    },
+    {
+      "bits": 1,
+      "bytes": 43,
+      "d": "3604945050/7655924051",
+      "partition": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "wire": "4351310602010101000102010001d3c2d0c21c25b7bfe105bba7619cee734bfaba05e06ff8a00c01100803",
+      "states": 2,
+      "format": "CQ1",
+      "layout": "separate",
+      "denominators": [
+        null,
+        16
+      ],
+      "all_use": {
+        "negative_cycle": true,
+        "all_length_lower": "0"
+      },
+      "effect": {
+        "edge_coverage": "3604945050/7655924051",
+        "checked_edges": 396,
+        "private_bits": 1,
+        "public_bits": 3
+      },
+      "public_semiring_map": null,
+      "sharp_power": {
+        "status": "not_certified"
+      }
+    },
+    {
+      "bits": 2,
+      "bytes": 32,
+      "d": "2/3",
+      "partition": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      "wire": "435131060301010000000102020001409e19d6018f060012e4d4d043011038d8",
+      "states": 3,
+      "format": "CQ1",
+      "layout": "separate",
+      "denominators": [
+        64,
+        null,
+        16
+      ],
+      "all_use": {
+        "negative_cycle": true,
+        "all_length_lower": "0"
+      },
+      "effect": {
+        "edge_coverage": "2/3",
+        "checked_edges": 396,
+        "private_bits": 2,
+        "public_bits": 3
+      },
+      "public_semiring_map": null,
+      "sharp_power": {
+        "status": "not_certified"
+      }
+    },
+    {
+      "bits": 3,
+      "bytes": 70,
+      "d": "17822/17827",
+      "partition": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        2,
+        1,
+        5,
+        6,
+        6
+      ],
+      "wire": "435131060701020001020304040002010506062301050094e30185020270c464ca0187060225770c58cc018a0412e4d4d04301a38b01c8aee18343ded92e018a040016442e0f",
+      "states": 7,
+      "format": "CQ1",
+      "layout": "identical_envelope_shared",
+      "denominators": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "all_use": {
+        "negative_cycle": true,
+        "all_length_lower": "0"
+      },
+      "effect": {
+        "edge_coverage": "17822/17827",
+        "checked_edges": 396,
+        "private_bits": 3,
+        "public_bits": 3
+      },
+      "public_semiring_map": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "sharp_power": {
+        "status": "exact_all_lengths",
+        "d": "17822/17827",
+        "sets": 1,
+        "cycle_start": 1,
+        "cycle_length": 1,
+        "target": [
+          4,
+          9
+        ]
+      }
+    },
+    {
+      "bits": 4,
+      "bytes": 74,
+      "d": "1",
+      "partition": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        2,
+        1,
+        6,
+        7,
+        8
+      ],
+      "wire": "43513106090102000102030405000201060708008701060025395c0185020270c464ca0187060225770c58cc018a0412e4d4d043018601171413af018501163decac018a040016442e0f",
+      "states": 9,
+      "format": "CQ1",
+      "layout": "identical_envelope_shared",
+      "denominators": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "all_use": {
+        "negative_cycle": false,
+        "all_length_lower": "1"
+      },
+      "effect": {
+        "edge_coverage": "1",
+        "checked_edges": 396,
+        "private_bits": 4,
+        "public_bits": 3
+      },
+      "public_semiring_map": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "sharp_power": {
+        "status": "exact_all_lengths",
+        "d": "1",
+        "sets": 0
+      }
+    }
+  ],
+  "fit_seconds": 12.2835495420004,
+  "total_seconds": 12.376796696000383,
+  "maxrss_kib": 54644,
+  "typed": {
+    "mixed64": {
+      "bytes": 64,
+      "d": "99441/99584",
+      "wire": "435131060701020001020304040002010506062301050094e3030944ec9218ce0187060225770c58cc0309110f9a2077030c20fb34ef5065a703090014aa3a26",
+      "denominators": [
+        512,
+        null,
+        512,
+        4096,
+        512
+      ],
+      "layout": "identical_envelope_shared",
+      "effect": {
+        "edge_coverage": "99441/99584",
+        "checked_edges": 396,
+        "private_bits": 3,
+        "public_bits": 3
+      }
+    },
+    "public_read_checkpoints": [
+      {
+        "bytes": 77,
+        "base_bytes": 70,
+        "wire": "4351503146435131060701020001020304040002010506062301050094e30185020270c464ca0187060225770c58cc018a0412e4d4d04301a38b01c8aee18343ded92e018a040016442e0f0223",
+        "label_map": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "bytes": 82,
+        "base_bytes": 74,
+        "wire": "435150314a43513106090102000102030405000201060708008701060025395c0185020270c464ca0187060225770c58cc018a0412e4d4d043018601171413af018501163decac018a040016442e0f020087",
+        "label_map": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      },
+      {
+        "bytes": 71,
+        "base_bytes": 64,
+        "wire": "4351503140435131060701020001020304040002010506062301050094e3030944ec9218ce0187060225770c58cc0309110f9a2077030c20fb34ef5065a703090014aa3a260223",
+        "label_map": [
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "overhead_bits_3": 0.0004046943954527245,
+  "overhead_bits_64": 0.002073160922985465
+}

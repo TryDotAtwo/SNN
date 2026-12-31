@@ -1,0 +1,242 @@
+{
+  "initial": 337055,
+  "wire": 321,
+  "rules": 10,
+  "remaining": 10,
+  "tilings": 189052,
+  "source_groups": 7492,
+  "groups_solved": 22,
+  "actual_replays": 22,
+  "rounds": [
+    {
+      "gain": 167943,
+      "wire": 169112,
+      "remaining": 8542,
+      "source_pattern": [
+        "*",
+        "after",
+        "*"
+      ],
+      "template": [
+        {
+          "child": 1
+        },
+        {
+          "child": 0
+        }
+      ],
+      "template_rows": 7712,
+      "active_rows": 3,
+      "restored": 0
+    },
+    {
+      "gain": 167943,
+      "wire": 1169,
+      "remaining": 94,
+      "source_pattern": [
+        "*",
+        "and",
+        "*"
+      ],
+      "template": [
+        {
+          "child": 0
+        },
+        {
+          "child": 1
+        }
+      ],
+      "template_rows": 7712,
+      "active_rows": 3,
+      "restored": 0
+    },
+    {
+      "gain": 421,
+      "wire": 748,
+      "remaining": 60,
+      "source_pattern": [
+        "*",
+        "twice"
+      ],
+      "template": [
+        {
+          "child": 0
+        },
+        {
+          "child": 0
+        }
+      ],
+      "template_rows": 34,
+      "active_rows": 2,
+      "restored": 0
+    },
+    {
+      "gain": 301,
+      "wire": 447,
+      "remaining": 34,
+      "source_pattern": [
+        "*",
+        "thrice"
+      ],
+      "template": [
+        {
+          "child": 0
+        },
+        {
+          "child": 0
+        },
+        {
+          "child": 0
+        }
+      ],
+      "template_rows": 26,
+      "active_rows": 2,
+      "restored": 0
+    },
+    {
+      "gain": 29,
+      "wire": 418,
+      "remaining": 30,
+      "source_pattern": [
+        "*",
+        "around",
+        "left"
+      ],
+      "template": [
+        "I_TURN_LEFT",
+        {
+          "child": 0
+        },
+        "I_TURN_LEFT",
+        {
+          "child": 0
+        },
+        "I_TURN_LEFT",
+        {
+          "child": 0
+        },
+        "I_TURN_LEFT",
+        {
+          "child": 0
+        }
+      ],
+      "template_rows": 4,
+      "active_rows": 2,
+      "restored": 0
+    },
+    {
+      "gain": 29,
+      "wire": 389,
+      "remaining": 26,
+      "source_pattern": [
+        "*",
+        "around",
+        "right"
+      ],
+      "template": [
+        "I_TURN_RIGHT",
+        {
+          "child": 0
+        },
+        "I_TURN_RIGHT",
+        {
+          "child": 0
+        },
+        "I_TURN_RIGHT",
+        {
+          "child": 0
+        },
+        "I_TURN_RIGHT",
+        {
+          "child": 0
+        }
+      ],
+      "template_rows": 4,
+      "active_rows": 2,
+      "restored": 0
+    },
+    {
+      "gain": 19,
+      "wire": 370,
+      "remaining": 22,
+      "source_pattern": [
+        "*",
+        "opposite",
+        "left"
+      ],
+      "template": [
+        "I_TURN_LEFT",
+        "I_TURN_LEFT",
+        {
+          "child": 0
+        }
+      ],
+      "template_rows": 4,
+      "active_rows": 2,
+      "restored": 0
+    },
+    {
+      "gain": 19,
+      "wire": 351,
+      "remaining": 18,
+      "source_pattern": [
+        "*",
+        "opposite",
+        "right"
+      ],
+      "template": [
+        "I_TURN_RIGHT",
+        "I_TURN_RIGHT",
+        {
+          "child": 0
+        }
+      ],
+      "template_rows": 4,
+      "active_rows": 2,
+      "restored": 0
+    },
+    {
+      "gain": 15,
+      "wire": 336,
+      "remaining": 14,
+      "source_pattern": [
+        "*",
+        "left"
+      ],
+      "template": [
+        "I_TURN_LEFT",
+        {
+          "child": 0
+        }
+      ],
+      "template_rows": 4,
+      "active_rows": 2,
+      "restored": 0
+    },
+    {
+      "gain": 15,
+      "wire": 321,
+      "remaining": 10,
+      "source_pattern": [
+        "*",
+        "right"
+      ],
+      "template": [
+        "I_TURN_RIGHT",
+        {
+          "child": 0
+        }
+      ],
+      "template_rows": 4,
+      "active_rows": 2,
+      "restored": 0
+    }
+  ],
+  "complete_local": true,
+  "seconds": 7.966962217004038,
+  "rows": 16990,
+  "sha256": "cb085632a6eb7fbd8a42551647bf11d39a023139ae3e19bdbcb86c6e2c680549",
+  "train_sha256": "b034212dc7cf87ce62f3a067dd6ad49c4d5cd18d51d615d13825516bcb1ebbc2",
+  "peak_rss_kib": 103584,
+  "scope": "existing TRAIN only; no heldout reread; new grammar"
+}

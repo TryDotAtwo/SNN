@@ -1,0 +1,10 @@
+{
+  "sha256": "cb085632a6eb7fbd8a42551647bf11d39a023139ae3e19bdbcb86c6e2c680549",
+  "bytes": 321,
+  "atom_count": 10,
+  "ordered_rules": 10,
+  "grammar_V": 34,
+  "grammar_S": 102,
+  "grammar_C": 20910,
+  "certificate": "structural schema matches; proof uses unique outer operator, atom precedence"
+}
