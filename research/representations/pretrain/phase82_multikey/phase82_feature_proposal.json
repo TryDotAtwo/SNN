@@ -1,0 +1,546 @@
+{
+  "scope": "FIT only, exact transition histograms and ideal enumerative MDL agglomeration as feature proposal; not full latent model likelihood",
+  "source_sha": "549cb2c72ef7d6b43f22837d485b7eb5256bc0b84e4fcb6f13dc1807b0e7bd61",
+  "states": 90,
+  "groups": 52,
+  "mapping": [
+    [
+      44,
+      33
+    ],
+    [
+      45,
+      32
+    ],
+    [
+      46,
+      33
+    ],
+    [
+      58,
+      33
+    ],
+    [
+      59,
+      33
+    ],
+    [
+      63,
+      33
+    ],
+    [
+      69,
+      65
+    ],
+    [
+      70,
+      67
+    ],
+    [
+      71,
+      68
+    ],
+    [
+      72,
+      67
+    ],
+    [
+      74,
+      67
+    ],
+    [
+      75,
+      67
+    ],
+    [
+      76,
+      67
+    ],
+    [
+      77,
+      66
+    ],
+    [
+      78,
+      67
+    ],
+    [
+      79,
+      65
+    ],
+    [
+      80,
+      67
+    ],
+    [
+      82,
+      67
+    ],
+    [
+      85,
+      65
+    ],
+    [
+      86,
+      67
+    ],
+    [
+      89,
+      67
+    ],
+    [
+      95,
+      73
+    ],
+    [
+      98,
+      66
+    ],
+    [
+      99,
+      83
+    ],
+    [
+      106,
+      66
+    ],
+    [
+      112,
+      68
+    ],
+    [
+      114,
+      107
+    ],
+    [
+      116,
+      103
+    ],
+    [
+      118,
+      104
+    ],
+    [
+      119,
+      87
+    ],
+    [
+      120,
+      115
+    ],
+    [
+      121,
+      100
+    ],
+    [
+      122,
+      66
+    ],
+    [
+      148,
+      10
+    ],
+    [
+      153,
+      117
+    ],
+    [
+      156,
+      152
+    ],
+    [
+      157,
+      33
+    ],
+    [
+      177,
+      67
+    ]
+  ],
+  "map_bytes": 78,
+  "proxy_gain": 5771.702144350391,
+  "history": [
+    {
+      "merge": [
+        44,
+        46
+      ],
+      "n_groups": 89,
+      "incremental_proxy_bits": 746.629538381997,
+      "map_bytes": 3,
+      "proxy_gain": 746.6295383819379
+    },
+    {
+      "merge": [
+        44,
+        157
+      ],
+      "n_groups": 88,
+      "incremental_proxy_bits": 325.2388834381454,
+      "map_bytes": 5,
+      "proxy_gain": 1071.8684218201088
+    },
+    {
+      "merge": [
+        104,
+        118
+      ],
+      "n_groups": 87,
+      "incremental_proxy_bits": 314.86443944292114,
+      "map_bytes": 7,
+      "proxy_gain": 1386.732861262979
+    },
+    {
+      "merge": [
+        100,
+        121
+      ],
+      "n_groups": 86,
+      "incremental_proxy_bits": 298.4274353620058,
+      "map_bytes": 9,
+      "proxy_gain": 1685.160296624992
+    },
+    {
+      "merge": [
+        32,
+        45
+      ],
+      "n_groups": 85,
+      "incremental_proxy_bits": 266.24774600952514,
+      "map_bytes": 11,
+      "proxy_gain": 1951.4080426346045
+    },
+    {
+      "merge": [
+        44,
+        59
+      ],
+      "n_groups": 84,
+      "incremental_proxy_bits": 259.286535781961,
+      "map_bytes": 13,
+      "proxy_gain": 2210.694578416529
+    },
+    {
+      "merge": [
+        87,
+        119
+      ],
+      "n_groups": 83,
+      "incremental_proxy_bits": 230.9931266904041,
+      "map_bytes": 15,
+      "proxy_gain": 2441.687705106917
+    },
+    {
+      "merge": [
+        72,
+        76
+      ],
+      "n_groups": 82,
+      "incremental_proxy_bits": 207.60757888608578,
+      "map_bytes": 17,
+      "proxy_gain": 2649.2952839930076
+    },
+    {
+      "merge": [
+        66,
+        98
+      ],
+      "n_groups": 81,
+      "incremental_proxy_bits": 191.25303370853362,
+      "map_bytes": 19,
+      "proxy_gain": 2840.548317701556
+    },
+    {
+      "merge": [
+        72,
+        74
+      ],
+      "n_groups": 80,
+      "incremental_proxy_bits": 185.3291231911162,
+      "map_bytes": 21,
+      "proxy_gain": 3025.8774408926256
+    },
+    {
+      "merge": [
+        72,
+        89
+      ],
+      "n_groups": 79,
+      "incremental_proxy_bits": 189.39581429345162,
+      "map_bytes": 23,
+      "proxy_gain": 3215.2732551861554
+    },
+    {
+      "merge": [
+        72,
+        78
+      ],
+      "n_groups": 78,
+      "incremental_proxy_bits": 201.18321887554248,
+      "map_bytes": 25,
+      "proxy_gain": 3416.456474061706
+    },
+    {
+      "merge": [
+        10,
+        148
+      ],
+      "n_groups": 77,
+      "incremental_proxy_bits": 185.01757073329645,
+      "map_bytes": 27,
+      "proxy_gain": 3601.4740447949152
+    },
+    {
+      "merge": [
+        103,
+        116
+      ],
+      "n_groups": 76,
+      "incremental_proxy_bits": 182.39950857078657,
+      "map_bytes": 29,
+      "proxy_gain": 3783.873553365702
+    },
+    {
+      "merge": [
+        70,
+        72
+      ],
+      "n_groups": 75,
+      "incremental_proxy_bits": 170.19315925798037,
+      "map_bytes": 31,
+      "proxy_gain": 3954.066712623695
+    },
+    {
+      "merge": [
+        66,
+        106
+      ],
+      "n_groups": 74,
+      "incremental_proxy_bits": 167.33172809305688,
+      "map_bytes": 33,
+      "proxy_gain": 4121.398440716788
+    },
+    {
+      "merge": [
+        33,
+        63
+      ],
+      "n_groups": 73,
+      "incremental_proxy_bits": 163.37646072985137,
+      "map_bytes": 35,
+      "proxy_gain": 4284.7749014466535
+    },
+    {
+      "merge": [
+        107,
+        114
+      ],
+      "n_groups": 72,
+      "incremental_proxy_bits": 153.8496038663434,
+      "map_bytes": 37,
+      "proxy_gain": 4438.624505312997
+    },
+    {
+      "merge": [
+        66,
+        122
+      ],
+      "n_groups": 71,
+      "incremental_proxy_bits": 148.22201256369772,
+      "map_bytes": 39,
+      "proxy_gain": 4586.846517876722
+    },
+    {
+      "merge": [
+        68,
+        112
+      ],
+      "n_groups": 70,
+      "incremental_proxy_bits": 144.19092345041827,
+      "map_bytes": 41,
+      "proxy_gain": 4731.03744132712
+    },
+    {
+      "merge": [
+        68,
+        71
+      ],
+      "n_groups": 69,
+      "incremental_proxy_bits": 136.79867507013842,
+      "map_bytes": 43,
+      "proxy_gain": 4867.836116397171
+    },
+    {
+      "merge": [
+        152,
+        156
+      ],
+      "n_groups": 68,
+      "incremental_proxy_bits": 132.67371066228952,
+      "map_bytes": 46,
+      "proxy_gain": 5000.509827059461
+    },
+    {
+      "merge": [
+        83,
+        99
+      ],
+      "n_groups": 67,
+      "incremental_proxy_bits": 111.86335252718709,
+      "map_bytes": 48,
+      "proxy_gain": 5112.373179586721
+    },
+    {
+      "merge": [
+        66,
+        77
+      ],
+      "n_groups": 66,
+      "incremental_proxy_bits": 111.59355547884479,
+      "map_bytes": 50,
+      "proxy_gain": 5223.966735065565
+    },
+    {
+      "merge": [
+        70,
+        82
+      ],
+      "n_groups": 65,
+      "incremental_proxy_bits": 92.14726800473272,
+      "map_bytes": 52,
+      "proxy_gain": 5316.114003070281
+    },
+    {
+      "merge": [
+        115,
+        120
+      ],
+      "n_groups": 64,
+      "incremental_proxy_bits": 83.35700023179379,
+      "map_bytes": 54,
+      "proxy_gain": 5399.471003302024
+    },
+    {
+      "merge": [
+        65,
+        69
+      ],
+      "n_groups": 63,
+      "incremental_proxy_bits": 56.80319962507656,
+      "map_bytes": 56,
+      "proxy_gain": 5456.274202927132
+    },
+    {
+      "merge": [
+        65,
+        79
+      ],
+      "n_groups": 62,
+      "incremental_proxy_bits": 58.38812657288463,
+      "map_bytes": 58,
+      "proxy_gain": 5514.662329500075
+    },
+    {
+      "merge": [
+        65,
+        85
+      ],
+      "n_groups": 61,
+      "incremental_proxy_bits": 57.98948175531359,
+      "map_bytes": 60,
+      "proxy_gain": 5572.651811255375
+    },
+    {
+      "merge": [
+        44,
+        58
+      ],
+      "n_groups": 60,
+      "incremental_proxy_bits": 55.206623576441416,
+      "map_bytes": 62,
+      "proxy_gain": 5627.85843483184
+    },
+    {
+      "merge": [
+        67,
+        80
+      ],
+      "n_groups": 59,
+      "incremental_proxy_bits": 48.33561196880282,
+      "map_bytes": 64,
+      "proxy_gain": 5676.194046800607
+    },
+    {
+      "merge": [
+        70,
+        86
+      ],
+      "n_groups": 58,
+      "incremental_proxy_bits": 35.229880583102386,
+      "map_bytes": 66,
+      "proxy_gain": 5711.42392738373
+    },
+    {
+      "merge": [
+        70,
+        75
+      ],
+      "n_groups": 57,
+      "incremental_proxy_bits": 17.84793860334503,
+      "map_bytes": 68,
+      "proxy_gain": 5729.271865986986
+    },
+    {
+      "merge": [
+        73,
+        95
+      ],
+      "n_groups": 56,
+      "incremental_proxy_bits": 15.07044020257581,
+      "map_bytes": 70,
+      "proxy_gain": 5744.342306189588
+    },
+    {
+      "merge": [
+        33,
+        44
+      ],
+      "n_groups": 55,
+      "incremental_proxy_bits": 12.29709653791906,
+      "map_bytes": 72,
+      "proxy_gain": 5756.63940272748
+    },
+    {
+      "merge": [
+        117,
+        153
+      ],
+      "n_groups": 54,
+      "incremental_proxy_bits": 8.049250010310061,
+      "map_bytes": 74,
+      "proxy_gain": 5764.688652737881
+    },
+    {
+      "merge": [
+        70,
+        177
+      ],
+      "n_groups": 53,
+      "incremental_proxy_bits": 4.0474714715419395,
+      "map_bytes": 76,
+      "proxy_gain": 5768.736124209361
+    },
+    {
+      "merge": [
+        67,
+        70
+      ],
+      "n_groups": 52,
+      "incremental_proxy_bits": 2.966020141028821,
+      "map_bytes": 78,
+      "proxy_gain": 5771.702144350391
+    }
+  ],
+  "seconds": 0.711278130998835,
+  "rss_kib": 72012
+}

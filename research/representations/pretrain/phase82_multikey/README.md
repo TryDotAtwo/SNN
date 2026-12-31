@@ -1,0 +1,12 @@
+# Phase82 — exact multi-head donor likelihood, learned structural feature negative control
+
+General native extension: causal positive kernel
+    w(i,p)=1+Σ_h u_h·1[q_h(i)=k_h(p)≠null]
+uses one common interval denominator D0+Σ_h u_h Dh, not independently normalized heads. All complete/right-censored paths use corresponding exact weighted count sums. Overlapping heads are allowed. U192 exact accumulation (U64 cardinality, ticket and count) and outward interval propagation; existing wide route used only when needed. Multi-index control PASS13 exact scores,19 safe whole-row box bounds,130-bit sum. Independent critic PASS. Sorted-prefix row bound: fixing lower ticket endpoints, each finite nonnegative increment is a denominator increment with a normalized reward ratio; optimum over a box is a prefix in descending ratios (or unbounded channel limit), safe relaxation of globally tied ticket vector. Native score does not approximate architecture selection.
+
+Actual source feature acquisition on already-exposed PG244 only:
+* Exact adjacent byte-context transition histograms (90 observed previous-byte states). Ideal universal enumerative multinomial description plus actual sparse map fee served as a **proposal**, not raw latent likelihood. Greedy agglomeration 38 merges, 52 classes, physical map78B, proxy +5771.7 bits, .711s. No global optimality or data-specific hidden branch.
+* Exact causal interval denominator scale of incumbent to candidate across source (ceil 5..278648) offered 20 positive dyadic ticket tiers up to524288. Actual MKA1 physical checkpoints107–109B; original d1/u4096 gate unchanged, menu2.255s.
+* Actual full source latent renewal score over all 20 candidates and incumbent control, 7.597s including native prep. Best extra ticket256, code108B, raw +216.278 bits vs frozen equality, but **paid −447.722 bits** after actual +83B code. All20 paid negative. Would need ≤27B extra code at same law to repay; simple wrapper correction insufficient. Reject feature, no new holdout. No conclusion against all multiple/directional maps.
+ 
+The key result is exact scalable joint scoring and a transparent negative control showing why prediction-profile proxy alone is not sufficient. Next use current complete/censor posterior across all relevant tied uses for structural head birth and local ticket selection, rather than further arbitrary suffix variants. Source/model/control aggregates only, no raw text.
