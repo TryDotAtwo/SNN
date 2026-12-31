@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "horizon": 9,
+  "positive_word_coefficients": 1022,
+  "equal_exposure_nonzero_coefficients": [
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      508
+    ],
+    [
+      2,
+      456
+    ],
+    [
+      3,
+      256
+    ],
+    [
+      4,
+      32
+    ]
+  ],
+  "first_distinct_body_grade": 3,
+  "wall_seconds": 0.076827669,
+  "scope": "source-only exact coefficient controls"
+}

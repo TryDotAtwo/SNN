@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "menus": 70,
+  "dense_kernel_checks": 420,
+  "inhomogeneous_checks": 280,
+  "unique": 100,
+  "affine": 40,
+  "incompatible": 140,
+  "compact_ambiguous_degree": 91,
+  "high_degree": 92,
+  "high_degree_input_terms": 8,
+  "high_degree_reduction_layers": 30,
+  "max_small_explicit_terms": 31,
+  "scope": "source-only; no corpus"
+}
