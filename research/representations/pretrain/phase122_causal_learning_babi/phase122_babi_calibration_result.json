@@ -1,0 +1,200 @@
+{
+  "original_receipt_sha": "aa65a54d557d6663949495a75ca887985f37ff17710649f51f2bf91233ac5517",
+  "scope": "FIT-only leave-one-complete-story count removal, full-FIT context structure/quantization retained (not independent validation), numerical source log score and actual code",
+  "source_bytes": 2655780,
+  "docs": 6267,
+  "native_counts": "rows 2750 nodes 5278 docs 6267 bytes 2655780 matches 11857842 leaf 2655780 lo -6 hi 18",
+  "selected": {
+    "eta": "0",
+    "leave_story_count_out_NLL": 887375.7285952686,
+    "bpb": 0.3341299838824257,
+    "code_bytes": 21108,
+    "paid_NLL": 1056239.7285952684
+  },
+  "candidates": [
+    {
+      "eta": "0",
+      "leave_story_count_out_NLL": 887375.7285952686,
+      "bpb": 0.3341299838824257,
+      "code_bytes": 21108,
+      "paid_NLL": 1056239.7285952684
+    },
+    {
+      "eta": "1/64",
+      "leave_story_count_out_NLL": 887375.7285952686,
+      "bpb": 0.3341299838824257,
+      "code_bytes": 21117,
+      "paid_NLL": 1056311.7285952684
+    },
+    {
+      "eta": "1/32",
+      "leave_story_count_out_NLL": 887375.6300305928,
+      "bpb": 0.33412994676915736,
+      "code_bytes": 21117,
+      "paid_NLL": 1056311.630030593
+    },
+    {
+      "eta": "1/16",
+      "leave_story_count_out_NLL": 887375.5353607982,
+      "bpb": 0.33412991112245677,
+      "code_bytes": 21117,
+      "paid_NLL": 1056311.5353607982
+    },
+    {
+      "eta": "1/8",
+      "leave_story_count_out_NLL": 887402.1274718217,
+      "bpb": 0.33413992404183396,
+      "code_bytes": 21117,
+      "paid_NLL": 1056338.1274718218
+    },
+    {
+      "eta": "1/4",
+      "leave_story_count_out_NLL": 887507.2307112133,
+      "bpb": 0.33417949932268987,
+      "code_bytes": 21117,
+      "paid_NLL": 1056443.2307112133
+    },
+    {
+      "eta": "1/2",
+      "leave_story_count_out_NLL": 888095.226464021,
+      "bpb": 0.3344009016048095,
+      "code_bytes": 21117,
+      "paid_NLL": 1057031.226464021
+    },
+    {
+      "eta": "1",
+      "leave_story_count_out_NLL": 889604.9824215383,
+      "bpb": 0.33496938090562406,
+      "code_bytes": 21117,
+      "paid_NLL": 1058540.9824215383
+    },
+    {
+      "eta": "2",
+      "leave_story_count_out_NLL": 898197.0373868756,
+      "bpb": 0.3382046093376995,
+      "code_bytes": 21117,
+      "paid_NLL": 1067133.0373868756
+    },
+    {
+      "eta": "4",
+      "leave_story_count_out_NLL": 914664.822338687,
+      "bpb": 0.3444053431905832,
+      "code_bytes": 21117,
+      "paid_NLL": 1083600.822338687
+    },
+    {
+      "eta": "8",
+      "leave_story_count_out_NLL": 944738.8178504687,
+      "bpb": 0.35572932164956006,
+      "code_bytes": 21117,
+      "paid_NLL": 1113674.8178504687
+    },
+    {
+      "eta": "16",
+      "leave_story_count_out_NLL": 999079.4297633866,
+      "bpb": 0.37619058422135365,
+      "code_bytes": 21117,
+      "paid_NLL": 1168015.4297633865
+    },
+    {
+      "eta": "32",
+      "leave_story_count_out_NLL": 1095407.1230500694,
+      "bpb": 0.4124615454028833,
+      "code_bytes": 21117,
+      "paid_NLL": 1264343.1230500694
+    },
+    {
+      "eta": "64",
+      "leave_story_count_out_NLL": 1258522.9783775832,
+      "bpb": 0.47388073499219935,
+      "code_bytes": 21117,
+      "paid_NLL": 1427458.9783775832
+    },
+    {
+      "eta": "128",
+      "leave_story_count_out_NLL": 1516316.1182782138,
+      "bpb": 0.5709494454654428,
+      "code_bytes": 21118,
+      "paid_NLL": 1685260.1182782138
+    },
+    {
+      "eta": "256",
+      "leave_story_count_out_NLL": 1894658.5067195478,
+      "bpb": 0.7134094340342754,
+      "code_bytes": 21118,
+      "paid_NLL": 2063602.5067195478
+    },
+    {
+      "eta": "512",
+      "leave_story_count_out_NLL": 2419049.272045352,
+      "bpb": 0.9108620714235939,
+      "code_bytes": 21118,
+      "paid_NLL": 2587993.272045352
+    },
+    {
+      "eta": "1024",
+      "leave_story_count_out_NLL": 3123275.325380867,
+      "bpb": 1.1760293869902125,
+      "code_bytes": 21118,
+      "paid_NLL": 3292219.325380867
+    },
+    {
+      "eta": "2048",
+      "leave_story_count_out_NLL": 4052945.636528189,
+      "bpb": 1.5260848551190944,
+      "code_bytes": 21118,
+      "paid_NLL": 4221889.636528188
+    },
+    {
+      "eta": "4096",
+      "leave_story_count_out_NLL": 5251090.539275673,
+      "bpb": 1.9772309977768012,
+      "code_bytes": 21118,
+      "paid_NLL": 5420034.539275673
+    },
+    {
+      "eta": "8192",
+      "leave_story_count_out_NLL": 6730087.684234754,
+      "bpb": 2.5341284610301886,
+      "code_bytes": 21118,
+      "paid_NLL": 6899031.684234754
+    },
+    {
+      "eta": "16384",
+      "leave_story_count_out_NLL": 8451098.620474553,
+      "bpb": 3.1821531228017954,
+      "code_bytes": 21119,
+      "paid_NLL": 8620050.620474553
+    },
+    {
+      "eta": "32768",
+      "leave_story_count_out_NLL": 10326883.712503083,
+      "bpb": 3.888456013865261,
+      "code_bytes": 21119,
+      "paid_NLL": 10495835.712503083
+    },
+    {
+      "eta": "65536",
+      "leave_story_count_out_NLL": 12246614.969402222,
+      "bpb": 4.611306271378737,
+      "code_bytes": 21119,
+      "paid_NLL": 12415566.969402222
+    },
+    {
+      "eta": "131072",
+      "leave_story_count_out_NLL": 14104187.307022635,
+      "bpb": 5.310751382653169,
+      "code_bytes": 21119,
+      "paid_NLL": 14273139.307022635
+    },
+    {
+      "eta": "262144",
+      "leave_story_count_out_NLL": 15813189.884046914,
+      "bpb": 5.954254450310987,
+      "code_bytes": 21119,
+      "paid_NLL": 15982141.884046914
+    }
+  ],
+  "sha": "6673d6e9467fb1283c5af2dbd35c0270941de8ac32db4d7bc76dd545a2cd0904",
+  "seconds": 4.402855680003995
+}

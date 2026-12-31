@@ -1,0 +1,11 @@
+{
+  "original_receipt_sha": "abad322c98250d047c2565bc6acaef821e2405527d4da260530960b3670b4775",
+  "source_answer_nll_display_bits": 47025.03483678621,
+  "source_answer_nll_integer_upper_bits": 58282,
+  "max_possible_paid_extension_bytes": 7285,
+  "onsets": 20000,
+  "source_sha": "a2e884784c3b1e3c6a2a73a7b97341ea785159ecfde4ded776232259ab2e7926",
+  "base_sha": "6673d6e9467fb1283c5af2dbd35c0270941de8ac32db4d7bc76dd545a2cd0904",
+  "input_ledger_sha": "bfffee4b4ef296992ffa1c2058896fdf2a4b8e5a2fe495f72c34c3268022f84e",
+  "converted_sha": "c205628ef56b6548d09a20ba4a85d1bb1dc8a7218d3979220ac756327e8ed3bf"
+}

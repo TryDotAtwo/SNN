@@ -1,0 +1,35 @@
+{
+  "original_receipt_sha": "7ec141222ca910648c7024d5712f430658419adefd75746f709da22b4bac69a2",
+  "status": "structural frontier exhausted",
+  "structural_complete": true,
+  "counts": {
+    "safe_upper_pruned": 67009,
+    "popped": 364,
+    "generated": 67215,
+    "terminal_offers": 8,
+    "source_state_code_dominated": 122
+  },
+  "paid_lower": 0.0,
+  "safe_upper": 1124.6986829905072,
+  "source_state_records": 172246,
+  "scalar_unresolved_upper": 1124.6986829905072,
+  "source_bytes": 2655780,
+  "source_sha": "a2e884784c3b1e3c6a2a73a7b97341ea785159ecfde4ded776232259ab2e7926",
+  "base_cp_bytes": 21319,
+  "cp_bytes": 21319,
+  "cp_sha": "172c357a06dc9b037c89d03e8c8296490d6cac62842797e5f2f16b256930cd76",
+  "seconds": 46.06496610600152,
+  "peak_rss_kib": 596008,
+  "named_work": 16242664,
+  "peak_named": 5084948,
+  "timing": {
+    "parse_schema": 14.670376127003692,
+    "all_color_reverse_support": 18.53033292100008,
+    "old_score_ledger": 2.131922218002728
+  },
+  "scope": "one fresh variable-hop program, all intermediate writer colors, exact actual framed raw score, finite scalar surrogate offers, safe structural upper, no gold/global raw optimum",
+  "colors": 156508,
+  "writer_events": 3419578,
+  "reach_queries": 20000,
+  "reach_records": 342559
+}

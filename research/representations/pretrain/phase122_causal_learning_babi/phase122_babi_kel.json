@@ -1,0 +1,55 @@
+{
+  "original_receipt_sha": "72dc6e473610e7dcde59eddf909c13bd3440ff6be879707dfdf5027eceea4ca1",
+  "scope": "KEL1 shared causal observed write effect, exact raw all-use source; no heldout or new parser",
+  "source_sha": "a2e884784c3b1e3c6a2a73a7b97341ea785159ecfde4ded776232259ab2e7926",
+  "source_bytes": 2655780,
+  "docs": 6267,
+  "base_bytes": 21108,
+  "old_bytes": 21319,
+  "old_sha": "172c357a06dc9b037c89d03e8c8296490d6cac62842797e5f2f16b256930cd76",
+  "resource_plan": {
+    "as_limit": 4175609856,
+    "vm_before": 140369920,
+    "headroom": 4035239936,
+    "estimated_record_bytes": 160,
+    "record_cap": 25220249,
+    "work_cap": 6898881587589660,
+    "named_payload_cap": 4035239936,
+    "coefficient_bit_cap": 32281919488
+  },
+  "compiled": {
+    "write_events": 3760,
+    "read_events": 2135,
+    "live_write_events": 1045,
+    "docs": 6267,
+    "named_event_payload": 302026,
+    "compile_seconds": 0.13869119000446517
+  },
+  "tick_bits": 33,
+  "live_gate_occurrences": 1045,
+  "old_relative_raw_ticks": [
+    18750973666130,
+    18750973688912
+  ],
+  "old_paid_lower_bits": "2125582037417/4294967296",
+  "proposal": {
+    "pointwise_upper_ticks": [
+      2391104741409,
+      2391104747270
+    ],
+    "minimum_uncertain_fee_bits": 80,
+    "derivative_zero_ticks": [
+      -1944835540584,
+      -1944835540025
+    ],
+    "reason": "no certified positive first-order support; multi-skip alternative unresolved"
+  },
+  "status": "no certified positive first-order support; multi-skip alternative unresolved",
+  "bytes": 21319,
+  "cp_bytes": 21319,
+  "cp_sha": "172c357a06dc9b037c89d03e8c8296490d6cac62842797e5f2f16b256930cd76",
+  "seconds": 2.190107168004033,
+  "work": 227201,
+  "peak_named_records": 154048,
+  "peak_rss_kib": 60488
+}

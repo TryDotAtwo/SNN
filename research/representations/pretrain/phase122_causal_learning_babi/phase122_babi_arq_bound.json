@@ -1,0 +1,70 @@
+{
+  "original_receipt_sha": "4bffdf6988d62b04e26b573f35ae414aa5de4a76c2d570f3232f6533b52453ff",
+  "scope": "joint raw source QA analogical retrieval; no task/support labels; conditional LF answer law with uniform prompt reserve, not whole LM",
+  "source": {
+    "rows": 20000,
+    "stories": 6267,
+    "raw_story_bytes": 2655780,
+    "horizon": 20
+  },
+  "train_rows": 17949,
+  "validation_rows": 2051,
+  "source_story_groups": 6267,
+  "validation_story_groups": 627,
+  "validation_ratio": [
+    1,
+    10
+  ],
+  "validation_stories_contract": null,
+  "validation_policy": "published MemN2N 10 percent convention by default, story-disjoint adaptation",
+  "selected": {
+    "policy": "freq:1",
+    "order": 1,
+    "depth": 8,
+    "smooth": 0,
+    "approx": 0,
+    "correct": 1476,
+    "validation_rows": 2051,
+    "calibration_cp_bytes": 387355
+  },
+  "calibration_status": "partial offered source menu; source time budget",
+  "configurations_started": 16,
+  "resource_refusals": [
+    {
+      "policy": "freq:4",
+      "order": 2,
+      "complete_depth": 7,
+      "reason": "source time budget"
+    }
+  ],
+  "full_refit_complete": true,
+  "refit_status": "complete selected all-source refit",
+  "cp_bytes": 424670,
+  "cp_sha": "71a85a20a92adff5729ca203c94c45ef2a550ed6a8e5b24ba87da810ad6f4a70",
+  "actual_source_logical_rows_bytes": 6878552,
+  "calibration_seconds": 600.0375827450043,
+  "refit_seconds": 6.491478105002898,
+  "elapsed_s": 606.5290957969992,
+  "calibration_work": {
+    "source_statistics_rows": 17949,
+    "source_query_rows": 287184,
+    "validation_rows": 265518,
+    "source_fact_orders": 287184,
+    "source_fact_rows": 1629223
+  },
+  "refit_work": {
+    "source_statistics_rows": 20000,
+    "source_query_rows": 20000,
+    "source_fact_orders": 20000,
+    "source_fact_rows": 118440
+  },
+  "peak_named_records": 757269,
+  "peak_named_logical": 11883340,
+  "peak_rss_kib": 179064,
+  "raw_frame_preparation_seconds": 0.7320306429901393,
+  "whole_elapsed_s": 607.3038342299988,
+  "source_byte_cap": null,
+  "source_story_cap": null,
+  "source_sha": "a2e884784c3b1e3c6a2a73a7b97341ea785159ecfde4ded776232259ab2e7926",
+  "trial_records_count": 517
+}

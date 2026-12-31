@@ -1,0 +1,42 @@
+{
+  "original_receipt_sha": "586d92befccf68b84f2b09c38bdb19db1a33299cd2574b85d5cab059145222a7",
+  "status": "resource partial/unresolved: named work/records/deadline",
+  "source_sha": "a2e884784c3b1e3c6a2a73a7b97341ea785159ecfde4ded776232259ab2e7926",
+  "bytes": 2655780,
+  "docs": 6267,
+  "old_bytes": 21319,
+  "cp_bytes": 21319,
+  "cp_sha": "172c357a06dc9b037c89d03e8c8296490d6cac62842797e5f2f16b256930cd76",
+  "counts": {
+    "reader_schemas_generated": 12507,
+    "reader_schemas_reuse_menu": 2160,
+    "prior_writer_groups": 3,
+    "batches": 2,
+    "shapes": 1152,
+    "renderer_proposals": 144951,
+    "all_rate_excluded": 353
+  },
+  "stages": [
+    {
+      "name": "constant",
+      "accepted": 0,
+      "increment_paid_lo": 0.0
+    }
+  ],
+  "named_work": 16103487,
+  "peak_named": 2934744,
+  "seconds": 1200.0153247869894,
+  "peak_rss_kib": 345180,
+  "scope": "raw KWR public TAB/LF and actual prior writer groups; finite >=2 distinct capture tuple reader grammar, all arities by group field width, count/list/constant proposal; no gold labels or global optimum",
+  "onsets": 20000,
+  "line_types": 4569,
+  "query_types": 439,
+  "group_events": 3760,
+  "query_calls": 509363,
+  "cached_reader_records": 200026,
+  "result_records": 2705844,
+  "accepted": [],
+  "raw_gain_lo": 0.0,
+  "raw_gain_hi": 0.0,
+  "paid_gain_lo": 0.0
+}

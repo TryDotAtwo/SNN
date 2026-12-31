@@ -1,0 +1,77 @@
+{
+  "original_receipt_sha": "9ee0c1937d30226f3d8be55e5ca8e00aefd25198771309a7c2a05cfb81953c3c",
+  "status": "finite structural proposal pass exhausted; writer subset combinations unresolved",
+  "source_bytes": 2655780,
+  "source_sha": "a2e884784c3b1e3c6a2a73a7b97341ea785159ecfde4ded776232259ab2e7926",
+  "docs": 6267,
+  "base_bytes": 21108,
+  "cp_bytes": 21319,
+  "cp_sha": "172c357a06dc9b037c89d03e8c8296490d6cac62842797e5f2f16b256930cd76",
+  "counts": {
+    "compatible_pairs": 2330,
+    "individually_cross_key_pairs": 1435,
+    "module_offers": 22,
+    "nonpositive_inline_priority_deferred": 239
+  },
+  "named_work": 7521662,
+  "peak_named": 820444,
+  "seconds": 30.032130548002897,
+  "peak_rss_kib": 304876,
+  "timing": {
+    "raw_base_marker_compile": 2.138411270992947,
+    "schema_quote": 14.935548537003342,
+    "colored_predecessor_join_and_sparse_occ": 10.913951976006501,
+    "union_greedy": 0.9472790589934448,
+    "scalar_and_effects": 0.8266722640255466
+  },
+  "scope": "KWR1 exact framed raw law, sparse positive predecessor support, finite greedy joint writer offers incl shared writer-record seed, no gold/task labels/global optimum",
+  "launches": 20000,
+  "completed_lines": 86362,
+  "line_types": 4569,
+  "query_types": 439,
+  "writer_schemas": 156508,
+  "reader_schemas": 280,
+  "write_events": 3419578,
+  "retained_write_events": 112929,
+  "read_events": 30830,
+  "matching_pair_events": 22836,
+  "live_writers": 590,
+  "accepted": [
+    {
+      "writers": 1,
+      "reader_bytes": 24,
+      "rate": "125/42",
+      "fee_delta_bits": 536,
+      "available": 605,
+      "matches": 474,
+      "raw_gain_lo": 940.229540086817,
+      "raw_gain_hi": 940.2295467440272,
+      "paid_gain_lo": 404.229540086817
+    },
+    {
+      "writers": 1,
+      "reader_bytes": 34,
+      "rate": "127",
+      "fee_delta_bits": 592,
+      "available": 135,
+      "matches": 135,
+      "raw_gain_lo": 622.8204519874416,
+      "raw_gain_hi": 622.8204526447225,
+      "paid_gain_lo": 30.82045198744163
+    },
+    {
+      "writers": 1,
+      "reader_bytes": 30,
+      "rate": "127",
+      "fee_delta_bits": 560,
+      "available": 305,
+      "matches": 305,
+      "raw_gain_lo": 619.8506389684044,
+      "raw_gain_hi": 619.8506402858766,
+      "paid_gain_lo": 59.85063896840438
+    }
+  ],
+  "raw_gain_lo": 2182.900631042663,
+  "raw_gain_hi": 2182.9006396746263,
+  "paid_gain_lo": 494.900631042663
+}
