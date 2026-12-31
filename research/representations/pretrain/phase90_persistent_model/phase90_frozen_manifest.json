@@ -1,0 +1,19 @@
+{
+  "scope": "fixed source and comparators before body retrieval",
+  "utc": "2026-12-31T18:39:07Z",
+  "files": {
+    "phase90_frozen_persistent_test.py": "3b430ba716eea3a84d1a781792d1dde6532ddea5b5a37795e1261211578d2e5c",
+    "phase90_prereg.md": "ba6503b66d1a11ce2d994c9e13ad0a4d0d8fdb41aa1015a4dae42b87f61a0f04",
+    "phase88_pretrain_corpus.json": "538166224f24d1609ccd7963a05adc5ca4002d33a58b91d161143c001f83dcb8",
+    "phase88_frozen_context.py": "c4135e2a24877153f8ef93f1c117edf5f39a0b7108b2a495378fa4a719441a9d",
+    "phase88_training_result.json": "a8eacc0ac26065d58366159d44bdf8e8659ec68e7ebe3a4b8e478c87803a9171",
+    "phase88_frozen_context_selected.bin": "8b09016d3581ca2fa07a125be36ac51ecba89981e1fdad562075b945fdc66bf8",
+    "phase89_smoothing.py": "3592fa446efe659658553ddaf657422f3c5834f204a7221ae9dab511a9a3d550",
+    "phase89_smoothing_result.json": "b1f26e248335a1e52b7abbacfa8d4e1284e3fbfa4e3f4adbfd09f17024c296e8",
+    "phase89_smoothed_selected.bin": "005e3026e1f565887ab76f90e563891d06c08afeda8ec325322f36e055bef021",
+    "phase84_preliminary_selected.bin": "34bbd8fc1af941ab482a62e604dad08261b5b9c3c3913435044ab5e1e768354c",
+    "phase79_pg244_ppm_copy.bin": "3aa8a0072a1229fab4ce598095e558fa5f576304d8c5ef6e13725aba1f748774",
+    "pretrain_exposure_ledger_phase84.json": "444852882cec23f4f66de06e2c8fe8e2afc43df8991ba713755a92dbb9e35f2d",
+    "libsemantic_context_multi.so": "67afc2ee21038fe6a5ebbdf7771b7d631bc644766052d19eaa85e8c185bf05f2"
+  }
+}

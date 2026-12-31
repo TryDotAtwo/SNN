@@ -1,0 +1,45 @@
+{
+  "scope": "post-hoc immutable source-trained model, no test counts update; previously exposed reference corpus excluded from FIT, not new virgin tests; exact rational row probabilities with numerical log display",
+  "checkpoint_bytes": 116082,
+  "checkpoint_sha": "8b09016d3581ca2fa07a125be36ac51ecba89981e1fdad562075b945fdc66bf8",
+  "rows": [
+    {
+      "name": "phase85_transformer_common_prefix.raw",
+      "bytes": 4555,
+      "sha": "5e532e0d415bf7b841207692c27768430f92ea6e3ac9c41910bce91939234e80",
+      "raw_NLL": 16336.396735348646,
+      "raw_bpb": 3.586475682842732,
+      "one_document_full_code_paid_bpb": 207.46265570479662,
+      "seconds": 0.1120891059981659
+    },
+    {
+      "name": "phase79_pg2097_test.raw",
+      "bytes": 241408,
+      "sha": "d6ac1059a4175f9752fe9f44d9333b79999cf1deb429f13239526628dd5bf294",
+      "raw_NLL": 523979.0249518403,
+      "raw_bpb": 2.1705122653426576,
+      "one_document_full_code_paid_bpb": 6.017344184748808,
+      "seconds": 5.6997738359932555
+    },
+    {
+      "name": "phase81_pg1228_test.raw",
+      "bytes": 248996,
+      "sha": "97028b3198dc597e860dd901fbbab928cf7557d791621ce26b47124a3099e1c1",
+      "raw_NLL": 568820.2539889598,
+      "raw_bpb": 2.284455388797249,
+      "one_document_full_code_paid_bpb": 6.014057470758405,
+      "seconds": 5.739743587007979
+    },
+    {
+      "name": "phase84_pg1342_test.raw",
+      "bytes": 248996,
+      "sha": "45136b5aad9acbc560b194b48ace2baf890e8b0554b84706e45eb1d39b766535",
+      "raw_NLL": 542379.4973191959,
+      "raw_bpb": 2.1782659051518736,
+      "one_document_full_code_paid_bpb": 5.907867987113029,
+      "seconds": 6.373545013993862
+    }
+  ],
+  "seconds": 17.94304915900284,
+  "rss_kib": 33352
+}

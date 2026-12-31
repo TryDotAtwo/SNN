@@ -1,0 +1,51 @@
+{
+  "scope": "fresh separate author, frozen persistent source-trained law and fixed adaptive donor baseline; no test model selection or count adaptation in frozen branch; exact rational frozen law/numerical logs, outward adaptive mass; equal document model mixture is theoretical proper code law",
+  "full_raw_sha": "342040f42ce6a686512691f0a89070cd1756e6cf03916d774175280e2a971611",
+  "persistent_checkpoint_bytes": 116091,
+  "adaptive_checkpoint_bytes": 92,
+  "freeze_sha": "3a1c2ef9720c74bb21f8c51caca6b25686c914a6ee6c9eb79cf2aff580a04fff",
+  "rows": [
+    {
+      "bytes": 4555,
+      "sha": "a7f0b678f0e1781d8602f3d112c7feb06634643852c2aad06870d8b51e7053fe",
+      "frozen_raw_NLL_numeric": 9997.806796416058,
+      "frozen_bpb": 2.1949081880166976,
+      "adaptive_raw_NLL": [
+        16459.204362145352,
+        16459.204362145352
+      ],
+      "adaptive_bpb": [
+        3.6134367425127008,
+        3.6134367425127008
+      ],
+      "equal_model_mixture_raw_NLL_numeric": 9998.806796416058,
+      "equal_mixture_bpb": 2.1951277269848646,
+      "frozen_score_s": 0.4349248200014699,
+      "adaptive_score_s": 0.033351642996422015,
+      "frozen_vs_adaptive_raw_bits": 6461.397565729294,
+      "frozen_code_paid_bpb_single_doc": 206.0868950156786
+    },
+    {
+      "bytes": 248996,
+      "sha": "342040f42ce6a686512691f0a89070cd1756e6cf03916d774175280e2a971611",
+      "frozen_raw_NLL_numeric": 515739.68977210484,
+      "frozen_bpb": 2.071277007550743,
+      "adaptive_raw_NLL": [
+        559486.2184128367,
+        559486.2184128367
+      ],
+      "adaptive_bpb": [
+        2.2469686999503473,
+        2.2469686999503473
+      ],
+      "equal_model_mixture_raw_NLL_numeric": 515740.68977210484,
+      "equal_mixture_bpb": 2.0712810236795165,
+      "frozen_score_s": 8.787436555998283,
+      "adaptive_score_s": 3.5889911849953933,
+      "frozen_vs_adaptive_raw_bits": 43746.52864073182,
+      "frozen_code_paid_bpb_single_doc": 5.801168250783566
+    }
+  ],
+  "seconds": 12.851506696999422,
+  "rss_kib": 132380
+}

@@ -1,0 +1,71 @@
+{
+  "scope": "persistent multi-document FIT corpus, all previously exposed public-domain byte segments; prior holdouts now explicitly training except listed development references; no new corpus accessed",
+  "files": [
+    {
+      "file": "pg1184_fit.raw",
+      "bytes": 1382799,
+      "sha": "342101e20ec452f5ec8d403c8dac274a682a169aba266ec4c7bd9c16fbc13a35",
+      "status": "previously exposed development material, now FIT"
+    },
+    {
+      "file": "pg1184_holdout.raw",
+      "bytes": 1382799,
+      "sha": "810b9d4c88e6af964e8e40344319f248a7ae3ebf5e2e4a9a55aaa7544aa1a244",
+      "status": "previously exposed development material, now FIT"
+    },
+    {
+      "file": "pg1497_ppm_copy_unseen.raw",
+      "bytes": 435294,
+      "sha": "7a09be388851f46563507f8051974edba664374b610dda95aba2558afeebaf71",
+      "status": "previously exposed development material, now FIT"
+    },
+    {
+      "file": "pg1727_fit.raw",
+      "bytes": 435294,
+      "sha": "53ebfcbc85db1181bc5f15edfb00682148080ec846714f28e66431bda55f6b46",
+      "status": "previously exposed development material, now FIT"
+    },
+    {
+      "file": "pg1727_unopened_validation.raw",
+      "bytes": 262720,
+      "sha": "03d00289181548473df8468a543592e80d6245b48f2c4c7ba6507cb0125286ea",
+      "status": "previously exposed development material, now FIT"
+    },
+    {
+      "file": "pg174_cig_fit.raw",
+      "bytes": 222998,
+      "sha": "8c98f809f6c0eba683ee3c62e13f52971e5f13b36d31274a65c8096c4d7d43d1",
+      "status": "previously exposed development material, now FIT"
+    },
+    {
+      "file": "pg174_cig_unseen.raw",
+      "bytes": 222998,
+      "sha": "a3d174e4a5debb33d6e89616a8012f347a734d0ddbc5a953d761c1c0ddba5dc2",
+      "status": "previously exposed development material, now FIT"
+    },
+    {
+      "file": "pg345_fit.raw",
+      "bytes": 435294,
+      "sha": "b8ef3adab8359b36b9ffaad0e60689a9d6529c035263bb2af9643534ead903d1",
+      "status": "previously exposed development material, now FIT"
+    },
+    {
+      "file": "pg345_holdout.raw",
+      "bytes": 435294,
+      "sha": "342dcfd6ab4bdc5a85857c71ca3b282d13f1da00cc38b064a6fc3856487e7d42",
+      "status": "previously exposed development material, now FIT"
+    },
+    {
+      "file": "phase79_pg244_fit.raw",
+      "bytes": 248996,
+      "sha": "549cb2c72ef7d6b43f22837d485b7eb5256bc0b84e4fcb6f13dc1807b0e7bd61",
+      "status": "previously exposed development material, now FIT"
+    }
+  ],
+  "bytes": 5464486,
+  "held_out_development": [
+    "phase79_pg2097_test.raw",
+    "phase81_pg1228_test.raw",
+    "phase84_pg1342_test.raw"
+  ]
+}

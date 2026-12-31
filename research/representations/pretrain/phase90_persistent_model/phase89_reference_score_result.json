@@ -1,0 +1,41 @@
+{
+  "scope": "posthoc fixed smoothed persistent source model; all referenced docs excluded from Phase88 FIT but previously exposed, no test update or model selection",
+  "checkpoint_bytes": 116091,
+  "sha": "005e3026e1f565887ab76f90e563891d06c08afeda8ec325322f36e055bef021",
+  "rows": [
+    {
+      "name": "phase85_transformer_common_prefix.raw",
+      "bytes": 4555,
+      "sha": "5e532e0d415bf7b841207692c27768430f92ea6e3ac9c41910bce91939234e80",
+      "raw_NLL": 15417.47935354503,
+      "raw_bpb": 3.3847375090109835,
+      "seconds": 0.2497667720017489
+    },
+    {
+      "name": "phase79_pg2097_test.raw",
+      "bytes": 241408,
+      "sha": "d6ac1059a4175f9752fe9f44d9333b79999cf1deb429f13239526628dd5bf294",
+      "raw_NLL": 514341.31260743545,
+      "raw_bpb": 2.1305893450400792,
+      "seconds": 8.358782202005386
+    },
+    {
+      "name": "phase81_pg1228_test.raw",
+      "bytes": 248996,
+      "sha": "97028b3198dc597e860dd901fbbab928cf7557d791621ce26b47124a3099e1c1",
+      "raw_NLL": 559003.098758392,
+      "raw_bpb": 2.2450284292052562,
+      "seconds": 7.822154102992499
+    },
+    {
+      "name": "phase84_pg1342_test.raw",
+      "bytes": 248996,
+      "sha": "45136b5aad9acbc560b194b48ace2baf890e8b0554b84706e45eb1d39b766535",
+      "raw_NLL": 527365.614210598,
+      "raw_bpb": 2.1179682172026784,
+      "seconds": 6.874729774994194
+    }
+  ],
+  "seconds": 23.310878963995492,
+  "rss_kib": 33512
+}

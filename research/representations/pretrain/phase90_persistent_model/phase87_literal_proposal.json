@@ -1,0 +1,37 @@
+{
+  "scope": "FIT only persistent finite categorical weights, actual physical sparse/zlib code, no raw test adaptation or whole likelihood result",
+  "source_sha": "549cb2c72ef7d6b43f22837d485b7eb5256bc0b84e4fcb6f13dc1807b0e7bd61",
+  "tables": [
+    {
+      "index": 0,
+      "name": "unigram",
+      "physical_bytes": 742,
+      "plain_bytes": 1014,
+      "rows": 1,
+      "nonzero_weights": 90,
+      "FIT_categorical_NLL": 1145775.5210586118,
+      "sha": "487406f5adb7de70310b8539d1e718cef6bf8fe0dfaceb38be33989c6dcbc679"
+    },
+    {
+      "index": 1,
+      "name": "identity",
+      "physical_bytes": 2429,
+      "plain_bytes": 2775,
+      "rows": 63,
+      "nonzero_weights": 1170,
+      "FIT_categorical_NLL": 860694.1565908485,
+      "sha": "d49a2790ed7b73cd8a71f0f244f91d25ce8e892e8044a6c01326562ce480595c"
+    },
+    {
+      "index": 2,
+      "name": "MDL context classes",
+      "physical_bytes": 1962,
+      "plain_bytes": 2156,
+      "rows": 30,
+      "nonzero_weights": 868,
+      "FIT_categorical_NLL": 861309.3527615274,
+      "sha": "67db9b2e2a9a424719c65c20bf114ba31f2e21441fd26e80ce28c22a1177da0b"
+    }
+  ],
+  "seconds": 0.19126865900761914
+}
