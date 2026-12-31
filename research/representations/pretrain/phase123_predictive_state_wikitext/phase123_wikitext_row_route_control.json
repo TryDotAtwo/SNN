@@ -1,0 +1,249 @@
+{
+  "original_receipt_sha": "44fb7e0e3611d7b8503f2675e23f0541a92afa147dcee7b35f806c39dce4ab61",
+  "actual_as_limit_bytes": 4175609856,
+  "actual_atom_count": 166767,
+  "base_cp_sha256": "ed3544a04164b57ed78142364f1271e53e61a1b58ed54d65edc0bfe45cecff03",
+  "count_diagnostic_seconds": 53.989128917994094,
+  "cp_bytes": 231004,
+  "cp_sha256": "30c841a7a63d251f102c59ee67544bf233ef22634fb06938c492da1414401b14",
+  "elapsed_seconds": 1200.1229012440017,
+  "fixed_row_routing": {
+    "bits": 35,
+    "info": {
+      "forest_0": {
+        "all_prep_work": 9453867,
+        "classes": 187622,
+        "components": 1,
+        "keys": 166767,
+        "retained_named": 938111,
+        "trie_nodes": 199060,
+        "trie_prep_work": 942790
+      },
+      "forest_1": {
+        "all_prep_work": 9449925,
+        "classes": 176552,
+        "components": 1,
+        "keys": 166767,
+        "retained_named": 882761,
+        "trie_nodes": 226454,
+        "trie_prep_work": 997578
+      },
+      "global_positive_tick_upper": 40703131532049,
+      "global_row_ticks": [
+        7931454084919,
+        7931748813891
+      ],
+      "merge_packed_payload_envelope": 87318760,
+      "posting_payload": 60065708,
+      "prefix_payload": 277509312
+    },
+    "paid_lower": 5311915630052,
+    "peak_named": 57697570,
+    "peak_rss_kib": 688476,
+    "scope": "exact offered one acquired row, source support quotient, set/toggle maps",
+    "stats": {
+      "actual_map_scores": 28498,
+      "exact_guard_scores": 14249,
+      "subtrees_score_pruned": 189461,
+      "verified_incumbents": 2
+    },
+    "status": "all offered fixed-row source guard classes, wider/other rows unresolved",
+    "upper": 5312038727116,
+    "work": 572434289,
+    "work_by_kind": {
+      "compact_native_preflight": 0,
+      "direct_full_replay": 21829690,
+      "fixed_row_atom_ticks": 166767,
+      "fixed_row_packed_prefix": 10914845,
+      "fixed_row_packed_union_score": 453280444,
+      "fixed_row_pruned_support_merge": 11746397,
+      "fixed_trace_base_nll": 166767,
+      "fixed_trace_entropy_marks": 10914845,
+      "fixed_trace_entropy_score": 333535,
+      "map_code_menu": 49,
+      "packed_postings_preflight": 0,
+      "packed_source_postings": 10914845,
+      "pst_dfs_doc_first_admission": 0,
+      "pst_dfs_small_large_doc_union": 9119108,
+      "pst_guard_class": 0,
+      "pst_guard_keys": 349925,
+      "pst_guard_support_quotient": 851026,
+      "pst_guard_trie": 1089342,
+      "pst_guard_trie_new": 0,
+      "pst_row_only_constant_gain": 2,
+      "pst_row_only_group": 166767,
+      "pst_row_only_groups": 0,
+      "pst_row_only_matched_gain": 1084,
+      "pst_support_terminal_first": 7844316,
+      "public_tape": 0,
+      "raw_base_compile_native": 10914845,
+      "raw_source_named_preflight": 0,
+      "row_control_source_counts": 10914845,
+      "source_atoms": 10914845
+    }
+  },
+  "fixed_trace": {
+    "actual_fixed_state_count_fee_lower_bits": 152,
+    "actual_selected_cp_fee_bits": 200,
+    "bits": 35,
+    "conditional_information": [
+      7590934490398,
+      7591709751282
+    ],
+    "events": 10914845,
+    "fixed_trace_paid_upper": 35165313245692874,
+    "fixed_trace_raw_gain_upper": 35170535925924810,
+    "old_base_nll": [
+      746213278159797625,
+      746213278574343994
+    ],
+    "row_only_empirical_nll": [
+      711050333970530687,
+      711050334358170466
+    ],
+    "row_only_recalibration_room": [
+      35162943801627159,
+      35162944603813307
+    ],
+    "state_occupancy": {
+      "0": 629,
+      "1": 10914216
+    },
+    "state_refined_empirical_nll": [
+      711042742648419184,
+      711042743036040289
+    ],
+    "status": "actual fixed-source trace, unrestricted empirical conditional rows"
+  },
+  "named_work": 587752912,
+  "peak_named_records": 57697570,
+  "peak_rss_kib": 688476,
+  "route_verified_callbacks": 2,
+  "row_only": {
+    "bits": 35,
+    "cp_cap": 2945692,
+    "finite_offered_residual_upper": null,
+    "paid_lower": 2433895946039,
+    "peak_named": 57697570,
+    "raw_ceiling": 746213278574343994,
+    "scope": "same frozen FNG, independently trained K1 row only; no hidden state",
+    "stats": {
+      "row_offers": 202,
+      "verified_incumbents": 1
+    },
+    "status": "resource partial: source work/record/wall cap",
+    "work": 587752912,
+    "work_by_kind": {
+      "compact_native_preflight": 0,
+      "direct_full_replay": 32744535,
+      "fixed_row_atom_ticks": 166767,
+      "fixed_row_packed_prefix": 10914845,
+      "fixed_row_packed_union_score": 453280444,
+      "fixed_row_pruned_support_merge": 11746397,
+      "fixed_trace_base_nll": 166767,
+      "fixed_trace_entropy_marks": 10914845,
+      "fixed_trace_entropy_score": 333535,
+      "map_code_menu": 252,
+      "packed_postings_preflight": 0,
+      "packed_source_postings": 10914845,
+      "physical_denominator_width": 3,
+      "pst_dfs_doc_first_admission": 0,
+      "pst_dfs_small_large_doc_union": 9119108,
+      "pst_guard_class": 0,
+      "pst_guard_keys": 349925,
+      "pst_guard_support_quotient": 851026,
+      "pst_guard_trie": 1089342,
+      "pst_guard_trie_new": 0,
+      "pst_row_only_actual_offer": 202,
+      "pst_row_only_ceiling": 150041,
+      "pst_row_only_constant_gain": 406,
+      "pst_row_only_derivative_group": 150041,
+      "pst_row_only_group": 333534,
+      "pst_row_only_groups": 0,
+      "pst_row_only_matched_gain": 515964,
+      "pst_support_terminal_first": 7844316,
+      "public_tape": 0,
+      "raw_base_compile_native": 10914845,
+      "raw_source_named_preflight": 0,
+      "row_control_source_counts": 10914845,
+      "row_derivative": 3421237,
+      "source_atoms": 10914845
+    }
+  },
+  "scope": "same-source transferred K1 exact comparison, all offered fixed-row causal routing, independent finite same-row-menu K1 control",
+  "seconds_contract": 1200.0,
+  "source": {
+    "bytes": 10914845,
+    "docs": 629,
+    "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+  },
+  "stateful_structure": {
+    "default_map": 1,
+    "dispatch_count": 0,
+    "map_count": 2,
+    "mode": 0,
+    "state_occupancy": {
+      "0": 629,
+      "1": 10914216
+    },
+    "states": 2,
+    "visited_prebyte_states": 2
+  },
+  "status": "resource partial: source work/record/wall cap",
+  "system_seconds": 4.498559,
+  "tape_seconds": 19.499678791005863,
+  "transferred_row": {
+    "bits": 35,
+    "cp_bytes": 231004,
+    "cp_sha256": "30c841a7a63d251f102c59ee67544bf233ef22634fb06938c492da1414401b14",
+    "fee": 5497558138880,
+    "paid_ticks": [
+      2433895946039,
+      2434190675011
+    ],
+    "raw_ticks": [
+      7931454084919,
+      7931748813891
+    ],
+    "row": 1,
+    "scope": "same-stateful-row global K1 projection; not independent fit"
+  },
+  "user_seconds": 1194.035671,
+  "verified_callbacks": 1,
+  "work_by_kind": {
+    "compact_native_preflight": 0,
+    "direct_full_replay": 32744535,
+    "fixed_row_atom_ticks": 166767,
+    "fixed_row_packed_prefix": 10914845,
+    "fixed_row_packed_union_score": 453280444,
+    "fixed_row_pruned_support_merge": 11746397,
+    "fixed_trace_base_nll": 166767,
+    "fixed_trace_entropy_marks": 10914845,
+    "fixed_trace_entropy_score": 333535,
+    "map_code_menu": 252,
+    "packed_postings_preflight": 0,
+    "packed_source_postings": 10914845,
+    "physical_denominator_width": 3,
+    "pst_dfs_doc_first_admission": 0,
+    "pst_dfs_small_large_doc_union": 9119108,
+    "pst_guard_class": 0,
+    "pst_guard_keys": 349925,
+    "pst_guard_support_quotient": 851026,
+    "pst_guard_trie": 1089342,
+    "pst_guard_trie_new": 0,
+    "pst_row_only_actual_offer": 202,
+    "pst_row_only_ceiling": 150041,
+    "pst_row_only_constant_gain": 406,
+    "pst_row_only_derivative_group": 150041,
+    "pst_row_only_group": 333534,
+    "pst_row_only_groups": 0,
+    "pst_row_only_matched_gain": 515964,
+    "pst_support_terminal_first": 7844316,
+    "public_tape": 0,
+    "raw_base_compile_native": 10914845,
+    "raw_source_named_preflight": 0,
+    "row_control_source_counts": 10914845,
+    "row_derivative": 3421237,
+    "source_atoms": 10914845
+  }
+}

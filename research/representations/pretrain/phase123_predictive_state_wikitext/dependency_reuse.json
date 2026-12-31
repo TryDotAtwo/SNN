@@ -1,0 +1,160 @@
+{
+  "scope": "exact byte-identical dependencies already published in preceding phase; reuse these files under their basenames",
+  "files": {
+    "causal_interval_copy.cpp": {
+      "blob": "1c3c489a6864980f5383c72384901a1d8f82a4f8",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/causal_interval_copy.cpp"
+    },
+    "neutral_lift_birth.py": {
+      "blob": "01fbd96c4311e571c686012440c5c754f93e1b95",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/neutral_lift_birth.py"
+    },
+    "ctw_core.py": {
+      "blob": "021baf8db67d580884647deb0ae1858ce607b2fc",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/ctw_core.py"
+    },
+    "gcd_product_compare.py": {
+      "blob": "43fc33992e00a895421077f84ad369338f8d5fe2",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/gcd_product_compare.py"
+    },
+    "positional_group_bits.py": {
+      "blob": "fed019c084ac4fb54623adc9f4092cd304d7e4be",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/positional_group_bits.py"
+    },
+    "raw_lexical_odds.py": {
+      "blob": "543af528162a31164b6f42d62d63100a6ad2720b",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/raw_lexical_odds.py"
+    },
+    "causal_interval_online.cpp": {
+      "blob": "b312fd7a4a9647dc5e2ecc3769ad2961c6d4e910",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/causal_interval_online.cpp"
+    },
+    "semantic_shared_renewal_io.py": {
+      "blob": "656cee5fbc17aa9032b5290590ebce423c99fa25",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/semantic_shared_renewal_io.py"
+    },
+    "raw_record_schema.py": {
+      "blob": "6fb61e6cb68315d654ebbbec645b1a946d65ed8b",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/raw_record_schema.py"
+    },
+    "capture_rewrite.py": {
+      "blob": "26ebdaa22817ceb262949d205593474e7de31853",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/capture_rewrite.py"
+    },
+    "edit_tree_candidates.py": {
+      "blob": "f9f1f9ef5605aaa98a25ef0d02c5afd06c13381b",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/edit_tree_candidates.py"
+    },
+    "frozen_context_native.cpp": {
+      "blob": "07a24c9cfba8466ef9d42144c33b0de651f689f6",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/frozen_context_native.cpp"
+    },
+    "ctw_quant_row.py": {
+      "blob": "5a3c210869f021e010f943f32852239fb18d9021",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/ctw_quant_row.py"
+    },
+    "ppm_cic_occurrence.hpp": {
+      "blob": "647b034b9bd897cc63895a33b38a7b1c93f28d9e",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/ppm_cic_occurrence.hpp"
+    },
+    "morphology_raw_prequential.py": {
+      "blob": "f0bd9371330cec13ef683139e4ef57bec0926f4d",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/morphology_raw_prequential.py"
+    },
+    "memory_read_birth.py": {
+      "blob": "560be24852c640433568058f02374b5252e82493",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/memory_read_birth.py"
+    },
+    "phase89_smoothing.py": {
+      "blob": "6a0b08c269861fdd9a7c4cd74adbfc95709eae08",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/phase89_smoothing.py"
+    },
+    "raw_predictive_certify.py": {
+      "blob": "1fbebcd616b5a4cb891db8486e1d3c9625f976e6",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/raw_predictive_certify.py"
+    },
+    "ppm_interval_reference.hpp": {
+      "blob": "0f37abb843ca1e54b70b2d150293d2d17574a9bd",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/ppm_interval_reference.hpp"
+    },
+    "ctw_mdl.py": {
+      "blob": "ca9023f4057b6da74a3b422918b95c77ca9e11da",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/ctw_mdl.py"
+    },
+    "semantic_context_online.cpp": {
+      "blob": "11679b4deb9c69dbc024955517734dbcbf652515",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/semantic_context_online.cpp"
+    },
+    "frozen_context_native.py": {
+      "blob": "99b38234bc60992c9337a91d6b25040bc8bf356e",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/frozen_context_native.py"
+    },
+    "neutral_lift_em.py": {
+      "blob": "0266b5a0ffcec01e07679004209b93189a2f7659",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/neutral_lift_em.py"
+    },
+    "lemma_capture_candidates.py": {
+      "blob": "d73ae03050f7a8e8291d4f6650bd9bdb9888bcf6",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/lemma_capture_candidates.py"
+    },
+    "phase100_neutral_lift.py": {
+      "blob": "e7cb12cc943201b267e7069a43a582a668f9dfae",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/phase100_neutral_lift.py"
+    },
+    "certified_log_accumulation.py": {
+      "blob": "90e6fae9f176687330a091c86f7369f056c76ea6",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/certified_log_accumulation.py"
+    },
+    "raw_predictive_gain.py": {
+      "blob": "abe3ac3b0e009cbc7906db6dc807ef35e8d1a89f",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/raw_predictive_gain.py"
+    },
+    "phase88_frozen_context.py": {
+      "blob": "35f0f01f7ee30c479a4c6b99f6e4dabbb78cc278",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/phase88_frozen_context.py"
+    },
+    "reward_transducer_search.py": {
+      "blob": "64a566f414b255a2ffb2de4dcf43d92119689d49",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/reward_transducer_search.py"
+    },
+    "big_factor_log_intervals.py": {
+      "blob": "9028fc6543c8f9ac911f074ec61aa0816fbe14ac",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/big_factor_log_intervals.py"
+    },
+    "ppm_cic_online.cpp": {
+      "blob": "a0d07191ec6da30118fd9a8c9b35346e8009605a",
+      "commit": "f8b1aee996724c7784a67db6cfa738a5c2c9c62b",
+      "path": "research/representations/pretrain/phase122_causal_learning_babi/ppm_cic_online.cpp"
+    }
+  }
+}

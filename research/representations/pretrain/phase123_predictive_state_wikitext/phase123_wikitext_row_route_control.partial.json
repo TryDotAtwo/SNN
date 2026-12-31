@@ -1,0 +1,17 @@
+{
+  "original_receipt_sha": "0984a58df545e821f344471f80c3db9a40086c8f6f0fb140f225e672f3667154",
+  "bits": 35,
+  "cp_bytes": 231004,
+  "cp_sha256": "30c841a7a63d251f102c59ee67544bf233ef22634fb06938c492da1414401b14",
+  "elapsed": 750.8292555170046,
+  "fee": 5497558138880,
+  "paid_lo": 2433895946039,
+  "raw_hi": 7931748813891,
+  "raw_lo": 7931454084919,
+  "scope": "independent K1 row-only",
+  "source": {
+    "bytes": 10914845,
+    "docs": 629,
+    "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+  }
+}

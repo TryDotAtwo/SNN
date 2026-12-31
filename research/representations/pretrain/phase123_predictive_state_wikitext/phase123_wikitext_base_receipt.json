@@ -1,0 +1,52 @@
+{
+  "original_receipt_sha": "5a20d7690bfe396695cca0e2fb9fb2aec9a3dcb24add3acf3e6f64b6d1d93c82",
+  "scope": "actual exact directed frozen FNG source score, no unseen data",
+  "source_sha": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+  "source_bytes": 10914845,
+  "docs": 629,
+  "base_sha": "ed3544a04164b57ed78142364f1271e53e61a1b58ed54d65edc0bfe45cecff03",
+  "base_bytes": 230984,
+  "ticks": 25,
+  "native": {
+    "ticks": 25,
+    "events": 10914845,
+    "docs": 629,
+    "pairs": 166767,
+    "route": 1,
+    "chunks": 1,
+    "goto_dense": 1,
+    "lookups": 10914845,
+    "failures": 0,
+    "exact_word": 166767,
+    "wide_interval": 0,
+    "memo_hits": 0,
+    "log_calls": 418193,
+    "log_hits": 0,
+    "named_scratch": 60655565,
+    "prepare": 0.02651042,
+    "scan": 0.580628563,
+    "score": 0.161124387,
+    "total": 0.769867646,
+    "raw_ticks": [
+      728723893684868,
+      728723915514558
+    ],
+    "paid_ticks": [
+      790728189053572,
+      790728210883262
+    ],
+    "python_packet_seconds": 0.0002557359985075891,
+    "full_seconds": 0.7702535450080177
+  },
+  "raw_ticks": [
+    728723893684868,
+    728723915514558
+  ],
+  "raw_bits_interval": [
+    21717664.41121304,
+    21717665.0617885
+  ],
+  "seconds": 1.2258960440085502,
+  "peak_rss_kib": 141416,
+  "prior_score_receipt_not_captured": true
+}

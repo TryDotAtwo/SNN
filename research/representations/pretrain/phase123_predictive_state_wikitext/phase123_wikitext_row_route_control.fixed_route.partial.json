@@ -1,0 +1,17 @@
+{
+  "original_receipt_sha": "e90f4abe133a97f0247ec9f1dd7395285bb37542e358f31f52dc75a5d7ffa440",
+  "bits": 35,
+  "cp_bytes": 231013,
+  "cp_sha256": "fd5cb5905cdd4846b781b77ea069ca22091c3a6dece9c3aaf4e16d2e6d659407",
+  "elapsed": 283.7198508330039,
+  "fee": 7971459301376,
+  "paid_lo": 5311915630052,
+  "raw_hi": 13283498028492,
+  "raw_lo": 13283374931428,
+  "scope": "fixed acquired row, learned causal guard routing",
+  "source": {
+    "bytes": 10914845,
+    "docs": 629,
+    "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+  }
+}

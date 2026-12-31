@@ -1,0 +1,19 @@
+{
+  "full_metadata_sha": "442bff2ee9cbc6c71225e9b3c10bfd9c95174e6063867d5b67717803a7d182f7",
+  "scope": "pinned official stored WikiText-2 raw-v1 strings UTF-8 concatenated exactly, zero-byte rows add nothing; heading-defined document resets from supplied top-level markup; not unprocessed Wikipedia",
+  "repo": "Salesforce/wikitext",
+  "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "split": "train",
+  "parquet_bytes": 6357543,
+  "parquet_sha256": "e83889baabc497075506f91975be5fac0d45c5290b6b20582c8cd1e853d0c9f7",
+  "stored_rows": 36718,
+  "zero_byte_rows": 12951,
+  "heading_defined_docs": 629,
+  "historical_paper_train_articles_approx": 600,
+  "bytes": 10914845,
+  "docs": 629,
+  "sha": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+  "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+  "model_freeze_sha": null,
+  "seconds": 1.1647050609899452
+}
