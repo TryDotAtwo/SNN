@@ -1,0 +1,15 @@
+{
+  "fit": {
+    "docs": 9187,
+    "tables": 1073,
+    "cells": 1551022,
+    "target_cell_covered": 5648,
+    "max_cells": 3840,
+    "max_feature": 764
+  },
+  "union_support": 7270,
+  "conditional_docs": 2268,
+  "fit_groups_sha": "6cc499ec60f86245c05a3b530ce7bcf37bd8860e3ce7f24681acfe2da713e78f",
+  "conditional_groups_sha": "7d2a9f9f7eb71df897a0a37f9dfd7b34e07b54c696a54b742c3d78e565d8893a",
+  "seconds": 15.047862317998806
+}

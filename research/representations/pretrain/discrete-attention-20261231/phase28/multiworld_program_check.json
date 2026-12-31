@@ -1,0 +1,7 @@
+{
+  "exact_joint_assignments": 600,
+  "affinity_bound_checks": 80,
+  "decision_selector_controls": 40,
+  "seconds": 0.16333837900128856,
+  "scope": "generic manufactured finite programs, exact rational; no natural dataset or fitted quality"
+}
