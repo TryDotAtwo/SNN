@@ -1,0 +1,14 @@
+{
+  "generator_pin": "066f73fc70bfaa92ed2476fd3c41b4951ad6e63a",
+  "seed_domain": "RAW_QUERY_GATE_VALIDATION",
+  "seeds": {
+    "5": 2981279729,
+    "6": 3853956693
+  },
+  "order": "trial_round_robin_hop5_then6",
+  "full_frames": 1000,
+  "accepted_frames": 993,
+  "raw_source_plus_query_bytes": 435185,
+  "next_frame_raw_bytes": 450,
+  "input_sha256": "13a30ba6da196245edead9d4a49d9c46e9301ff9422efae006fb17150872b4e6"
+}

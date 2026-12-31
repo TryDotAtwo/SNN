@@ -1,0 +1,30 @@
+{
+  "scope": "both frozen before unseen suffix access, no postholdout adaptation",
+  "winner": {
+    "K": 16,
+    "a": 7,
+    "b": 1
+  },
+  "source": {
+    "source": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+    "source_sha256": "b167ce5e348bf805dfe4355dff2eae5c2e522b11cce003a6f98bb65a753bbc69",
+    "body_bytes": 698014,
+    "fit_bytes": 435294,
+    "fit_sha256": "53ebfcbc85db1181bc5f15edfb00682148080ec846714f28e66431bda55f6b46",
+    "heldout_bytes": 262720,
+    "heldout_sha256": "03d00289181548473df8468a543592e80d6245b48f2c4c7ba6507cb0125286ea"
+  },
+  "sha": {
+    "causal_interval_copy.cpp": "143376de52efbba2ca78ec23e6f8eb34b8c72a0f7bcf412768a0f2cb32421fb6",
+    "causal_copy_eval_frozen.py": "c2671583967f38ff525262f3fc451248c2ee7b4d83770255184716b9386421d6",
+    "causal_interval_copy": "011f54790255095bbe3ec6cbb62c5123abbcf5bd64176daa78e685b9f0dc9554",
+    "ctw_quant_eval_frozen.py": "5fa6755e830954b3173aa89944ea771487eaf213dbacbec869ee80b96cc2b6b6",
+    "ctw_quant_joint.py": "78c23cd9eee55664c497a2ce89e731f254656c8131f724871898545c9753998a",
+    "ctw_quant_ac.py": "4bca18e517fe53588088d3a100ee10a6d9a344ee4d1220e103137cb58c421470",
+    "ctw_mdl.py": "6c7f9e5fde51e9b16f18a4247b10690bbbfa008911cd42e80f9ed4896a26cc08",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "certified_log_accumulation.py": "8aae9463bc4cb3ec9a73991e834e3d573f0c3bb54efe177e49fd3979d7773cfb",
+    "pg1727_ctq.bin": "fc494eaddfe4f04af228bb723e5527c3cb94ad43270944544dfc88e99c5cb541",
+    "pg1727_cic_fit.bin": "5cf9209fbeb83588e43c7d6e64c138290ca5b31985fb73324131c18ef43f4c46"
+  }
+}

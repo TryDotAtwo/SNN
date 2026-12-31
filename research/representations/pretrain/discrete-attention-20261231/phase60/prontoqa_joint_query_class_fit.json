@@ -1,0 +1,28 @@
+{
+  "scope": "paired raw TRAIN joint query+opaque answer likelihood; same frozen QCC common; no Test",
+  "rows": 1000,
+  "base_bytes": 1144,
+  "bytes": 1144,
+  "variants": 0,
+  "accepted": 0,
+  "checked": 30,
+  "paid_joint_gain": [
+    0.0,
+    0.0
+  ],
+  "base_conditional_answer_NLL": [
+    998.828125,
+    998.88916015625
+  ],
+  "final_conditional_answer_NLL": [
+    998.828125,
+    998.88916015625
+  ],
+  "base_correct": 530,
+  "correct": 530,
+  "seconds": 10.415000105997024,
+  "history": [],
+  "prep_seconds": 0.6727569799986668,
+  "total_seconds": 11.088186337998195,
+  "peak_RSS_KiB": 66312
+}

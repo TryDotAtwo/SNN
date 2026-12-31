@@ -1,0 +1,11 @@
+{
+  "scope": "exact causal prefix COPY FIT only",
+  "base_fit_seconds": 81.24089947299944,
+  "copy_soft_seconds": 47.79010052700056,
+  "half_MemAvailable": 3929493504,
+  "named_reserved_bytes": 70082446,
+  "named_index_cap": 3859411058,
+  "gate_grid_resolution": 262144,
+  "fit_sha256": "53ebfcbc85db1181bc5f15edfb00682148080ec846714f28e66431bda55f6b46",
+  "base_sha256": "fc494eaddfe4f04af228bb723e5527c3cb94ad43270944544dfc88e99c5cb541"
+}

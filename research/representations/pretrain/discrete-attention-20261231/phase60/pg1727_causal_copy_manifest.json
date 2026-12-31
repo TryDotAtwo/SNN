@@ -1,0 +1,9 @@
+{
+  "source": "https://www.gutenberg.org/cache/epub/1727/pg1727.txt",
+  "source_sha256": "b167ce5e348bf805dfe4355dff2eae5c2e522b11cce003a6f98bb65a753bbc69",
+  "body_bytes": 698014,
+  "fit_bytes": 435294,
+  "fit_sha256": "53ebfcbc85db1181bc5f15edfb00682148080ec846714f28e66431bda55f6b46",
+  "heldout_bytes": 262720,
+  "heldout_sha256": "03d00289181548473df8468a543592e80d6245b48f2c4c7ba6507cb0125286ea"
+}

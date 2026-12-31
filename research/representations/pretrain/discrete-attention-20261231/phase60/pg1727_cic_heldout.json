@@ -1,0 +1,55 @@
+{
+  "scope": "frozen contiguous unseen suffix as separate BOS, exact causal prefix likelihood, not STOP or online timing",
+  "raw_sha256": "03d00289181548473df8468a543592e80d6245b48f2c4c7ba6507cb0125286ea",
+  "raw_bytes": 262720,
+  "base_sha256": "fc494eaddfe4f04af228bb723e5527c3cb94ad43270944544dfc88e99c5cb541",
+  "copy_sha256": "5cf9209fbeb83588e43c7d6e64c138290ca5b31985fb73324131c18ef43f4c46",
+  "base_bytes": 18653,
+  "copy_bytes": 18663,
+  "K": 16,
+  "gate": [
+    7,
+    1
+  ],
+  "raw_gain": [
+    "504634822198081/4294967296",
+    "504634822198083/4294967296"
+  ],
+  "paid_gain": [
+    "504291224814401/4294967296",
+    "504291224814403/4294967296"
+  ],
+  "paid_gain_display": [
+    117414.45046253526,
+    117414.45046253572
+  ],
+  "base_NLL_display": [
+    715806.7411581874,
+    715806.8892257214
+  ],
+  "copy_NLL_display": [
+    598312.2906956517,
+    598312.4387631861
+  ],
+  "base_times": {
+    "compile": 0.33112760199583136,
+    "replay_all_and_ledger": 4.948989315002109,
+    "score": 0.09338244100217707,
+    "total": 5.376628848003747
+  },
+  "copy_native": {
+    "kind": "frozen",
+    "K": 16,
+    "a": 7,
+    "b": 1,
+    "lo_m": 12603537616890243227,
+    "lo_e": 117431,
+    "hi_m": 12603537616892073199,
+    "hi_e": 117431,
+    "index_and_base_seconds": 2.41482,
+    "score_seconds": 0.28756,
+    "total_seconds": 2.70238
+  },
+  "total_seconds": 8.21784480199858,
+  "peak_child_RSS_KiB": 54036
+}
