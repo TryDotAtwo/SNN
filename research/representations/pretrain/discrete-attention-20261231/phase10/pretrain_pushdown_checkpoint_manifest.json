@@ -1,0 +1,66 @@
+{
+  "natural": {
+    "key": "natural",
+    "bytes": 166945,
+    "header": "53503200020528295b5d0000070101010a02000804007a05012f0a",
+    "recipe": 0,
+    "sha": "6ec845fdc95d5aea89326aae38800eb5023d5b324cc8adec737b59e1f31c6598",
+    "reload_reference_s": 0.7501288240000576,
+    "restored_ctx": 4,
+    "reconstructed_base_sha": "cb32320bdee66763aa2a8b57a9abb290042af48ae2e1b4e38a2ad9f1b28ad6b6",
+    "certificate": null,
+    "parts": [
+      "pretrain_pushdown_natural_0.b64",
+      "pretrain_pushdown_natural_1.b64",
+      "pretrain_pushdown_natural_2.b64",
+      "pretrain_pushdown_natural_3.b64",
+      "pretrain_pushdown_natural_4.b64",
+      "pretrain_pushdown_natural_5.b64"
+    ]
+  },
+  "depth": {
+    "key": "depth",
+    "bytes": 27352,
+    "header": "53503200060518223731c8d0ea1fee8ff4410000ff020119f30400ff0501ffbe070102f4",
+    "recipe": 1,
+    "sha": "230c3f81836a5086140ff089ad61eebe7440ba4d70ad8c99fd0c5f40e45d41b1",
+    "reload_reference_s": 4.968405053999959,
+    "restored_ctx": 16,
+    "reconstructed_base_sha": "9229d5f322cd98d5f7722c90a9b7f358c05d6a4d2cc752f4aeb64b4529d1e539",
+    "certificate": {
+      "pushes": [
+        [
+          24,
+          34
+        ],
+        [
+          55,
+          49
+        ],
+        [
+          200,
+          208
+        ],
+        [
+          234,
+          31
+        ],
+        [
+          238,
+          143
+        ],
+        [
+          244,
+          65
+        ]
+      ],
+      "nonrole_trigger_count": 244,
+      "terminal": 190,
+      "min_probability": 0.99609375,
+      "terminal_outside_roles": true
+    },
+    "parts": [
+      "pretrain_pushdown_checkpoint_depth.b64"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "abi": "RTS1; ordinary caller supplies normalized base, standalone tree has no base dependency",
+  "corpus_digest": "ebc2e21a3d9f2abe08ea22b908facd7e386de6d905ec59073f31564a5dacfa5a",
+  "selected_wire": "5254533100ff0328295b5d7b7d",
+  "pairs": [
+    [
+      40,
+      41
+    ],
+    [
+      91,
+      93
+    ],
+    [
+      123,
+      125
+    ]
+  ],
+  "actual_bytes": 13,
+  "controls": {
+    "clear": "5254533101af0428295b5d7b7d6e69",
+    "sticky": "5254533102c10328295b5d7b7d"
+  },
+  "complete_doc_tests": 19531,
+  "scalar_validation": {
+    "candidate_mode_scores": 21,
+    "independent_documents": 32,
+    "max_abs_ll_error": 7.06e-15,
+    "max_mass_error": 1.23e-14
+  }
+}

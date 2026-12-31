@@ -1,0 +1,50 @@
+{
+  "train_digest": "ebc2e21a3d9f2abe08ea22b908facd7e386de6d905ec59073f31564a5dacfa5a",
+  "docs": 2022,
+  "bytes": 2153985,
+  "normalization_error": 4.440892098500626e-16,
+  "results": {
+    "stack": {
+      "wire": "5254533100ff0328295b5d7b7d",
+      "mode": 0,
+      "bytes": 13,
+      "gain_nats": 23527.851725907283,
+      "active_closes": 37100,
+      "matches": 37086,
+      "empty_closes": 74,
+      "peak_depth": 18
+    },
+    "clear_same": {
+      "wire": "5254533101ff0328295b5d7b7d",
+      "mode": 1,
+      "bytes": 13,
+      "gain_nats": 17534.48152529656,
+      "active_closes": 27989,
+      "matches": 27982,
+      "empty_closes": 9185,
+      "peak_depth": 1
+    },
+    "clear_best": {
+      "wire": "5254533101af0428295b5d7b7d6e69",
+      "mode": 1,
+      "bytes": 15,
+      "gain_nats": 17566.513199222598,
+      "active_closes": 70304,
+      "matches": 64077,
+      "empty_closes": 49765,
+      "peak_depth": 1
+    },
+    "sticky": {
+      "wire": "5254533102c10328295b5d7b7d",
+      "mode": 2,
+      "bytes": 13,
+      "gain_nats": 12058.34586397799,
+      "active_closes": 37161,
+      "matches": 33714,
+      "empty_closes": 13,
+      "peak_depth": 1
+    }
+  },
+  "wall_s": 1.587372139999843,
+  "eval_opened": false
+}

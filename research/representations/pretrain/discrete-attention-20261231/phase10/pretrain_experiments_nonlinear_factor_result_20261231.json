@@ -1,0 +1,1342 @@
+{
+  "dataset": {
+    "uri": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+    "original_sha256": "db9ada266958b1876bb95abedc2e9531813daafcb2ff9c6cf1218d1bfe856883",
+    "train_sha256": "4b049f2276be5da70de3e9dcd4a90455537d06ba702b7537e539bee722ffbea4",
+    "dev_sha256": "e93dd19c2fb57138eac6fae18e4f0ce9cc4dfb7bccd40b33e4c93f1202fc1fb3",
+    "bytes_source": 772479,
+    "train": [
+      0,
+      262144
+    ],
+    "dev": [
+      327680,
+      393216
+    ],
+    "doc_bytes": 4096
+  },
+  "training": {
+    "common": {
+      "nll_bits": 632605.4487010019,
+      "wire": 13552,
+      "forest_nodes": 953048,
+      "full_sec": 3.671057794
+    },
+    "recur": {
+      "nll_bits": 625217.1033942247,
+      "wire": 13885,
+      "features": 3,
+      "sec": 90.018518897,
+      "proposals": 25127,
+      "exact_cache_hits": 6394,
+      "evals": 18738,
+      "scored_active_bytes": 3161419369,
+      "max_plane_payload_bytes": 165511168,
+      "timed": true
+    },
+    "static_mdl": {
+      "nll_bits": 622973.2844045097,
+      "wire": 14338,
+      "features": 14,
+      "sec": 16.017054391,
+      "proposals": 8415,
+      "cache_hits": 300,
+      "evals": 8264,
+      "scored_active_bytes": 162759596,
+      "max_plane_payload": 16580608,
+      "timed": false
+    },
+    "tree_cap": {
+      "wire": 13885,
+      "nll_bits": 629975.1794898278,
+      "dual_gap_upper_float": 0,
+      "lambda_interval": [
+        7.8125,
+        7.814453125
+      ],
+      "calls": 12,
+      "sec": 9.630313275
+    },
+    "static_cap": {
+      "wire": 13883,
+      "nll_bits": 627713.5121581561,
+      "features": 3,
+      "evaluations": 6312,
+      "activebyte": 74575884,
+      "sec": 9.770912792,
+      "wall_sec": 9.79817466,
+      "peak_rss_kb": 49036,
+      "timed": false
+    },
+    "PPM": {
+      "wire": 1457048,
+      "nll_bits": 383384.8812711103,
+      "contexts": 82521,
+      "sec": 0.183896218,
+      "sha256": "515c3c7b7d3c0dd23409a86c16542b4ebf3726264b39cdc15898a0fc358c540a"
+    },
+    "GRU": {
+      "type": "FIT",
+      "alphabet": [
+        10,
+        13,
+        32,
+        33,
+        35,
+        38,
+        40,
+        41,
+        42,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        91,
+        93,
+        94,
+        95,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        125,
+        128,
+        147,
+        152,
+        153,
+        156,
+        157,
+        160,
+        162,
+        169,
+        170,
+        183,
+        194,
+        195,
+        197,
+        226
+      ],
+      "hidden": 28,
+      "parameters": 13594,
+      "wire": 13743,
+      "cap": 13885,
+      "best_train_nll_bits": 695419.0991389835,
+      "best_train_bpb": 2.6528133359488812,
+      "updates": 2460,
+      "epochs": 38,
+      "time": 90.38482300099997,
+      "peak_rss_kb": 32688,
+      "sha256": "2ad64fd522101cc10d1ac7c7ab8aea96941c82462d3516a069561f2e523cfd78",
+      "trace": [
+        {
+          "epoch": 0,
+          "updates": 0,
+          "nll_bits": 1735475.4540672835,
+          "best": 1735475.4540672835,
+          "sec": 0.6881260039999688
+        },
+        {
+          "epoch": 1,
+          "updates": 64,
+          "nll_bits": 1238819.1164541144,
+          "best": 1238819.1164541144,
+          "sec": 3.4040265249999493
+        },
+        {
+          "epoch": 2,
+          "updates": 128,
+          "nll_bits": 1203964.8217223075,
+          "best": 1203964.8217223075,
+          "sec": 6.198650614999906
+        },
+        {
+          "epoch": 3,
+          "updates": 192,
+          "nll_bits": 1192544.100500255,
+          "best": 1192544.100500255,
+          "sec": 9.112377373999948
+        },
+        {
+          "epoch": 4,
+          "updates": 256,
+          "nll_bits": 1165825.273185988,
+          "best": 1165825.273185988,
+          "sec": 11.97128937399998
+        },
+        {
+          "epoch": 5,
+          "updates": 320,
+          "nll_bits": 1119791.8922149234,
+          "best": 1119791.8922149234,
+          "sec": 14.028226378
+        },
+        {
+          "epoch": 6,
+          "updates": 384,
+          "nll_bits": 1065555.5231797881,
+          "best": 1065555.5231797881,
+          "sec": 16.17551972399997
+        },
+        {
+          "epoch": 7,
+          "updates": 448,
+          "nll_bits": 1012648.8963176786,
+          "best": 1012648.8963176786,
+          "sec": 17.53463920699994
+        },
+        {
+          "epoch": 8,
+          "updates": 512,
+          "nll_bits": 969853.4520404856,
+          "best": 969853.4520404856,
+          "sec": 18.896021075999897
+        },
+        {
+          "epoch": 9,
+          "updates": 576,
+          "nll_bits": 936678.3016073598,
+          "best": 936678.3016073598,
+          "sec": 20.54747879799993
+        },
+        {
+          "epoch": 10,
+          "updates": 640,
+          "nll_bits": 910574.6014836117,
+          "best": 910574.6014836117,
+          "sec": 22.16062942999997
+        },
+        {
+          "epoch": 11,
+          "updates": 704,
+          "nll_bits": 887902.4702407074,
+          "best": 887902.4702407074,
+          "sec": 23.68251709799995
+        },
+        {
+          "epoch": 12,
+          "updates": 768,
+          "nll_bits": 867272.349743067,
+          "best": 867272.349743067,
+          "sec": 25.83316063899997
+        },
+        {
+          "epoch": 13,
+          "updates": 832,
+          "nll_bits": 849224.5187123022,
+          "best": 849224.5187123022,
+          "sec": 27.36853450199999
+        },
+        {
+          "epoch": 14,
+          "updates": 896,
+          "nll_bits": 833833.4814359061,
+          "best": 833833.4814359061,
+          "sec": 29.60650513199994
+        },
+        {
+          "epoch": 15,
+          "updates": 960,
+          "nll_bits": 820544.5912857916,
+          "best": 820544.5912857916,
+          "sec": 31.254210473999933
+        },
+        {
+          "epoch": 16,
+          "updates": 1024,
+          "nll_bits": 809128.1470734621,
+          "best": 809128.1470734621,
+          "sec": 33.11900240299997
+        },
+        {
+          "epoch": 17,
+          "updates": 1088,
+          "nll_bits": 798911.1852746841,
+          "best": 798911.1852746841,
+          "sec": 37.052128739999944
+        },
+        {
+          "epoch": 18,
+          "updates": 1152,
+          "nll_bits": 789901.8191497612,
+          "best": 789901.8191497612,
+          "sec": 40.86637750199998
+        },
+        {
+          "epoch": 19,
+          "updates": 1216,
+          "nll_bits": 781723.2133294409,
+          "best": 781723.2133294409,
+          "sec": 44.379256887
+        },
+        {
+          "epoch": 20,
+          "updates": 1280,
+          "nll_bits": 774232.3124186723,
+          "best": 774232.3124186723,
+          "sec": 47.98063965899996
+        },
+        {
+          "epoch": 21,
+          "updates": 1344,
+          "nll_bits": 767567.2034871203,
+          "best": 767567.2034871203,
+          "sec": 50.388295805999974
+        },
+        {
+          "epoch": 22,
+          "updates": 1408,
+          "nll_bits": 761289.243236795,
+          "best": 761289.243236795,
+          "sec": 52.27127445299993
+        },
+        {
+          "epoch": 23,
+          "updates": 1472,
+          "nll_bits": 755338.3833358161,
+          "best": 755338.3833358161,
+          "sec": 55.9288992889999
+        },
+        {
+          "epoch": 24,
+          "updates": 1536,
+          "nll_bits": 749835.734989444,
+          "best": 749835.734989444,
+          "sec": 59.72720466299995
+        },
+        {
+          "epoch": 25,
+          "updates": 1600,
+          "nll_bits": 744391.2508786661,
+          "best": 744391.2508786661,
+          "sec": 63.718214393999915
+        },
+        {
+          "epoch": 26,
+          "updates": 1664,
+          "nll_bits": 739377.1739675706,
+          "best": 739377.1739675706,
+          "sec": 67.30291097199995
+        },
+        {
+          "epoch": 27,
+          "updates": 1728,
+          "nll_bits": 734760.5555207512,
+          "best": 734760.5555207512,
+          "sec": 70.80379236499994
+        },
+        {
+          "epoch": 28,
+          "updates": 1792,
+          "nll_bits": 730121.7144720905,
+          "best": 730121.7144720905,
+          "sec": 74.34016187399993
+        },
+        {
+          "epoch": 29,
+          "updates": 1856,
+          "nll_bits": 725956.8827054262,
+          "best": 725956.8827054262,
+          "sec": 76.23772733499993
+        },
+        {
+          "epoch": 30,
+          "updates": 1920,
+          "nll_bits": 721798.2043546925,
+          "best": 721798.2043546925,
+          "sec": 78.04562510199992
+        },
+        {
+          "epoch": 31,
+          "updates": 1984,
+          "nll_bits": 718207.0261968237,
+          "best": 718207.0261968237,
+          "sec": 79.948875853
+        },
+        {
+          "epoch": 32,
+          "updates": 2048,
+          "nll_bits": 714742.8878627883,
+          "best": 714742.8878627883,
+          "sec": 81.44346573899998
+        },
+        {
+          "epoch": 33,
+          "updates": 2112,
+          "nll_bits": 711461.3795057709,
+          "best": 711461.3795057709,
+          "sec": 82.853852373
+        },
+        {
+          "epoch": 34,
+          "updates": 2176,
+          "nll_bits": 708106.1057415325,
+          "best": 708106.1057415325,
+          "sec": 84.1898903529999
+        },
+        {
+          "epoch": 35,
+          "updates": 2240,
+          "nll_bits": 705213.5765017056,
+          "best": 705213.5765017056,
+          "sec": 85.52858586599996
+        },
+        {
+          "epoch": 36,
+          "updates": 2304,
+          "nll_bits": 702190.6400157864,
+          "best": 702190.6400157864,
+          "sec": 86.92007385099998
+        },
+        {
+          "epoch": 37,
+          "updates": 2368,
+          "nll_bits": 699378.1570605374,
+          "best": 699378.1570605374,
+          "sec": 88.26924566399998
+        },
+        {
+          "epoch": 38,
+          "updates": 2432,
+          "nll_bits": 697022.7287717141,
+          "best": 697022.7287717141,
+          "sec": 89.58542992299999
+        },
+        {
+          "epoch": 38,
+          "updates": 2460,
+          "nll_bits": 695419.0991389835,
+          "best": 695419.0991389835,
+          "sec": 90.38415367199991
+        }
+      ]
+    },
+    "total_native": {
+      "wall_sec": 119.433036267,
+      "peak_child_rss_kb": 318756
+    }
+  },
+  "development": [
+    {
+      "path": "./checkpoint-base.bin",
+      "bytes": 2672,
+      "sha256": "eef2ed4eada9e97de036e4ae096d1b18d8a311ebec0f951139d3cc468a0aeeea",
+      "nll_bits": 226348.44121254896,
+      "bpb": 3.4538031190879663,
+      "checked_mass_cells": 16384,
+      "wall_sec": 1.1388491870000053,
+      "features": [],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          62942,
+          1297,
+          1297
+        ],
+        "loss_bits_other_lf_cr": [
+          220943.3993237141,
+          58.58873915249149,
+          5346.453149679386
+        ]
+      },
+      "synchronization": []
+    },
+    {
+      "path": "./checkpoint-tree-mdl.bin",
+      "bytes": 13552,
+      "sha256": "8423b8af048a8131f51469af05056bf9c4fbd7ad33a63e84fad10559188242a6",
+      "nll_bits": 161365.66462697188,
+      "bpb": 2.4622446384730816,
+      "checked_mass_cells": 16384,
+      "wall_sec": 1.5075088739999956,
+      "features": [],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          62942,
+          1297,
+          1297
+        ],
+        "loss_bits_other_lf_cr": [
+          157315.54574131957,
+          58.58873915249149,
+          3991.5301464998593
+        ]
+      },
+      "synchronization": []
+    },
+    {
+      "path": "./checkpoint-recur.bin",
+      "bytes": 13885,
+      "sha256": "282b3ecdab8217980b2805bf89b8926aedcc60160b5c5e3e9a7c80ca35084c5a",
+      "nll_bits": 159436.7024446311,
+      "bpb": 2.432811011423204,
+      "checked_mass_cells": 16384,
+      "wall_sec": 4.534233111000049,
+      "features": [
+        {
+          "mode": 0,
+          "width": 8,
+          "bit": 6,
+          "default": 1,
+          "edits": {
+            "10": 3,
+            "118": 0,
+            "128": 2
+          },
+          "maximum": 255,
+          "row_count": 23
+        },
+        {
+          "mode": 0,
+          "width": 8,
+          "bit": 6,
+          "default": 1,
+          "edits": {
+            "10": 3,
+            "128": 2
+          },
+          "maximum": 255,
+          "row_count": 17
+        },
+        {
+          "mode": 0,
+          "width": 3,
+          "bit": 2,
+          "default": 1,
+          "edits": {
+            "10": 3,
+            "32": 3
+          },
+          "maximum": 7,
+          "row_count": 53
+        }
+      ],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          62942,
+          1297,
+          1297
+        ],
+        "loss_bits_other_lf_cr": [
+          156569.91975949955,
+          58.58873915249149,
+          2808.1939459791856
+        ]
+      },
+      "synchronization": [
+        {
+          "feature_index": 0,
+          "histogram": {
+            "1": 1297,
+            "2": 1297,
+            "3": 1018,
+            "4": 1015,
+            "5": 1014,
+            "6": 1014,
+            "7": 1013,
+            "8": 1011,
+            "9": 1009,
+            "10": 1008,
+            "11": 1005,
+            "12": 1000,
+            "13": 996,
+            "14": 994,
+            "15": 988,
+            "16": 983,
+            "17": 961,
+            "18": 954,
+            "19": 951,
+            "20": 949,
+            "21": 947,
+            "22": 944,
+            "23": 941,
+            "24": 940,
+            "25": 938,
+            "26": 934,
+            "27": 927,
+            "28": 924,
+            "29": 920,
+            "30": 919,
+            "31": 914,
+            "32": 908,
+            "33": 905,
+            "34": 904,
+            "35": 898,
+            "36": 894,
+            "37": 889,
+            "38": 886,
+            "39": 877,
+            "40": 875,
+            "41": 871,
+            "42": 871,
+            "43": 866,
+            "44": 862,
+            "45": 858,
+            "46": 852,
+            "47": 849,
+            "48": 846,
+            "49": 842,
+            "50": 839,
+            "51": 837,
+            "52": 834,
+            "53": 832,
+            "54": 831,
+            "55": 828,
+            "56": 827,
+            "57": 824,
+            "58": 822,
+            "59": 821,
+            "60": 820,
+            "61": 818,
+            "62": 814,
+            "63": 807,
+            "64": 800,
+            "65": 790,
+            "66": 773,
+            "67": 751,
+            "68": 715,
+            "69": 667,
+            "70": 615,
+            "71": 532,
+            "72": 421,
+            "73": 324,
+            "74": 199,
+            "75": 74,
+            "76": 49,
+            "77": 21,
+            "78": 17,
+            "79": 8,
+            "80": 3
+          },
+          "unsynchronized": 745,
+          "visited_states": 74
+        },
+        {
+          "feature_index": 1,
+          "histogram": {
+            "1": 1297,
+            "2": 1297,
+            "3": 1018,
+            "4": 1015,
+            "5": 1014,
+            "6": 1014,
+            "7": 1013,
+            "8": 1011,
+            "9": 1009,
+            "10": 1008,
+            "11": 1005,
+            "12": 1000,
+            "13": 996,
+            "14": 994,
+            "15": 988,
+            "16": 983,
+            "17": 961,
+            "18": 954,
+            "19": 951,
+            "20": 949,
+            "21": 947,
+            "22": 944,
+            "23": 941,
+            "24": 940,
+            "25": 938,
+            "26": 934,
+            "27": 927,
+            "28": 924,
+            "29": 920,
+            "30": 919,
+            "31": 914,
+            "32": 908,
+            "33": 905,
+            "34": 904,
+            "35": 898,
+            "36": 894,
+            "37": 889,
+            "38": 886,
+            "39": 877,
+            "40": 875,
+            "41": 871,
+            "42": 871,
+            "43": 866,
+            "44": 862,
+            "45": 858,
+            "46": 852,
+            "47": 849,
+            "48": 846,
+            "49": 842,
+            "50": 839,
+            "51": 837,
+            "52": 834,
+            "53": 832,
+            "54": 831,
+            "55": 828,
+            "56": 827,
+            "57": 824,
+            "58": 822,
+            "59": 821,
+            "60": 820,
+            "61": 818,
+            "62": 814,
+            "63": 807,
+            "64": 800,
+            "65": 790,
+            "66": 773,
+            "67": 751,
+            "68": 715,
+            "69": 667,
+            "70": 615,
+            "71": 532,
+            "72": 421,
+            "73": 324,
+            "74": 199,
+            "75": 74,
+            "76": 49,
+            "77": 21,
+            "78": 17,
+            "79": 8,
+            "80": 3
+          },
+          "unsynchronized": 745,
+          "visited_states": 74
+        },
+        {
+          "feature_index": 2,
+          "histogram": {
+            "1": 11366,
+            "2": 11354,
+            "3": 10816,
+            "4": 9070,
+            "5": 6676,
+            "6": 4700,
+            "7": 11484
+          },
+          "unsynchronized": 70,
+          "visited_states": 8
+        }
+      ]
+    },
+    {
+      "path": "./checkpoint-static-cap.bin",
+      "bytes": 13883,
+      "sha256": "1b4e3c75fb0f5be9b5045ffb7a74349e8059f94d58848384382b19ecc5527167",
+      "nll_bits": 160122.16883738764,
+      "bpb": 2.443270398519709,
+      "checked_mass_cells": 16384,
+      "wall_sec": 1.706677003999971,
+      "features": [
+        {
+          "mode": 2,
+          "lag": 2,
+          "arg": 6,
+          "row_count": 53
+        },
+        {
+          "mode": 2,
+          "lag": 3,
+          "arg": 6,
+          "row_count": 31
+        },
+        {
+          "mode": 3,
+          "lag": 4,
+          "arg": 32,
+          "row_count": 16
+        }
+      ],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          62942,
+          1297,
+          1297
+        ],
+        "loss_bits_other_lf_cr": [
+          156069.13898893417,
+          58.58873915249149,
+          3994.4411093012714
+        ]
+      },
+      "synchronization": []
+    },
+    {
+      "path": "./checkpoint-static.bin",
+      "bytes": 14338,
+      "sha256": "d654c3a9a3ea8e0fcf5c3aae2116242c50be83380aa3ade8a04e2d77ef0e4389",
+      "nll_bits": 158877.83836335415,
+      "bpb": 2.4242834222923912,
+      "checked_mass_cells": 16384,
+      "wall_sec": 2.070600990999992,
+      "features": [
+        {
+          "mode": 2,
+          "lag": 2,
+          "arg": 6,
+          "row_count": 53
+        },
+        {
+          "mode": 2,
+          "lag": 3,
+          "arg": 6,
+          "row_count": 32
+        },
+        {
+          "mode": 3,
+          "lag": 4,
+          "arg": 32,
+          "row_count": 24
+        },
+        {
+          "mode": 3,
+          "lag": 4,
+          "arg": 101,
+          "row_count": 9
+        },
+        {
+          "mode": 2,
+          "lag": 3,
+          "arg": 0,
+          "row_count": 17
+        },
+        {
+          "mode": 3,
+          "lag": 3,
+          "arg": 32,
+          "row_count": 16
+        },
+        {
+          "mode": 3,
+          "lag": 5,
+          "arg": 32,
+          "row_count": 15
+        },
+        {
+          "mode": 2,
+          "lag": 4,
+          "arg": 6,
+          "row_count": 14
+        },
+        {
+          "mode": 2,
+          "lag": 2,
+          "arg": 0,
+          "row_count": 14
+        },
+        {
+          "mode": 2,
+          "lag": 3,
+          "arg": 4,
+          "row_count": 10
+        },
+        {
+          "mode": 2,
+          "lag": 2,
+          "arg": 1,
+          "row_count": 11
+        },
+        {
+          "mode": 2,
+          "lag": 4,
+          "arg": 0,
+          "row_count": 4
+        },
+        {
+          "mode": 2,
+          "lag": 4,
+          "arg": 4,
+          "row_count": 4
+        },
+        {
+          "mode": 3,
+          "lag": 4,
+          "arg": 97,
+          "row_count": 3
+        }
+      ],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          62942,
+          1297,
+          1297
+        ],
+        "loss_bits_other_lf_cr": [
+          154822.70389196312,
+          58.58873915249149,
+          3996.5457322389766
+        ]
+      },
+      "synchronization": []
+    },
+    {
+      "path": "./checkpoint-tree-cap.bin",
+      "bytes": 13885,
+      "sha256": "a481baa6f67431b3a6b41eb22f27ae52cf86a49712923a4e53fe015ce352d3aa",
+      "nll_bits": 160692.48987369958,
+      "bpb": 2.451972806910699,
+      "checked_mass_cells": 16384,
+      "wall_sec": 2.0582313630000044,
+      "features": [],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          62942,
+          1297,
+          1297
+        ],
+        "loss_bits_other_lf_cr": [
+          156643.20494228858,
+          58.58873915249149,
+          3990.6961922579603
+        ]
+      },
+      "synchronization": []
+    },
+    {
+      "type": "EVAL",
+      "size": 65536,
+      "wire": 13743,
+      "nll_bits": 177502.41998423988,
+      "bpb": 2.708471984622801,
+      "sec": 0.3186015269999416,
+      "rss": 22784,
+      "sha256": "2ad64fd522101cc10d1ac7c7ab8aea96941c82462d3516a069561f2e523cfd78"
+    },
+    {
+      "model": "PPM-C5",
+      "bytes": 1457048,
+      "nll_bits": 125308.6484579355,
+      "bpb": 1.9120582345266037,
+      "sec": 0.127810258
+    }
+  ],
+  "train_standalone_exact_mass_replay": [
+    {
+      "train_file": "checkpoint-tree-mdl.bin",
+      "bytes": 13552,
+      "sha256": "8423b8af048a8131f51469af05056bf9c4fbd7ad33a63e84fad10559188242a6",
+      "nll_bits": 632605.4487023985,
+      "bpb": 2.4131982753845156,
+      "checked_mass_cells": 0,
+      "wall_sec": 8.54307145200005,
+      "features": [],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          251734,
+          5205,
+          5205
+        ],
+        "loss_bits_other_lf_cr": [
+          616099.710512695,
+          235.12288919713438,
+          16270.615300534235
+        ]
+      },
+      "synchronization": []
+    },
+    {
+      "train_file": "checkpoint-recur.bin",
+      "bytes": 13885,
+      "sha256": "282b3ecdab8217980b2805bf89b8926aedcc60160b5c5e3e9a7c80ca35084c5a",
+      "nll_bits": 625217.1033989016,
+      "bpb": 2.385013974757773,
+      "checked_mass_cells": 0,
+      "wall_sec": 7.3093883459999915,
+      "features": [
+        {
+          "mode": 0,
+          "width": 8,
+          "bit": 6,
+          "default": 1,
+          "edits": {
+            "10": 3,
+            "118": 0,
+            "128": 2
+          },
+          "maximum": 255,
+          "row_count": 23
+        },
+        {
+          "mode": 0,
+          "width": 8,
+          "bit": 6,
+          "default": 1,
+          "edits": {
+            "10": 3,
+            "128": 2
+          },
+          "maximum": 255,
+          "row_count": 17
+        },
+        {
+          "mode": 0,
+          "width": 3,
+          "bit": 2,
+          "default": 1,
+          "edits": {
+            "10": 3,
+            "32": 3
+          },
+          "maximum": 7,
+          "row_count": 53
+        }
+      ],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          251734,
+          5205,
+          5205
+        ],
+        "loss_bits_other_lf_cr": [
+          613350.8412623724,
+          235.12288919713438,
+          11631.139247351157
+        ]
+      },
+      "synchronization": []
+    },
+    {
+      "train_file": "checkpoint-static-cap.bin",
+      "bytes": 13883,
+      "sha256": "1b4e3c75fb0f5be9b5045ffb7a74349e8059f94d58848384382b19ecc5527167",
+      "nll_bits": 627713.5121601844,
+      "bpb": 2.394537018433321,
+      "checked_mass_cells": 0,
+      "wall_sec": 6.510112764999917,
+      "features": [
+        {
+          "mode": 2,
+          "lag": 2,
+          "arg": 6,
+          "row_count": 53
+        },
+        {
+          "mode": 2,
+          "lag": 3,
+          "arg": 6,
+          "row_count": 31
+        },
+        {
+          "mode": 3,
+          "lag": 4,
+          "arg": 32,
+          "row_count": 16
+        }
+      ],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          251734,
+          5205,
+          5205
+        ],
+        "loss_bits_other_lf_cr": [
+          611173.7153347597,
+          235.12288919713438,
+          16304.673936248782
+        ]
+      },
+      "synchronization": []
+    },
+    {
+      "train_file": "checkpoint-static.bin",
+      "bytes": 14338,
+      "sha256": "d654c3a9a3ea8e0fcf5c3aae2116242c50be83380aa3ade8a04e2d77ef0e4389",
+      "nll_bits": 622973.284405811,
+      "bpb": 2.3764544845802726,
+      "checked_mass_cells": 0,
+      "wall_sec": 8.30742723100002,
+      "features": [
+        {
+          "mode": 2,
+          "lag": 2,
+          "arg": 6,
+          "row_count": 53
+        },
+        {
+          "mode": 2,
+          "lag": 3,
+          "arg": 6,
+          "row_count": 32
+        },
+        {
+          "mode": 3,
+          "lag": 4,
+          "arg": 32,
+          "row_count": 24
+        },
+        {
+          "mode": 3,
+          "lag": 4,
+          "arg": 101,
+          "row_count": 9
+        },
+        {
+          "mode": 2,
+          "lag": 3,
+          "arg": 0,
+          "row_count": 17
+        },
+        {
+          "mode": 3,
+          "lag": 3,
+          "arg": 32,
+          "row_count": 16
+        },
+        {
+          "mode": 3,
+          "lag": 5,
+          "arg": 32,
+          "row_count": 15
+        },
+        {
+          "mode": 2,
+          "lag": 4,
+          "arg": 6,
+          "row_count": 14
+        },
+        {
+          "mode": 2,
+          "lag": 2,
+          "arg": 0,
+          "row_count": 14
+        },
+        {
+          "mode": 2,
+          "lag": 3,
+          "arg": 4,
+          "row_count": 10
+        },
+        {
+          "mode": 2,
+          "lag": 2,
+          "arg": 1,
+          "row_count": 11
+        },
+        {
+          "mode": 2,
+          "lag": 4,
+          "arg": 0,
+          "row_count": 4
+        },
+        {
+          "mode": 2,
+          "lag": 4,
+          "arg": 4,
+          "row_count": 4
+        },
+        {
+          "mode": 3,
+          "lag": 4,
+          "arg": 97,
+          "row_count": 3
+        }
+      ],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          251734,
+          5205,
+          5205
+        ],
+        "loss_bits_other_lf_cr": [
+          606515.4323703406,
+          235.12288919713438,
+          16222.729146288044
+        ]
+      },
+      "synchronization": []
+    },
+    {
+      "train_file": "checkpoint-tree-cap.bin",
+      "bytes": 13885,
+      "sha256": "a481baa6f67431b3a6b41eb22f27ae52cf86a49712923a4e53fe015ce352d3aa",
+      "nll_bits": 629975.1794912218,
+      "bpb": 2.4031645946167823,
+      "checked_mass_cells": 0,
+      "wall_sec": 8.215564480000012,
+      "features": [],
+      "target_linebreak_partition": {
+        "counts_other_lf_cr": [
+          251734,
+          5205,
+          5205
+        ],
+        "loss_bits_other_lf_cr": [
+          613470.0079419962,
+          235.12288919713438,
+          16270.048660053897
+        ]
+      },
+      "synchronization": []
+    }
+  ],
+  "comparisons": {
+    "tree_base_vs_recur": {
+      "gain_bits": 1928.9621823407651,
+      "relative": 0.011953981578422748,
+      "partition_delta": [
+        745.6259818200197,
+        0,
+        1183.3362005206736
+      ]
+    },
+    "static_cap_vs_recur": {
+      "gain_bits": 685.4663927565271,
+      "relative": 0.004280896253988751,
+      "partition_delta": [
+        -500.78077056538314,
+        0,
+        1186.2471633220857
+      ]
+    },
+    "tree_cap_vs_recur": {
+      "gain_bits": 1255.7874290684704,
+      "relative": 0.00781484828603682,
+      "partition_delta": [
+        73.2851827890263,
+        0,
+        1182.5022462787747
+      ]
+    },
+    "gru_vs_recur": {
+      "gain_bits": 18065.71753960877,
+      "relative": 0.10177730276135273,
+      "partition_delta": null
+    },
+    "static_mdl_vs_recur": {
+      "gain_bits": -558.864081276959,
+      "relative": -0.0035175710283698283,
+      "partition_delta": [
+        -1747.2158675364335,
+        0,
+        1188.351786259791
+      ]
+    },
+    "synchronization": [
+      {
+        "finite": 64791,
+        "mean": 34.31204951304965,
+        "median": 33,
+        "max": 80,
+        "unsynced": 745,
+        "visited": 74
+      },
+      {
+        "finite": 64791,
+        "mean": 34.31204951304965,
+        "median": 33,
+        "max": 80,
+        "unsynced": 745,
+        "visited": 74
+      },
+      {
+        "finite": 65466,
+        "mean": 3.7388873613784255,
+        "median": 3,
+        "max": 7,
+        "unsynced": 70,
+        "visited": 8
+      }
+    ]
+  },
+  "checkpoints": [
+    {
+      "encoding": "gzip+base64",
+      "name": "checkpoint-base.bin",
+      "sha256": "eef2ed4eada9e97de036e4ae096d1b18d8a311ebec0f951139d3cc468a0aeeea",
+      "wire_bytes": 2672
+    },
+    {
+      "encoding": "gzip+base64",
+      "name": "checkpoint-tree-mdl.bin",
+      "sha256": "8423b8af048a8131f51469af05056bf9c4fbd7ad33a63e84fad10559188242a6",
+      "wire_bytes": 13552
+    },
+    {
+      "encoding": "gzip+base64",
+      "name": "checkpoint-recur.bin",
+      "sha256": "282b3ecdab8217980b2805bf89b8926aedcc60160b5c5e3e9a7c80ca35084c5a",
+      "wire_bytes": 13885
+    },
+    {
+      "encoding": "gzip+base64",
+      "name": "checkpoint-static-cap.bin",
+      "sha256": "1b4e3c75fb0f5be9b5045ffb7a74349e8059f94d58848384382b19ecc5527167",
+      "wire_bytes": 13883
+    },
+    {
+      "encoding": "gzip+base64",
+      "name": "checkpoint-static.bin",
+      "sha256": "d654c3a9a3ea8e0fcf5c3aae2116242c50be83380aa3ade8a04e2d77ef0e4389",
+      "wire_bytes": 14338
+    },
+    {
+      "encoding": "gzip+base64",
+      "name": "checkpoint-tree-cap.bin",
+      "sha256": "a481baa6f67431b3a6b41eb22f27ae52cf86a49712923a4e53fe015ce352d3aa",
+      "wire_bytes": 13885
+    },
+    {
+      "encoding": "gzip+base64",
+      "name": "gru.bin",
+      "sha256": "2ad64fd522101cc10d1ac7c7ab8aea96941c82462d3516a069561f2e523cfd78",
+      "wire_bytes": 13743
+    }
+  ],
+  "checkpoint_groups": [
+    "pretrain_experiments_nonlinear_factor_checkpoints_1_20261231.json",
+    "pretrain_experiments_nonlinear_factor_checkpoints_2_20261231.json"
+  ]
+}

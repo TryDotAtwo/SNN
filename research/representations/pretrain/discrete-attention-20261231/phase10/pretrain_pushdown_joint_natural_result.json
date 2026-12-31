@@ -1,0 +1,37 @@
+{
+  "sha_input": "7b92e1a51b6e677f517551c81992348f6b7008fc",
+  "result": {
+    "nbytes": 36941,
+    "docs": 200,
+    "base_bpb": 2.599123686952288,
+    "methods": {
+      "stack": {
+        "gain_nats": 723.8171393283292,
+        "bpb": 2.570855708353457,
+        "peak_memory_entries": 3,
+        "extra_wire_bytes": 27
+      },
+      "clear": {
+        "gain_nats": 705.5352101943604,
+        "bpb": 2.5715696914210366,
+        "peak_memory_entries": 1,
+        "extra_wire_bytes": 24
+      },
+      "sticky": {
+        "gain_nats": 315.0616788159467,
+        "bpb": 2.5868192576839433,
+        "peak_memory_entries": 1,
+        "extra_wire_bytes": 24
+      },
+      "off": {
+        "gain_nats": 0,
+        "bpb": 2.599123686952288,
+        "peak_memory_entries": 0,
+        "extra_wire_bytes": 0
+      }
+    }
+  },
+  "common_bytes": 166965,
+  "common_sha256": "cb32320bdee66763aa2a8b57a9abb290042af48ae2e1b4e38a2ad9f1b28ad6b6",
+  "model_sha256": "da75aa81922436d5cb6eedc07593eac88dd534cc83c35e72d8528e772b44f489"
+}

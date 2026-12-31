@@ -1,0 +1,41 @@
+{
+  "derived_certificate": {
+    "pushes": [
+      [
+        24,
+        34
+      ],
+      [
+        55,
+        49
+      ],
+      [
+        200,
+        208
+      ],
+      [
+        234,
+        31
+      ],
+      [
+        238,
+        143
+      ],
+      [
+        244,
+        65
+      ]
+    ],
+    "nonrole_trigger_count": 244,
+    "terminal": 190,
+    "min_probability": 0.99609375,
+    "terminal_outside_roles": true
+  },
+  "raw_case_count": 272,
+  "correct": 272,
+  "input_bytes": 4080,
+  "output_bytes": 4080,
+  "cpu_wall_s": 0.009073995999983708,
+  "per_answer_us": 33.36027941170481,
+  "scope": "cold in-memory native Head parsed for each prefixed answer; excludes generating fixture, interpreter startup, CP file I/O. GPU not used."
+}
