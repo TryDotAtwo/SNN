@@ -1,0 +1,91 @@
+{
+  "scope": "prospective independent interpolation and bigger numeric entropy extrapolation, no closed answer bank",
+  "test_not_generated": true,
+  "source_commit": "427f45075f84b8b9774950196ad63867ca20ffb3",
+  "generator_env": "dm_math_source:dm_math_deps",
+  "source_sha": {
+    "prereg_dm_math_phase69.md": "19d7fb064d06f169ec232b9593f118a1cf31566a771a9f94cd683db210670907",
+    "prereg_dm_math_phase69_test.md": "6f042b7a7d180beef3d7be3b3d44bfed6a84dc5d047ca404083ebe6cef275bdd",
+    "dm_math_source.tar.gz": "e0d3e1d19d601d51af21c06ace48d2be6cdd8e7396f3f5a714c05372208601ed",
+    "dm_math_phase69_generate.py": "c574d295c99d5c712caa5f93650ffbbd89c3e4bcd5ad46c10436f2d86bfb967d",
+    "dm_math_phase69_fit.raw": "7bd37d1c22738cfa86088f92021251191b4f7ec8406bf64e984500f978d72652",
+    "dm_math_phase69_fit_prompt_hashes.json": "05c040298adb4e2521a853a1cfca9ae29214338c3ca5e48cb8333dacff7e4287",
+    "dm_math_phase69_fit_meta.json": "611830d14d82929da748321283f76feba5bb025a85102c58191b3ec10a9b8003",
+    "dm_math_phase69_schema.py": "ab65443712e18824a7495e4913fecd99708a99a2c3dc57d7630999b7fc0d0ad4",
+    "dm_math_phase69_schema_result.json": "235137f47021c8169e1ead09baecc1c69b513c67f716e9480b5f088738660538",
+    "dm_math_phase69_representation.py": "6277b6383145f14ed039eee573b4dbcb06cbbe31b0592e16bcf7f4fdb5922c3f",
+    "dm_math_phase69_representation_candidates.json": "7423c60e8d888d376433db55b2d6635649f24c53778fd7d30f4aad50298dd59a",
+    "dm_math_phase69_reverse_cert.py": "e3eebb5eb5708e432e2fac2369d7416fb9984834fdb84353530d3dec4ef57225",
+    "dm_math_phase69_reverse_cert.json": "df3832b504fd94f0d8f8f1c8ac67d675af66480dcb89b1b988f068e877f22e57",
+    "dm_math_phase69_polynomial.py": "c8c0866a54554a7e786afcdb22209669ecafabac40fac440ab15f2c04ccf7f04",
+    "dm_math_phase69_split.py": "a8767257fbde25a4ce94b00c5142d004e3f48ca885caa519feaa5a5e32d944d9",
+    "dm_math_phase69_operations_fit.py": "5a67cc921b0d6e69454f1cd051b5e3706cd80d076370f6df420e32d0facfd0b7",
+    "dm_math_phase69_operations_result.json": "48ec8698863ea4ac288a142cb521d29791088e27dafb5bbdc7c132d9db2b33d7",
+    "dm_math_phase69_lexical.py": "713ce7812c0596dc8f7fc7a85bc505f8bcce5093feb64b88f95706d934ca8206",
+    "dm_math_phase69_lexical_tree.bin": "87d4daa1163c8a97a5b35ab538eaa261bf371ae787aba7a7049ab9d34dd17d33",
+    "dm_math_phase69_lexical_tree_result.json": "3e717dd50440468e77a01dd349d6ffa16a8ba1e3f647aa9f256399c32cc712e8",
+    "dm_math_phase69_model.py": "164dd003636eecb15aebcc5fd89fe076112e4b6a51a1b047b5c83ab2301ad0a1",
+    "dm_math_phase69_model_fit.py": "118f2fbc842e69a25dff0d8280ddb64eb6fceaf38045c01f6f178e975d9331bd",
+    "dm_math_phase69_model_fit.json": "f9b96dd8b747c72441ca849046c41f82a61e8332782e56cdf1c2caa2590b751c",
+    "dm_math_phase69_score.py": "57c9a1d0856eeeea9992c281bfeed05df6a95f6a75b5c4e619cc22cbb0ade4b1",
+    "dm_math_phase69_score.json": "8fc46a2288a0815bcb6fb742c13fb036d066afc738f73e67027f401f65646e34",
+    "dm_math_phase69_raw_ppm_result.json": "d6db5d289941b9ac46af530374f0906aa7a9a015ccacd4e60735b781f19c519c",
+    "dm_math_phase69_raw_ppm_base_selection.json": "563a7f17cd91285460903f4b3eec45d7921a8c75545903ae0f04ca3110896295",
+    "dm_math_phase69_freeze.py": "9335c494f389c7b7f54fb128145951a5c64f1af3c6b82139a86e62188e38e4df",
+    "dm_math_phase69_eval.py": "3bbc995d15282624b7ea6ff066a9f3aa451164661868a73bf8353db4c1a16b40",
+    "semantic_prompt_dynamic.cpp": "7e37b263cdac89ab56827f0787d237dfb8cb076ab8d527c27b83bf94ff60d7fa",
+    "semantic_prompt_dynamic_shared.hpp": "afdbd1bf555295fc76aa93dc62a42acab4bed0d0c06bfaeb715491f62a5d06ac",
+    "semantic_prompt_dynamic": "4c203d54cac5050468383bcd3ad6f6ab01726cc0f2e100be7b3f420b8ea24abc",
+    "dm_dynamic_control.py": "22ec458bc7b81b19ddac05d6d8bd824c01df98083adc1da367e4fcf54713e469",
+    "semantic_prompt_affine_base.hpp": "9d1eebe9efb6ad40376e0641beedaf2163279b279153053f96caa40ae4165a9d",
+    "semantic_shared_renewal_io.py": "e1dd1546a72e1c29ce269cbd3e0714021319b124f651ab54c36a47911adf402a",
+    "raw_semantic_gate_select_world.py": "b556f134cf8dfeef18535dc4e46f9e31c9be17ea6b612cd1533247c064107775",
+    "raw_semantic_prompt_affine_assay.py": "52dd8f25336a8de66a748c70a2f5664b4e4c6bd99131e81fb298d1491696d075",
+    "raw_record_schema.py": "3be54a13cf946e309aa2793a046a20b5482338ba1d5a28c872ab0017cef233fd",
+    "raw_lexical_odds.py": "eec26802d2b60dcb8816e6e4f722f80b7bc68a45a5c998cf03ba65f952b134fb",
+    "raw_semantic_launch_world.py": "cb6690c2971e4bf27fe1821a42743d285176100762d6497dc21df3d7a32c6576",
+    "learned_joint_encoding.py": "9af9e36d53f1eed93af572bf6187db461a9fb52c8e3c7d05d55734cfdc66f9f9",
+    "clutrr_phase68_compact.py": "aff83bb77163c2c54df2c20f8f20a4475c517848b3f04d64e80d5edeac27c5a8",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "libsemantic_shared_renewal_io.so": "62d509357dd80a012421eb28d806458034f6381ff53f8dc7a35c2fff7cdf8b80"
+  },
+  "models": {
+    "selected": {
+      "path": "dm_math_phase69_selected.bin",
+      "sha": "d9676d2a3db114a15251667c5b1cf3a8989d355eb982fdf7d31fa1e46c17972c"
+    },
+    "direct": {
+      "path": "dm_math_phase69_direct_control.bin",
+      "sha": "35427b0191df39acc19532a83757e0a562baad3acfaf5c3a9fc3d5bfb8a0c811"
+    }
+  },
+  "baseline": {
+    "path": "dm_math_phase69_raw_ppm_copy.bin",
+    "sha": "90c7a1f8bf9f8b797f7a342f8cbe059845010cfbb5850587364bf86479222f14",
+    "depth": 3,
+    "capacity": 52231464,
+    "K": 16,
+    "a": 127,
+    "b": 1
+  },
+  "native_seconds": 83.846,
+  "prompt_seconds": 83.846,
+  "native_memory": 4175235072,
+  "source_selected": {
+    "gate": [
+      1,
+      16383
+    ],
+    "bytes": 218,
+    "paid_exact": [
+      "433866164897775/1073741824",
+      "1735464659591101/4294967296"
+    ],
+    "paid_gain": [
+      404069.35373113956,
+      404069.3537311398
+    ],
+    "seconds": 0.601498134,
+    "sha": "d9676d2a3db114a15251667c5b1cf3a8989d355eb982fdf7d31fa1e46c17972c"
+  }
+}

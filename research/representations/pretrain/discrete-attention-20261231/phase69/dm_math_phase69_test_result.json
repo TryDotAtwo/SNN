@@ -1,0 +1,271 @@
+{
+  "scope": "prospective independent opaque numeral + extrapolation, no closed bank, no test refit",
+  "evaluator_digit_map_agrees": true,
+  "panels": {
+    "test": {
+      "scope": "independent source-frozen opaque raw arithmetic, dynamic answer, no official score",
+      "meta": {
+        "scope": "independent official generator sample; opaque digit glyph bijection evaluator-only; no official score",
+        "mode": "test",
+        "records": 1000,
+        "raw_bytes": 38491,
+        "raw_sha": "2cacbf6332a447aefa2fda767fb7bde83beef1d0d9d61774efb34dd323336b2e",
+        "attempts": 1000,
+        "duplicates": 0,
+        "module_counts": {
+          "mul": 498,
+          "add_or_sub": 502
+        },
+        "source_commit": "427f45075f84b8b9774950196ad63867ca20ffb3",
+        "seed_domain": "test"
+      },
+      "raw": {
+        "selected": {
+          "active": 1000,
+          "matched": 1000,
+          "max_word": 17,
+          "bytes": 218,
+          "paid_gain": [
+            37319.206267862115,
+            37319.20626786258
+          ],
+          "paid_exact": [
+            "80142385216573/2147483648",
+            "40071192608287/1073741824"
+          ],
+          "native_seconds": 0.040052067,
+          "same_law_reuse": false
+        },
+        "direct": {
+          "active": 1000,
+          "matched": 1000,
+          "max_word": 17,
+          "bytes": 618,
+          "paid_gain": [
+            34119.206267862115,
+            34119.20626786258
+          ],
+          "paid_exact": [
+            "73270437542973/2147483648",
+            "36635218771487/1073741824"
+          ],
+          "native_seconds": 0.040052067,
+          "same_law_reuse": true
+        }
+      },
+      "predictions": {
+        "selected": {
+          "known": 1000,
+          "raw_matches": 1000,
+          "numeric_matches": 1000,
+          "requested": 1000
+        },
+        "direct": {
+          "known": 1000,
+          "raw_matches": 1000,
+          "numeric_matches": 1000,
+          "requested": 1000
+        }
+      },
+      "prompt": {
+        "requested": 1000,
+        "evaluated": 1000,
+        "refused": 0,
+        "active": 1000,
+        "deterministic_matches": 1000,
+        "certified_correct": 1000,
+        "certified_wrong": 0,
+        "certified": 1000,
+        "uncompleted": 0,
+        "native": {
+          "completed": 1000,
+          "requested": 1000,
+          "refused": 0,
+          "steps": 38491,
+          "seconds": 1.2907,
+          "peak_RSS_KiB": 66212
+        },
+        "exit_code": 0,
+        "seconds": 1.5266194700016058,
+        "mean_intervals": {
+          "base_correct": [
+            1.2944431509822608e-06,
+            1.2946759816259147e-06
+          ],
+          "semantic_correct": [
+            0.9999389647438657,
+            0.9999389651541133
+          ],
+          "launch_boundary": [
+            0.9999999997671694,
+            1.0
+          ],
+          "semantic_predicted": [
+            0.9999389647438657,
+            0.9999389651541133
+          ]
+        },
+        "known_counts": {
+          "base_correct": 1000,
+          "semantic_correct": 1000,
+          "launch_boundary": 1000,
+          "semantic_predicted": 1000
+        },
+        "nll": {
+          "base_correct": [
+            54159.59642819804,
+            54159.596428487916
+          ],
+          "semantic_correct": [
+            0.08805759926326573,
+            0.08805783302523196
+          ]
+        },
+        "mean_iid_oracle_attempts": {
+          "base_correct": [
+            3.339605155558027e+25,
+            3.339605155558027e+25
+          ],
+          "semantic_correct": [
+            1.0000610388027509,
+            1.0000610388027509
+          ]
+        }
+      },
+      "raw_seconds": 0.2696504499981529
+    },
+    "extra": {
+      "scope": "independent source-frozen opaque raw arithmetic, dynamic answer, no official score",
+      "meta": {
+        "scope": "independent official generator sample; opaque digit glyph bijection evaluator-only; no official score",
+        "mode": "extra",
+        "records": 1000,
+        "raw_bytes": 46437,
+        "raw_sha": "3ab7406d22cd3ced0289953efc6b376f8308d78850f8fd0c4ef1775033a25ca4",
+        "attempts": 1000,
+        "duplicates": 0,
+        "module_counts": {
+          "add_or_sub_big": 491,
+          "mul_big": 509
+        },
+        "source_commit": "427f45075f84b8b9774950196ad63867ca20ffb3",
+        "seed_domain": "extra"
+      },
+      "raw": {
+        "selected": {
+          "active": 1000,
+          "matched": 1000,
+          "max_word": 24,
+          "bytes": 218,
+          "paid_gain": [
+            48709.45274091279,
+            48709.45274091326
+          ],
+          "paid_exact": [
+            "104602753264139/2147483648",
+            "26150688316035/536870912"
+          ],
+          "native_seconds": 0.042950298,
+          "same_law_reuse": false
+        },
+        "direct": {
+          "active": 1000,
+          "matched": 1000,
+          "max_word": 24,
+          "bytes": 618,
+          "paid_gain": [
+            45509.45274091279,
+            45509.45274091326
+          ],
+          "paid_exact": [
+            "97730805590539/2147483648",
+            "24432701397635/536870912"
+          ],
+          "native_seconds": 0.042950298,
+          "same_law_reuse": true
+        }
+      },
+      "predictions": {
+        "selected": {
+          "known": 1000,
+          "raw_matches": 1000,
+          "numeric_matches": 1000,
+          "requested": 1000
+        },
+        "direct": {
+          "known": 1000,
+          "raw_matches": 1000,
+          "numeric_matches": 1000,
+          "requested": 1000
+        }
+      },
+      "prompt": {
+        "requested": 1000,
+        "evaluated": 1000,
+        "refused": 0,
+        "active": 1000,
+        "deterministic_matches": 1000,
+        "certified_correct": 1000,
+        "certified_wrong": 0,
+        "certified": 1000,
+        "uncompleted": 0,
+        "native": {
+          "completed": 1000,
+          "requested": 1000,
+          "refused": 0,
+          "steps": 46437,
+          "seconds": 1.79579,
+          "peak_RSS_KiB": 70440
+        },
+        "exit_code": 0,
+        "seconds": 2.0896659800055204,
+        "mean_intervals": {
+          "base_correct": [
+            7.378335576504469e-07,
+            7.380663882941008e-07
+          ],
+          "semantic_correct": [
+            0.9999389646770432,
+            0.9999389651205857
+          ],
+          "launch_boundary": [
+            0.9999999997671694,
+            1.0
+          ],
+          "semantic_predicted": [
+            0.9999389646770432,
+            0.9999389651205857
+          ]
+        },
+        "known_counts": {
+          "base_correct": 1000,
+          "semantic_correct": 1000,
+          "launch_boundary": 1000,
+          "semantic_predicted": 1000
+        },
+        "nll": {
+          "base_correct": [
+            67709.98441583803,
+            67709.98441613372
+          ],
+          "semantic_correct": [
+            0.0880576481577009,
+            0.08805788145400584
+          ]
+        },
+        "mean_iid_oracle_attempts": {
+          "base_correct": [
+            2.719104787008609e+34,
+            2.7191047870086093e+34
+          ],
+          "semantic_correct": [
+            1.0000610388367281,
+            1.0000610388367281
+          ]
+        }
+      },
+      "raw_seconds": 0.2540940300023067
+    }
+  },
+  "seconds": 7.7094250619993545
+}

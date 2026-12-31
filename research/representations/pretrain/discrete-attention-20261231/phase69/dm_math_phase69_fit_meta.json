@@ -1,0 +1,15 @@
+{
+  "scope": "independent official generator sample; opaque digit glyph bijection evaluator-only; no official score",
+  "mode": "fit",
+  "records": 12260,
+  "raw_bytes": 435262,
+  "raw_sha": "7bd37d1c22738cfa86088f92021251191b4f7ec8406bf64e984500f978d72652",
+  "attempts": 12261,
+  "duplicates": 0,
+  "module_counts": {
+    "mul": 6117,
+    "add_or_sub": 6143
+  },
+  "source_commit": "427f45075f84b8b9774950196ad63867ca20ffb3",
+  "seed_domain": "fit"
+}

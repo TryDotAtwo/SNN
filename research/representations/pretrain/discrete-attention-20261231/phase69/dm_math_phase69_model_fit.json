@@ -1,0 +1,12 @@
+{
+  "scope": "source-only canonical raw rendering and dynamic answer emission, base field placeholder until strongest baseline; no test",
+  "templates": 30,
+  "operations": 5,
+  "code_bytes_without_base": 600,
+  "lexical_bytes": 492,
+  "raw_table_sha": "c4e6ca163b21339cd27c9b6640b0be9e9f486979c91fe6dfcca4b954962ee11d",
+  "seconds": 0.8723585150000872,
+  "active": 12260,
+  "matched": 12260,
+  "max_word": 21
+}

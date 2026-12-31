@@ -1,0 +1,64 @@
+{
+  "scope": "source-only full observed digit alphabet and primitive homogeneous coefficient proposals; no numeral meanings or test",
+  "offers": [
+    {
+      "grammar": "444d53310af5f6f7f8f9fafbfcfdfe012d012e00",
+      "radix": 10,
+      "reverse": false,
+      "digit_map": [
+        8,
+        7,
+        1,
+        3,
+        9,
+        5,
+        2,
+        4,
+        0,
+        6
+      ],
+      "relation_coeff": [
+        1,
+        -1
+      ],
+      "template": [
+        "5768617420697320",
+        "206d696e757320",
+        "3f"
+      ],
+      "records": 353,
+      "status": "exact all-source homogeneous equations"
+    },
+    {
+      "grammar": "444d53310af5f6f7f8f9fafbfcfdfe012d012e01",
+      "radix": 10,
+      "reverse": false,
+      "digit_map": [
+        8,
+        7,
+        1,
+        3,
+        9,
+        5,
+        2,
+        4,
+        0,
+        6
+      ],
+      "relation_coeff": [
+        1,
+        -1
+      ],
+      "template": [
+        "5768617420697320",
+        "206d696e757320",
+        "3f"
+      ],
+      "records": 353,
+      "status": "exact all-source homogeneous equations"
+    }
+  ],
+  "checks": 1385,
+  "seconds": 83.86560881599871,
+  "complete": false
+}

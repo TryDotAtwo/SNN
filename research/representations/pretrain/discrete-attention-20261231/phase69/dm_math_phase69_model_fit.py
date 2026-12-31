@@ -1,0 +1,6 @@
+from pathlib import Path
+from time import perf_counter
+import json,hashlib
+from dm_math_phase69_schema import Grammar
+from dm_math_phase69_model import Model,direct_lex,table
+j=json.load(open('dm_math_phase69_operations_result.json'))['best'];G=Grammar.read(bytes.fromhex(j['grammar']));T=[tuple(bytes.fromhex(v)for v in x['template'])for x in j['operation_codes']];C=tuple(sorted({bytes.fromhex(x['cp'])for x in j['operation_codes']}));Y=[C.index(bytes.fromhex(x['cp']))for x in j['operation_codes']];raw=Path('dm_math_phase69_fit.raw').read_bytes();t=perf_counter();B=b'';M=Model(B,G,j['radix'],tuple(j['digit_map']),j['reverse'],C,direct_lex(T,Y),(1,1));w=M.wire();assert Model.read(w).wire()==w;ns,a=table(raw,M);Path('dm_math_phase69_direct.head').write_bytes(w);Path('dm_math_phase69_direct.nsl').write_bytes(ns);J=dict(scope='source-only canonical raw rendering and dynamic answer emission, base field placeholder until strongest baseline; no test',templates=len(T),operations=len(C),code_bytes_without_base=len(w),lexical_bytes=len(M.lexical),raw_table_sha=hashlib.sha256(ns).hexdigest(),seconds=perf_counter()-t,**a);Path('dm_math_phase69_model_fit.json').write_text(json.dumps(J,indent=2));print(J)

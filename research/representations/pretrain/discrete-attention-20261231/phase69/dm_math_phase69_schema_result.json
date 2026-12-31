@@ -1,0 +1,73 @@
+{
+  "scope": "raw source numeral syntax candidates, no decoded values or operation labels",
+  "records": 12260,
+  "candidates": [
+    {
+      "grammar": "444d53310af5f6f7f8f9fafbfcfdfe012d012e00",
+      "digits": 10,
+      "sign": 45,
+      "point": 46,
+      "attach_mode": 0,
+      "valid_answers": 12260,
+      "contexts": 12260,
+      "templates": 30,
+      "largest": 726
+    },
+    {
+      "grammar": "444d53310af5f6f7f8f9fafbfcfdfe012d012e01",
+      "digits": 10,
+      "sign": 45,
+      "point": 46,
+      "attach_mode": 1,
+      "valid_answers": 12260,
+      "contexts": 12260,
+      "templates": 30,
+      "largest": 726
+    },
+    {
+      "grammar": "444d53310b2ef5f6f7f8f9fafbfcfdfe012d0000",
+      "digits": 11,
+      "sign": 45,
+      "point": null,
+      "attach_mode": 0,
+      "valid_answers": 12260,
+      "contexts": 12260,
+      "templates": 30,
+      "largest": 726
+    },
+    {
+      "grammar": "444d53310b2ef5f6f7f8f9fafbfcfdfe012d0001",
+      "digits": 11,
+      "sign": 45,
+      "point": null,
+      "attach_mode": 1,
+      "valid_answers": 12260,
+      "contexts": 12260,
+      "templates": 30,
+      "largest": 726
+    },
+    {
+      "grammar": "444d53310b2df5f6f7f8f9fafbfcfdfe00012e00",
+      "digits": 11,
+      "sign": null,
+      "point": 46,
+      "attach_mode": 0,
+      "valid_answers": 12260,
+      "contexts": 11010,
+      "templates": 26,
+      "largest": 726
+    },
+    {
+      "grammar": "444d53310c2d2ef5f6f7f8f9fafbfcfdfe000000",
+      "digits": 12,
+      "sign": null,
+      "point": null,
+      "attach_mode": 0,
+      "valid_answers": 12260,
+      "contexts": 11010,
+      "templates": 26,
+      "largest": 726
+    }
+  ],
+  "seconds": 1.775701886996103
+}
