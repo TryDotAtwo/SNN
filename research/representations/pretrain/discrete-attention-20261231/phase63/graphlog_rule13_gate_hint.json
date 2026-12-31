@@ -1,0 +1,41 @@
+{
+  "scope": "input-derived disjoint onset factorization, no COPY optimum claim",
+  "seconds": 1.2957554919994436,
+  "arms": {
+    "graphlog_rule13_launch_prior.nsl": {
+      "gate": 1.0,
+      "literal_only_gain": 6755.4267088826355,
+      "derivative0": 28935.77802721808,
+      "derivative1": 1775.3106947075698,
+      "scope": "FP proposal, plain PPM only; actual COPY native score authoritative"
+    },
+    "graphlog_rule13_launch_unweighted.nsl": {
+      "gate": 1.0,
+      "literal_only_gain": 9891.687086484553,
+      "derivative0": 174337.71239628573,
+      "derivative1": 1866.8415950762032,
+      "scope": "FP proposal, plain PPM only; actual COPY native score authoritative"
+    },
+    "graphlog_rule13_launch_weighted.nsl": {
+      "gate": 1.0,
+      "literal_only_gain": 10820.640179250557,
+      "derivative0": 304628.0302838107,
+      "derivative1": 1874.0036137629625,
+      "scope": "FP proposal, plain PPM only; actual COPY native score authoritative"
+    },
+    "graphlog_rule13_launch_bag.nsl": {
+      "gate": 0.9987672897873381,
+      "literal_only_gain": 12771.42797019075,
+      "derivative0": 331016.04923720856,
+      "derivative1": -1116.6078611697967,
+      "scope": "FP proposal, plain PPM only; actual COPY native score authoritative"
+    },
+    "graphlog_rule13_launch_lookup.nsl": {
+      "gate": 1.0,
+      "literal_only_gain": 13612.80235958033,
+      "derivative0": 330661.61780804,
+      "derivative1": 1996.9246133488696,
+      "scope": "FP proposal, plain PPM only; actual COPY native score authoritative"
+    }
+  }
+}

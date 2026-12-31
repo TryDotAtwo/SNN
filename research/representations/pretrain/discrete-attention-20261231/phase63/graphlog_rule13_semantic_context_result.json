@@ -1,0 +1,10 @@
+{
+  "contexts": 15138,
+  "valid_paths": 4202,
+  "distinct_gaps": 2838,
+  "selected_gap_hex": "2c",
+  "selected_contexts": 932,
+  "parser_bytes": 147,
+  "seconds": 47.813499107003736,
+  "complete": false
+}

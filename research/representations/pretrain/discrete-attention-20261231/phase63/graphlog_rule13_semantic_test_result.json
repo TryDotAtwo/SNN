@@ -1,0 +1,1442 @@
+{
+  "scope": "single official whole raw TEST; frozen params, causal continuous PPM/COPY history; head diagnostics separate from whole raw answer assay",
+  "test_member": "comp_r10_n100_ov/train/rule_13/test.jsonl",
+  "test_sha": "0297a7c88b0e8acf6a78dad6f3ecc4219b18452763024e20601262d94655312a",
+  "raw_sha": "90aa4f357a3dec9fda952f8b6b562c2c1607c690b4652696fecc129484720fbc",
+  "raw_bytes": 246954,
+  "records": 1000,
+  "baseline": {
+    "bytes": 17,
+    "raw_NLL": [
+      "852249839792307/4294967296",
+      "852249839792309/4294967296"
+    ],
+    "raw_display": [
+      198429.8787527501,
+      198429.87875275058
+    ],
+    "paid_display": [
+      198565.8787527501,
+      198565.87875275058
+    ]
+  },
+  "native_plan": {
+    "baseline": [
+      [
+        16304146084894667945,
+        19441
+      ],
+      [
+        16304146084895630946,
+        19441
+      ]
+    ],
+    "base_inverse": [
+      [
+        14989909088114742562,
+        217871
+      ],
+      [
+        14989909088115373342,
+        217871
+      ]
+    ],
+    "raw_bytes": 246954,
+    "ppm_records": 5680,
+    "ppm_dropped": 0,
+    "ppm_capacity": 98304,
+    "copy_events": 5754855,
+    "copy_named_peak": 114886316,
+    "ppm_seconds": 0.11441598,
+    "copy_seconds": 0.444989618,
+    "baseline_seconds": 0.953367115,
+    "total_seconds": 1.517255176
+  },
+  "models": {
+    "weighted": {
+      "path": "graphlog_rule13_direct_selected.bin",
+      "sha": "901ec5fda26c5efc7e0d52d103440e504030055e7ed68fd9bf16cd377efc7a60",
+      "bytes": 473
+    },
+    "prior": {
+      "path": "graphlog_rule13_semantic_fit_prior.bin",
+      "sha": "fb627ca7361b85cae39b8f6e2537a026e560af19229b3e9cca40d71038eee179",
+      "bytes": 362
+    },
+    "unweighted": {
+      "path": "graphlog_rule13_semantic_fit_unweighted.bin",
+      "sha": "83a6063302e025933a735d9ce77dfe84ca58ff19d19ac2384287be91b6a8d7f4",
+      "bytes": 443
+    },
+    "bag": {
+      "path": "graphlog_rule13_semantic_fit_bag.bin",
+      "sha": "de158036a2bfb09dea72d9da2736d24e7ee91544f757695b9b0cc459c3969f5a",
+      "bytes": 2880
+    },
+    "lookup": {
+      "path": "graphlog_rule13_semantic_fit_lookup.bin",
+      "sha": "db590b68a0c5ecc8d264b0b1ece3eeed8bc8a2d35cdb1a6f02229dd4a1b44b07",
+      "bytes": 5580
+    }
+  },
+  "arms": {
+    "weighted": {
+      "bytes": 473,
+      "gate": [
+        3,
+        13765
+      ],
+      "raw_NLL": [
+        "842459859444067/4294967296",
+        "842459859444069/4294967296"
+      ],
+      "raw_display": [
+        196150.47132691066,
+        196150.47132691112
+      ],
+      "paid_gain_vs_copy": [
+        "-367378771723/268435456",
+        "-5878060347567/4294967296"
+      ],
+      "paid_gain_display": [
+        -1368.592574160546,
+        -1368.5925741603132
+      ],
+      "context": {
+        "status": "complete",
+        "contexts": 1000,
+        "admitted": 1000,
+        "counts": {
+          "relation_OOV_context": 0,
+          "depth_3": 324,
+          "depth_4": 394,
+          "depth_6": 131,
+          "depth_5": 109,
+          "depth_7": 31,
+          "depth_8": 11
+        }
+      },
+      "active": 1000,
+      "matched": 1000,
+      "head_only_diagnostics": {
+        "all": {
+          "rows": 1000,
+          "contexts_available": 1000,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 1000,
+          "head_only_correct": 433,
+          "all_learned_pair_target_positive": 435,
+          "mean_all_learned_target_mass": "277998907823483028802050405930154123820454499160480195090487625575866947484973021311079315793195960659186067539241001467652835607309523201807910705113245131619147088858765897859896880658057431881281116294559283243834821/902342378569641322388670311057521540019535763656310041180197494065214660320163521776678588514708794094349047513103113998174201626741549092923194804774315750673475575466554099688965522047869896312648350731046173081600000"
+        },
+        "depth_3": {
+          "rows": 324,
+          "contexts_available": 324,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 324,
+          "head_only_correct": 188,
+          "all_learned_pair_target_positive": 154,
+          "mean_all_learned_target_mass": "23693879336383822782009906118641915354125571041773/57092377904108687950642078725545009194960796516352"
+        },
+        "depth_4": {
+          "rows": 394,
+          "contexts_available": 394,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 394,
+          "head_only_correct": 205,
+          "all_learned_pair_target_positive": 244,
+          "mean_all_learned_target_mass": "122904923796421727158542387381722861840369712956609679423045606910667141083271349367947380686374928008321042043734139785778307/330661734213274698147121950133800704496377710503465506021321649626066453623174678081119020026638874392067036397376849928396800"
+        },
+        "depth_6": {
+          "rows": 131,
+          "contexts_available": 131,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 131,
+          "head_only_correct": 12,
+          "all_learned_pair_target_positive": 0,
+          "mean_all_learned_target_mass": "0"
+        },
+        "depth_5": {
+          "rows": 109,
+          "contexts_available": 109,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 109,
+          "head_only_correct": 28,
+          "all_learned_pair_target_positive": 37,
+          "mean_all_learned_target_mass": "1235034989237379318134175144821065770075694527812376173323719503/4953702497077079601950745234413151010881818788783866279599467008"
+        },
+        "depth_7": {
+          "rows": 31,
+          "contexts_available": 31,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 31,
+          "head_only_correct": 0,
+          "all_learned_pair_target_positive": 0,
+          "mean_all_learned_target_mass": "0"
+        },
+        "depth_8": {
+          "rows": 11,
+          "contexts_available": 11,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 11,
+          "head_only_correct": 0,
+          "all_learned_pair_target_positive": 0,
+          "mean_all_learned_target_mass": "0"
+        }
+      },
+      "native": {
+        "raw": [
+          [
+            10812234617715200688,
+            21721
+          ],
+          [
+            10812234617715843164,
+            21721
+          ]
+        ],
+        "relative_paid": [
+          [
+            12233116890596843329,
+            -1432
+          ],
+          [
+            12233116890598292783,
+            -1432
+          ]
+        ],
+        "complete": [
+          [
+            10721540431811566210,
+            21720
+          ],
+          [
+            10721540431812203297,
+            21720
+          ]
+        ],
+        "censor": [
+          [
+            10902928803618835167,
+            21720
+          ],
+          [
+            10902928803619483031,
+            21720
+          ]
+        ],
+        "sign": -1,
+        "terms": 5755875,
+        "ring_bytes": 2400,
+        "seconds": 1.034468702
+      },
+      "seconds": 2.2302464899985353
+    },
+    "prior": {
+      "bytes": 362,
+      "gate": [
+        1,
+        127
+      ],
+      "raw_NLL": [
+        "846498608182461/4294967296",
+        "846498608182463/4294967296"
+      ],
+      "raw_display": [
+        197090.8157952272,
+        197090.81579522765
+      ],
+      "paid_gain_vs_copy": [
+        "-3051439063557/2147483648",
+        "-6102878127113/4294967296"
+      ],
+      "paid_gain_display": [
+        -1420.937042477075,
+        -1420.9370424768422
+      ],
+      "context": {
+        "status": "complete",
+        "contexts": 1000,
+        "admitted": 1000,
+        "counts": {
+          "relation_OOV_context": 0,
+          "depth_3": 324,
+          "depth_4": 394,
+          "depth_6": 131,
+          "depth_5": 109,
+          "depth_7": 31,
+          "depth_8": 11
+        }
+      },
+      "active": 1000,
+      "matched": 1000,
+      "head_only_diagnostics": {
+        "all": {
+          "rows": 1000,
+          "contexts_available": 1000,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 1000,
+          "head_only_correct": 71,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_3": {
+          "rows": 324,
+          "contexts_available": 324,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 324,
+          "head_only_correct": 38,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_4": {
+          "rows": 394,
+          "contexts_available": 394,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 394,
+          "head_only_correct": 25,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_6": {
+          "rows": 131,
+          "contexts_available": 131,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 131,
+          "head_only_correct": 0,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_5": {
+          "rows": 109,
+          "contexts_available": 109,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 109,
+          "head_only_correct": 8,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_7": {
+          "rows": 31,
+          "contexts_available": 31,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 31,
+          "head_only_correct": 0,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_8": {
+          "rows": 11,
+          "contexts_available": 11,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 11,
+          "head_only_correct": 0,
+          "mean_all_learned_target_mass": null
+        }
+      },
+      "native": {
+        "raw": [
+          [
+            17031392624201594226,
+            20780
+          ],
+          [
+            17031392624202604146,
+            20780
+          ]
+        ],
+        "relative_paid": [
+          [
+            9634780604933547879,
+            -1484
+          ],
+          [
+            9634780604934688275,
+            -1484
+          ]
+        ],
+        "complete": [
+          [
+            10047128003631297152,
+            20780
+          ],
+          [
+            10047128003631892927,
+            20780
+          ]
+        ],
+        "censor": [
+          [
+            13968529241140594148,
+            20779
+          ],
+          [
+            13968529241141422438,
+            20779
+          ]
+        ],
+        "sign": -1,
+        "terms": 5755875,
+        "ring_bytes": 2400,
+        "seconds": 1.00452069
+      },
+      "seconds": 1.6963391390017932
+    },
+    "unweighted": {
+      "bytes": 443,
+      "gate": [
+        1,
+        127
+      ],
+      "raw_NLL": [
+        "105518428824093/536870912",
+        "422073715296373/2147483648"
+      ],
+      "raw_display": [
+        196543.38960366882,
+        196543.3896036693
+      ],
+      "paid_gain_vs_copy": [
+        "-6534839345205/4294967296",
+        "-1633709836301/1073741824"
+      ],
+      "paid_gain_display": [
+        -1521.510850918712,
+        -1521.5108509184793
+      ],
+      "context": {
+        "status": "complete",
+        "contexts": 1000,
+        "admitted": 1000,
+        "counts": {
+          "relation_OOV_context": 0,
+          "depth_3": 324,
+          "depth_4": 394,
+          "depth_6": 131,
+          "depth_5": 109,
+          "depth_7": 31,
+          "depth_8": 11
+        }
+      },
+      "active": 1000,
+      "matched": 1000,
+      "head_only_diagnostics": {
+        "all": {
+          "rows": 1000,
+          "contexts_available": 1000,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 1000,
+          "head_only_correct": 392,
+          "all_learned_pair_target_positive": 435,
+          "mean_all_learned_target_mass": "814432847424891258105016079/6820815959701814677340160000"
+        },
+        "depth_3": {
+          "rows": 324,
+          "contexts_available": 324,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 324,
+          "head_only_correct": 174,
+          "all_learned_pair_target_positive": 154,
+          "mean_all_learned_target_mass": "82657913543579/350352143548416"
+        },
+        "depth_4": {
+          "rows": 394,
+          "contexts_available": 394,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 394,
+          "head_only_correct": 169,
+          "all_learned_pair_target_positive": 244,
+          "mean_all_learned_target_mass": "3151487391586417603/30766166276812308480"
+        },
+        "depth_6": {
+          "rows": 131,
+          "contexts_available": 131,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 131,
+          "head_only_correct": 12,
+          "all_learned_pair_target_positive": 0,
+          "mean_all_learned_target_mass": "0"
+        },
+        "depth_5": {
+          "rows": 109,
+          "contexts_available": 109,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 109,
+          "head_only_correct": 37,
+          "all_learned_pair_target_positive": 37,
+          "mean_all_learned_target_mass": "3552965970883361364589315/148693787921499559966015488"
+        },
+        "depth_7": {
+          "rows": 31,
+          "contexts_available": 31,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 31,
+          "head_only_correct": 0,
+          "all_learned_pair_target_positive": 0,
+          "mean_all_learned_target_mass": "0"
+        },
+        "depth_8": {
+          "rows": 11,
+          "contexts_available": 11,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 11,
+          "head_only_correct": 0,
+          "all_learned_pair_target_positive": 0,
+          "mean_all_learned_target_mass": "0"
+        }
+      },
+      "native": {
+        "raw": [
+          [
+            11442386364990149095,
+            21328
+          ],
+          [
+            11442386364990827173,
+            21328
+          ]
+        ],
+        "relative_paid": [
+          [
+            12946079590333122394,
+            -1585
+          ],
+          [
+            12946079590334654240,
+            -1585
+          ]
+        ],
+        "complete": [
+          [
+            13316382938033777179,
+            21327
+          ],
+          [
+            13316382938034566308,
+            21327
+          ]
+        ],
+        "censor": [
+          [
+            9568389791946521011,
+            21327
+          ],
+          [
+            9568389791947088037,
+            21327
+          ]
+        ],
+        "sign": -1,
+        "terms": 5755875,
+        "ring_bytes": 2400,
+        "seconds": 1.122707107
+      },
+      "seconds": 2.359792244002165
+    },
+    "bag": {
+      "bytes": 2880,
+      "gate": [
+        1,
+        127
+      ],
+      "raw_NLL": [
+        "424412289042609/2147483648",
+        "212206144521305/1073741824"
+      ],
+      "raw_display": [
+        197632.37286480563,
+        197632.3728648061
+      ],
+      "paid_gain_vs_copy": [
+        "-94946669240495/4294967296",
+        "-47473334620247/2147483648"
+      ],
+      "paid_gain_display": [
+        -22106.494112055516,
+        -22106.494112055283
+      ],
+      "context": {
+        "status": "complete",
+        "contexts": 1000,
+        "admitted": 1000,
+        "counts": {
+          "relation_OOV_context": 0,
+          "depth_3": 324,
+          "depth_4": 394,
+          "depth_6": 131,
+          "depth_5": 109,
+          "depth_7": 31,
+          "depth_8": 11
+        }
+      },
+      "active": 1000,
+      "matched": 1000,
+      "head_only_diagnostics": {
+        "all": {
+          "rows": 1000,
+          "contexts_available": 1000,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 1000,
+          "head_only_correct": 238,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_3": {
+          "rows": 324,
+          "contexts_available": 324,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 324,
+          "head_only_correct": 18,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_4": {
+          "rows": 394,
+          "contexts_available": 394,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 394,
+          "head_only_correct": 89,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_6": {
+          "rows": 131,
+          "contexts_available": 131,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 131,
+          "head_only_correct": 59,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_5": {
+          "rows": 109,
+          "contexts_available": 109,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 109,
+          "head_only_correct": 30,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_7": {
+          "rows": 31,
+          "contexts_available": 31,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 31,
+          "head_only_correct": 31,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_8": {
+          "rows": 11,
+          "contexts_available": 11,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 11,
+          "head_only_correct": 11,
+          "mean_all_learned_target_mass": null
+        }
+      },
+      "native": {
+        "raw": [
+          [
+            11575919767223431490,
+            20239
+          ],
+          [
+            11575919767224116860,
+            20239
+          ]
+        ],
+        "relative_paid": [
+          [
+            13097161191507627822,
+            -22170
+          ],
+          [
+            13097161191509176841,
+            -22170
+          ]
+        ],
+        "complete": [
+          [
+            11084961117877234439,
+            20239
+          ],
+          [
+            11084961117877890740,
+            20239
+          ]
+        ],
+        "censor": [
+          [
+            15710676779078305658,
+            20234
+          ],
+          [
+            15710676779079235814,
+            20234
+          ]
+        ],
+        "sign": -1,
+        "terms": 5755875,
+        "ring_bytes": 2400,
+        "seconds": 0.977167763
+      },
+      "seconds": 4.211672199002351
+    },
+    "lookup": {
+      "bytes": 5580,
+      "gate": [
+        1,
+        2047
+      ],
+      "raw_NLL": [
+        "26452830238767/134217728",
+        "846490567640547/4294967296"
+      ],
+      "raw_display": [
+        197088.94371067733,
+        197088.94371067802
+      ],
+      "paid_gain_vs_copy": [
+        "-92691976194711/2147483648",
+        "-185383952389421/4294967296"
+      ],
+      "paid_gain_display": [
+        -43163.06495792745,
+        -43163.064957927214
+      ],
+      "context": {
+        "status": "complete",
+        "contexts": 1000,
+        "admitted": 1000,
+        "counts": {
+          "relation_OOV_context": 0,
+          "depth_3": 324,
+          "depth_4": 394,
+          "depth_6": 131,
+          "depth_5": 109,
+          "depth_7": 31,
+          "depth_8": 11
+        }
+      },
+      "active": 1000,
+      "matched": 1000,
+      "head_only_diagnostics": {
+        "all": {
+          "rows": 1000,
+          "contexts_available": 1000,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 1000,
+          "head_only_correct": 71,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_3": {
+          "rows": 324,
+          "contexts_available": 324,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 324,
+          "head_only_correct": 38,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_4": {
+          "rows": 394,
+          "contexts_available": 394,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 394,
+          "head_only_correct": 25,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_6": {
+          "rows": 131,
+          "contexts_available": 131,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 131,
+          "head_only_correct": 0,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_5": {
+          "rows": 109,
+          "contexts_available": 109,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 109,
+          "head_only_correct": 8,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_7": {
+          "rows": 31,
+          "contexts_available": 31,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 31,
+          "head_only_correct": 0,
+          "mean_all_learned_target_mass": null
+        },
+        "depth_8": {
+          "rows": 11,
+          "contexts_available": 11,
+          "answer_oov": 0,
+          "pre_reserve_target_positive": 11,
+          "head_only_correct": 0,
+          "mean_all_learned_target_mass": null
+        }
+      },
+      "native": {
+        "raw": [
+          [
+            15586326638716435392,
+            20782
+          ],
+          [
+            15586326638717358867,
+            20782
+          ]
+        ],
+        "relative_paid": [
+          [
+            17634592885548487523,
+            -43227
+          ],
+          [
+            17634592885550573940,
+            -43227
+          ]
+        ],
+        "complete": [
+          [
+            18440577104796081101,
+            20781
+          ],
+          [
+            18440577104797173684,
+            20781
+          ]
+        ],
+        "censor": [
+          [
+            12732076172636789683,
+            20781
+          ],
+          [
+            12732076172637544050,
+            20781
+          ]
+        ],
+        "sign": -1,
+        "terms": 5755875,
+        "ring_bytes": 2400,
+        "seconds": 1.34594739
+      },
+      "seconds": 1.936790175997885
+    }
+  },
+  "seconds": 14.335507577998214,
+  "peak_RSS_KiB": 146972,
+  "fresh_prompt": {
+    "weighted": {
+      "scope": "fresh BOS each raw prompt+candidate, all full cylinders, same frozen raw labels/suffix, baseline paired and same causal source history, no parameter fitting",
+      "aggregate": {
+        "all": {
+          "base": {
+            "requested": 1000,
+            "evaluated": 929,
+            "oov": 0,
+            "resolved": 929,
+            "exact_tie": 1,
+            "correct_lower": 93,
+            "correct_upper": 93,
+            "known_gold_nll_rows": 929,
+            "uncompleted": 71,
+            "correct_upper_requested": 164,
+            "known_gold_NLL": [
+              "70373977100519/4294967296",
+              "8796747137711/536870912"
+            ],
+            "known_gold_NLL_display": [
+              16385.21838479652,
+              16385.2183850687
+            ]
+          },
+          "semantic": {
+            "requested": 1000,
+            "evaluated": 929,
+            "oov": 0,
+            "resolved": 929,
+            "exact_tie": 0,
+            "correct_lower": 391,
+            "correct_upper": 391,
+            "known_gold_nll_rows": 929,
+            "uncompleted": 71,
+            "correct_upper_requested": 462,
+            "known_gold_NLL": [
+              "10619493962461/4294967296",
+              "10619493963647/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              2472.543614558177,
+              2472.543614834314
+            ]
+          }
+        },
+        "depth_3": {
+          "base": {
+            "requested": 324,
+            "evaluated": 301,
+            "oov": 0,
+            "resolved": 301,
+            "exact_tie": 0,
+            "correct_lower": 20,
+            "correct_upper": 20,
+            "known_gold_nll_rows": 301,
+            "uncompleted": 23,
+            "correct_upper_requested": 43,
+            "known_gold_NLL": [
+              "23993472422543/4294967296",
+              "23993472422905/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              5586.415627632057,
+              5586.415627716342
+            ]
+          },
+          "semantic": {
+            "requested": 324,
+            "evaluated": 301,
+            "oov": 0,
+            "resolved": 301,
+            "exact_tie": 0,
+            "correct_lower": 162,
+            "correct_upper": 162,
+            "known_gold_nll_rows": 301,
+            "uncompleted": 23,
+            "correct_upper_requested": 185,
+            "known_gold_NLL": [
+              "1395734013663/2147483648",
+              "2791468027685/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              649.9392975415103,
+              649.9392976250965
+            ]
+          }
+        },
+        "depth_4": {
+          "base": {
+            "requested": 394,
+            "evaluated": 364,
+            "oov": 0,
+            "resolved": 364,
+            "exact_tie": 1,
+            "correct_lower": 42,
+            "correct_upper": 42,
+            "known_gold_nll_rows": 364,
+            "uncompleted": 30,
+            "correct_upper_requested": 72,
+            "known_gold_NLL": [
+              "29518814275537/4294967296",
+              "14759407138001/2147483648"
+            ],
+            "known_gold_NLL_display": [
+              6872.884527672315,
+              6872.884527780581
+            ]
+          },
+          "semantic": {
+            "requested": 394,
+            "evaluated": 364,
+            "oov": 0,
+            "resolved": 364,
+            "exact_tie": 0,
+            "correct_lower": 191,
+            "correct_upper": 191,
+            "known_gold_nll_rows": 364,
+            "uncompleted": 30,
+            "correct_upper_requested": 221,
+            "known_gold_NLL": [
+              "1693965453635/2147483648",
+              "3387930907761/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              788.8141337945126,
+              788.8141339088324
+            ]
+          }
+        },
+        "depth_6": {
+          "base": {
+            "requested": 131,
+            "evaluated": 119,
+            "oov": 0,
+            "resolved": 119,
+            "exact_tie": 0,
+            "correct_lower": 14,
+            "correct_upper": 14,
+            "known_gold_nll_rows": 119,
+            "uncompleted": 12,
+            "correct_upper_requested": 26,
+            "known_gold_NLL": [
+              "7791771822595/4294967296",
+              "3895885911377/2147483648"
+            ],
+            "known_gold_NLL_display": [
+              1814.1632486588787,
+              1814.1632486958988
+            ]
+          },
+          "semantic": {
+            "requested": 131,
+            "evaluated": 119,
+            "oov": 0,
+            "resolved": 119,
+            "exact_tie": 0,
+            "correct_lower": 12,
+            "correct_upper": 12,
+            "known_gold_nll_rows": 119,
+            "uncompleted": 12,
+            "correct_upper_requested": 24,
+            "known_gold_NLL": [
+              "2216186570689/4294967296",
+              "2216186570845/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              515.9961457105819,
+              515.9961457469035
+            ]
+          }
+        },
+        "depth_5": {
+          "base": {
+            "requested": 109,
+            "evaluated": 105,
+            "oov": 0,
+            "resolved": 105,
+            "exact_tie": 0,
+            "correct_lower": 17,
+            "correct_upper": 17,
+            "known_gold_nll_rows": 105,
+            "uncompleted": 4,
+            "correct_upper_requested": 21,
+            "known_gold_NLL": [
+              "3233863654849/2147483648",
+              "6467727309827/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              1505.885112494696,
+              1505.885112524731
+            ]
+          },
+          "semantic": {
+            "requested": 109,
+            "evaluated": 105,
+            "oov": 0,
+            "resolved": 105,
+            "exact_tie": 0,
+            "correct_lower": 26,
+            "correct_upper": 26,
+            "known_gold_nll_rows": 105,
+            "uncompleted": 4,
+            "correct_upper_requested": 30,
+            "known_gold_NLL": [
+              "751909677673/2147483648",
+              "1503819355475/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              350.13522844435647,
+              350.1352284743916
+            ]
+          }
+        },
+        "depth_7": {
+          "base": {
+            "requested": 31,
+            "evaluated": 30,
+            "oov": 0,
+            "resolved": 30,
+            "exact_tie": 0,
+            "correct_lower": 0,
+            "correct_upper": 0,
+            "known_gold_nll_rows": 30,
+            "uncompleted": 1,
+            "correct_upper_requested": 1,
+            "known_gold_NLL": [
+              "1934037288879/4294967296",
+              "1934037288919/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              450.30314682028256,
+              450.3031468295958
+            ]
+          },
+          "semantic": {
+            "requested": 31,
+            "evaluated": 30,
+            "oov": 0,
+            "resolved": 30,
+            "exact_tie": 0,
+            "correct_lower": 0,
+            "correct_upper": 0,
+            "known_gold_nll_rows": 30,
+            "uncompleted": 1,
+            "correct_upper_requested": 1,
+            "known_gold_NLL": [
+              "70972184179/536870912",
+              "283888736735/2147483648"
+            ],
+            "known_gold_NLL_display": [
+              132.19599459134042,
+              132.195994600188
+            ]
+          }
+        },
+        "depth_8": {
+          "base": {
+            "requested": 11,
+            "evaluated": 10,
+            "oov": 0,
+            "resolved": 10,
+            "exact_tie": 0,
+            "correct_lower": 0,
+            "correct_upper": 0,
+            "known_gold_nll_rows": 10,
+            "uncompleted": 1,
+            "correct_upper_requested": 1,
+            "known_gold_NLL": [
+              "668153981267/4294967296",
+              "668153981281/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              155.56672151829116,
+              155.5667215215508
+            ]
+          },
+          "semantic": {
+            "requested": 11,
+            "evaluated": 10,
+            "oov": 0,
+            "resolved": 10,
+            "exact_tie": 0,
+            "correct_lower": 0,
+            "correct_upper": 0,
+            "known_gold_nll_rows": 10,
+            "uncompleted": 1,
+            "correct_upper_requested": 1,
+            "known_gold_NLL": [
+              "76155814199/2147483648",
+              "152311628411/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              35.46281447587535,
+              35.462814478902146
+            ]
+          }
+        }
+      },
+      "compiled": 1000,
+      "evaluated": 929,
+      "compile_seconds": 1.286936236996553,
+      "preparation": {
+        "raw_prompt_bytes": 236954,
+        "full_offer_rows": 1000,
+        "branch_parser_calls": 0
+      },
+      "native_final": null,
+      "exit_code": 1,
+      "seconds": 83.85859512099705
+    },
+    "unweighted": {
+      "scope": "fresh BOS each raw prompt+candidate, all full cylinders, same frozen raw labels/suffix, baseline paired and same causal source history, no parameter fitting",
+      "aggregate": {
+        "all": {
+          "base": {
+            "requested": 1000,
+            "evaluated": 957,
+            "oov": 0,
+            "resolved": 957,
+            "exact_tie": 1,
+            "correct_lower": 96,
+            "correct_upper": 96,
+            "known_gold_nll_rows": 957,
+            "uncompleted": 43,
+            "correct_upper_requested": 139,
+            "known_gold_NLL": [
+              "36217172290153/2147483648",
+              "72434344581509/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              16864.93507127883,
+              16864.935071558924
+            ]
+          },
+          "semantic": {
+            "requested": 1000,
+            "evaluated": 957,
+            "oov": 0,
+            "resolved": 957,
+            "exact_tie": 4,
+            "correct_lower": 340,
+            "correct_upper": 340,
+            "known_gold_nll_rows": 957,
+            "uncompleted": 43,
+            "correct_upper_requested": 383,
+            "known_gold_NLL": [
+              "820249105825/268435456",
+              "3280996423583/1073741824"
+            ],
+            "known_gold_NLL_display": [
+              3055.6660362519324,
+              3055.6660365154967
+            ]
+          }
+        },
+        "depth_3": {
+          "base": {
+            "requested": 324,
+            "evaluated": 312,
+            "oov": 0,
+            "resolved": 312,
+            "exact_tie": 0,
+            "correct_lower": 21,
+            "correct_upper": 21,
+            "known_gold_nll_rows": 312,
+            "uncompleted": 12,
+            "correct_upper_requested": 33,
+            "known_gold_NLL": [
+              "24809510244247/4294967296",
+              "24809510244623/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              5776.414238905301,
+              5776.414238992846
+            ]
+          },
+          "semantic": {
+            "requested": 324,
+            "evaluated": 312,
+            "oov": 0,
+            "resolved": 312,
+            "exact_tie": 1,
+            "correct_lower": 134,
+            "correct_upper": 134,
+            "known_gold_nll_rows": 312,
+            "uncompleted": 12,
+            "correct_upper_requested": 146,
+            "known_gold_NLL": [
+              "3539640513685/4294967296",
+              "3539640514057/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              824.1367791045923,
+              824.1367791912053
+            ]
+          }
+        },
+        "depth_4": {
+          "base": {
+            "requested": 394,
+            "evaluated": 375,
+            "oov": 0,
+            "resolved": 375,
+            "exact_tie": 1,
+            "correct_lower": 44,
+            "correct_upper": 44,
+            "known_gold_nll_rows": 375,
+            "uncompleted": 19,
+            "correct_upper_requested": 63,
+            "known_gold_NLL": [
+              "30397067261043/4294967296",
+              "30397067261521/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              7077.36873557861,
+              7077.368735689903
+            ]
+          },
+          "semantic": {
+            "requested": 394,
+            "evaluated": 375,
+            "oov": 0,
+            "resolved": 375,
+            "exact_tie": 2,
+            "correct_lower": 161,
+            "correct_upper": 161,
+            "known_gold_nll_rows": 375,
+            "uncompleted": 19,
+            "correct_upper_requested": 180,
+            "known_gold_NLL": [
+              "1229873211225/1073741824",
+              "4919492845341/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              1145.4086855286732,
+              1145.4086856313515
+            ]
+          }
+        },
+        "depth_6": {
+          "base": {
+            "requested": 131,
+            "evaluated": 123,
+            "oov": 0,
+            "resolved": 123,
+            "exact_tie": 0,
+            "correct_lower": 14,
+            "correct_upper": 14,
+            "known_gold_nll_rows": 123,
+            "uncompleted": 8,
+            "correct_upper_requested": 22,
+            "known_gold_NLL": [
+              "8037329422489/4294967296",
+              "8037329422653/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              1871.3365826962981,
+              1871.3365827344824
+            ]
+          },
+          "semantic": {
+            "requested": 131,
+            "evaluated": 123,
+            "oov": 0,
+            "resolved": 123,
+            "exact_tie": 0,
+            "correct_lower": 9,
+            "correct_upper": 9,
+            "known_gold_nll_rows": 123,
+            "uncompleted": 8,
+            "correct_upper_requested": 17,
+            "known_gold_NLL": [
+              "2209939186385/4294967296",
+              "2209939186531/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              514.5415632019285,
+              514.5415632359218
+            ]
+          }
+        },
+        "depth_5": {
+          "base": {
+            "requested": 109,
+            "evaluated": 107,
+            "oov": 0,
+            "resolved": 107,
+            "exact_tie": 0,
+            "correct_lower": 17,
+            "correct_upper": 17,
+            "known_gold_nll_rows": 107,
+            "uncompleted": 2,
+            "correct_upper_requested": 19,
+            "known_gold_NLL": [
+              "6588246382381/4294967296",
+              "411765398907/268435456"
+            ],
+            "known_gold_NLL_display": [
+              1533.9456457600463,
+              1533.9456457905471
+            ]
+          },
+          "semantic": {
+            "requested": 109,
+            "evaluated": 107,
+            "oov": 0,
+            "resolved": 107,
+            "exact_tie": 1,
+            "correct_lower": 36,
+            "correct_upper": 36,
+            "known_gold_nll_rows": 107,
+            "uncompleted": 2,
+            "correct_upper_requested": 38,
+            "known_gold_NLL": [
+              "432425416965/1073741824",
+              "1729701667987/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              402.7275526570156,
+              402.7275526865851
+            ]
+          }
+        },
+        "depth_7": {
+          "base": {
+            "requested": 31,
+            "evaluated": 30,
+            "oov": 0,
+            "resolved": 30,
+            "exact_tie": 0,
+            "correct_lower": 0,
+            "correct_upper": 0,
+            "known_gold_nll_rows": 30,
+            "uncompleted": 1,
+            "correct_upper_requested": 1,
+            "known_gold_NLL": [
+              "1934037288879/4294967296",
+              "1934037288919/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              450.30314682028256,
+              450.3031468295958
+            ]
+          },
+          "semantic": {
+            "requested": 31,
+            "evaluated": 30,
+            "oov": 0,
+            "resolved": 30,
+            "exact_tie": 0,
+            "correct_lower": 0,
+            "correct_upper": 0,
+            "known_gold_nll_rows": 30,
+            "uncompleted": 1,
+            "correct_upper_requested": 1,
+            "known_gold_NLL": [
+              "274134231343/2147483648",
+              "548268462721/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              127.65369906229898,
+              127.65369907044806
+            ]
+          }
+        },
+        "depth_8": {
+          "base": {
+            "requested": 11,
+            "evaluated": 10,
+            "oov": 0,
+            "resolved": 10,
+            "exact_tie": 0,
+            "correct_lower": 0,
+            "correct_upper": 0,
+            "known_gold_nll_rows": 10,
+            "uncompleted": 1,
+            "correct_upper_requested": 1,
+            "known_gold_NLL": [
+              "668153981267/4294967296",
+              "668153981281/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              155.56672151829116,
+              155.5667215215508
+            ]
+          },
+          "semantic": {
+            "requested": 11,
+            "evaluated": 10,
+            "oov": 0,
+            "resolved": 10,
+            "exact_tie": 0,
+            "correct_lower": 0,
+            "correct_upper": 0,
+            "known_gold_nll_rows": 10,
+            "uncompleted": 1,
+            "correct_upper_requested": 1,
+            "known_gold_NLL": [
+              "44235754421/1073741824",
+              "176943017695/4294967296"
+            ],
+            "known_gold_NLL_display": [
+              41.197756697423756,
+              41.19775669998489
+            ]
+          }
+        }
+      },
+      "compiled": 1000,
+      "evaluated": 957,
+      "compile_seconds": 1.1456888649991015,
+      "preparation": {
+        "raw_prompt_bytes": 236954,
+        "full_offer_rows": 1000,
+        "branch_parser_calls": 0
+      },
+      "native_final": null,
+      "exit_code": 1,
+      "seconds": 83.85466801599978
+    }
+  }
+}

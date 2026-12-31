@@ -1,0 +1,8 @@
+{
+  "scope": "complete fixed-gap causal contexts from source prefix; gap selected by earlier partial source-only scan; no raw labels",
+  "complete": true,
+  "contexts": 2021,
+  "unique_onsets": 2021,
+  "seconds": 0.3785308799997438,
+  "parser_sha": "a8a1ff646649bbca203be14199c2f43777fd18c1147c0d18c5876991cfde295e"
+}

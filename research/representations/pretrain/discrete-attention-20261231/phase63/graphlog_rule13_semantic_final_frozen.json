@@ -1,0 +1,82 @@
+{
+  "scope": "once frozen rule13 heldout: whole continuous raw likelihood primary; independent fresh BOS prompt actual cylinder comparison selected WCA and attained BCA vs paired baseline, no selection or adaptation except original causal PPM/COPY history",
+  "archive_md5": "6aeda25d56251328dcdca0b23b4abe0a",
+  "train_member_sha": "a30ba786c008244024ab82269a43ad09f5397bd365e5a017384fa5664f0a6511",
+  "test_member": "comp_r10_n100_ov/train/rule_13/test.jsonl",
+  "baseline": {
+    "path": "graphlog_rule13_raw_ppm_copy.bin",
+    "sha": "219da7469eabd8206b9c6a6446f8805815250bdffbfb4db352cfd4fc5ce53d9d",
+    "bytes": 17
+  },
+  "models": {
+    "weighted": {
+      "path": "graphlog_rule13_direct_selected.bin",
+      "sha": "901ec5fda26c5efc7e0d52d103440e504030055e7ed68fd9bf16cd377efc7a60",
+      "bytes": 473
+    },
+    "prior": {
+      "path": "graphlog_rule13_semantic_fit_prior.bin",
+      "sha": "fb627ca7361b85cae39b8f6e2537a026e560af19229b3e9cca40d71038eee179",
+      "bytes": 362
+    },
+    "unweighted": {
+      "path": "graphlog_rule13_semantic_fit_unweighted.bin",
+      "sha": "83a6063302e025933a735d9ce77dfe84ca58ff19d19ac2384287be91b6a8d7f4",
+      "bytes": 443
+    },
+    "bag": {
+      "path": "graphlog_rule13_semantic_fit_bag.bin",
+      "sha": "de158036a2bfb09dea72d9da2736d24e7ee91544f757695b9b0cc459c3969f5a",
+      "bytes": 2880
+    },
+    "lookup": {
+      "path": "graphlog_rule13_semantic_fit_lookup.bin",
+      "sha": "db590b68a0c5ecc8d264b0b1ece3eeed8bc8a2d35cdb1a6f02229dd4a1b44b07",
+      "bytes": 5580
+    }
+  },
+  "native_library": "./libsemantic_shared_renewal_io.so",
+  "evaluation_seconds": 83.846,
+  "prompt_assay": true,
+  "prompt_models": [
+    "weighted",
+    "unweighted"
+  ],
+  "prompt_executable": "./semantic_prompt",
+  "prompt_seconds_per_arm": 83.846,
+  "prompt_named_budget": 4166891520,
+  "source_hashes": {
+    "raw_semantic_frozen_eval.py": "dd941247806a8ada3c3395f54b9af843f51a30462c8b3dc250040e8914facc67",
+    "raw_semantic_prompt_assay.py": "e494e04ab59d75db0300efa36bcf62aadbfae4a14550b0db371f321d8d57a77f",
+    "raw_semantic_deploy.py": "d9b0f9ea29d8c5e2faf4e2b27631c35b8953bcb22595cc00a4ee3e6b6bccb96e",
+    "raw_semantic_context.py": "1fda83ee7ca14022f2466c742e65bac74ea5dc07e0f80b06f81ee79395e6c31f",
+    "raw_semantic_launch.py": "664ac775b12984f961fd156cac403fe1578b1559fc236e2a5c19fee9ad6c8148",
+    "raw_semantic_heads.py": "169d467c735ccaaeac83909210df233fed52fb5c566a650d91e2fcfc344da1f5",
+    "raw_semantic_gate_select.py": "bd854b23e706e899b762184d36e88a55a41824d93c0d1109d428ee060f6662b5",
+    "causal_schema_rpr.py": "d3a62daf31bc6b9cf13a5428227c1f183e454e424de5c035e875456e15036bf6",
+    "raw_graph_role_fit.py": "cfb0d92c1f74cd6aacff0fa743c32474e96c2f3043ad14748cda4eda5534504e",
+    "raw_graph_role_deploy.py": "7876a79f27f2dd220984bc466e6c033cf18a9a86d572faf5047a4931cd1fd42e",
+    "raw_record_schema.py": "3be54a13cf946e309aa2793a046a20b5482338ba1d5a28c872ab0017cef233fd",
+    "raw_lexical_odds.py": "eec26802d2b60dcb8816e6e4f722f80b7bc68a45a5c998cf03ba65f952b134fb",
+    "raw_graph_controls.py": "8945b4d8b13f185a0d3b50d816515d5a1c9eb971503b80ddfdd55c299c5602a8",
+    "graphlog_assay.py": "7e4b91daba25cdefc7dbe1513da0ff11bc4e404fae98e1450f3c7af8329de93d",
+    "binary_composition_learning.py": "73035fe3b36aa78a40bf3103c6490c717f6372bfdce6d415afc8046adb8545cc",
+    "integer_composition_chart.py": "81b8912bb9b273a6acf8c6505b1628215b6f10a28ed888e3af58664adaf795b0",
+    "grouped_composition_learner.py": "146744f4702b36cc2f71795ea5d8f1dad27921e2cbd00d0a0abc252d78cc650e",
+    "weighted_composition_chart.py": "971e32a6441f79ad8ee82e1faf61455d8071c0b2a885c167ecad9dce5aaed292",
+    "weighted_shadow.py": "54b1a5e6344ca5060236329cfec6b4f4041b4f5159119df1c950a416706ae233",
+    "weighted_grammar_codec.py": "be6f715fb0085c15f6f3a1e79f8edf00106d684dc56e07e567b24e362ec33111",
+    "big_factor_log_intervals.py": "c50a586f267a515e8189677a7da2f2755020e5f4372ba5c997009d18e8c6e879",
+    "semantic_shared_renewal_io.py": "e1dd1546a72e1c29ce269cbd3e0714021319b124f651ab54c36a47911adf402a",
+    "semantic_shared_renewal_io.cpp": "3351db9e54ff64dbb24e9fcd65186ec9c3f2e1089607cf9406a4a27f775e5b35",
+    "semantic_shared_renewal.cpp": "674d73c6b3ddbdb7fa9afa0ef376349335f453b92289ba63d524d58fb356cafc",
+    "causal_interval_copy.cpp": "143376de52efbba2ca78ec23e6f8eb34b8c72a0f7bcf412768a0f2cb32421fb6",
+    "ppm_interval_reference.hpp": "f601649eaaa712947f0fed117820a6d568234765ab3c23cf68d29c7531e69763",
+    "libsemantic_shared_renewal_io.so": "62d509357dd80a012421eb28d806458034f6381ff53f8dc7a35c2fff7cdf8b80",
+    "semantic_prompt.cpp": "2dbe4fe64551e28cb4b1e81fb789310df41134abe5c8a1ac40b7a1efc271de52",
+    "semantic_prompt_packet.py": "0c815f1f022610474b80c2d7523e867a134e234a09fa6c348cddfc3f45d5c326",
+    "semantic_prompt": "aee737ea4119f61ed9e9d97d3102ec213dc3c38fad51ad4121fd5512bc70b8c3",
+    "ppm_cic_online.cpp": "7e2b803828f4a5d0dfa65de60cbd07a1dd30d6fb92b7fe9a40374aa35aac6afd",
+    "causal_interval_online.cpp": "ad53107603ed060653103e8cfa75e00d908a9e916331e9f165d936819ff0ce5e"
+  }
+}

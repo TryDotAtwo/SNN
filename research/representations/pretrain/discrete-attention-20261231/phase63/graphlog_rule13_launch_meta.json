@@ -1,0 +1,70 @@
+{
+  "scope": "FIT raw matching evaluator, no label boundaries; proper active position mixture",
+  "raw_sha": "df3fd9034ee513c8d15a805d092973d76eb0a3f492de0a3380a3e4b1c97b1190",
+  "contexts": 2021,
+  "unique_onsets": 2021,
+  "selected_suffix_hex": "225d5d",
+  "symbols": 20,
+  "arms": {
+    "prior": {
+      "head_bytes": 182,
+      "checkpoint_bytes_gate1": 362,
+      "delta_bytes_gate1": 345,
+      "table_bytes": 99041,
+      "active": 2021,
+      "nonempty_matches": 2021,
+      "events": 2021,
+      "table_sha": "7624f359a53d71b60e8a7de8b552b729b6ffd6d11e732afd269d7987f2d42504"
+    },
+    "rowless": {
+      "head_bytes": 182,
+      "checkpoint_bytes_gate1": 362,
+      "delta_bytes_gate1": 345,
+      "table_bytes": 99041,
+      "active": 2021,
+      "nonempty_matches": 2021,
+      "events": 2021,
+      "table_sha": "7624f359a53d71b60e8a7de8b552b729b6ffd6d11e732afd269d7987f2d42504"
+    },
+    "unweighted": {
+      "head_bytes": 263,
+      "checkpoint_bytes_gate1": 443,
+      "delta_bytes_gate1": 426,
+      "table_bytes": 99041,
+      "active": 2021,
+      "nonempty_matches": 2021,
+      "events": 2021,
+      "table_sha": "a643e60e3bc912f54b46368f2acff8c17409891f4d162a5aeb5d371ce2928e65"
+    },
+    "weighted": {
+      "head_bytes": 292,
+      "checkpoint_bytes_gate1": 472,
+      "delta_bytes_gate1": 455,
+      "table_bytes": 99041,
+      "active": 2021,
+      "nonempty_matches": 2021,
+      "events": 2021,
+      "table_sha": "ef4aa4c0b3c8f8b8d6499fa25fda5e22ebbfb9822dddc13b22cbe9c597f38267"
+    },
+    "bag": {
+      "head_bytes": 2700,
+      "checkpoint_bytes_gate1": 2880,
+      "delta_bytes_gate1": 2863,
+      "table_bytes": 99041,
+      "active": 2021,
+      "nonempty_matches": 2021,
+      "events": 2021,
+      "table_sha": "413e8abc2a3f31358c8bc4bd610dc4ec7b7da605365dee9e4d8623fbaf451df3"
+    },
+    "lookup": {
+      "head_bytes": 5399,
+      "checkpoint_bytes_gate1": 5579,
+      "delta_bytes_gate1": 5562,
+      "table_bytes": 99041,
+      "active": 2021,
+      "nonempty_matches": 2021,
+      "events": 2021,
+      "table_sha": "1c818501fa1bda2109fede711ea0511ceb459d7d5c3bf2bda5be66fa6b8958cc"
+    }
+  }
+}
