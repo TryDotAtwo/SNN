@@ -1,0 +1,44 @@
+{
+  "scope": "frozen independent public-domain prose continuation, online old counts shared; no model fitting or tuning, no logical reasoning claim",
+  "complete": false,
+  "reason": "actual field work/packet/deadline",
+  "source": {
+    "scope": "frozen public domain independent prose source; no training or fitting",
+    "source_sha256": "ac9325c4f5a84d5c424d669c8e29bde8f7366a887df447599b795f766f4dcb84",
+    "freeze_sha256": "c6ce89188769d61e2fd7e61a9f0538bc239f4540e575c97568785a5500f66be8",
+    "rows": 1122,
+    "bytes": 36725,
+    "events": 37847,
+    "body_rows": 8894,
+    "body_prefix_sha256": "860c08585b938370ad712a6aeff0fb27a0ba3e3f015693f818f54ca8bcd47991"
+  },
+  "completed_fields": 774,
+  "completed_events": 19935,
+  "actual_attempted_events": 19938,
+  "old_nll_bits": [
+    62942.86858218908,
+    62942.9076346755
+  ],
+  "lcp_raw_gain_bits": [
+    -2399.584088087082,
+    -2399.556999862194
+  ],
+  "direct_same_code_raw_gain_bits": [
+    -2037.223603785038,
+    -2037.2031350135803
+  ],
+  "direct_boundary_raw_gain_bits": [
+    -2221.0139944553375,
+    -2220.988009095192
+  ],
+  "lcp_minus_direct_same_code_bits": [
+    -362.3809530735016,
+    -362.33339607715607
+  ],
+  "lcp_minus_boundary_bits": [
+    -178.59607899188995,
+    -178.54300540685654
+  ],
+  "seconds": 240.1745813949965,
+  "peak_RSS_KiB": 191788
+}

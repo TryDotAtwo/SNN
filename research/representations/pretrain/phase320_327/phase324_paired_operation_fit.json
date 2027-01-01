@@ -1,0 +1,670 @@
+{
+  "scope": "actual natural TRAIN fixed-head deterministic all-use physical single edit menu; one best first edit downstream barrier menu if no positive single; no arbitrary joint/all-architecture exclusion",
+  "events": 320722,
+  "reference_paid": [
+    3559.4643939733505,
+    3559.4643999934196
+  ],
+  "single_offers": 11,
+  "single_completed": 11,
+  "menu_complete": true,
+  "menu_reason": null,
+  "actual_search_complete": true,
+  "reason": null,
+  "records_upper": 21,
+  "single": [
+    {
+      "op": 3,
+      "row": null,
+      "output": [
+        0,
+        0
+      ],
+      "kind": "coordinate",
+      "exposure": 320722,
+      "cp_bytes": 587,
+      "delta_raw": [
+        -83864.29807466269,
+        -83864.2980722785
+      ],
+      "delta_paid": [
+        -83864.29807466269,
+        -83864.2980722785
+      ],
+      "changed_colors": 270352,
+      "changed_rows": 270352,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 48987,
+        "dirty_refused": true,
+        "native": {
+          "complete": 1,
+          "reason": 0,
+          "visited": 469184,
+          "operations": 469183,
+          "changed": 0,
+          "work": 1646889,
+          "heap_peak": 0,
+          "bank_entries": 3,
+          "seconds": 0.046071195
+        },
+        "native_source_bytes": 15358124,
+        "native_source_prep": 4.51662707500509,
+        "native_bank_bytes": 19684,
+        "native_bank_prep": 0.004568579999613576,
+        "native_full_quote": 1646889,
+        "native_total_seconds": 0.05744235499878414,
+        "route": "native",
+        "compiled_calls": 343256,
+        "seconds": 9.056175594989327,
+        "complete": true,
+        "native_trajectory": {
+          "complete": 1,
+          "reason": 0,
+          "visited": 320722,
+          "operations": 0,
+          "changed": 0,
+          "work": 320724,
+          "heap_peak": 0,
+          "bank_entries": 0,
+          "seconds": 0.01859366
+        },
+        "native_trajectory_seconds": 0.01932051200128626,
+        "trajectory_route": "native_gather",
+        "trajectory_seconds": 0.019370733003597707
+      }
+    },
+    {
+      "op": 3,
+      "row": null,
+      "output": [
+        0,
+        1
+      ],
+      "kind": "coordinate",
+      "exposure": 320722,
+      "cp_bytes": 587,
+      "delta_raw": [
+        -83864.29807466269,
+        -83864.2980722785
+      ],
+      "delta_paid": [
+        -83864.29807466269,
+        -83864.2980722785
+      ],
+      "changed_colors": 270352,
+      "changed_rows": 270352,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 234659,
+        "dirty_refused": true,
+        "native": {
+          "complete": 1,
+          "reason": 0,
+          "visited": 469184,
+          "operations": 469183,
+          "changed": 0,
+          "work": 1646889,
+          "heap_peak": 0,
+          "bank_entries": 3,
+          "seconds": 0.043141876
+        },
+        "native_source_bytes": 15358124,
+        "native_source_prep": 4.51662707500509,
+        "native_bank_bytes": 19684,
+        "native_bank_prep": 0.002132680994691327,
+        "native_full_quote": 1646889,
+        "native_total_seconds": 0.05704563400649931,
+        "route": "native",
+        "compiled_calls": 343256,
+        "seconds": 6.151637633010978,
+        "complete": true,
+        "native_trajectory": {
+          "complete": 1,
+          "reason": 0,
+          "visited": 320722,
+          "operations": 0,
+          "changed": 0,
+          "work": 320724,
+          "heap_peak": 0,
+          "bank_entries": 0,
+          "seconds": 0.019135475
+        },
+        "native_trajectory_seconds": 0.01964078500168398,
+        "trajectory_route": "native_gather",
+        "trajectory_seconds": 0.019702172008692287
+      }
+    },
+    {
+      "op": 2,
+      "row": null,
+      "output": [
+        0,
+        1
+      ],
+      "kind": "coordinate",
+      "exposure": 320722,
+      "cp_bytes": 587,
+      "delta_raw": [
+        -6031.037936627865,
+        -6031.037933766842
+      ],
+      "delta_paid": [
+        -6031.037936627865,
+        -6031.037933766842
+      ],
+      "changed_colors": 29189,
+      "changed_rows": 29189,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 185537,
+        "touched": 248977,
+        "changed": 185537,
+        "dirty_visits": 1181577,
+        "route": "dirty",
+        "compiled_calls": 248979,
+        "seconds": 7.78837649099296,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 29189,
+        "trajectory_seconds": 4.417632363009034
+      }
+    },
+    {
+      "op": 2,
+      "row": null,
+      "output": [
+        0,
+        2
+      ],
+      "kind": "coordinate",
+      "exposure": 320722,
+      "cp_bytes": 587,
+      "delta_raw": [
+        -4451.81839966774,
+        -4451.818398177624
+      ],
+      "delta_paid": [
+        -4451.81839966774,
+        -4451.818398177624
+      ],
+      "changed_colors": 49248,
+      "changed_rows": 49248,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 48985,
+        "touched": 97941,
+        "changed": 48985,
+        "dirty_visits": 440449,
+        "route": "dirty",
+        "compiled_calls": 97943,
+        "seconds": 1.672742412003572,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 49248,
+        "trajectory_seconds": 0.3847986199980369
+      }
+    },
+    {
+      "op": 2,
+      "row": null,
+      "output": [
+        0,
+        3
+      ],
+      "kind": "coordinate",
+      "exposure": 320722,
+      "cp_bytes": 587,
+      "delta_raw": [
+        -4451.81839966774,
+        -4451.818398177624
+      ],
+      "delta_paid": [
+        -4451.81839966774,
+        -4451.818398177624
+      ],
+      "changed_colors": 49248,
+      "changed_rows": 49248,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 48985,
+        "touched": 97941,
+        "changed": 48985,
+        "dirty_visits": 440449,
+        "route": "dirty",
+        "compiled_calls": 97943,
+        "seconds": 1.6444086540141143,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 49248,
+        "trajectory_seconds": 0.3896864990092581
+      }
+    },
+    {
+      "op": 0,
+      "row": null,
+      "output": [
+        0,
+        3
+      ],
+      "kind": "coordinate",
+      "exposure": 320722,
+      "cp_bytes": 587,
+      "delta_raw": [
+        -4228.30368667841,
+        -4228.303684294224
+      ],
+      "delta_paid": [
+        -4228.30368667841,
+        -4228.303684294224
+      ],
+      "changed_colors": 49809,
+      "changed_rows": 49809,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 2,
+        "touched": 97974,
+        "changed": 48987,
+        "dirty_visits": 440879,
+        "route": "dirty",
+        "compiled_calls": 97975,
+        "seconds": 1.5556085429998348,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 49809,
+        "trajectory_seconds": 0.4122883579984773
+      }
+    },
+    {
+      "op": 0,
+      "row": [
+        0
+      ],
+      "output": 1,
+      "kind": "row",
+      "exposure": 320722,
+      "cp_bytes": 589,
+      "delta_raw": [
+        -4228.30368667841,
+        -4228.303684294224
+      ],
+      "delta_paid": [
+        -4244.30368667841,
+        -4244.303684294224
+      ],
+      "changed_colors": 49809,
+      "changed_rows": 49809,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 2,
+        "touched": 97974,
+        "changed": 48987,
+        "dirty_visits": 440879,
+        "route": "dirty",
+        "compiled_calls": 97975,
+        "seconds": 1.590661155001726,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 49809,
+        "trajectory_seconds": 0.39377624899498187
+      }
+    },
+    {
+      "op": 3,
+      "row": [
+        1
+      ],
+      "output": 0,
+      "kind": "row",
+      "exposure": 320722,
+      "cp_bytes": 593,
+      "delta_raw": [
+        -38303.77747935057,
+        -38303.777477800846
+      ],
+      "delta_paid": [
+        -38351.77747935057,
+        -38351.777477800846
+      ],
+      "changed_colors": 118485,
+      "changed_rows": 118485,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 185672,
+        "touched": 371209,
+        "changed": 185734,
+        "dirty_visits": 1564022,
+        "route": "dirty",
+        "compiled_calls": 371211,
+        "seconds": 6.374621060997015,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 118485,
+        "trajectory_seconds": 0.7933724399917992
+      }
+    },
+    {
+      "op": 3,
+      "row": [
+        0
+      ],
+      "output": 0,
+      "kind": "row",
+      "exposure": 320722,
+      "cp_bytes": 593,
+      "delta_raw": [
+        -83864.29807466269,
+        -83864.2980722785
+      ],
+      "delta_paid": [
+        -83912.29807466269,
+        -83912.2980722785
+      ],
+      "changed_colors": 270352,
+      "changed_rows": 270352,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 48987,
+        "dirty_refused": true,
+        "native": {
+          "complete": 1,
+          "reason": 0,
+          "visited": 469184,
+          "operations": 469183,
+          "changed": 0,
+          "work": 1881549,
+          "heap_peak": 0,
+          "bank_entries": 3,
+          "seconds": 0.052242157
+        },
+        "native_source_bytes": 15358124,
+        "native_source_prep": 4.51662707500509,
+        "native_bank_bytes": 19668,
+        "native_bank_prep": 0.003053665001061745,
+        "native_full_quote": 1881550,
+        "native_total_seconds": 0.0565168699977221,
+        "route": "native",
+        "compiled_calls": 343256,
+        "seconds": 5.808034491012222,
+        "complete": true,
+        "native_trajectory": {
+          "complete": 1,
+          "reason": 0,
+          "visited": 320722,
+          "operations": 0,
+          "changed": 0,
+          "work": 320724,
+          "heap_peak": 0,
+          "bank_entries": 0,
+          "seconds": 0.023872025
+        },
+        "native_trajectory_seconds": 0.024368364000110887,
+        "trajectory_route": "native_gather",
+        "trajectory_seconds": 0.02439749900077004
+      }
+    },
+    {
+      "op": 2,
+      "row": [
+        1,
+        1
+      ],
+      "output": 0,
+      "kind": "row",
+      "exposure": 320722,
+      "cp_bytes": 593,
+      "delta_raw": [
+        -3254.847393631935,
+        -3254.847392141819
+      ],
+      "delta_paid": [
+        -3302.847393631935,
+        -3302.847392141819
+      ],
+      "changed_colors": 21685,
+      "changed_rows": 21685,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 185537,
+        "touched": 223815,
+        "changed": 115388,
+        "dirty_visits": 1010768,
+        "route": "dirty",
+        "compiled_calls": 223817,
+        "seconds": 4.019455431989627,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 21685,
+        "trajectory_seconds": 0.1952458360028686
+      }
+    },
+    {
+      "op": 2,
+      "row": [
+        0,
+        1
+      ],
+      "output": 1,
+      "kind": "row",
+      "exposure": 320722,
+      "cp_bytes": 593,
+      "delta_raw": [
+        -4451.81839966774,
+        -4451.818398177624
+      ],
+      "delta_paid": [
+        -4499.81839966774,
+        -4499.818398177624
+      ],
+      "changed_colors": 49248,
+      "changed_rows": 49248,
+      "paired_route": "native",
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 48985,
+        "touched": 97941,
+        "changed": 48985,
+        "dirty_visits": 440449,
+        "route": "dirty",
+        "compiled_calls": 97943,
+        "seconds": 1.6923815140035003,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 49248,
+        "trajectory_seconds": 0.45002912799827754
+      }
+    }
+  ],
+  "linked": [
+    {
+      "first_op": 2,
+      "first_row": [
+        1,
+        1
+      ],
+      "second_op": 2,
+      "second_row": [
+        1,
+        0
+      ],
+      "second_output": 0,
+      "cp_bytes": 589,
+      "delta_raw": [
+        -6031.037936627865,
+        -6031.037933766842
+      ],
+      "delta_paid": [
+        -6047.037936627865,
+        -6047.037933766842
+      ],
+      "changed_colors": 29189,
+      "changed_rows": 29189,
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 185537,
+        "touched": 248977,
+        "changed": 185537,
+        "dirty_visits": 1181577,
+        "route": "dirty",
+        "compiled_calls": 248979,
+        "seconds": 4.421594749990618,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 29189,
+        "trajectory_seconds": 0.27077289299631957
+      }
+    },
+    {
+      "first_op": 2,
+      "first_row": [
+        1,
+        1
+      ],
+      "second_op": 2,
+      "second_row": [
+        0,
+        0
+      ],
+      "second_output": 1,
+      "cp_bytes": 597,
+      "delta_raw": [
+        -6146.36609852314,
+        -6146.366096436977
+      ],
+      "delta_paid": [
+        -6226.36609852314,
+        -6226.366096436977
+      ],
+      "changed_colors": 38449,
+      "changed_rows": 38449,
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 185537,
+        "touched": 252914,
+        "changed": 130996,
+        "dirty_visits": 1142616,
+        "route": "dirty",
+        "compiled_calls": 252916,
+        "seconds": 4.398696731994278,
+        "complete": true,
+        "trajectory_route": "patch",
+        "trajectory_patched_events": 38449,
+        "trajectory_seconds": 0.3405603430001065
+      }
+    },
+    {
+      "first_op": 2,
+      "first_row": [
+        1,
+        1
+      ],
+      "second_op": 3,
+      "second_row": [
+        0
+      ],
+      "second_output": 0,
+      "cp_bytes": 599,
+      "delta_raw": [
+        -83864.29807466269,
+        -83864.2980722785
+      ],
+      "delta_paid": [
+        -83960.29807466269,
+        -83960.2980722785
+      ],
+      "changed_colors": 270352,
+      "changed_rows": 270352,
+      "execution": {
+        "changed_public": 0,
+        "changed_route_signatures": 0,
+        "seeds": 234524,
+        "dirty_refused": true,
+        "native": {
+          "complete": 1,
+          "reason": 0,
+          "visited": 469184,
+          "operations": 469183,
+          "changed": 0,
+          "work": 2116073,
+          "heap_peak": 0,
+          "bank_entries": 3,
+          "seconds": 0.058651348
+        },
+        "native_source_bytes": 15358124,
+        "native_source_prep": 4.51662707500509,
+        "native_bank_bytes": 19656,
+        "native_bank_prep": 0.009958565002307296,
+        "native_full_quote": 2350598,
+        "native_total_seconds": 0.07330793699657079,
+        "route": "native",
+        "compiled_calls": 343258,
+        "seconds": 5.988433485996211,
+        "complete": true,
+        "native_trajectory": {
+          "complete": 1,
+          "reason": 0,
+          "visited": 320722,
+          "operations": 0,
+          "changed": 0,
+          "work": 320724,
+          "heap_peak": 0,
+          "bank_entries": 0,
+          "seconds": 0.021819599
+        },
+        "native_trajectory_seconds": 0.022375390006345697,
+        "trajectory_route": "native_gather",
+        "trajectory_seconds": 0.022433477992308326
+      }
+    }
+  ],
+  "accepted": null,
+  "session": {
+    "prep_seconds": 22.647618650997174,
+    "retained_named": 4834200,
+    "terms": 469184,
+    "public": 152,
+    "signatures": 4805,
+    "edges": 703705,
+    "groups": 3,
+    "predicate": {
+      "predicate_calls": 152,
+      "bitset_codes": 1
+    },
+    "router": {
+      "route_resolve": 2,
+      "route_cache_hits": 1260
+    },
+    "scope": "actual same public structure, no raw replay"
+  },
+  "seconds": 134.86562937199778,
+  "named_work": 86743985,
+  "limits": {
+    "named_work": 52188853,
+    "peak_vector_cells": 21950496,
+    "live_vector_cells": 13479560
+  },
+  "peak_RSS_KiB": 511540
+}

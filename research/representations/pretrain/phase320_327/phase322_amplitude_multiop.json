@@ -1,0 +1,50 @@
+{
+  "scope": "actual same fixed multi-op structure and source trajectory; general amplitude envelope with exact native source points; no new architecture or heldout",
+  "events": 320722,
+  "reference_paid": [
+    3559.4643939733505,
+    3559.4643999934196
+  ],
+  "previous_candidate_paid": [
+    3551.339645266533,
+    3551.3396511673927
+  ],
+  "neutral_bytes": 392,
+  "paid_upper": 5693.4012914299965,
+  "excluded": false,
+  "amplitude": {
+    "groups": 5,
+    "bins": 54549,
+    "events": 320722,
+    "routes": [
+      "amplitude",
+      "amplitude",
+      "amplitude",
+      "amplitude",
+      "amplitude"
+    ],
+    "uniform_gap_bits": 1.1901695132255554
+  },
+  "offers": 93,
+  "new_candidate": {
+    "cp_bytes": 616,
+    "cp_sha256": "404c34f4bc8be080a1a671759c2fc74d613449545f8a4d8cc5864b1b5ef3b310",
+    "raw": [
+      6407.339645266533,
+      6407.339651167393
+    ],
+    "paid": [
+      3551.339645266533,
+      3551.3396511673927
+    ],
+    "strictly_better": false
+  },
+  "seconds": 5.641753129995777,
+  "named_work": 237095514,
+  "limits": {
+    "named_work": 0,
+    "peak_vector_cells": 4218323,
+    "live_vector_cells": 992627
+  },
+  "peak_RSS_KiB": 82392
+}

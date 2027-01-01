@@ -1,0 +1,165 @@
+{
+  "scope": "actual same RSG TRAIN; one strongest source-supported copy-lineage condition on a newly routed physical operation; all heads jointly refit, no heldout/runtime claim",
+  "events": 320722,
+  "reference_paid": [
+    3559.4643939733505,
+    3559.4643999934196
+  ],
+  "geometry": {
+    "events": 320722,
+    "terms": 469184,
+    "observed_terms": 311939,
+    "unique_public": 152
+  },
+  "baseline_native": {
+    "changed_public": 0,
+    "changed_route_signatures": 0,
+    "native": {
+      "complete": 1,
+      "reason": 0,
+      "visited": 469184,
+      "operations": 469183,
+      "changed": 0,
+      "work": 1646889,
+      "heap_peak": 0,
+      "bank_entries": 3,
+      "seconds": 0.034927404
+    },
+    "native_source_bytes": 14075236,
+    "native_source_prep": 3.4266799639881356,
+    "native_bank_bytes": 19684,
+    "native_bank_prep": 0.0033008769969455898,
+    "native_full_quote": 1646889,
+    "native_total_seconds": 0.20401178899919614,
+    "route": "native",
+    "seconds": 5.862101521997829,
+    "complete": true,
+    "native_trajectory": {
+      "complete": 1,
+      "reason": 0,
+      "visited": 320722,
+      "operations": 0,
+      "changed": 0,
+      "work": 320724,
+      "heap_peak": 0,
+      "bank_entries": 0,
+      "seconds": 0.014651178
+    },
+    "native_trajectory_seconds": 0.019509999998263083,
+    "trajectory_route": "native_gather",
+    "trajectory_seconds": 0.07164578199444804
+  },
+  "session": {
+    "prep_seconds": 16.970777465001447,
+    "retained_named": 3568909,
+    "terms": 469184,
+    "public": 152,
+    "signatures": 4805,
+    "edges": 703705,
+    "groups": 3,
+    "predicate": {
+      "predicate_calls": 266,
+      "bitset_codes": 2
+    },
+    "router": {
+      "route_resolve": 8,
+      "route_cache_hits": 6057
+    },
+    "scope": "actual same public structure, no raw replay"
+  },
+  "fitted_demands": 244,
+  "lineage_offers": 251,
+  "new_op_offers": 154,
+  "lineage_complete": true,
+  "lineage_receipt": {
+    "memo_vertices": 15996,
+    "packed_masks": true
+  },
+  "chosen": {
+    "structural_op": 2,
+    "argument": 0,
+    "support_demands": 240,
+    "priority_ticks": 50180653056,
+    "condition": {
+      "leaf": 0,
+      "test": {
+        "kind": 1,
+        "ref": -1,
+        "args": [
+          2
+        ]
+      },
+      "branch": false,
+      "label": null
+    },
+    "neutral_bytes": 392,
+    "states": [
+      1,
+      4
+    ],
+    "physical_op": 4,
+    "executor": {
+      "changed_public": 47,
+      "changed_route_signatures": 2786,
+      "seeds": 458194,
+      "dirty_refused": true,
+      "native": {
+        "complete": 1,
+        "reason": 0,
+        "visited": 469184,
+        "operations": 469183,
+        "changed": 0,
+        "work": 2116080,
+        "heap_peak": 0,
+        "bank_entries": 8,
+        "seconds": 0.051888093
+      },
+      "native_source_bytes": 15358124,
+      "native_source_prep": 3.4266799639881356,
+      "native_bank_bytes": 19884,
+      "native_bank_prep": 0.004742042990983464,
+      "native_full_quote": 2116080,
+      "native_total_seconds": 0.05811673600692302,
+      "route": "native",
+      "compiled_calls": 328421,
+      "seconds": 11.266175016993657,
+      "complete": true,
+      "native_trajectory": {
+        "complete": 1,
+        "reason": 0,
+        "visited": 320722,
+        "operations": 0,
+        "changed": 0,
+        "work": 320724,
+        "heap_peak": 0,
+        "bank_entries": 0,
+        "seconds": 0.015312299
+      },
+      "native_trajectory_seconds": 0.016572038002777845,
+      "trajectory_route": "native_gather",
+      "trajectory_seconds": 0.016726221001590602
+    }
+  },
+  "candidate": {
+    "paid_upper": 5693.404695749283,
+    "offers": 93,
+    "cp_bytes": 616,
+    "cp_sha256": "404c34f4bc8be080a1a671759c2fc74d613449545f8a4d8cc5864b1b5ef3b310",
+    "raw": [
+      6407.339645266533,
+      6407.339651167393
+    ],
+    "paid": [
+      3551.339645266533,
+      3551.3396511673927
+    ]
+  },
+  "seconds": 60.31323147499643,
+  "named_work": 259963326,
+  "limits": {
+    "named_work": 21920101,
+    "peak_vector_cells": 18093128,
+    "live_vector_cells": 9312955
+  },
+  "peak_RSS_KiB": 421280
+}

@@ -1,0 +1,21 @@
+{
+  "scope": "actual full portable LCP trained reset-boundary model plus same RGT0 old state once; model-selected byte and explicit two STOP continuation, no new source/heldout",
+  "complete": true,
+  "initial_bytes": 596,
+  "old_initial_bytes": 259,
+  "trained_bytes": 5337885,
+  "old_trained_bytes": 5337548,
+  "trained_extra_bytes": 337,
+  "trained_extra_bits": 2696,
+  "paid_snapshot_bits": [
+    3714.671261012554,
+    3714.671267449856
+  ],
+  "old_state_parity": true,
+  "full_restored_row_parity": true,
+  "extra_mutable_state_at_reset": 0,
+  "continuation_events": 3,
+  "trained_sha256": "abda1aca2d80980ea58f7c70c84038345ff16edfbb82d63ff3d5ac4994c35e83",
+  "seconds": 4.052869026985718,
+  "peak_RSS_KiB": 156560
+}

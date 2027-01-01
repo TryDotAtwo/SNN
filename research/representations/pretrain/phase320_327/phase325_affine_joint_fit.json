@@ -1,0 +1,101 @@
+{
+  "scope": "actual same TRAIN joint affine coefficients on fitted demand ancestor cone, exact weighted residual separation proposal not likelihood optimum; no heldout",
+  "events": 320722,
+  "reference_paid": [
+    3559.4643939733505,
+    3559.4643999934196
+  ],
+  "family": {
+    "cone": 124707,
+    "types": [
+      1
+    ],
+    "ops": 3,
+    "local_rows": 0,
+    "variables": 6,
+    "demands": 244,
+    "scope": "all tied affine choices on actual declared causal ancestor support; other families unresolved"
+  },
+  "variable_keys": [
+    "(0, -1, 'bias')",
+    "(2, -1, 'bias')",
+    "(2, -1, 0)",
+    "(2, -1, 1)",
+    "(3, -1, 'bias')",
+    "(3, -1, 0)"
+  ],
+  "optimization": {
+    "assignment": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "upper": "50180653056",
+    "edits": 2,
+    "variables": 6,
+    "states": 54,
+    "complete": true,
+    "reason": null,
+    "priority": "50180653056",
+    "demands": 244,
+    "scope": "declared affine family weighted simultaneous term distinctions, not likelihood"
+  },
+  "bdd_nodes": 2728,
+  "universal_observed_classes": 239,
+  "candidate_structure": {
+    "neutral_bytes": 370,
+    "states": [
+      1,
+      4
+    ],
+    "materialize": {
+      "coordinate": 4,
+      "named": 61,
+      "cp_bytes": 640,
+      "scope": "exact full old-stack projection, actual proper complete portable model; source quality not assessed"
+    }
+  },
+  "fit": {
+    "paid_upper": 5865.270631492138,
+    "excluded": false,
+    "amplitude": {
+      "groups": 5,
+      "bins": 54532,
+      "events": 320722,
+      "routes": [
+        "amplitude",
+        "amplitude",
+        "amplitude",
+        "amplitude",
+        "amplitude"
+      ],
+      "uniform_gap_bits": 1.190246045589447
+    },
+    "offers": 93,
+    "point": {
+      "cp_bytes": 596,
+      "cp_sha256": "af7123c242653b21a9a3dd9a161405c92e74e54bfb5c69822a35fd562be0d41c",
+      "raw": [
+        6410.671261012554,
+        6410.671267449856
+      ],
+      "paid": [
+        3714.671261012554,
+        3714.671267449856
+      ],
+      "strictly_better": true
+    }
+  },
+  "complete": true,
+  "seconds": 29.47809026800678,
+  "limits": {
+    "named_work": 4342343,
+    "peak_vector_cells": 8252605,
+    "live_vector_cells": 1904515
+  },
+  "named_work": 261959967,
+  "peak_RSS_KiB": 203280
+}
