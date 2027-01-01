@@ -1,0 +1,66 @@
+{
+  "scope": "actual observed query literal selects additional joint start/end operation vs exact strongest declared additional single direct row; neutral/fallback proper, all literal-selector source witnessed rows and reset, no heldout; no claim arbitrary many-row direct simplex",
+  "counts": {
+    "direct_rows": 4259,
+    "direct_positive_tangent": 2340,
+    "direct_positive_jensen": 1584,
+    "direct_positive_bucket": 16,
+    "relation_rows": 109205,
+    "relation_positive_tangent": 37239,
+    "relation_positive_jensen": 5917,
+    "relation_positive_bucket": 16,
+    "fitted": 2,
+    "dominated": 30
+  },
+  "models": {
+    "direct": {
+      "row": [
+        33,
+        304
+      ],
+      "selector_bytes": null,
+      "rate": [
+        61,
+        189
+      ],
+      "raw": [
+        1118.1018673181534,
+        1118.1035283207893
+      ],
+      "paid": [
+        1022.1018673181534,
+        1022.1035283207893
+      ],
+      "fee_bits": 96,
+      "active_frames": 1000
+    },
+    "relation": {
+      "row": [
+        33,
+        304
+      ],
+      "selector_bytes": 3,
+      "rate": [
+        27,
+        86
+      ],
+      "raw": [
+        586.6438478827477,
+        586.6447483301163
+      ],
+      "paid": [
+        466.64384788274765,
+        466.6447483301163
+      ],
+      "fee_bits": 120,
+      "active_frames": 528
+    }
+  },
+  "all_single_paid_upper": {
+    "direct": 1030.6805667877197,
+    "relation": 466.85191428661346
+  },
+  "strict_relation_over_direct": false,
+  "seconds": 35.753701863999595,
+  "RSS_KiB": 97392
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "actual TRAIN free full raw/segment/conditional joint-boundary MAP, no target during candidate search, exact directed whole-model reserve upper; first raw reference not official EM/F1 or independent quality",
+  "counts": {
+    "complete_frames": 1000,
+    "unique_full_MAP_certified": 998,
+    "certified_reference_exact": 43,
+    "certified_reference_different": 955,
+    "reference_not_MAP_any_competitor": 957,
+    "raw_candidate_equal_reference": 43,
+    "fallback_rows": 9,
+    "generated_candidate_bytes": 9644
+  },
+  "prefix_nodes": 50394,
+  "physical_position_visits": 2134747,
+  "full_cp_bytes": 16,
+  "full_fee_bits": 136,
+  "complete": true,
+  "seconds": 68.52646161499979
+}

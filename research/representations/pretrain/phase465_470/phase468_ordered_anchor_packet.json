@@ -1,0 +1,12 @@
+{
+  "scope": "actual source raw context-only paired binding input projection, all observed event IDs and causal QFC submass, actual earlier raw hit masses; strongest direct RBC2 comparison. No target metadata or heldout.",
+  "counts": {
+    "frames": 1000,
+    "context_positions": 710910,
+    "query_events": 9221,
+    "physical_anchor_events": 15657,
+    "context_target_hits": 1290
+  },
+  "seconds": 19.873569497000062,
+  "RSS_KiB": 346356
+}

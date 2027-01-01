@@ -1,0 +1,56 @@
+{
+  "scope": "actual observed query literal selects additional joint start/end operation vs exact strongest declared additional single direct row; neutral/fallback proper, all literal-selector source witnessed rows and reset, no heldout; no claim arbitrary many-row direct simplex",
+  "counts": {
+    "direct_rows": 4259,
+    "direct_positive_tangent": 2340,
+    "direct_positive_jensen": 1584,
+    "relation_rows": 109205,
+    "relation_positive_tangent": 37239,
+    "relation_positive_jensen": 5917,
+    "fitted": 124,
+    "deferred": 7377
+  },
+  "models": {
+    "direct": {
+      "row": null,
+      "selector_bytes": null,
+      "rate": [
+        0,
+        1
+      ],
+      "raw": [
+        0,
+        0
+      ],
+      "paid": [
+        0,
+        0
+      ],
+      "fee_bits": 0
+    },
+    "relation": {
+      "row": null,
+      "selector_bytes": null,
+      "rate": [
+        0,
+        1
+      ],
+      "raw": [
+        0,
+        0
+      ],
+      "paid": [
+        0,
+        0
+      ],
+      "fee_bits": 0
+    }
+  },
+  "all_single_paid_upper": {
+    "direct": 4277.031962990761,
+    "relation": 4276.517837047577
+  },
+  "strict_relation_over_direct": false,
+  "seconds": 180.019852464,
+  "RSS_KiB": 529740
+}

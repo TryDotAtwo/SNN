@@ -1,0 +1,34 @@
+{
+  "scope": "whole RNS6 both actual canonical direct Pareto models, exact full reset/restore & first TRAIN frame whole ratio parity to source panel, no independent quality or throughput",
+  "models": [
+    {
+      "name": "map",
+      "portable_bytes": 13824870,
+      "incremental_bytes": 10,
+      "cp_bytes": 9,
+      "sha256": "fda45c2451d72903c71039d206b2876406eb00d7c8a4e3d627a93169f1c44558",
+      "canonical_restore": true,
+      "exact_reset_next_law": true,
+      "first_frame_events": 795,
+      "first_frame_exact_source_ratio": true
+    },
+    {
+      "name": "nll",
+      "portable_bytes": 13824877,
+      "incremental_bytes": 17,
+      "cp_bytes": 16,
+      "sha256": "dd8e8bba5b39476acd53364e716d48687afb53711c4a93037ef6f40132e23f01",
+      "canonical_restore": true,
+      "exact_reset_next_law": true,
+      "first_frame_events": 795,
+      "first_frame_exact_source_ratio": true
+    }
+  ],
+  "seconds": 45.93185492500015,
+  "named": {
+    "named_work": 46037,
+    "peak_vector_cells": 646790,
+    "live_vector_cells": 4
+  },
+  "RSS_KiB": 1043888
+}

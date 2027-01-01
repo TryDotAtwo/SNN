@@ -1,0 +1,11 @@
+{
+  "scope": "same official TRAIN raw context roster, original 1000 contexts; complete raw-distinct question/first-reference pairs and all eligible original-vs-alternate distinct Q/A; private contents never published. No model scoring or independent claim.",
+  "original_contexts": 1000,
+  "distinct_raw_qa": 5538,
+  "contexts_with_distinct_alternate": 984,
+  "additional_different_q_a": 4421,
+  "all_within_context_distinct_q_a_pairs": 15499,
+  "originals_matched_all": true,
+  "source_sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+  "seconds": 0.3451558830001886
+}
