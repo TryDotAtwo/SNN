@@ -29,7 +29,7 @@ else
   python3 cell_panel.py "$name" "$SRC" "$ROOT" "$FINISH"
 fi
 PARENT="$SRC"
-bootstrap "$HELD"
+if [ "$name" = nmnist ]; then bootstrap 2dc8244610970bce35b4e4269a60c3a851bed903; else bootstrap "$HELD"; fi
 python3 cell_confirm.py "$name" "$PARENT" "$SRC" "$ROOT" "$FINISH"
 ~~~
 
@@ -74,4 +74,11 @@ bootstrap 7d8d2230460d533b0f1148087d44d330745264b1
 python3 blank_bias.py 21a76d84646e538a99673375ec61d93b6bc09213 "$RUN" "$SRC" "$ROOT" "$FINISH"
 bootstrap a084557d253b7d7271958538f64f4e91fa4a83af
 python3 token_table.py "$SRC" "$RUN" "$ROOT" "$FINISH"
+~~~
+
+Сводка использует опубликованные записи без обучения. Дополнительный аргумент учитывает раздельную проверку качества на N-MNIST.
+
+~~~bash
+bootstrap 2dc8244610970bce35b4e4269a60c3a851bed903
+python3 -u neuron_summary.py 7949d72ce8d11a4eaa7a50b1b5a3dbcca1794c32 "$SRC" "$ROOT" '{"confirm_nmnist":"2dc8244610970bce35b4e4269a60c3a851bed903"}'
 ~~~

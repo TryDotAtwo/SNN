@@ -2,6 +2,10 @@
 
 Research log, starting from [the original project](https://github.com/TryDotAtwo/SNN/tree/c70b43800d9e204d0620afd323213df773584d17). Code Apache-2.0. Original text and measurements CC BY 4.0.
 
+## Обучение одного варпа при ограничении скорости
+
+[Результаты 1344 обучений](neuron_results.md) · [Повторение](neuron_reproduction.md) · [Обучение и дообучение](cell_usage.md) · [Измерения](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/21502c401c1e3e2fb368a26a4c574d678e57b937/research/gpu-snn/ensemble/generation5)
+
 ## Сравнение с другими спайковыми сетями
 
 [Двенадцать сравнений, 87 обучений](peer_results.md) · [Методика и запуск](peer_protocol.md) · [Литература и внешние реализации](peer_design.md) · [Адаптивный варп и дообучение](adaptive_warp.md) · [Агрегаты](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/503140c68f8b43f1a946663547e1a63f3b3c36bf/research/gpu-snn/ensemble/generation4)
