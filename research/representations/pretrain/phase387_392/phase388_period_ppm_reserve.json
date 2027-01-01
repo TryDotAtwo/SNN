@@ -1,0 +1,78 @@
+{
+  "fields": 2000,
+  "possible_better": 552,
+  "oracle_upper": 3805.48517036438,
+  "candidates": [
+    {
+      "rate": [
+        1,
+        2000
+      ],
+      "bytes": 65,
+      "paid": [
+        -296.79707860946655,
+        -296.7946662902832
+      ]
+    },
+    {
+      "rate": [
+        53,
+        200
+      ],
+      "bytes": 65,
+      "paid": [
+        1768.7671184539795,
+        1768.7695469856262
+      ]
+    },
+    {
+      "rate": [
+        531,
+        2000
+      ],
+      "bytes": 66,
+      "paid": [
+        1760.7681903839111,
+        1760.7705717086792
+      ]
+    },
+    {
+      "rate": [
+        1999,
+        2000
+      ],
+      "bytes": 66,
+      "paid": [
+        -12208.904170513153,
+        -12208.901752948761
+      ]
+    },
+    {
+      "rate": [
+        1,
+        1
+      ],
+      "bytes": 64,
+      "paid": [
+        -95347.10233449936,
+        -95347.09990119934
+      ]
+    }
+  ],
+  "best": {
+    "rate": [
+      53,
+      200
+    ],
+    "bytes": 65,
+    "paid": [
+      1768.7671184539795,
+      1768.7695469856262
+    ]
+  },
+  "paid_winner": true,
+  "scope": "TRAIN proper adaptive grammar with same PPM byte reserve and exact all-path ratio, no answer/test",
+  "seconds": 16.7045363430002,
+  "precision": 26,
+  "peak_RSS_KiB": 43204
+}

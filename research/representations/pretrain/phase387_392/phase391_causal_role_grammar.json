@@ -1,0 +1,60 @@
+{
+  "scope": "actual full source+query TRAIN latent grammar proper causal raw-prefix role donor; old fixed shared gate, all paths, old model and same target role direct control; no answer or frozen test",
+  "fields": 2000,
+  "old_cp_bytes": 159,
+  "old_raw_ratio_vs_ppm": [
+    3960.100564956665,
+    3960.10302734375
+  ],
+  "context_input_role": [
+    3,
+    0
+  ],
+  "output_role": [
+    6,
+    0
+  ],
+  "context_mode": 0,
+  "observations": {
+    "role_writes": 1000,
+    "conditional_writes": 962
+  },
+  "results": [
+    {
+      "mode": "direct_role",
+      "cp_bytes": 167,
+      "additional_fee_bits": 64,
+      "raw_delta_bits": [
+        3715.8083600997925,
+        3715.8107504844666
+      ],
+      "paid_delta_bits": [
+        3651.8083600997925,
+        3651.8107504844666
+      ],
+      "total_raw_ratio_vs_ppm": [
+        7675.910157203674,
+        7675.91255235672
+      ]
+    },
+    {
+      "mode": "causal_context",
+      "cp_bytes": 170,
+      "additional_fee_bits": 88,
+      "raw_delta_bits": [
+        6171.701090335846,
+        6171.703492641449
+      ],
+      "paid_delta_bits": [
+        6083.701090335846,
+        6083.703492641449
+      ],
+      "total_raw_ratio_vs_ppm": [
+        10131.802886486053,
+        10131.80531835556
+      ]
+    }
+  ],
+  "seconds": 38.25275655899986,
+  "RSS_KiB": 49392
+}

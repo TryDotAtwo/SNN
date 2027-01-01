@@ -1,0 +1,58 @@
+{
+  "scope": "source/query TRAIN input-only consensus grammar acquisition; descriptor objective, not likelihood; all offered consensus templates, other LCS and code-cap routes deferred",
+  "fields": 2000,
+  "blocks": 14438,
+  "distinct_blocks": 3273,
+  "incidence_groups": 4567,
+  "legal_offers": 964,
+  "matched_template_body_visits": 645915,
+  "base_bytes": 353189,
+  "final_bytes": 205228,
+  "code_cap": 127,
+  "paths": [
+    {
+      "cp_bytes": 33,
+      "input_bytes": 295920,
+      "descriptor_gain": 57269,
+      "arity": 2,
+      "templates": 2
+    },
+    {
+      "cp_bytes": 48,
+      "input_bytes": 255909,
+      "descriptor_gain": 40011,
+      "arity": 2,
+      "templates": 3
+    },
+    {
+      "cp_bytes": 75,
+      "input_bytes": 236936,
+      "descriptor_gain": 18973,
+      "arity": 2,
+      "templates": 4
+    },
+    {
+      "cp_bytes": 97,
+      "input_bytes": 218695,
+      "descriptor_gain": 18241,
+      "arity": 2,
+      "templates": 5
+    },
+    {
+      "cp_bytes": 115,
+      "input_bytes": 206483,
+      "descriptor_gain": 12212,
+      "arity": 2,
+      "templates": 6
+    },
+    {
+      "cp_bytes": 126,
+      "input_bytes": 205228,
+      "descriptor_gain": 1255,
+      "arity": 2,
+      "templates": 7
+    }
+  ],
+  "seconds": 1.5157556730000579,
+  "RSS_KiB": 27192
+}

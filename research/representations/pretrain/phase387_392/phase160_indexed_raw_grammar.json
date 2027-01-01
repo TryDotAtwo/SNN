@@ -1,0 +1,133 @@
+{
+  "scope": "TRAIN inputs only, actual paid input grammar proposal not answer selection",
+  "profiles": 91,
+  "profile_complete": {
+    "complete": true,
+    "reason": null,
+    "scope": "actual single-token/input-only profile, arbitrary learned sets unoffered"
+  },
+  "results": [
+    {
+      "rank": 0,
+      "path": [
+        {
+          "index": 0,
+          "bytes": 15,
+          "input_bytes": 435426,
+          "templates": 1,
+          "arity": 1
+        },
+        {
+          "index": 1,
+          "bytes": 26,
+          "input_bytes": 382466,
+          "templates": 2,
+          "arity": 2
+        },
+        {
+          "index": 2,
+          "bytes": 31,
+          "input_bytes": 359317,
+          "templates": 3,
+          "arity": 2
+        },
+        {
+          "index": 3,
+          "bytes": 37,
+          "input_bytes": 336443,
+          "templates": 4,
+          "arity": 2
+        },
+        {
+          "index": 4,
+          "bytes": 51,
+          "input_bytes": 319102,
+          "templates": 5,
+          "arity": 2
+        },
+        {
+          "index": 5,
+          "bytes": 59,
+          "input_bytes": 301980,
+          "templates": 6,
+          "arity": 2
+        },
+        {
+          "index": 6,
+          "bytes": 66,
+          "input_bytes": 287672,
+          "templates": 7,
+          "arity": 2
+        },
+        {
+          "index": 7,
+          "bytes": 72,
+          "input_bytes": 276126,
+          "templates": 8,
+          "arity": 2
+        },
+        {
+          "index": 8,
+          "bytes": 82,
+          "input_bytes": 268148,
+          "templates": 9,
+          "arity": 2
+        },
+        {
+          "index": 9,
+          "bytes": 93,
+          "input_bytes": 260539,
+          "templates": 10,
+          "arity": 2
+        },
+        {
+          "index": 10,
+          "bytes": 99,
+          "input_bytes": 253326,
+          "templates": 11,
+          "arity": 2
+        },
+        {
+          "index": 11,
+          "bytes": 108,
+          "input_bytes": 246335,
+          "templates": 12,
+          "arity": 2
+        },
+        {
+          "index": 12,
+          "bytes": 112,
+          "input_bytes": 239801,
+          "templates": 13,
+          "arity": 2
+        },
+        {
+          "index": 13,
+          "bytes": 123,
+          "input_bytes": 234592,
+          "templates": 14,
+          "arity": 2
+        }
+      ],
+      "report": {
+        "route": "complete offered shared-token LCS",
+        "unique_blocks": 92,
+        "templates": 470,
+        "pair_forecast": 8354,
+        "offered": 470,
+        "candidate_count": 470,
+        "complete": true,
+        "accepted": 13,
+        "base": 435426,
+        "final": 234592
+      },
+      "elapsed": 4.5463043309996465
+    },
+    {
+      "rank": 1,
+      "deferred": "source work/record/wall cap"
+    }
+  ],
+  "seconds": 121.4999838699996,
+  "peak_RSS_KiB": 152728
+}

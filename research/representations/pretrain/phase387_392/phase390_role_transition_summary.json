@@ -1,0 +1,219 @@
+{
+  "scope": "actual source/query TRAIN input-only causal typed capture-stream proposal; conditional role selection already assumed, not raw likelihood. Unit escape its own explicit codec. No current body context/answer labels.",
+  "frames": 1000,
+  "roles": 12,
+  "captures": 27266,
+  "candidate_pairs": 254,
+  "positive_pairs": 8,
+  "best": {
+    "mode": "frame",
+    "input_role": [
+      3,
+      0
+    ],
+    "output_role": [
+      6,
+      0
+    ],
+    "uses": 962,
+    "prior_context_exposed": 943,
+    "conditional_copy_hits": 911,
+    "raw_bits": [
+      2743.9528617858887,
+      2743.9545402526855
+    ],
+    "paid_bits": [
+      2671.9528617858887,
+      2671.9545402526855
+    ],
+    "wire_bytes": 9
+  },
+  "seconds": 47.34817991099999,
+  "RSS_KiB": 114908,
+  "positive_rows": [
+    {
+      "mode": "frame",
+      "input_role": [
+        3,
+        0
+      ],
+      "output_role": [
+        6,
+        0
+      ],
+      "uses": 962,
+      "prior_context_exposed": 943,
+      "conditional_copy_hits": 911,
+      "raw_bits": [
+        2743.9528617858887,
+        2743.9545402526855
+      ],
+      "paid_bits": [
+        2671.9528617858887,
+        2671.9545402526855
+      ],
+      "wire_bytes": 9
+    },
+    {
+      "mode": "continuous",
+      "input_role": [
+        3,
+        0
+      ],
+      "output_role": [
+        6,
+        0
+      ],
+      "uses": 1000,
+      "prior_context_exposed": 981,
+      "conditional_copy_hits": 919,
+      "raw_bits": [
+        2547.2128705978394,
+        2547.214608192444
+      ],
+      "paid_bits": [
+        2475.2128705978394,
+        2475.214608192444
+      ],
+      "wire_bytes": 9
+    },
+    {
+      "mode": "frame",
+      "input_role": [
+        3,
+        0
+      ],
+      "output_role": [
+        0,
+        0
+      ],
+      "uses": 1022,
+      "prior_context_exposed": 1003,
+      "conditional_copy_hits": 961,
+      "raw_bits": [
+        370.6426811218262,
+        370.64451599121094
+      ],
+      "paid_bits": [
+        298.6426811218262,
+        298.64451599121094
+      ],
+      "wire_bytes": 9
+    },
+    {
+      "mode": "frame",
+      "input_role": [
+        4,
+        0
+      ],
+      "output_role": [
+        2,
+        0
+      ],
+      "uses": 1262,
+      "prior_context_exposed": 1252,
+      "conditional_copy_hits": 1162,
+      "raw_bits": [
+        171.17779350280762,
+        171.1799602508545
+      ],
+      "paid_bits": [
+        99.17779350280762,
+        99.17996025085449
+      ],
+      "wire_bytes": 9
+    },
+    {
+      "mode": "frame",
+      "input_role": [
+        3,
+        1
+      ],
+      "output_role": [
+        0,
+        0
+      ],
+      "uses": 1022,
+      "prior_context_exposed": 1013,
+      "conditional_copy_hits": 968,
+      "raw_bits": [
+        155.63180255889893,
+        155.63365745544434
+      ],
+      "paid_bits": [
+        83.63180255889893,
+        83.63365745544434
+      ],
+      "wire_bytes": 9
+    },
+    {
+      "mode": "frame",
+      "input_role": [
+        4,
+        0
+      ],
+      "output_role": [
+        0,
+        0
+      ],
+      "uses": 1054,
+      "prior_context_exposed": 1044,
+      "conditional_copy_hits": 989,
+      "raw_bits": [
+        114.05064392089844,
+        114.05254650115967
+      ],
+      "paid_bits": [
+        42.05064392089844,
+        42.05254650115967
+      ],
+      "wire_bytes": 9
+    },
+    {
+      "mode": "frame",
+      "input_role": [
+        2,
+        0
+      ],
+      "output_role": [
+        0,
+        0
+      ],
+      "uses": 969,
+      "prior_context_exposed": 939,
+      "conditional_copy_hits": 880,
+      "raw_bits": [
+        86.74322700500488,
+        86.74491691589355
+      ],
+      "paid_bits": [
+        14.743227005004883,
+        14.744916915893555
+      ],
+      "wire_bytes": 9
+    },
+    {
+      "mode": "frame",
+      "input_role": [
+        2,
+        1
+      ],
+      "output_role": [
+        0,
+        0
+      ],
+      "uses": 969,
+      "prior_context_exposed": 893,
+      "conditional_copy_hits": 819,
+      "raw_bits": [
+        75.38551330566406,
+        75.38705921173096
+      ],
+      "paid_bits": [
+        3.3855133056640625,
+        3.387059211730957
+      ],
+      "wire_bytes": 9
+    }
+  ]
+}

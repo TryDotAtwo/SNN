@@ -1,0 +1,117 @@
+{
+  "scope": "actual TRAIN input-only typed parent captures, complete length/byte consensus child proposal; descriptor gains only, not proper likelihood. No gold answer or frozen test.",
+  "frames": 1000,
+  "actual_outer_grammar_bytes": 126,
+  "parent_roles": 12,
+  "parent_occurrences": 26266,
+  "parent_distinct_sum": 710,
+  "consensus_groups": 2637,
+  "candidates": 388,
+  "positive_candidates": 64,
+  "positive_parent_roles": 8,
+  "best_desc_gain_bytes": 9012,
+  "best_arity": 1,
+  "independent_role_desc_gain_sum": 33942,
+  "role_rows": [
+    {
+      "role": [
+        4,
+        1
+      ],
+      "gain": 9012,
+      "child_arity": 1,
+      "wire_bytes": 12,
+      "positive_match_count": 2372,
+      "distinct_positive": 10
+    },
+    {
+      "role": [
+        3,
+        0
+      ],
+      "gain": 7643,
+      "child_arity": 1,
+      "wire_bytes": 15,
+      "positive_match_count": 1070,
+      "distinct_positive": 10
+    },
+    {
+      "role": [
+        2,
+        0
+      ],
+      "gain": 7255,
+      "child_arity": 1,
+      "wire_bytes": 12,
+      "positive_match_count": 1551,
+      "distinct_positive": 10
+    },
+    {
+      "role": [
+        5,
+        1
+      ],
+      "gain": 4021,
+      "child_arity": 1,
+      "wire_bytes": 12,
+      "positive_match_count": 1107,
+      "distinct_positive": 9
+    },
+    {
+      "role": [
+        0,
+        0
+      ],
+      "gain": 2593,
+      "child_arity": 2,
+      "wire_bytes": 18,
+      "positive_match_count": 301,
+      "distinct_positive": 238
+    },
+    {
+      "role": [
+        1,
+        0
+      ],
+      "gain": 1881,
+      "child_arity": 2,
+      "wire_bytes": 18,
+      "positive_match_count": 211,
+      "distinct_positive": 82
+    },
+    {
+      "role": [
+        6,
+        1
+      ],
+      "gain": 990,
+      "child_arity": 1,
+      "wire_bytes": 10,
+      "positive_match_count": 500,
+      "distinct_positive": 33
+    },
+    {
+      "role": [
+        2,
+        1
+      ],
+      "gain": 547,
+      "child_arity": 1,
+      "wire_bytes": 10,
+      "positive_match_count": 649,
+      "distinct_positive": 33
+    }
+  ],
+  "causal_reuse": {
+    "matched_source_or_query": 7761,
+    "parent_seen_in_frame": 13,
+    "parent_seen_other_role_in_frame": 467,
+    "parent_with_prior_other_role_child_in_frame": 1626,
+    "child_occurrences": 8273,
+    "child_seen_same_role_in_frame": 13,
+    "child_seen_other_role_in_frame": 1626,
+    "child_seen_other_role_global_prior": 8070
+  },
+  "seconds": 0.3425082570001905,
+  "peak_RSS_KiB": 20440
+}
