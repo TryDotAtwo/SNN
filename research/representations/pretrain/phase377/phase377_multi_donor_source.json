@@ -1,0 +1,69 @@
+{
+  "scope": "actual authorized same structured raw TRAIN SOURCE full variable-arity multi-owner coupling versus independent means and same-valid joint direct original form, lexical separate, fixed neutral role, no independent quality; actual source only",
+  "complete": false,
+  "events": 14,
+  "expected": 13438,
+  "reason": "Refused: work/deadline",
+  "observations": {
+    "hits_0": 0,
+    "hits_1": 0,
+    "hits_2": 0,
+    "hits_3": 0,
+    "active": 13,
+    "broad_possible": 0,
+    "support_unknown": 0
+  },
+  "geometry": {
+    "events": 14,
+    "donors": 14,
+    "arcs": 3988,
+    "atoms_born": 46,
+    "support_absent": 13,
+    "evaluated": 1,
+    "projection_fallback": 0,
+    "polynomial_terms": 2968,
+    "form_states_current": 293,
+    "identity_occurrences_current": 289,
+    "named": {
+      "named_work": 823482292,
+      "peak_vector_cells": 551397,
+      "live_vector_cells": 171779
+    },
+    "scope": "actual positive multi-donor role moment witness law; independent union and same-coupled original form controls"
+  },
+  "support": {
+    "events": 15,
+    "commits": 14,
+    "prior_donors": 14,
+    "atoms_born": 46,
+    "atom_occurrences": 289,
+    "coarse_form_checks": 91,
+    "exact_pair_checks": 0,
+    "active": 14,
+    "inactive": 1,
+    "proved_absent": 13,
+    "possible": 1,
+    "unknown": 0,
+    "direct": 0,
+    "coarse_rejected": 13,
+    "exact_rejected": 0,
+    "peak_form_geometries": 14,
+    "peak_identity_geometries": 14,
+    "scope": "same actual causal CSF donor dictionary/renderer; any ordered nonoverlap hole role/arity, no arbitrary new renderer",
+    "mode": "coarse",
+    "live": true,
+    "named": {
+      "named_work": 823482292,
+      "peak_vector_cells": 551397,
+      "live_vector_cells": 171779
+    }
+  },
+  "scores": [],
+  "limits": {
+    "named_work": 823482292,
+    "peak_vector_cells": 551397,
+    "live_vector_cells": 0
+  },
+  "seconds": 180.06912347101024,
+  "peak_RSS_KiB": 63712
+}
