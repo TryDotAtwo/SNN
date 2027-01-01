@@ -2,7 +2,7 @@
 """One 1984-cell hybrid warp. Replicas share gradients, state is private."""
 from dataclasses import dataclass
 from itertools import product
-import copy,math,json
+import copy,math,json,time
 from types import SimpleNamespace
 import numpy as np
 import cupy as cp
@@ -136,17 +136,21 @@ class CellExpert(Expert):
 def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
         start=None,metric=None,increment=False,engine=None,wall_s=None,
         deadline_s=None,remaining=1,history=(),ctc_blank=None,anchored=False,
-        preserve_kernel=False,loss_price_s=None):
+        preserve_kernel=False,loss_price_s=None,service_batch=1):
     """Fit a classifier or a teacher-forced sequence, validating only on its suffix.
 
-    pass a constraint in seconds on serving one item to require a measured
-    latency. Calibration uses real validation inputs. history contains costs
+    Pass a constraint in seconds per call to require a measured
+    latency per service_batch requests grouped in one call. Use real validation inputs. history contains costs
     of matched fits. Supply no test records. Set preserve_kernel=True
     to keep the originating law's inference graph. loss_price_s converts
     one validation-loss unit per remaining request to service seconds.
     With no measurements start with one prior deployment. Use plans=PLANS
     to request the entire experiment explicitly.
     """
+    if not isinstance(service_batch,(int,np.integer)) or isinstance(service_batch,(bool,np.bool_)) or service_batch<1:
+        raise ValueError("positive integer service batch")
+    service_batch=int(service_batch)
+    history=[h for h in history if h.get("service_batch",1)==service_batch]
     began=timed()
     x=np.asarray(x,np.float32);y=np.asarray(y,np.float32)
     fit_count=choice.split(len(x)) if fit_count is None else fit_count
@@ -201,34 +205,46 @@ def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
     held=x[fit_count:];targets=y[fit_count:];used=mask[fit_count:]
     if q.end:targets=targets[:,-1:];used=used[:,-1:]
     if not used.any():raise ValueError("empty validation mask")
-    def score(model,w):
-        z=np.concatenate([model.predict(held[i:i+q.batch],w) for i in range(0,len(held),q.batch)])
+    def evaluate_outputs(z):
         if metric is not None:loss=metric(targets,z,used)
         elif q.cls:loss=np.mean(z[used].argmax(-1)!=targets[used].argmax(-1))
         else:loss=np.mean((z[used].astype(float)-targets[used])**2)
         if not np.isfinite(loss):raise ArithmeticError("validation")
         return {"loss":float(loss)}
-    best=None;ledger=[];times={}
+    def score(model,w):
+        return evaluate_outputs(np.concatenate([model.predict(held[i:i+q.batch],w)
+            for i in range(0,len(held),q.batch)]))
+    best=None;ledger=[]
     def consider(expert,row):
         nonlocal best
-        score=row["val_loss"]
-        if deadline_s is not None or loss_price_s is not None:
-            key=expert.plan.path
-            if key not in times:
-                stamp=timed();service=expert.prepare(1,remaining=remaining);a=held[:1]
-                service.predict(a)
-                calls=math.ceil(math.sqrt(len(held)));latencies=[]
-                for _ in range(calls):
-                    t=timed();service.predict(a);latencies.append(timed()-t)
-                times[key]=dict(path=service.path,latency_s=float(np.median(latencies)),
-                                calibration_s=timed()-stamp,calls=calls)
-            row["service"]=times[key]
-            if deadline_s is not None and times[key]["latency_s"]>deadline_s:
-                row["deferred"]="observed latency exceeded constraint"
-                return
-            if loss_price_s is not None:
-                score=remaining*(times[key]["latency_s"]+loss_price_s*score)
-        if best is None or score<best[0]:best=score,expert
+        # Checkpoint selection used the training graph. Compare final exports
+        # on actual service requests. A path alone does not identify the answers.
+        stamp=timed()
+        service=expert.prepare(service_batch,remaining=remaining)
+        def packets():
+            for i in range(0,len(held),service_batch):
+                a=held[i:i+service_batch];n=len(a)
+                if n<service_batch:a=np.pad(a,((0,service_batch-n),(0,0),(0,0)))
+                yield a,n
+        service.predict(next(packets())[0])
+        ready=time.perf_counter()
+        elapsed=[];answers=[]
+        for a,n in packets():
+            t=time.perf_counter()
+            v=service.predict(a)
+            elapsed.append(time.perf_counter()-t)
+            answers.append(np.asarray(v[:n]).copy())
+        estimate=evaluate_outputs(np.concatenate(answers))["loss"]
+        latency=float(np.median(elapsed))
+        avg=float(np.mean(elapsed))
+        row["service"]=dict(path=service.path,batch=service_batch,valid=len(held),
+            val_loss=estimate,latency_s=latency,mean_s=avg,range_s=[min(elapsed),max(elapsed)],
+            setup_s=ready-stamp,calibration_s=time.perf_counter()-stamp,calls=len(elapsed))
+        if deadline_s is not None and latency>deadline_s:
+            row["deferred"]="observed median exceeded constraint"
+            return
+        objective_cost=estimate if loss_price_s is None else remaining*(avg+loss_price_s*estimate)
+        if best is None or objective_cost<best[0]:best=objective_cost,expert
     if start is not None:
         w=start.weights+(start.adapt,start.mix)
         keep=CellExpert(q,w,start.plan)
@@ -237,14 +253,6 @@ def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
         consider(keep,ledger[-1])
     for i,spec in enumerate(plans):
         if automatic and i>=len(decision["actions"]) and best is not None:break
-        if deadline_s is not None and spec.path in times and times[spec.path]["latency_s"]>deadline_s:
-            ledger.append(dict(method=spec.name,status="deferred",reason="measured service path"))
-            continue
-        if automatic and spec.banks*32>width:
-            required=reserved+12*4*32*(32*spec.banks-width)+q.batch*(per+8*q.t*(32*spec.banks-width))
-            if required>free:
-                ledger.append(dict(method=spec.name,status="deferred",reason="fallback batch capacity estimate"))
-                continue
         budget=None if wall_s is None else wall_s-(timed()-began)
         if budget is not None and budget<=0:
             ledger.extend(dict(method=z.name,status="deferred",reason="wall budget") for z in plans[i:])
