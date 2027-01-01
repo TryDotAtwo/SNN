@@ -1,0 +1,74 @@
+{
+  "scope": "actual prior TRAIN raw inputs only, source/shared vs actual previously learned query-side Ref providers, address overlap is decision geometry not reasoning quality",
+  "baseline": {
+    "frames": 1000,
+    "frames_with_source_query_address_overlap": 352,
+    "distinct_shared_addresses": 352,
+    "distinct_query_addresses": 5000,
+    "distinct_frame_addresses": 63096,
+    "repeated_address_occurrences": 9094,
+    "events": 14438,
+    "event_counts": {
+      "0": 2512,
+      "1": 5718,
+      "2": 5208,
+      "7": 1000
+    },
+    "schema_bytes": 122,
+    "ports_per_route": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  "query_specific": {
+    "frames": 1000,
+    "frames_with_source_query_address_overlap": 1000,
+    "distinct_shared_addresses": 3956,
+    "distinct_query_addresses": 6000,
+    "distinct_frame_addresses": 60492,
+    "repeated_address_occurrences": 12698,
+    "events": 14438,
+    "event_counts": {
+      "0": 2512,
+      "1": 5718,
+      "2": 5208,
+      "7": 1000
+    },
+    "schema_bytes": 130,
+    "ports_per_route": [
+      5,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  "query_ops": [
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "proposed_new_geometry": true,
+  "operation_offers": 647,
+  "offers_by_kind": {
+    "merge": 45,
+    "merge_union": 4,
+    "retire": 13,
+    "rewire": 585
+  },
+  "complete": true,
+  "reason": null,
+  "seconds": 2.3742716679989826,
+  "peak_RSS_KiB": 52496
+}

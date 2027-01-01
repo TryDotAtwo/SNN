@@ -1,0 +1,42 @@
+{
+  "scope": "actual TRAIN append-only recurrent answer, 9 data-born query-source pair/singleton motifs, fixed accepted input, full physical JRA2 source fit; prior-only matched control",
+  "frames": 1000,
+  "patterns": 9,
+  "max_full_cp_bytes": 435,
+  "results": [
+    {
+      "prior_only": false,
+      "upper_bits": -120.12643361091614,
+      "excluded": true,
+      "trace": {
+        "replayed_events": 14438,
+        "frames": 1000,
+        "changed_routes": 0,
+        "cache": false
+      },
+      "stats": {
+        "route": "full exact observer-vector proper head upper"
+      },
+      "reason": null
+    },
+    {
+      "prior_only": true,
+      "upper_bits": -258.8940777182579,
+      "excluded": true,
+      "trace": {
+        "replayed_events": 13438,
+        "frames": 1000,
+        "changed_routes": 0,
+        "cache": false
+      },
+      "stats": {
+        "route": "full exact observer-vector proper head upper"
+      },
+      "reason": null
+    }
+  ],
+  "winner": false,
+  "best_paid_bits": null,
+  "seconds": 6.745154395001009,
+  "peak_RSS_KiB": 51144
+}

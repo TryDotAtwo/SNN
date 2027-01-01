@@ -1,0 +1,31 @@
+{
+  "scope": "actual complete TRAIN ordered typed alias trace congruence, arbitrary deterministic equivariant PGM/readout over same declared schema and physical JRA2 code floor, not arbitrary lexical observers",
+  "frames": 1000,
+  "min_active_fee_bits": 336.0,
+  "results": [
+    {
+      "upper": 804.5936799049377,
+      "paid_upper": 468.59367990493774,
+      "excluded": false,
+      "frames": 1000,
+      "trace_classes": 957,
+      "mixed_classes": 21,
+      "largest_class": 5,
+      "prior_only": false,
+      "scope": "all equivariant deterministic PGM/readout over fixed actual ordered typed raw event schema"
+    },
+    {
+      "upper": 771.8573328852654,
+      "paid_upper": 435.85733288526535,
+      "excluded": false,
+      "frames": 1000,
+      "trace_classes": 920,
+      "mixed_classes": 24,
+      "largest_class": 10,
+      "prior_only": true,
+      "scope": "all equivariant deterministic PGM/readout over fixed actual ordered typed raw event schema"
+    }
+  ],
+  "seconds": 0.5989986200002022,
+  "peak_RSS_KiB": 51072
+}

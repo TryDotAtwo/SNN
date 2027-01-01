@@ -1,0 +1,15 @@
+{
+  "scope": "actual input-only query-source linked pair and route singleton motifs, complete offered source known positive structural shapes, physical bound from TRAIN old answer NLL850.133; no all-pattern exclusion/answer quality",
+  "frames": 1000,
+  "distinct_offered": 9,
+  "physical_admitted": 9,
+  "patterns_by_edges": {
+    "1": 4,
+    "2": 5
+  },
+  "max_support": 1000,
+  "min_cp_bytes": 379,
+  "max_cp_bytes": 397,
+  "seconds": 0.5985524930001702,
+  "peak_RSS_KiB": 50172
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "actual TRAIN input-only source and observed query canonical chronological event stream, all actual declared template routes, prior source-trained unary operations plus raw completed span; structural proposals do not see answers",
+  "frames": 1000,
+  "complete": true,
+  "actual_routes": 8,
+  "ports_per_route": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+  ],
+  "event_counts_by_route": {
+    "0": 2512,
+    "1": 5718,
+    "2": 5208,
+    "7": 1000
+  },
+  "events": 14438,
+  "max_events": 20,
+  "raw_address_occurrences": 72190,
+  "distinct_frame_addresses": 63096,
+  "repeated_address_occurrences": 9094,
+  "initial_local_patterns": 40,
+  "operation_offers": 503,
+  "offers_by_kind": {
+    "merge": 40,
+    "merge_union": 4,
+    "retire": 9,
+    "rewire": 450
+  },
+  "reason": null,
+  "named": {
+    "named_work": 4969936,
+    "peak_vector_cells": 1013940,
+    "live_vector_cells": 0
+  },
+  "seconds": 1.7948845750070177,
+  "peak_RSS_KiB": 52712
+}

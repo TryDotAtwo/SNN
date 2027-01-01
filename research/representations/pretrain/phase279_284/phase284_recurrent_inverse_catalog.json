@@ -1,0 +1,17 @@
+{
+  "scope": "actual TRAIN input-only raw inverse temporal operation witnesses, complete existing typed route output shapes, physical prior answer perfect-cap screen, Pareto proposal order not all-rule exclusion",
+  "frames": 1000,
+  "witnesses": 4776,
+  "distinct_shapes": 0,
+  "genuine_coupled": 0,
+  "offered": 0,
+  "acquisition_complete": true,
+  "physical_admitted": 0,
+  "physical_excluded": 0,
+  "pareto_proposals": 0,
+  "offers_by_kind": {},
+  "pareto_by_kind": {},
+  "reason": null,
+  "seconds": 0.21561663498869166,
+  "peak_RSS_KiB": 49852
+}
