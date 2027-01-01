@@ -12,7 +12,7 @@ import choice
 I,V=ct.c_int,ct.c_void_p
 class Job(ct.Structure):
     _fields_=([(s,V) for s in "w gain x reader encoder initial law z answers".split()]+
-              [(s,I) for s in "batch ticks channels classes world".split()]+[("portal",ct.c_float),("adapt",V)])
+              [(s,I) for s in "batch ticks channels classes world".split()]+[("portal",ct.c_float),("adapt",V),("mix",V)])
 
 def cycle(ring):
     if ring is None:return list(range(12))
@@ -22,7 +22,7 @@ def cycle(ring):
     while len(order)<12:order.append(route[order[-1]])
     return order
 
-def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=False):
+def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=False,banks=0,rule=0,only=0):
     started=time.perf_counter()
     order=cycle(ring)
     folder=Path(path).resolve()
@@ -32,6 +32,10 @@ def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=Fa
     flags=["nvcc","-std=c++17","-O3","-arch=sm_"+arch,"-Xcompiler=-fPIC","-Xptxas=-v",
            "-I"+str(ROOT),"-DHYBRID_REGION_RESIDENT_CTAS=46","-DHYBRID_REGION_COMPUTE_WARPS=11",
            "-DAMPLITUDE="+str(int(gain is not None)),"-DCONSTANT_LIF="+str(int(fixed))]
+    if banks not in (0,1,4,62) or rule not in (0,1,2) or only not in (0,4,5,6,8):raise ValueError("code generation")
+    if banks:flags.append("-DINPUT_BANKS="+str(banks))
+    if rule:flags.append("-DCELL_RESET="+str(rule))
+    if only:flags.append("-DSINGLE_JOB="+str(only))
     if adaptive:flags.append("-DADAPTIVE_CURRENT=1")
     if cooperative:flags.append("-DENABLE_TEAM=1")
     # nvcc treats commas in a -D option as argument separators. Pass the
@@ -67,7 +71,7 @@ def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=Fa
     if cooperative:
         lib.layout_team.argtypes=[I,I,I,V]
         lib.layout_team.restype=I
-    return lib,dict(info,elapsed_s=time.perf_counter()-started,fresh=fresh)
+    return lib,dict(info,elapsed_s=time.perf_counter()-started,fresh=fresh,key=key)
 
 class Matmul:
     """Private cuBLAS handle for stream capture. Use host scalars and never
@@ -99,18 +103,22 @@ class Matmul:
                 V(ptr(a)),k,ct.c_longlong(m*k),*third,ct.c_longlong(m*n),len(a)))
 
 class Kernel:
-    def __init__(self,expert,*,cooperative=False):
+    def __init__(self,expert,*,cooperative=False,only=0):
         self.cooperative=cooperative
         self.expert=expert
         self.p=p=expert.p
         self.w,self.a,self.h,ring,self.gain=expert.weights
         self.fixed=bool(cp.array_equal(self.w[6400:].astype(cp.float16),p.gpu.base[6400:].astype(cp.float16)))
-        self.adapt=getattr(expert,"adapt",None)
+        self.only=only
+        self.mix=getattr(expert,"mix",None)
+        self.rule=getattr(expert,"rule",0)
+        self.banks=self.mix.shape[1]//32 if self.mix is not None else 0
+        self.adapt=getattr(expert,"adapt",None) if getattr(expert,"slow",True) else None
         if self.adapt is not None:
-            if not p.end or self.adapt.shape!=(3,N) or self.adapt.dtype!=F:raise ValueError("adaptive count layout")
+            if self.adapt.shape!=(3,N) or self.adapt.dtype!=F:raise ValueError("adaptive layout")
             self.fixed=False
         self.lib,self.profile=build(ring,self.gain,fixed=self.fixed,cooperative=cooperative,
-                                    adaptive=self.adapt is not None)
+                                    adaptive=self.adapt is not None,banks=self.banks,rule=self.rule,only=only)
         self.profile["constant_lif"]=self.fixed
         self.mm=Matmul()
         self.buf=cp.empty(self.lib.size_res(),cp.uint8)
@@ -156,12 +164,16 @@ class Bound:
         j=self.job=Job()
         j.batch,j.ticks,j.portal,j.channels,j.classes=batch,p.t,p.gpu.portal,p.d,p.k
         self.width=(kernel.team_layout(batch) if self.kind==8 else kernel.layout(self.kind,batch))["threads"]
-        self.core_width=kernel.layout(3,batch)["threads"]
+        self.core_width=0 if kernel.only else kernel.layout(3,batch)["threads"]
         self.a=kernel.a;self.h=h=kernel.h
         self.raw=cp.empty((batch,1 if world else p.t,p.d),F)
         self.obs=cp.empty_like(self.raw)
         self.drive=cp.empty((*self.raw.shape[:2],32),F)
-        j.x=ptr(self.drive)
+        self.prepared=None
+        j.mix=ptr(kernel.mix)
+        if kernel.mix is not None and not world:
+            self.prepared=cp.empty((*self.raw.shape[:2],kernel.mix.shape[1]),F)
+        j.x=ptr(self.drive if self.prepared is None else self.prepared)
         self.out=cp.empty((batch,p.h,p.k),F)
         self.z=None;self.counts=None
         if self.kind==4:
@@ -190,6 +202,7 @@ class Bound:
         if self.world:self.kernel.mm(x[:,0],self.a[:-1],self.drive[:,0])
         else:self.kernel.mm(x,self.a[:-1],self.drive)
         cp.add(self.drive,self.a[-1],out=self.drive);cp.tanh(self.drive,out=self.drive)
+        if self.prepared is not None:self.kernel.mm(self.drive,self.kernel.mix,self.prepared)
     def run(self):
         self.kernel.launch(self.job,self.kind,self.width)
     def decode(self):
@@ -238,7 +251,7 @@ def bind_service(expert,batch,world,*,remaining=1,history=()):
     """
     if batch<=0 or remaining<=0:raise ValueError("positive requests and batch required")
     if not world or world[0]!=3 or expert.p.k<2:
-        return Kernel(expert).bind(batch,world)
+        return Kernel(expert,only=(6 if world else 4 if expert.p.end else 5) if hasattr(expert,"rule") else 0).bind(batch,world)
     if history:
         # Include any path-specific compilation or switching costs.
         plan=choice.schedule(history,["serial","cooperative"],remaining,probes=["additional_timing"])
@@ -247,7 +260,7 @@ def bind_service(expert,batch,world,*,remaining=1,history=()):
             b.readout_plan=plan
             return b
     try:
-        kernel=Kernel(expert,cooperative=True)
+        kernel=Kernel(expert,cooperative=True,only=8 if hasattr(expert,"rule") else 0)
         team=kernel.team_layout(batch)
         old=kernel.layout(6,batch)
         classes=expert.p.k

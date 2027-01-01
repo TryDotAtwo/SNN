@@ -5,6 +5,9 @@
 #include <algorithm>
 #include <cmath>
 #include <cstdint>
+#if CELL_STUDY
+#include "neuron_laws.cuh"
+#endif
 
 namespace one {
 using namespace fast_warp;
@@ -34,6 +37,10 @@ struct Job {
     const float *adapt;                // [rho, membrane, spike] per neuron
     H *trace;                          // pre-tick current, training only
     float *dcurrent,*dadapt;           // across segments and replica gradients
+#if CELL_STUDY
+    const float *mix;
+    int banks,rule,box; // hard / post-reset feedback / subtractive reset
+#endif
 #endif
 };
 enum { FROZEN, INPUT, FULL, REPLAY, CUT, EPROP, LOCAL, GENETIC };
@@ -158,9 +165,18 @@ __global__ void run(Job j,int lo,int hi){
     }
     #pragma unroll 1
     for(int t=lo;t<hi;++t){
+#if !CELL_STUDY
         float x=World ? drive0 : j.x[at(j,r,t)*32+l];
+#endif
         unsigned fired=__ballot_sync(ALL,l<region_snn::portal_lanes && (pack_half2(sp[A/2])&65535u));
+#if CELL_STUDY
+        cell_law::Input<World> feed;
+        feed.start(j.x,j.mix,j.banks,at(j,r,t),l,drive0,__popc(fired)*j.portal);
+        auto input=[&](int h){return feed.get(h);};
+#else
         P in=__hadd2(__float2half2_rn(__popc(fired)*j.portal),__floats2half2_rn(x,-x));
+        auto input=[&](int){return in;};
+#endif
         P a[J];
         #pragma unroll
         for(int m=0;m<M;++m){
@@ -184,7 +200,7 @@ __global__ void run(Job j,int lo,int hi){
         for(int g=0;g<F/2;++g){
             constexpr int base=A/2;
             int s=region_snn::tensor_slot<1>(g);
-            P q=__hadd2(p.b[base+g][l],in);
+            P q=__hadd2(p.b[base+g][l],input(base+g));
             q=__hfma2(p.edges[g][0][l],sp[s],q);
             q=__hfma2(p.edges[g][1][l],sp[s+2],q);
             a[base+g]=q;
@@ -199,7 +215,7 @@ __global__ void run(Job j,int lo,int hi){
         }
         #pragma unroll
         for(int h=0;h<J;++h){
-            P current=h<A/2?__hadd2(a[h],in):a[h];
+            P current=h<A/2?__hadd2(a[h],input(h)):a[h];
 #if ADAPTIVE_CURRENT
             if(j.trace){
                 H *a=j.trace+at(j,r,t)*C+h*64+l;
@@ -210,10 +226,17 @@ __global__ void run(Job j,int lo,int hi){
             P pre=__hfma2(p.leak[h][l],v[h],current);
             sp[h]=firing(pre,p.th[h][l]);
             v[h]=reset(pre,p.th[h][l]);
+#if CELL_STUDY
+            if(j.rule==2)v[h]=__hfma2(__hneg2(p.th[h][l]),sp[h],pre);
+#endif
 #if ADAPTIVE_CURRENT
             P next=__hmul2(kinetics[0][h][l],slow[h]);
             next=__hfma2(kinetics[2][h][l],sp[h],next);
+#if CELL_STUDY
+            slow[h]=__hfma2(kinetics[1][h][l],j.rule==1?v[h]:pre,next);
+#else
             slow[h]=__hfma2(kinetics[1][h][l],pre,next);
+#endif
 #endif
             if constexpr(!World){
                 if(tape){tape[h*64+l]=__low2half(pre);tape[h*64+32+l]=__high2half(pre);}
@@ -303,6 +326,9 @@ __global__ void reverse(Job j,int lo,int hi){
         const H *v=j.v+(j.mode==REPLAY?size_t(r)*j.seg+t-lo:at(j,r,t))*C;
         float *delta=j.delta+(size_t(r)*j.seg+t-lo)*C;
         float incoming=0,feedback=0;
+#if CELL_STUDY
+        float part[4]={};
+#endif
         #pragma unroll
         for(int q=0;q<N;++q){
             int i=q*32+l;
@@ -312,15 +338,31 @@ __global__ void reverse(Job j,int lo,int hi){
             float g=dw[q];
             e=fmaf(__half2float(kinetics[2*C+i]),g,e);
 #endif
+#if CELL_STUDY
+            // rule 2 subtracts theta times the emitted spike. The gate
+            // remains differentiable through the specified surrogate.
+            bool fired=a>=th;
+            if(j.rule==2)e=fmaf(-th,dv[q],e);
+            float shape=j.box?((a>0.5f*th && a<=1.5f*th)?1.f/th:0.f):phi(a,th);
+            float d=e*shape;
+            float b=d+((j.rule==2 || !fired)?dv[q]:0.f);
+            float membrane=(j.rule==1 && fired)?0.f:a;
+            if(j.rule!=1 || !fired)b=fmaf(__half2float(kinetics[C+i]),g,b);
+            if(j.rule==2 && fired)grad[U+i]-=dv[q];
+#else
             float d=e*phi(a,th);
             float b=d+(a>=th?0.f:dv[q]);
 #if ADAPTIVE_CURRENT
+            float membrane=a;
             b=fmaf(__half2float(kinetics[C+i]),g,b);
+#endif
+#endif
+#if ADAPTIVE_CURRENT
             dw[q]=fmaf(__half2float(kinetics[i]),g,-b);
             // The previous slow state influences the drive with sign -1.
             float *aux=j.dadapt+size_t(r)*3*C+i;
             aux[0]=fmaf(g,__half2float(j.trace[at(j,r,t)*C+i]),aux[0]);
-            aux[C]=fmaf(g,a,aux[C]);
+            aux[C]=fmaf(g,membrane,aux[C]);
             aux[2*C]=fmaf(g,float(a>=th),aux[2*C]);
 #endif
             if constexpr(!Diagonal){
@@ -329,10 +371,24 @@ __global__ void reverse(Job j,int lo,int hi){
                 feedback+=b;
             }
             dv[q]=b*w[L-B+i];
+#if CELL_STUDY
+            float signed_drive=(q&1)?-b:b;
+            if(j.banks==N)j.dx[at(j,r,t)*C+i]=signed_drive;
+            else if(j.banks==4)part[q&3]+=signed_drive;
+            else incoming+=signed_drive;
+#else
             incoming+=(q&1)?-b:b;
+#endif
             ds[q]=0.f;
         }
+#if CELL_STUDY
+        if(j.banks==4){
+            #pragma unroll
+            for(int i=0;i<4;++i)j.dx[at(j,r,t)*128+i*32+l]=part[i];
+        }else if(j.banks==1)j.dx[at(j,r,t)*32+l]=incoming;
+#else
         j.dx[at(j,r,t)*32+l]=incoming;
+#endif
         if constexpr(!Diagonal){
             float portal=reduce(feedback)*j.portal;
             #pragma unroll
@@ -434,6 +490,9 @@ __device__ __forceinline__ float prior(Job j,int r,int t,int lo,int i,float thre
         p=j.snap+(size_t(r)*ns+lo/j.seg-1)*C;
     }else p=j.v+(j.mode==REPLAY?size_t(r)*j.seg+t-lo-1:at(j,r,t-1))*C;
     float y=__half2float(p[i]);
+#if CELL_STUDY
+    if(j.rule==2 && y>=threshold)return f16(y-threshold);
+#endif
     return y<threshold?y:0.f;
 }
 __global__ void axial_grad(Job j,int lo,int hi){
@@ -566,7 +625,13 @@ extern "C" int seed3(unsigned seed,float *p){
 extern "C" int forward3(Job* src,float* out,int* blocks,cudaStream_t st){
     Job j=*src;
 #if ADAPTIVE_CURRENT
+#if CELL_STUDY
+    if((j.banks!=1 && j.banks!=4 && j.banks!=N) || (!j.mix && j.banks>1) || (j.world && j.mode!=FROZEN))
+        return int(cudaErrorInvalidValue);
+    if(!j.adapt || (j.mode!=FROZEN && j.mode!=FULL) || (j.mode==FULL && !j.trace))
+#else
     if(!j.adapt || j.world || (j.mode!=FROZEN && j.mode!=FULL) || (j.mode==FULL && !j.trace))
+#endif
         return int(cudaErrorNotSupported);
 #endif
     int b=blocks[j.world?2:0],grid=(j.batch*32+b-1)/b;

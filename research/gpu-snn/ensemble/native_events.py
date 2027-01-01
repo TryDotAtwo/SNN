@@ -13,20 +13,22 @@ SHD_BASE="https://zenkelab.org/datasets/shd/"
 SHD_MD5={"train":"d47c9825dee33347913e8ce0f2be08b0","test":"3062a80ec0c5719404d5b02e166543b1"}
 NAMES=("shd","nmnist")
 
-def shd_file(part):
-    root=Path(os.environ.get("SHD_DIR","shd"))
+SSC_MD5={"train":"cc61f72a5a5b6d564a3cfdbc75dadcc5","valid":"555645b13e15fe270fbfe39cb763f805","test":"e3cf5aa4524459b8e5141b9b34a9e759"}
+def shd_file(part,dataset="shd"):
+    md5=SSC_MD5 if dataset=="ssc" else SHD_MD5
+    root=Path(os.environ.get(dataset.upper()+"_DIR",dataset))
     root.mkdir(parents=True,exist_ok=True)
-    name="shd_"+part+".h5.gz"
+    name=dataset+"_"+part+".h5.gz"
     dest=root/name
     if dest.exists():
-        if not events._check(dest,SHD_MD5[part]):raise ValueError("SHD archive mismatch")
+        if not events._check(dest,md5[part]):raise ValueError("spike archive mismatch")
         return dest
     for attempt in range(4):
         try:
             with tempfile.NamedTemporaryFile(dir=root,delete=False) as f:
                 tmp=Path(f.name)
-                with urlopen(SHD_BASE+name,timeout=135) as source:shutil.copyfileobj(source,f)
-            if not events._check(tmp,SHD_MD5[part]):raise ValueError("unexpected SHD archive")
+                with urlopen("https://zenkelab.org/datasets/"+dataset+"/"+name,timeout=135) as source:shutil.copyfileobj(source,f)
+            if not events._check(tmp,md5[part]):raise ValueError("unexpected spike archive")
             tmp.replace(dest)
             return dest
         except (OSError,ValueError):
@@ -38,23 +40,36 @@ def dimension(name):
     # The speech benchmark uses 100 bins across 1.4 s. The vision layout
     # is the exact same pooling and 102-bin schedule as events.py.
     if name=="shd":return 100,700,20
+    if name=="ssc":return 100,700,35
     if name=="nmnist":return events._T,events._D,10
     raise ValueError(name)
 
 def speech(part,meta):
     import h5py
-    ticks,d,k=dimension("shd")
-    path=shd_file(part)
+    name=meta["dataset"]
+    if name=="ssc" and part=="train":
+        yield from speech("fit",meta)
+        yield from speech("valid",meta)
+        return
+    if part=="fit":part="train"
+    md5=SSC_MD5 if name=="ssc" else SHD_MD5
+    ticks,d,k=dimension(name)
+    path=shd_file(part,name)
     with tempfile.TemporaryFile(dir=path.parent) as f:
         with gzip.open(path,"rb") as stream:shutil.copyfileobj(stream,f)
         f.seek(0)
         with h5py.File(f,"r") as archive:
             x=archive["spikes/times"];u=archive["spikes/units"]
             y=np.asarray(archive["labels"],np.int64).reshape(-1)
-            groups=np.asarray(archive["extra/speaker"]).reshape(-1)
+            groups=(np.asarray(archive["extra/speaker"]).reshape(-1) if name=="shd"
+                    else np.zeros(len(y),np.uint8))
             if len(x)!=len(y) or len(u)!=len(y) or len(groups)!=len(y):raise ValueError("invalid HDF5")
             if (y<0).any() or (y>=k).any():raise ValueError("SHD labels")
-            meta.update(md5=SHD_MD5[part],nominal_s=1.4)
+            if name=="ssc":
+                meta.setdefault("checksums",{})[part]=md5[part]
+                if part=="train":meta["train_n"]=len(y)
+                meta["nominal_s"]=1.4
+            else:meta.update(md5=md5[part],nominal_s=1.4)
             for i in range(len(y)):
                 times=np.asarray(x[i],np.float64);channel=np.asarray(u[i],np.int64)
                 if times.shape!=channel.shape or not np.isfinite(times).all() or (times<0).any():
@@ -99,7 +114,7 @@ class EventMatrix:
     def __init__(self,name,part,seed,*,rotate_train=False):
         t,d,k=dimension(name)
         self.name=name;self.t=t;self.d=d;self.k=k
-        data=speech if name=="shd" else vision
+        data=speech if name in ("shd","ssc") else vision
         meta=dict(dataset=name,part=part,tail=0,ticks=t,channels=d,classes=k)
         cols=array("i");vals=array("H");ptr=[0];y=[];groups=[];nspikes=0
         if cols.itemsize!=4 or vals.itemsize!=2:raise RuntimeError("integer widths")
@@ -115,6 +130,9 @@ class EventMatrix:
         rng=np.random.default_rng(seed)
         if part=="test":
             order=np.arange(len(y));self.cut=None
+        elif name=="ssc":
+            self.cut=meta["train_n"];order=np.arange(len(y))
+            if not 0<self.cut<len(y):raise ValueError("official SSC validation required")
         elif name=="shd":
             # Optional private fold map for aggregate-only development comparisons.
             g,inv=np.unique(groups,return_inverse=True);inv=inv.ravel()

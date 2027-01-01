@@ -185,6 +185,9 @@ class Expert:
         with np.load(path,allow_pickle=False) as z:
             cf=json.loads(str(z["config"]))
             form=cf.pop("format")
+            if form==3:
+                from cells import CellExpert
+                return CellExpert.restore(cf,z,engine)
             if form not in (1,2) or cf.pop("portal")!=engine.portal:raise ValueError("incompatible portal")
             if form==2 and not engine.adaptive:engine=Engine(engine.seed,"adaptive_build",adaptive=True)
             if form==1 and engine.adaptive:engine=Engine(engine.seed)

@@ -5,6 +5,12 @@
 #include <algorithm>
 #include <cmath>
 #include <cstdint>
+#if INPUT_BANKS
+#include "neuron_laws.cuh"
+#endif
+#ifndef CELL_RESET
+#define CELL_RESET 0
+#endif
 #ifndef CELL_ORDER
 #define CELL_ORDER 0,1,2,3,4,5,6,7,8,9,10,11
 #endif
@@ -33,7 +39,7 @@ struct Job {
     float *answers;
     int batch,ticks,channels,classes,world;
     float portal;
-    const float *adapt;
+    const float *adapt,*mix;
 };
 __device__ __forceinline__ size_t at(Job j,int r,int t){return size_t(r)*j.ticks+t;}
 __device__ __forceinline__ int lane(){return threadIdx.x&31;}
@@ -169,7 +175,7 @@ __global__ void step(Job j,const Packed *__restrict__ p){
     constexpr int order[]={CELL_ORDER};
     __shared__ uint2 dyn[literal?1:J*32];
     __shared__ unsigned amp[use_amplitude?A*32:1];
-    constexpr bool adaptive=ADAPTIVE_CURRENT && Kind==COUNT;
+    constexpr bool adaptive=ADAPTIVE_CURRENT && (Kind==COUNT || Kind==BITS || Kind==CLOSED || Kind==TEAM);
 #if ADAPTIVE_CURRENT
     __shared__ unsigned law[4][J*32];
     if constexpr(adaptive){
@@ -227,11 +233,21 @@ __global__ void step(Job j,const Packed *__restrict__ p){
         unsigned lo=0,hi=0;
         if(!team || threadIdx.x<32){
         P drive=__float2half2_rn(0.f);
+#if INPUT_BANKS
+        cell_law::Input<Kind==CLOSED || team> feed;
+        if constexpr(!bare){
+            unsigned bits=__ballot_sync(ALL,l<region_snn::portal_lanes && (pack_half2(sp[A])&65535u));
+            feed.start(j.x,j.mix,INPUT_BANKS,at(j,r,t),l,initial,__popc(bits)*j.portal);
+        }
+        auto current=[&](int h){return bare?drive:feed.get(h);};
+#else
         if constexpr(!bare){
             float x=(Kind==CLOSED || team)?initial:j.x[at(j,r,t)*32+l];
             unsigned bits=__ballot_sync(ALL,l<region_snn::portal_lanes && (pack_half2(sp[A])&65535u));
             drive=__hadd2(__float2half2_rn(__popc(bits)*j.portal),__floats2half2_rn(x,-x));
         }
+        auto current=[&](int){return drive;};
+#endif
         auto update=[&](int h,P input){
             P leak=__float2half2_rn(FAST_LIF_LEAK),threshold=__float2half2_rn(1.f);
             if constexpr(!literal){
@@ -246,12 +262,13 @@ __global__ void step(Job j,const Packed *__restrict__ p){
             P value=__hfma2(leak,v[h],input);
             unsigned f=__hge2_mask(value,threshold);
             sp[h]=unpack_half2(f&0x3c003c00u);
-            v[h]=unpack_half2(pack_half2(value)&~f);
+            if constexpr(CELL_RESET==2)v[h]=__hfma2(__hneg2(threshold),sp[h],value);
+            else v[h]=unpack_half2(pack_half2(value)&~f);
 #if ADAPTIVE_CURRENT
             if constexpr(adaptive){
                 P q=__hmul2(delayed(0,h),slow[h]);
                 q=__hfma2(delayed(2,h),sp[h],q);
-                slow[h]=__hfma2(delayed(1,h),value,q);
+                slow[h]=__hfma2(delayed(1,h),CELL_RESET==1?v[h]:value,q);
             }
 #endif
             if constexpr(Kind==COUNT)count[h]+=f&0x00010001u;
@@ -265,7 +282,7 @@ __global__ void step(Job j,const Packed *__restrict__ p){
         for(int g=0;g<G;++g){
             int u=region_snn::tensor_slot<1>(g);
             old[g]=sp[A+g];
-            P y=__hadd2(bias_at(A+g),drive);
+            P y=__hadd2(bias_at(A+g),current(A+g));
             y=__hfma2(edge[g][0],sp[u],y);
             y=__hfma2(edge[g][1],sp[u+2],y);
             update(A+g,y);
@@ -288,7 +305,7 @@ __global__ void step(Job j,const Packed *__restrict__ p){
                 int h=2*m+k;
                 P q=unpack_half2(acc.b[k]);
                 if(h<G)q=__hfma2(back[h],old[h],q);
-                update(h,__hadd2(q,drive));
+                update(h,__hadd2(q,current(h)));
             }
         }
         if constexpr(Kind==BITS){
@@ -336,13 +353,21 @@ __global__ void decode(Job j){
 using Entry=const void*;
 Entry get(int k){
     switch(k){
+#if !SINGLE_JOB
         case 0:return (Entry)source;
         case 1:return (Entry)step<FIXED>;
         case 2:return (Entry)step<VARIABLE>;
         case 3:return (Entry)step<CORE>;
+#endif
+#if !SINGLE_JOB || SINGLE_JOB==4
         case 4:return (Entry)step<COUNT>;
+#endif
+#if !SINGLE_JOB || SINGLE_JOB==5
         case 5:return (Entry)step<BITS>;
+#endif
+#if !SINGLE_JOB || SINGLE_JOB==6 || SINGLE_JOB==8
         case 6:return (Entry)step<CLOSED>;
+#endif
         case 7:return (Entry)decode;
 #if ENABLE_TEAM
         case 8:return (Entry)step<TEAM>;
@@ -391,7 +416,10 @@ extern "C" int layout_res(int k,int count,int sm,int *a){
 }
 extern "C" int launch_res(Job* j,Packed *p,int k,int block,cudaStream_t st){
 #if ADAPTIVE_CURRENT
-    if(k!=4)return int(cudaErrorNotSupported);
+    if(k<4)return int(cudaErrorNotSupported);
+#endif
+#if INPUT_BANKS
+    if(!j->mix && k!=7)return int(cudaErrorInvalidValue);
 #endif
     int count=j->batch*(k==7?j->ticks*j->classes:1);
     if(count<=0 || block<32 || block%32)return int(cudaErrorInvalidConfiguration);

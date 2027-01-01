@@ -231,6 +231,8 @@ class Model:
         return w*self.gate,{}
     def extra_update(self,ctx,dg,mass,c1,c2):
         pass
+    def input_gradient(self,x,dx):
+        return dx
     def step(self,ix,*,update=True):
         p=self.p
         w,a,h=self.params
@@ -249,7 +251,7 @@ class Model:
         if self.mode:
             signal=p.signal(z,dy,h,self.mode,y,m)
             dg,dx=p.gpu.backward(ctx,signal)
-            current=(dx*(1-x*x)).reshape(-1,32)
+            current=(self.input_gradient(x,dx)*(1-x*x)).reshape(-1,32)
             da=cp.vstack([xb.reshape(-1,p.d).T@current,current.sum(0)])
             if self.mode==1:dg=None
         self.peak=max(self.peak,size_buffers(ctx))

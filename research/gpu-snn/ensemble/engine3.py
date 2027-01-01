@@ -18,7 +18,7 @@ INT="batch ticks seg terminal mode world channels classes".split()
 MODES=("frozen","input","bptt","checkpoint","truncated","eprop","local","evolution")
 
 class Job(ct.Structure):
-    _fields_=[(p,ct.c_void_p) for p in PTR]+[(p,ct.c_int) for p in INT]+[("portal",ct.c_float)]+[(k,ct.c_void_p) for k in ("ring","gain","dgain","adapt","trace","dcurrent","dadapt")]
+    _fields_=[(p,ct.c_void_p) for p in PTR]+[(p,ct.c_int) for p in INT]+[("portal",ct.c_float)]+[(k,ct.c_void_p) for k in ("ring","gain","dgain","adapt","trace","dcurrent","dadapt","mix")]+[(k,ct.c_int) for k in ("banks","rule","box")]
 
 def sync():cp.cuda.get_current_stream().synchronize()
 
@@ -30,7 +30,7 @@ def ptr(a):
 def check(code):
     if code:raise RuntimeError("CUDA status %d"%code)
 
-def build(path,adaptive=False):
+def build(path,adaptive=False,study=False):
     path=Path(path).resolve()
     path.mkdir(exist_ok=True)
     t=perf_counter()
@@ -40,13 +40,15 @@ def build(path,adaptive=False):
            "-Xptxas=-v","-I"+str(ROOT),"-DHYBRID_REGION_RESIDENT_CTAS=46",
            "-DHYBRID_REGION_COMPUTE_WARPS=11"]
     if adaptive:flags.append("-DADAPTIVE_CURRENT=1")
+    if study:flags.append("-DCELL_STUDY=1")
     version=subprocess.check_output(["nvcc","--version"],text=True).splitlines()[-1]
     deps=subprocess.check_output(flags+["-MM",str(src)],text=True)
     key=hashlib.sha256(repr((flags,version)).encode())
     for f in sorted(deps.replace("\\\n"," ").split(":",1)[1].split()):
         key.update(Path(f).read_bytes())
-    so=path/"one.so"
-    log=path/"meta.json"
+    # Keep a live CDLL for an older build isolated from subsequent compilations.
+    so=path/(key.hexdigest()+".so")
+    log=path/(key.hexdigest()+".json")
     if so.exists() and log.exists():
         meta=json.loads(log.read_text())
         if key.hexdigest()==meta["key"]:return so,dict(meta,reused=True,check_s=perf_counter()-t)
@@ -71,10 +73,10 @@ def window(t):
     return min((n,min(t,n+1)),key=lambda k:(max(k,(t+k-1)//k),k))
 
 class Engine:
-    def __init__(self,seed,folder="build3",*,adaptive=False):
-        self.seed=seed
-        self.adaptive=adaptive
-        so,meta=build(folder,adaptive)
+    def __init__(self,seed,folder="build3",*,adaptive=False,study=False):
+        self.seed=seed;self.study=study
+        self.adaptive=adaptive or study
+        so,meta=build(folder,self.adaptive,study)
         f=self.lib=ct.CDLL(str(so))
         V,I=ct.c_void_p,ct.c_int
         for name,sig in dict(seed3=[ct.c_uint,V],info3=[I,I,V],forward3=[V,V,V,V],backward3=[V,V,V]).items():
@@ -103,7 +105,7 @@ class Engine:
         self.profile["layout"]=shape
         self.wave=self.sms*shape[0]["warps_per_sm"]
         return shape
-    def forward(self,w,x,terminal,mode,*,seg=None,world=None,ring=None,gain=None,adapt=None):
+    def forward(self,w,x,terminal,mode,*,seg=None,world=None,ring=None,gain=None,adapt=None,mix=None,rule=0,box=False):
         if x.dtype!=F or w.dtype!=F or w.shape!=(P,) or x.shape[-1]!=32:raise ValueError("shape")
         b,t,_=x.shape
         j=Job()
@@ -111,8 +113,19 @@ class Engine:
         j.seg=window(t) if seg is None else int(seg)
         if not 1<=j.seg<=t:raise ValueError("segment")
         arrays=dict(w=w,x=x,z=cp.empty((b,t,N//32),cp.uint32))
+        j.banks=1
+        if self.study:
+            if rule not in (0,1,2) or world and mode:raise ValueError("neuron mode")
+            j.rule=int(rule);j.box=int(box)
+            if mix is not None:
+                if mix.ndim!=2 or mix.shape[0]!=32 or mix.shape[1] not in (32,128,N) or mix.dtype!=F:
+                    raise ValueError("input projection")
+                j.banks=mix.shape[1]//32
+                arrays["mix"]=mix
+                if not world:arrays["x"]=x@mix
+        elif mix is not None or rule or box:raise ValueError("cell study build required")
         if self.adaptive:
-            if not mode in (0,2) or world:raise ValueError("adaptive full BPTT or open inference only")
+            if not mode in (0,2) or (world and not self.study):raise ValueError("adaptive full BPTT or open inference only")
             if adapt is None or adapt.shape!=(3,N) or adapt.dtype!=F:raise ValueError("kinetics")
             arrays["adapt"]=adapt
             if mode:arrays["trace"]=cp.empty((b,t,N),cp.float16)
@@ -141,7 +154,7 @@ class Engine:
         b,t=j.batch,j.ticks
         if error.dtype!=F or error.shape!=(b,1 if j.terminal else t,N):raise ValueError("credit")
         new=dict(err=cp.ascontiguousarray(error),carry=cp.empty((b,2,N),F),
-                 dx=cp.empty((b,t,32),F),g=cp.zeros((b,P),F))
+                 dx=cp.empty((b,t,32*j.banks),F),g=cp.zeros((b,P),F))
         if j.mode==3:new["v"]=cp.empty((b,j.seg,N),cp.float16)
         if j.mode not in (5,6):new["delta"]=cp.empty((b,j.seg,N),F)
         if "adapt" in a:

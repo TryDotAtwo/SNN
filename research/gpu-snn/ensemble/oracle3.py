@@ -13,7 +13,7 @@ def _half(a):
     return np.asarray(a, dtype=np.float16).astype(np.float32)
 
 
-def reference(w, portal, pre, error, *, cut=None, diagonal=False, ring=None, gain=None, adapt=None, trace=None):
+def reference(w, portal, pre, error, *, cut=None, diagonal=False, ring=None, gain=None, adapt=None, trace=None, rule=0, box=False, banks=1):
     """Return (parameter gradient, projected-current gradient) for one warp.
 
     cut is the positive segment length from tick zero. The boundary stops
@@ -48,14 +48,14 @@ def reference(w, portal, pre, error, *, cut=None, diagonal=False, ring=None, gai
     leak = weights[L:U].reshape(rows, lanes)
     th = weights[U:].reshape(rows, lanes)
     z = (v >= th).astype(np.float32)
-    post = np.where(z == 0, v, np.float32(0))
+    post = _half(v-z*th) if rule==2 else np.where(z == 0, v, np.float32(0))
     grad = np.zeros_like(weights)
     gm = grad[:B].reshape(mat.shape)
     ge = grad[W:D].reshape(edges.shape)
     gb = grad[R:L].reshape(back.shape)
     gl = grad[L:U].reshape(leak.shape)
     gt = grad[U:].reshape(th.shape)
-    dx = np.empty((steps, lanes), dtype=np.float32)
+    dx = np.zeros((steps, banks*lanes), dtype=np.float32)
 
     # Canonical tile output [r,c] occupies half-row 2*(r//8)+c%2
     # and lane 4*(r%8)+c//2. MMA operand B transposes each 8x8 half
@@ -85,19 +85,27 @@ def reference(w, portal, pre, error, *, cut=None, diagonal=False, ring=None, gai
             ds.fill(0)
         distance = th + np.abs(v[t]-th)
         phi = (np.float32(.5)*th) / (distance*distance)
+        if box:phi=((v[t]>th*.5)&(v[t]<=th*1.5)).astype(np.float32)/th
         upstream=err[t]+ds
-        if adapt is not None:upstream+=cb*dw
+        through=dv.copy()
+        if adapt is not None:
+            upstream+=cb*dw
+            if rule==1:through+=ca*dw
+        if rule==2:
+            upstream-=th*through
+            gt-=z[t]*through
+        else:
+            through*=1.-z[t]
         firing=upstream*phi
-        # Detach the hard reset gate. Its only state derivative is 1-z.
-        delta = firing + (1-z[t])*dv
+        delta=firing+through
         if adapt is not None:
             dg[0]+=dw*history[t]
-            dg[1]+=dw*v[t]
+            dg[1]+=dw*(post[t] if rule==1 else v[t])
             dg[2]+=dw*z[t]
-            delta+=ca*dw
+            if rule!=1:delta+=ca*dw
             dw=rho*dw-delta
         gt -= firing
-        dx[t] = sign @ delta
+        np.add.at(dx[t].reshape(banks,lanes),np.arange(rows)%banks,sign[:,None]*delta)
         grad[B:W] += delta[:tensor].ravel()
         grad[D:R] += delta[tensor:].ravel()
         if not t:
