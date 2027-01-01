@@ -262,6 +262,9 @@ class Model:
             self.extra_update(ctx,dg,mass,c1,c2)
             for i,d in enumerate((dg,da,dh)):
                 if d is None:continue
+                if i==1 and getattr(self,"coordinates",None) is not None:
+                    self.coordinates.update(self.params[i],d,mass,c1,c2)
+                    continue
                 adam(d,mass,c1,c2,self.gate if i==0 else F(1),self.params[i],self.m[i],self.v[i])
             if dg is not None:
                 cp.clip(w[NW:NW+N],0.,float(np.nextafter(np.float16(1),np.float16(0))),out=w[NW:NW+N])
