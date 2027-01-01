@@ -1,0 +1,293 @@
+{
+  "phase204_static_fee": {
+    "scope": "actual static affordable abstract rule use, no nominal grounding/heldout; fixed declared menu only",
+    "offered_rules": 154,
+    "offered_queries": 8,
+    "absolute_cap": 271,
+    "one_query_rule_caps": [
+      44,
+      43,
+      43,
+      43,
+      40,
+      40,
+      40,
+      40
+    ],
+    "original_writable": 8,
+    "complete": true,
+    "stats": {
+      "inside_steps": 154,
+      "inside_masks": 8,
+      "outside_steps": 4,
+      "outside_masks": 4,
+      "abstract_live_queries": 8,
+      "abstract_empty_queries": 0,
+      "abstract_relevant_rules": 154,
+      "abstract_relevant_optional": 154,
+      "abstract_relevant_writable": 4,
+      "complete": true
+    },
+    "retained_rules": 154,
+    "retained_query_count": 8,
+    "retained_input_pred_count": 4,
+    "seconds": 0.9473920469899895,
+    "peak_named": 1136,
+    "peak_RSS_KiB": 41804
+  },
+  "phase205_pre_replay_packed": {
+    "scope": "actual TRAIN pure-role shadow all-path query/rule response, strongest JDL1 baseline, no TEST",
+    "packet": {
+      "scope": "actual canonical raw typed source fact, pair-witness input-only clause/query proposal; no answers read here",
+      "frames": 1000,
+      "routes": 8,
+      "source_facts": 14438,
+      "observed_fact_pairs": 2563,
+      "single_patterns": 4,
+      "connected_pair_patterns": 4,
+      "invented_signatures": 3,
+      "rule_offers": 521,
+      "query_offers": 8,
+      "complete": true,
+      "reason": null,
+      "seconds": 0.4177969089942053,
+      "peak_named": 9807,
+      "peak_RSS_KiB": 46528
+    },
+    "relevant_rules": 154,
+    "queries": 8,
+    "frames": 0,
+    "expected_frames": 1000,
+    "complete": false,
+    "reason": "observation compiler cells admission",
+    "trace_seconds": 0.2686561000009533,
+    "semantic_seconds": 0.0,
+    "counts": {},
+    "peak_named": 2166185,
+    "physical_cap": 271,
+    "optional_rule_cap": 44,
+    "failure_receipt": {
+      "stage": "potential base fact support",
+      "projection": {
+        "route": "exact observable positive relation projection",
+        "predicates": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "columns": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            0,
+            1
+          ],
+          [],
+          [],
+          []
+        ],
+        "old_bytes": 1485,
+        "new_bytes": 1462,
+        "used": true,
+        "physical_rule_cells": 154,
+        "individual_paid_rules_omitted": 0
+      },
+      "packed_route": "exact shared span rank",
+      "direct_span_quote": 42908650,
+      "rank_span_quote": 2770627,
+      "rank_items": 2947,
+      "rank_literal_cells": 0,
+      "preparation_work": 1696457,
+      "preparation_named_cells": 1994282,
+      "preparation_peak_cells": 1999769
+    },
+    "seconds": 2.3036164980003377,
+    "peak_RSS_KiB": 78176
+  },
+  "phase206_partial_upper": {
+    "scope": "partial posterior all-real shared-head relaxation, fixed actual write/rule menu; unknown target mass granted one",
+    "complete_frames": 1000,
+    "observations": 1000,
+    "classes": 981,
+    "bits": 18,
+    "relaxed_lower_ticks": 147661996,
+    "raw_upper_ticks": 222875490,
+    "required_raw_ticks": 130023424,
+    "hard_excluded": false,
+    "relaxation_cannot_exclude": true,
+    "tangent_evaluations": 3,
+    "reason": "relaxation feasible lower above threshold",
+    "known_mass_mean": 0.8857292863046403,
+    "raw_upper_bits": 850.202522277832,
+    "required_raw_bits": 496.0,
+    "relaxed_lower_bits": 563.2858123779297,
+    "known_frames": 1000,
+    "unknown_frames": 0,
+    "acquisition_error": null,
+    "events_checked": 322299,
+    "seconds": 23.260057635998237,
+    "peak_named": 158731,
+    "peak_RSS_KiB": 66160
+  },
+  "phase207_iso_partial_upper": {
+    "scope": "partial posterior all-real shared-head relaxation, fixed actual write/rule menu; unknown target mass granted one",
+    "complete_frames": 1000,
+    "observations": 1000,
+    "classes": 559,
+    "bits": 18,
+    "relaxed_lower_ticks": 118263967,
+    "raw_upper_ticks": 136400381,
+    "required_raw_ticks": 130023424,
+    "hard_excluded": false,
+    "relaxation_cannot_exclude": false,
+    "tangent_evaluations": 12,
+    "reason": "actual resource refusal",
+    "iso_tests": 441,
+    "iso_merged": 441,
+    "iso_fallback": 0,
+    "known_mass_mean": 0.8857292863046403,
+    "raw_upper_bits": 520.3261604309082,
+    "required_raw_bits": 496.0,
+    "relaxed_lower_bits": 451.14123153686523,
+    "known_frames": 1000,
+    "unknown_frames": 0,
+    "acquisition_error": null,
+    "events_checked": 322299,
+    "seconds": 180.4167412109964,
+    "peak_named": 370173,
+    "peak_RSS_KiB": 122568
+  },
+  "phase208_separable_tangent": {
+    "scope": "actual single-known-class per-frame partial posterior all-rate convex relaxation; numeric proposals, exact directed tangent authority",
+    "complete_frames": 1000,
+    "classes": 559,
+    "known_mass_mean": 0.8857292863046403,
+    "raw_upper_bits": 505.75893783569336,
+    "relaxed_lower_bits": 505.5858612060547,
+    "required_raw_bits": 496.0,
+    "hard_excluded": false,
+    "relaxation_cannot_exclude": true,
+    "numerical_multiclass_optimizer_success": 200,
+    "exact_tangent": true,
+    "seconds": 0.3668484520021593,
+    "peak_named": 53664,
+    "peak_RSS_KiB": 79208
+  },
+  "phase209_fold_upper": {
+    "scope": "exact certified typed retraction and colored iso, partial-posterior all-rate upper",
+    "complete_frames": 1000,
+    "classes": 185,
+    "known_mass_mean": 0.8857292863046403,
+    "previous_classes": 559,
+    "folded_classes": 559,
+    "strict_vertex_folds": 1945,
+    "fold_tests": 685697,
+    "proof_reason": null,
+    "raw_upper_bits": 245.73401641845703,
+    "required_raw_bits": 496.0,
+    "relaxed_lower_bits": 245.58449935913086,
+    "hard_excluded": true,
+    "relaxation_cannot_exclude": false,
+    "numeric_success": 134,
+    "seconds": 4.11920281399216,
+    "peak_named": 84812,
+    "peak_RSS_KiB": 88156
+  },
+  "phase210_correlated_support": {
+    "scope": "actual TRAIN pure-role shadow all-path query/rule response, strongest JDL1 baseline, no TEST",
+    "packet": {
+      "scope": "actual canonical raw typed source fact, pair-witness input-only clause/query proposal; no answers read here",
+      "frames": 1000,
+      "routes": 8,
+      "source_facts": 14438,
+      "observed_fact_pairs": 2563,
+      "single_patterns": 4,
+      "connected_pair_patterns": 4,
+      "invented_signatures": 3,
+      "rule_offers": 521,
+      "query_offers": 8,
+      "complete": true,
+      "reason": null,
+      "seconds": 0.5157403810007963,
+      "peak_named": 9807,
+      "peak_RSS_KiB": 43764
+    },
+    "relevant_rules": 154,
+    "queries": 8,
+    "frames": 0,
+    "expected_frames": 1000,
+    "complete": false,
+    "reason": "observation compiler cells admission",
+    "trace_seconds": 0.2687951949919807,
+    "semantic_seconds": 0.0,
+    "counts": {},
+    "peak_named": 2166184,
+    "physical_cap": 271,
+    "optional_rule_cap": 44,
+    "failure_receipt": {
+      "stage": "joint Boolean lineage",
+      "projection": {
+        "route": "exact observable positive relation projection",
+        "predicates": [
+          0,
+          1,
+          2,
+          7
+        ],
+        "columns": [
+          [
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [],
+          [],
+          [],
+          [],
+          [
+            0,
+            1
+          ],
+          [],
+          [],
+          []
+        ],
+        "old_bytes": 1485,
+        "new_bytes": 1462,
+        "used": true,
+        "physical_rule_cells": 154,
+        "individual_paid_rules_omitted": 0
+      },
+      "packed_route": "exact shared span rank",
+      "direct_span_quote": 42908650,
+      "rank_span_quote": 2770627,
+      "rank_items": 2947,
+      "rank_literal_cells": 0,
+      "preparation_work": 943420,
+      "preparation_named_cells": 1988021,
+      "preparation_peak_cells": 1999768
+    },
+    "seconds": 3.1714842100045644,
+    "peak_RSS_KiB": 104088
+  }
+}
