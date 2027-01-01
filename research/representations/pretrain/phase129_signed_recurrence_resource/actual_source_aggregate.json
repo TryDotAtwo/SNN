@@ -1,0 +1,117 @@
+{
+  "accepted": false,
+  "actual_as_limit": 4175609856,
+  "bits": 35,
+  "cp_bytes": 231030,
+  "cp_cap": 2945572,
+  "cp_sha256": "f6b8be8f307e8893b62ea79ed9c27e2ae46c9b837644dd49ac2164aec4893410",
+  "full_seconds_before_finalization": 989.2335106680111,
+  "named_peak_records": 1456088,
+  "named_work": 874335259,
+  "old_bytes": 231030,
+  "old_cp_sha256": "f6b8be8f307e8893b62ea79ed9c27e2ae46c9b837644dd49ac2164aec4893410",
+  "peak_rss_kib": 3983328,
+  "reference_dgr_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+  "scope": "source-only native signed algebraic operation acquisition",
+  "source": {
+    "bytes": 10914845,
+    "docs": 629,
+    "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642",
+    "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+  },
+  "system_seconds": 10.182959,
+  "user_seconds": 977.655945,
+  "wall_contract": 1200.0,
+  "wall_scope": "full CLI excluding external native compilation and final report fsync; outer watchdog authoritative",
+  "raw_head_menu": {
+    "actual_state_trajectories": 76,
+    "forecast_head_slots": 4,
+    "scope": "source support proposal order only; omitted candidates unresolved",
+    "seen": 76,
+    "selected_heads": 4,
+    "structures": 252
+  },
+  "acquisition": {
+    "actual_native_head_events": 43659380,
+    "admitted_lanes": 4,
+    "complete_offered_rate_profiles": false,
+    "controls": {
+      "signed": {
+        "complete": false,
+        "lanes": 1,
+        "lower": 0,
+        "upper": null
+      },
+      "static": {
+        "complete": false,
+        "lanes": 1,
+        "lower": 0,
+        "upper": null
+      },
+      "table": {
+        "complete": false,
+        "lanes": 1,
+        "lower": 0,
+        "upper": null
+      }
+    },
+    "native_profile_bytes": 3668463616,
+    "native_profile_complete": false,
+    "native_profile_pass": {
+      "as_after_prepare": 3577454592,
+      "as_limit": 4175609856,
+      "as_start": 221990912,
+      "complete": 1,
+      "docs": 629,
+      "events": 10914845,
+      "feed_seconds": 27.145530463999986,
+      "heads": 4,
+      "log_calls": 0,
+      "log_hits": 0,
+      "model_external_bytes": 1412500,
+      "models": 4,
+      "named_observed": 3356042909,
+      "named_prepare": 3356366557,
+      "named_runtime": 3356043525,
+      "old_correction_seconds": 7.7591438069990275,
+      "peak_rss_kib": 3655876,
+      "prepare_seconds": 3.466954359,
+      "query_width": 2,
+      "readout_seconds": 1.0280957860213848,
+      "reason": 0,
+      "requested": 10914845,
+      "score_seconds": 15.392943136020776,
+      "state_seconds": 0.6088436159924542,
+      "structures": 2,
+      "total_seconds": 84.529439211,
+      "work": {
+        "changes": 9947,
+        "head_updates": 22410,
+        "identities": 21459354,
+        "narrow_energy": 22410,
+        "narrow_updates": 370336,
+        "wide_energy": 0,
+        "wide_updates": 0
+      },
+      "wrapper_seconds": 84.57669073699799
+    },
+    "native_profile_pass_completed": true,
+    "profile_fits": [
+      {
+        "kind": "static",
+        "refused": "MemoryError",
+        "status": "profile partial"
+      },
+      {
+        "kind": "signed",
+        "refused": "MemoryError",
+        "status": "profile partial"
+      }
+    ],
+    "proposed_kind": null,
+    "proposed_paid_lower": 0,
+    "refused": "MemoryError",
+    "scope": "actual selected finite head menu and physical gate endpoint bounds. Unvisited structure/head/precision offers, arbitrary categorical readouts and unseen data unresolved.",
+    "stream_bytes_cap": 8773632
+  }
+}
