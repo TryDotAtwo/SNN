@@ -1,0 +1,51 @@
+{
+  "scope": "one-use independent conditional answer evaluation only, frozen JDL1 in JQG2, compare frozen prior-only answer in JXL3, no model fit or further parameter selection",
+  "generator_commit": "066f73fc70bfaa92ed2476fd3c41b4951ad6e63a",
+  "models": {
+    "phase234_causal_query_library.private.bin": {
+      "sha256": "039c342b3aaf00448aa804952251c7c2b5b95f4941afb9b978ddd0d1e72f4906",
+      "bytes": 329
+    },
+    "phase194_local_joint_direct.private.bin": {
+      "sha256": "169f7b7d2d3aacc19987034aa63c39fd682aeb6202cbb1966fcb395ab3666fc9",
+      "bytes": 165
+    },
+    "phase194_local_joint_baseline.private.bin": {
+      "sha256": "4b6037f65f89d23c9f101b29e1c0025cafa56121273cf3625b05ad6e3ec671e5",
+      "bytes": 149
+    },
+    "phase190_structural_direct.py": {
+      "sha256": "3fa7187d71ee88560bcfe3dae5937373d28d5f9aa3a71f619891c58c12f5a96a",
+      "bytes": 4878
+    },
+    "raw_typed_answer.py": {
+      "sha256": "c071486aee87f94feaa0fad4162c300734af2bb6f61b73d01f69adac11dbd98d",
+      "bytes": 36301
+    },
+    "prontoqa_v1_source/run_experiment.py": {
+      "sha256": "a278cdb003ea3d7cd4aff2714ccef9959add836a6ce31968a00f16d12c65d434",
+      "bytes": 53022
+    }
+  },
+  "seeds": {
+    "1": 3615353133,
+    "2": 3257614208
+  },
+  "trials_per_hop": 500,
+  "argv": [
+    "--model-name",
+    "json",
+    "--model-size",
+    "unused",
+    "--ordering",
+    "random",
+    "--num-trials",
+    "500",
+    "--few-shot-examples",
+    "0",
+    "--ontology",
+    "fictional"
+  ],
+  "admission": "exact source/query pairs deduplicated against all earlier input-only and TRAIN/validation records, no label selection",
+  "metrics": "exact stopped answer NLL, all-string MAP accuracy, matched old no-feature prior, physical incremental answer code fee; never use evaluation inputs/answers for training or selection"
+}

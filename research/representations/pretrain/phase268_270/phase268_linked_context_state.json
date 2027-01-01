@@ -1,0 +1,214 @@
+{
+  "scope": "actual TRAIN linked contextual internal states and separate learned readout, full shared physical JQC2 pricing, one source scope by prior ordering, no all-family claim",
+  "geometry": {
+    "contexts": 1000,
+    "nodes": 46397,
+    "edges": 13438,
+    "ports": 53752,
+    "edge_arities": [
+      [
+        4,
+        13438
+      ]
+    ],
+    "namespaces": 1,
+    "rounds": 6,
+    "stable": true,
+    "color_counts": [
+      1,
+      45,
+      290,
+      604,
+      667,
+      670,
+      670
+    ],
+    "largest_color": 3093,
+    "reason": null
+  },
+  "desired_stats": [
+    {
+      "kind": "proper positive-answer mixed contrast",
+      "zero_fee_upper": 161.49366301298141
+    },
+    {
+      "kind": "proper negative-answer mixed contrast",
+      "zero_fee_upper": 498.9233582019806
+    },
+    {
+      "kind": "proper positive-answer mixed contrast",
+      "zero_fee_upper": 392.93629908561707
+    },
+    {
+      "kind": "proper negative-answer mixed contrast",
+      "zero_fee_upper": 172.68589174747467
+    },
+    {
+      "kind": "actual positive compatible contextual demand",
+      "zero_fee_upper": 297.2158102989197
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 350.3878290653229
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 534.0866146683693
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 533.8989627957344
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 539.4560281038284
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 539.4479557871819
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 540.053186416626
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 533.3010156750679
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 532.0782977938652
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 533.904412150383
+    }
+  ],
+  "chain": [
+    {
+      "depth": 0,
+      "residual": 1434.0,
+      "state_classes": 1,
+      "program_bytes": 46,
+      "raw_all_map_upper": 482.01861983537674
+    },
+    {
+      "depth": 1,
+      "residual": 1389.0,
+      "state_classes": 2,
+      "program_bytes": 56,
+      "raw_all_map_upper": 491.0993081331253
+    },
+    {
+      "depth": 2,
+      "residual": 1368.0,
+      "state_classes": 3,
+      "program_bytes": 77,
+      "raw_all_map_upper": 945.0884612798691
+    },
+    {
+      "depth": 3,
+      "residual": 1368.0,
+      "state_classes": 4,
+      "program_bytes": 100,
+      "raw_all_map_upper": 945.0884612798691
+    },
+    {
+      "depth": 4,
+      "residual": 1368.0,
+      "state_classes": 4,
+      "program_bytes": 132,
+      "raw_all_map_upper": 945.0884612798691
+    },
+    {
+      "depth": 5,
+      "residual": 1368.0,
+      "state_classes": 4,
+      "program_bytes": 168,
+      "raw_all_map_upper": 945.0884612798691
+    },
+    {
+      "depth": 6,
+      "residual": 1146.0,
+      "state_classes": 5,
+      "program_bytes": 213,
+      "raw_all_map_upper": 949.5169107317924
+    },
+    {
+      "depth": 7,
+      "residual": 1146.0,
+      "state_classes": 5,
+      "program_bytes": 259,
+      "raw_all_map_upper": 949.5169107317924
+    },
+    {
+      "depth": 8,
+      "residual": 1146.0,
+      "state_classes": 6,
+      "program_bytes": 283,
+      "raw_all_map_upper": 949.5169107317924
+    },
+    {
+      "depth": 9,
+      "residual": 1146.0,
+      "state_classes": 6,
+      "program_bytes": 314,
+      "raw_all_map_upper": 949.5169107317924
+    },
+    {
+      "depth": 10,
+      "residual": 1146.0,
+      "state_classes": 6,
+      "program_bytes": 360,
+      "raw_all_map_upper": 949.5169107317924
+    }
+  ],
+  "ctx_families": 1,
+  "proposed": 4,
+  "priced": 4,
+  "refused": 0,
+  "complete": true,
+  "reason": null,
+  "winner": false,
+  "best_paid_bits": null,
+  "offers": [
+    {
+      "depth": 1,
+      "cp_min_bytes": 396,
+      "upper_bits": -382.37395817041397,
+      "route": "perfect answer partition screen",
+      "offers": 0,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "depth": 2,
+      "cp_min_bytes": 414,
+      "upper_bits": -144.70080298185349,
+      "route": "perfect answer partition screen",
+      "offers": 0,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "depth": 6,
+      "cp_min_bytes": 550,
+      "upper_bits": -345.93850928545,
+      "route": "perfect answer partition screen",
+      "offers": 0,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "depth": 9,
+      "cp_min_bytes": 644,
+      "upper_bits": -1097.93850928545,
+      "route": "perfect answer partition screen",
+      "offers": 0,
+      "verified": false,
+      "reason": null
+    }
+  ],
+  "seconds": 64.03654661499604,
+  "peak_RSS_KiB": 101680
+}

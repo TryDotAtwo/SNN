@@ -1,0 +1,74 @@
+{
+  "scope": "FROZEN fresh conditional answer ONLY, exact all-string MAP, same embedded trained answer prior, no source selection or fit; do not reuse for training/model selection",
+  "frames": 1000,
+  "model_correct": 639,
+  "prior_correct": 494,
+  "model_accuracy": 0.639,
+  "prior_accuracy": 0.494,
+  "model_NLL_bits": [
+    858.8694665431976,
+    858.8715138435364
+  ],
+  "prior_NLL_bits": [
+    1005.0827400684357,
+    1005.08484852314
+  ],
+  "raw_gain_bits": [
+    146.21249449253082,
+    146.21431970596313
+  ],
+  "incremental_answer_cp_bits": 128,
+  "paid_gain_bits": [
+    18.212494492530823,
+    18.214319705963135
+  ],
+  "by_hop": [
+    {
+      "hop": "1",
+      "frames": 500,
+      "model_correct": 324,
+      "prior_correct": 232,
+      "model_accuracy": 0.648,
+      "prior_accuracy": 0.464,
+      "model_NLL_bits": [
+        437.01825404167175,
+        437.0192959308624
+      ],
+      "prior_NLL_bits": [
+        505.1413586139679,
+        505.14239406585693
+      ],
+      "raw_gain_bits": [
+        68.12269735336304,
+        68.1235990524292
+      ],
+      "duplicate_previous": 0,
+      "duplicate_internal": 0
+    },
+    {
+      "hop": "2",
+      "frames": 500,
+      "model_correct": 315,
+      "prior_correct": 262,
+      "model_accuracy": 0.63,
+      "prior_accuracy": 0.524,
+      "model_NLL_bits": [
+        421.8512125015259,
+        421.85221791267395
+      ],
+      "prior_NLL_bits": [
+        499.9413814544678,
+        499.942454457283
+      ],
+      "raw_gain_bits": [
+        78.08979713916779,
+        78.09072065353394
+      ],
+      "duplicate_previous": 0,
+      "duplicate_internal": 0
+    }
+  ],
+  "source_receipt_sha256": "82b74793a476bfd0bfb6447fe99be0eff5c36fed648eaa516e11bf5feda44063",
+  "seconds": 0.48998618600307964,
+  "peak_RSS_KiB": 37804
+}
