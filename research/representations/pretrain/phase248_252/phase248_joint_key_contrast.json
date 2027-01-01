@@ -1,0 +1,22 @@
+{
+  "scope": "actual TRAIN one same-map latent key family; raw final-answer centered contrast + observed demand births; perfect-answer all-rate upper before real class head; no accuracy claim/TEST",
+  "frames": 1000,
+  "recipe": 1,
+  "features": [
+    2,
+    2
+  ],
+  "raw_key_cells": 369,
+  "raw_answer_seed_cells": 34,
+  "proposed": 314,
+  "priced": 314,
+  "upper_excluded": 314,
+  "rate_excluded": 0,
+  "retained_for_real_joint_head": 0,
+  "max_retained_perfect_answer_paid_upper": null,
+  "max_raw_optimistic_paid_upper": -1014.1748437285423,
+  "complete": true,
+  "reason": null,
+  "seconds": 29.41316258799634,
+  "peak_RSS_KiB": 58964
+}

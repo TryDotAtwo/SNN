@@ -1,0 +1,27 @@
+{
+  "scope": "FROZEN independent prospective input-only JQG2 transfer, fixed code/weights, same old JML shadow from initial, no answer or fit; never reuse source for model selection",
+  "frames": 1000,
+  "raw_bytes": 317858,
+  "duplicate_previous_inputs_rejected": 0,
+  "internal_duplicate_rejected": 0,
+  "old_query_NLL_bits": [
+    9337.739669024944,
+    9337.741717517376
+  ],
+  "query_raw_gain_bits": [
+    3371.1530255675316,
+    3371.1551270484924
+  ],
+  "incremental_cp_bits": 1312,
+  "query_paid_gain_bits": [
+    2059.1530255675316,
+    2059.1551270484924
+  ],
+  "query_hit_frames_per_recipe": [
+    438,
+    434
+  ],
+  "source_receipt_sha256": "ede433b0c845b2361da4a3c5e0242d1d6911dcfb03a7ece440cf56d0bd7b8fce",
+  "seconds": 32.49266937300854,
+  "peak_RSS_KiB": 63492
+}

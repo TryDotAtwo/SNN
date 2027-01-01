@@ -1,0 +1,46 @@
+{
+  "scope": "new one-use prospective INPUT ONLY; fixed JQG2 and old JML; no answer score/fit, never future model selection on prospective input",
+  "generator_commit": "066f73fc70bfaa92ed2476fd3c41b4951ad6e63a",
+  "models": {
+    "phase234_causal_query_library.private.bin": {
+      "sha256": "039c342b3aaf00448aa804952251c7c2b5b95f4941afb9b978ddd0d1e72f4906",
+      "bytes": 329
+    },
+    "phase192_structured_local_local.private.bin": {
+      "sha256": "27f3f330ffef51187eb7c6ba3cee269eecd57eb0e6b0ee6f14720347530ba9af",
+      "bytes": 145
+    },
+    "phase166_joint_input_ppm.private.bin": {
+      "sha256": "917dd73e40b909d544f6deea306ccc7ed78da7ec08d3efcf62f4d51be4cd45a6",
+      "bytes": 18
+    },
+    "phase170_ppm_byte.cpp": {
+      "sha256": "6ef16faa686e827c362d0a498ef5c55db6ac6ed08ac4339d275f8bd1a8d3cae5",
+      "bytes": 3190
+    },
+    "role_capture_prefix.py": {
+      "sha256": "7cd1fee695e7e2aadd86f5ed0b611ebd334885d3223be2ad99f5ad2b06f2d9bb",
+      "bytes": 20608
+    },
+    "jml_field_mass.py": {
+      "sha256": "7127c69bcc8aeb274bcf67cee2c2dab7c44cab24716109d51876a4e2d5ea2f85",
+      "bytes": 2184
+    },
+    "causal_join_emitter.py": {
+      "sha256": "6a16cc664d119ee0b3d0a7f68599f050c58fd624e6c158ba5c9968f4a793cd99",
+      "bytes": 24146
+    },
+    "phase234_query_library.py": {
+      "sha256": "7a418cdbfee88b7c7ed468cd4ab285a2ec85a122399dd246cb52d4e2733a1f2c",
+      "bytes": 6200
+    }
+  },
+  "seeds": {
+    "1": 643115468,
+    "2": 1696989303
+  },
+  "trials_per_hop": 500,
+  "ordering": "round-robin trial ID; remove exact input duplicates against previous TRAIN/input validation and phase195 input-only, no label/score selection",
+  "evaluation": "absolute same frozen JML raw query target with online shadow adaptation from initial PPM+role law; fixed two-recipe JQG2 prior source witnesses and integer weights; full incremental CP and raw query NLL. No answer extraction or use to train.",
+  "max_frames": 1000
+}

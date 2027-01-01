@@ -1,0 +1,16 @@
+{
+  "scope": "code and actual native binary hashes only; no raw input/answer bytes",
+  "generator_commit": "066f73fc70bfaa92ed2476fd3c41b4951ad6e63a",
+  "sha256": {
+    "phase252_query_transfer_freeze.py": "a576fcc2deef2d8e457a86f4f51e0ecc9a56cbb0d57759bdc1c3411c161b7fa3",
+    "phase252_query_transfer_eval.py": "06f50d47d5fbb84f3815a2c45419c67de2c5f9705f8dd250cf299810c398637a",
+    "phase170_ppm_byte": "4e7b7a23ddf8da44c02762ac8723190937503806997adf5191ae7ead44b5e4e7",
+    "prontoqa_v1_source/run_experiment.py": "a278cdb003ea3d7cd4aff2714ccef9959add836a6ce31968a00f16d12c65d434",
+    "prontoqa_v1_source/fol.py": "fc87fd0ac16ddd4fe870a1b2ba357ee0dd896cb934d7d9e1c4512989ed592e71",
+    "prontoqa_v1_source/proof.py": "e155aba06cf3ef05a103475397a572bc43fa40d020eae42610282a3564d94a74",
+    "prontoqa_v1_source/syntax.py": "b30f20a75c9f8372812fc05ae1c261d227027000245c8011aa13963ccd633c8c",
+    "prontoqa_v1_source/theory.py": "76225400489bd781d9fdc7cd73411c863a75e56c7959a3cc15e59e43df7fd22a",
+    "prontoqa_v1_source/prompt.py": "a894355ef87024fab78d3632233f12af92bce8277f93039a0c8ecb4ec6650ea6",
+    "prontoqa_v1_source/bad_patterns.txt": "b170a554ac183ca31d5d46b111a03ee898247ea84e8e19a6a02d81e562961e3f"
+  }
+}

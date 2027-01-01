@@ -1,0 +1,493 @@
+{
+  "scope": "actual TRAIN all 32 source feature pairs, mandatory same-cell equality blocks and optional chord relaxed per frame; arbitrary class map and ideal answer, one shared merged JQG2 rate original empty fallback, conservative full physical code lower; no TEST",
+  "frames": 1000,
+  "expected_frames": 1000,
+  "feature_families": 32,
+  "expected": 32,
+  "complete": true,
+  "reason": null,
+  "families": [
+    {
+      "recipe": 0,
+      "features": [
+        0,
+        0
+      ],
+      "summed_actual_cells": 7620,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1624.5876305103302,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        0,
+        1
+      ],
+      "summed_actual_cells": 7620,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1624.5876305103302,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        0,
+        2
+      ],
+      "summed_actual_cells": 7720,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1653.1798512339592,
+      "physical_min_fee_bits": 272.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        0,
+        7
+      ],
+      "summed_actual_cells": 6506,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1543.4064998030663,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        1,
+        0
+      ],
+      "summed_actual_cells": 7620,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1608.5876305103302,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        1,
+        1
+      ],
+      "summed_actual_cells": 7620,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1608.5876305103302,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        1,
+        2
+      ],
+      "summed_actual_cells": 7720,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1637.1798512339592,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        1,
+        7
+      ],
+      "summed_actual_cells": 6506,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1527.4064998030663,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        2,
+        0
+      ],
+      "summed_actual_cells": 7620,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1608.5876305103302,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        2,
+        1
+      ],
+      "summed_actual_cells": 7620,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1608.5876305103302,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        2,
+        2
+      ],
+      "summed_actual_cells": 7684,
+      "mandatory_active_frames": 36,
+      "perfect_joint_all_class_paid_upper": 1559.668462753296,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        2,
+        7
+      ],
+      "summed_actual_cells": 6506,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1527.4064998030663,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        7,
+        0
+      ],
+      "summed_actual_cells": 7620,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1608.5876305103302,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        7,
+        1
+      ],
+      "summed_actual_cells": 7620,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1608.5876305103302,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        7,
+        2
+      ],
+      "summed_actual_cells": 7720,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1637.1798512339592,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 0,
+      "features": [
+        7,
+        7
+      ],
+      "summed_actual_cells": 6496,
+      "mandatory_active_frames": 10,
+      "perfect_joint_all_class_paid_upper": 1521.161823451519,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 24,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        0,
+        0
+      ],
+      "summed_actual_cells": 8176,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1707.2031176686287,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        0,
+        1
+      ],
+      "summed_actual_cells": 8176,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1707.2031176686287,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        0,
+        2
+      ],
+      "summed_actual_cells": 8230,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1725.167042016983,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        0,
+        7
+      ],
+      "summed_actual_cells": 6713,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1624.8928975462914,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        0
+      ],
+      "summed_actual_cells": 8176,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1723.2031176686287,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        1
+      ],
+      "summed_actual_cells": 8176,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1723.2031176686287,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "summed_actual_cells": 8230,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1741.167042016983,
+      "physical_min_fee_bits": 272.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        7
+      ],
+      "summed_actual_cells": 6713,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1640.8928975462914,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        2,
+        0
+      ],
+      "summed_actual_cells": 8176,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1707.2031176686287,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        2,
+        1
+      ],
+      "summed_actual_cells": 8176,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1707.2031176686287,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        2,
+        2
+      ],
+      "summed_actual_cells": 8203,
+      "mandatory_active_frames": 27,
+      "perfect_joint_all_class_paid_upper": 1709.0084890127182,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        2,
+        7
+      ],
+      "summed_actual_cells": 6713,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1624.8928975462914,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        7,
+        0
+      ],
+      "summed_actual_cells": 8176,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1707.2031176686287,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        7,
+        1
+      ],
+      "summed_actual_cells": 8176,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1707.2031176686287,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        7,
+        2
+      ],
+      "summed_actual_cells": 8230,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1725.167042016983,
+      "physical_min_fee_bits": 288.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "directed score grid resolution"
+      }
+    },
+    {
+      "recipe": 1,
+      "features": [
+        7,
+        7
+      ],
+      "summed_actual_cells": 6713,
+      "mandatory_active_frames": 0,
+      "perfect_joint_all_class_paid_upper": 1624.8928975462914,
+      "physical_min_fee_bits": 304.0,
+      "refined": {
+        "iterations": 25,
+        "reason": "derivative interval includes optimum"
+      }
+    }
+  ],
+  "seconds": 60.49981818100787,
+  "peak_RSS_KiB": 58724
+}

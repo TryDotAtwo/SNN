@@ -1,0 +1,31 @@
+{
+  "scope": "actual TRAIN prior studied structural latent key map family (reuse after full all-map bound); merged JQG2 original-old empty fallback, joint all-rate class-conditioned head+gate, same strongest direct control; no TEST",
+  "recipe": 1,
+  "features": [
+    2,
+    2
+  ],
+  "frames": 1000,
+  "raw_all_class_upper": 2150.5637786984444,
+  "transform_offers": 177,
+  "acquisition_complete": true,
+  "acquisition_reason": null,
+  "acquire_stats": {
+    "positive_hyperedges": 312,
+    "common_subsymbols": 1565
+  },
+  "priced_transform_offers": 177,
+  "source_partitions": 61,
+  "partition_complete": true,
+  "partition_reason": null,
+  "fitted_partitions": 1,
+  "neutral_all_rate_excluded": 0,
+  "unresolved_or_open": 1,
+  "fit_complete": false,
+  "fit_reason": "work/deadline",
+  "max_joint_paid_upper_bits": 261.9314099550247,
+  "verified_replays": 0,
+  "winner": false,
+  "seconds": 266.05523570999503,
+  "peak_RSS_KiB": 68144
+}
