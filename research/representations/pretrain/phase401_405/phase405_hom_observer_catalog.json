@@ -1,0 +1,40 @@
+{
+  "scope": "actual TRAIN pretarget anonymous rooted full typed primitive graph; all positive equality CQ/positive Datalog support equivalence; no inequality/count/raw witness semantics",
+  "frames": 1000,
+  "expected": 1000,
+  "complete": true,
+  "reason": null,
+  "physical_routes": 37,
+  "full_relation_shapes": 15,
+  "latest_anchor_routes": 22,
+  "observed_full_rows": 14498,
+  "geometry": {
+    "contexts": 1000,
+    "classes": 982,
+    "unknown_unique": 0,
+    "comparisons": 68,
+    "removed_vertices": 0,
+    "complete": true,
+    "scope": "all positive equality CQ/Datalog support observer class oracle, no count/raw renderer/fingerprint claim"
+  },
+  "named": {
+    "named_work": 3380278,
+    "peak_vector_cells": 239389,
+    "live_vector_cells": 0
+  },
+  "seconds": 1.9378972329996031,
+  "RSS_KiB": 44084,
+  "observed_classes": 982,
+  "mixed_response_classes": 1,
+  "mixed_response_events": 2,
+  "max_class_size": 3,
+  "baseline_NLL_bits": [
+    1095.575174331665,
+    1095.5773038864136
+  ],
+  "free_pure_static_head_NLL_bits": [
+    2.0,
+    2.0
+  ],
+  "free_pure_static_raw_gain_upper": 1093.5773038864136
+}

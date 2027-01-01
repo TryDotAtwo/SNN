@@ -1,0 +1,32 @@
+{
+  "scope": "Fresh TRAIN-only raw continuation source for generic ordered field model. Inherited previously input-only representation allowed as an explicitly priced comparator or transfer prior; learner sees ordered raw field bytes with causal boundary/phase, not semantic field names or gold logical operations. Last response is ordinary observed training text and cannot enter causal features before observed. No proof, expected labels, semantic generator rules, or old/fresh frozen test access. Prior Phase397 validation embargo. No evaluation generated in this step. Exact prefix duplicate exclusion only, no target-based screening, fixed round-robin h1/h2 original trial IDs. Future validation prospective freeze separately; response full raw likelihood/STOP and independent correctness/paired controls, no tuning. Same strongest direct/no-operation controls and full code/state/compute tariff.",
+  "generator_commit": "066f73fc70bfaa92ed2476fd3c41b4951ad6e63a",
+  "seed_tag": "RAW_CONTINUATION_TRAIN_20270101",
+  "seeds": {
+    "1": 2711204114,
+    "2": 2449812088
+  },
+  "argv": [
+    "--model-name",
+    "json",
+    "--model-size",
+    "dummy",
+    "--few-shot-examples",
+    "0",
+    "--ordering",
+    "random",
+    "--ontology",
+    "fictional",
+    "--num-trials",
+    "500",
+    "--repetitions-per-test",
+    "1"
+  ],
+  "hop_cli": [
+    1,
+    2
+  ],
+  "acquisition_sha256": "3e0ace91f0eebd3df9e7ad382f7e2279f30c33871263477dd8a3bac9b36fec6b",
+  "prior_branch": "f739e640d33153502f6ba709dad58f0f58e3ce24",
+  "train_only": true
+}

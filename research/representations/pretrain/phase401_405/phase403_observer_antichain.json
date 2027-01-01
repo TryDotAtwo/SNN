@@ -1,0 +1,25 @@
+{
+  "scope": "actual full prior raw-graph nonempty arbitrary-route path reachability antichain; no target used in geometry, finite positive operation support, no semantic truth",
+  "frames": 1000,
+  "expected": 1000,
+  "complete": true,
+  "reason": null,
+  "anchor_pair_columns": 472,
+  "physical_routes": 70,
+  "max_antichain": 240,
+  "stats": {
+    "edge_occurrences": 94280,
+    "blocks": 14498,
+    "mentions": 35602,
+    "vertex_anchor_runs": 12513,
+    "anchor_pair_events": 243330,
+    "reachable_events": 109540
+  },
+  "seconds": 9.830238002999977,
+  "named": {
+    "named_work": 49057346,
+    "peak_vector_cells": 2004723,
+    "live_vector_cells": 2004723
+  },
+  "RSS_KiB": 45964
+}

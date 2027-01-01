@@ -1,0 +1,351 @@
+{
+  "scope": "all offered observed past-input root-role raw continuation feature families TRAIN, full proper raw field conditional donor model with old reserve; finite positive graph observer roster, no answer semantics or frozen evaluation",
+  "frames": 1000,
+  "geometry": {
+    "prior_blocks_mentions": 27394,
+    "prior_relation_occurrences": 53186,
+    "frames": 1000
+  },
+  "visits": {
+    "direct_edge_visits": 22317,
+    "two_edge_visits": 61801,
+    "detached_pairs": 761670
+  },
+  "offered_features": 2252,
+  "evaluated_features": 2252,
+  "complete": true,
+  "reason": null,
+  "unique_observed_partitions": 256,
+  "mode_counts": {
+    "0": 12,
+    "1": 12,
+    "2": 2,
+    "3": 66,
+    "4": 66,
+    "5": 22,
+    "6": 82,
+    "7": 322,
+    "8": 1668
+  },
+  "mode_best": [
+    {
+      "mode": 0,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 16,
+      "additional_state_bytes": 15,
+      "paid": [
+        -240.61786592006683,
+        -240.61658769845963
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 0
+    },
+    {
+      "mode": 1,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 16,
+      "additional_state_bytes": 15,
+      "paid": [
+        -240.61786592006683,
+        -240.61658769845963
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 1000
+    },
+    {
+      "mode": 2,
+      "raw_gain": [
+        -119.23625737428665,
+        -119.23555797338486
+      ],
+      "cp_bytes": 10,
+      "additional_state_bytes": 18319,
+      "paid": [
+        -146751.2362573743,
+        -146751.23555797338
+      ],
+      "states": 476,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 0
+    },
+    {
+      "mode": 3,
+      "raw_gain": [
+        -19.302351474761963,
+        -19.30086725950241
+      ],
+      "cp_bytes": 24,
+      "additional_state_bytes": 120,
+      "paid": [
+        -1171.302351474762,
+        -1171.3008672595024
+      ],
+      "states": 9,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 0
+    },
+    {
+      "mode": 4,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 24,
+      "additional_state_bytes": 15,
+      "paid": [
+        -304.61786592006683,
+        -304.6165876984596
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 0
+    },
+    {
+      "mode": 5,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 18,
+      "additional_state_bytes": 15,
+      "paid": [
+        -256.61786592006683,
+        -256.6165876984596
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 1000
+    },
+    {
+      "mode": 6,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 34,
+      "additional_state_bytes": 15,
+      "paid": [
+        -384.61786592006683,
+        -384.6165876984596
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 1000
+    },
+    {
+      "mode": 7,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 44,
+      "additional_state_bytes": 15,
+      "paid": [
+        -464.61786592006683,
+        -464.6165876984596
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 1000
+    },
+    {
+      "mode": 8,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 44,
+      "additional_state_bytes": 15,
+      "paid": [
+        -464.61786592006683,
+        -464.6165876984596
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 1000
+    }
+  ],
+  "raw_best": [
+    {
+      "mode": 0,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 16,
+      "additional_state_bytes": 15,
+      "paid": [
+        -240.61786592006683,
+        -240.61658769845963
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 0
+    },
+    {
+      "mode": 1,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 16,
+      "additional_state_bytes": 15,
+      "paid": [
+        -240.61786592006683,
+        -240.61658769845963
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 1000
+    },
+    {
+      "mode": 2,
+      "raw_gain": [
+        0.0,
+        0.0
+      ],
+      "cp_bytes": 10,
+      "additional_state_bytes": 297993,
+      "paid": [
+        -2384024.0,
+        -2384024.0
+      ],
+      "states": 1000,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 0
+    },
+    {
+      "mode": 3,
+      "raw_gain": [
+        2.973384916782379,
+        2.974481165409088
+      ],
+      "cp_bytes": 24,
+      "additional_state_bytes": 2419,
+      "paid": [
+        -19541.026615083218,
+        -19541.02551883459
+      ],
+      "states": 188,
+      "positive_observer_count": 189,
+      "ordinary_nonmissing": 189,
+      "positive_integer_count": 0
+    },
+    {
+      "mode": 4,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 24,
+      "additional_state_bytes": 15,
+      "paid": [
+        -304.61786592006683,
+        -304.6165876984596
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 0
+    },
+    {
+      "mode": 5,
+      "raw_gain": [
+        7.3821340799331665,
+        7.383412301540375
+      ],
+      "cp_bytes": 18,
+      "additional_state_bytes": 15,
+      "paid": [
+        -256.61786592006683,
+        -256.6165876984596
+      ],
+      "states": 1,
+      "positive_observer_count": 1000,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 1000
+    },
+    {
+      "mode": 6,
+      "raw_gain": [
+        45.274420857429504,
+        45.27586126327515
+      ],
+      "cp_bytes": 34,
+      "additional_state_bytes": 28,
+      "paid": [
+        -450.7255791425705,
+        -450.72413873672485
+      ],
+      "states": 3,
+      "positive_observer_count": 44,
+      "ordinary_nonmissing": 953,
+      "positive_integer_count": 44
+    },
+    {
+      "mode": 7,
+      "raw_gain": [
+        48.92401838302612,
+        48.925461530685425
+      ],
+      "cp_bytes": 44,
+      "additional_state_bytes": 21,
+      "paid": [
+        -471.0759816169739,
+        -471.0745384693146
+      ],
+      "states": 2,
+      "positive_observer_count": 44,
+      "ordinary_nonmissing": 1000,
+      "positive_integer_count": 44
+    },
+    {
+      "mode": 8,
+      "raw_gain": [
+        22.439725816249847,
+        22.44116085767746
+      ],
+      "cp_bytes": 44,
+      "additional_state_bytes": 34,
+      "paid": [
+        -601.5602741837502,
+        -601.5588391423225
+      ],
+      "states": 4,
+      "positive_observer_count": 20,
+      "ordinary_nonmissing": 857,
+      "positive_integer_count": 20
+    }
+  ],
+  "baseline_output_distinct": 2,
+  "old_output_state_bytes": 16,
+  "score_cache": {
+    "hits": 123711,
+    "misses": 132289,
+    "maxsize": null,
+    "currsize": 132289
+  },
+  "seconds": 5.121443336000084,
+  "geometry_seconds": 1.645302034999986,
+  "peak_RSS_KiB": 110628
+}

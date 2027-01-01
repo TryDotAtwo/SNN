@@ -1,0 +1,44 @@
+{
+  "scope": "actual source arbitrary route-subset AND shared positive old/count ticket upper: grant per-event arbitrary coarsening of complete prior universal signature classes and free local rates; pure static head entropy separately scoped; actual minimal witness births fixed unit only; new representations/learned arbitrary renderer not excluded",
+  "frames": 1000,
+  "anchor_pairs": 472,
+  "processed_pairs": 472,
+  "complete": true,
+  "reason": null,
+  "all_subsets_excluded_pairs": 365,
+  "all_subsets_open_pairs": 107,
+  "max_free_paid_upper": 491.29712426662445,
+  "max_free_raw_upper": 883.2971242666245,
+  "max_partition_classes": 184,
+  "max_upper_min_fee": 392,
+  "pure_static_head_excluded_pairs": 472,
+  "max_pure_static_paid_upper": -17.503529846668243,
+  "max_pure_static_raw_upper": 374.49647015333176,
+  "point_fee_pruned": 56635,
+  "source_old_NLL_bits": [
+    1095.575174331665,
+    1095.5773038864136
+  ],
+  "unique_support_masks": 25390,
+  "minimal_offer_count": 56635,
+  "positive_paid_minimal": 0,
+  "raw_best": {
+    "raw_gain": [
+      131.3832157254219,
+      131.38486969470978
+    ],
+    "min_code_bits": 984,
+    "positive_events": 116,
+    "present_events": 1000,
+    "selected_routes": 6
+  },
+  "paid_best": null,
+  "score_cache": {
+    "hits": 51487,
+    "misses": 5148,
+    "maxsize": null,
+    "currsize": 5148
+  },
+  "seconds": 61.81862152999929,
+  "RSS_KiB": 649256
+}
