@@ -1,0 +1,56 @@
+{
+  "scope": "actual authorized structured source union identity donor arbitrary independent-hole role-relaxed support upper, fixed birth atoms/form residual/renderer/shared positive gate, only pre-CP conditional bound under at least stated reference fee",
+  "mode": "coarse",
+  "complete": true,
+  "events": 13438,
+  "expected": 13438,
+  "reason": null,
+  "geometry": {
+    "events": 13438,
+    "commits": 13438,
+    "prior_donors": 12438,
+    "atoms_born": 48091,
+    "atom_occurrences": 281507,
+    "coarse_form_checks": 72813,
+    "exact_pair_checks": 0,
+    "active": 12438,
+    "inactive": 1000,
+    "proved_absent": 12194,
+    "possible": 244,
+    "unknown": 0,
+    "direct": 0,
+    "coarse_rejected": 12194,
+    "exact_rejected": 0,
+    "peak_form_geometries": 18,
+    "peak_identity_geometries": 18,
+    "scope": "same actual causal CSF donor dictionary/renderer; any ordered nonoverlap hole role/arity, no arbitrary new renderer",
+    "mode": "coarse",
+    "live": true,
+    "named": {
+      "named_work": 109794173,
+      "peak_vector_cells": 14413,
+      "live_vector_cells": 259
+    }
+  },
+  "observations": {
+    "active": 12438,
+    "supported": 244,
+    "active_unsupported": 12194,
+    "unknown": 0,
+    "frames": 1000
+  },
+  "upper": {
+    "min_physical_fee_bits": 184,
+    "free_event_raw_upper_bits": 2748.0356256365776,
+    "all_shared_rate_raw_upper_bits": 1026.6566968560219,
+    "all_shared_rate_active_paid_upper_bits": 842.6566968560219,
+    "excluded_active_family": false
+  },
+  "limits": {
+    "named_work": 109794173,
+    "peak_vector_cells": 14413,
+    "live_vector_cells": 0
+  },
+  "seconds": 20.832641569999396,
+  "peak_RSS_KiB": 47124
+}
