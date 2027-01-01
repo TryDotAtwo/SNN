@@ -1,0 +1,13 @@
+{
+  "scope": "new frozen validation raw fields only, no target-based selection, no prior frozen suite access",
+  "candidate_frames": 1000,
+  "retained": 1000,
+  "exact_train_prefix_overlap": 0,
+  "within_new_prefix_duplicates": 0,
+  "raw_bytes": 331515,
+  "input_sha256": "f9873d816ce5992bc63cfcb8b24015eba087428b15b85cdac41e468dad0fde78",
+  "generator_output_sha256": {
+    "1": "02a237937d88499c347f790981cda7de8fd2b208458cdadbe1be063613ff53fd",
+    "2": "d43d87d4fbe33d985ce38f8c4aaf4d0c3e9ae80e28ed7bc55970b7a6376f9c96"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "scope": "fresh frozen independent raw ordered field input+observed response NLL only; exact same full trained state per frame, same direct raw donor, learned frame-local gates vs same gate field-reset ablation. No answer correctness or GPU claim",
+  "frames": 1000,
+  "expected": 1000,
+  "complete": true,
+  "symbols": 334515,
+  "raw_bytes": 331515,
+  "gate_code_bytes": 167,
+  "phases": [
+    {
+      "base_NLL": [
+        156873.77416616678,
+        156873.77620744705
+      ],
+      "learned_raw_gain": [
+        1222.307514846325,
+        1222.34824603796
+      ],
+      "learned_NLL": [
+        155651.42592012882,
+        155651.46869260073
+      ],
+      "field_reset_raw_gain": [
+        1222.307514846325,
+        1222.34824603796
+      ],
+      "learned_vs_field_reset": [
+        -0.040731191635131836,
+        0.040731191635131836
+      ]
+    },
+    {
+      "base_NLL": [
+        19559.45553779602,
+        19559.45755159855
+      ],
+      "learned_raw_gain": [
+        1181.1130542755127,
+        1181.115028977394
+      ],
+      "learned_NLL": [
+        18378.340508818626,
+        18378.344497323036
+      ],
+      "field_reset_raw_gain": [
+        0.0,
+        0.0
+      ],
+      "learned_vs_field_reset": [
+        1181.1130542755127,
+        1181.115028977394
+      ]
+    },
+    {
+      "base_NLL": [
+        1001.63574385643,
+        1001.637819647789
+      ],
+      "learned_raw_gain": [
+        0.0,
+        0.0
+      ],
+      "learned_NLL": [
+        1001.63574385643,
+        1001.637819647789
+      ],
+      "field_reset_raw_gain": [
+        0.0,
+        0.0
+      ],
+      "learned_vs_field_reset": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "whole": {
+    "base_NLL": [
+      177434.86544781923,
+      177434.8715786934
+    ],
+    "learned_raw_gain": [
+      2403.4205691218376,
+      2403.463275015354
+    ],
+    "learned_NLL": [
+      175031.40217280388,
+      175031.45100957155
+    ],
+    "field_reset_raw_gain": [
+      1222.307514846325,
+      1222.34824603796
+    ],
+    "learned_vs_field_reset": [
+      1181.0723230838776,
+      1181.1557601690292
+    ],
+    "paid_gain_after_entire_gate_code": [
+      1067.4205691218376,
+      1067.4632750153542
+    ]
+  },
+  "paired_sign": {
+    "gate_better_base": 913,
+    "base_better_gate": 87,
+    "gate_base_equal_or_unresolved": 0,
+    "frame_cache_better_field_cache": 564,
+    "field_cache_better_frame_cache": 133,
+    "frame_field_equal_or_unresolved": 303
+  },
+  "seconds": 41.36722444800034,
+  "RSS_KiB": 30508
+}
