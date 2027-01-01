@@ -15,6 +15,7 @@ FIELDS=("mu","sd","y0","ys","centre","controller","inp","law","recurrent","head"
 TASKS="image series forecast speech separation memory anomaly control symbol events".split()
 
 class Ensemble:
+    hierarchy_service=True
     def __init__(self,experts,upper,controller,period,width,link,mode):
         self.experts=list(experts)
         self.upper=upper

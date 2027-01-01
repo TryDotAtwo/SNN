@@ -109,6 +109,14 @@ class Hierarchy:
             if p.end:self.result[:]=y
             else:self.result[:,start:stop]=y
 
+    def state_transfer(self):
+        # Logical lower checkpoint bytes, not measured DRAM traffic.
+        boundaries=(self.bank.p.t if self.bank.roll else len(self.schedule))-1
+        return 2*boundaries*self.bank.saved.nbytes if boundaries else 0
+
+    def predict(self,x):
+        return self(x).get()
+
     def capture(self):
         # Keep the graph's temporary allocations in a private pool. No other
         # allocations may use it after capture. One instance per concurrent stream.

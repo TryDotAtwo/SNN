@@ -29,6 +29,8 @@ def shortlist(name):
     return choices
 
 def prepare(ds,model,w,b,world,calls):
+    if getattr(model,"hierarchy_service",False):
+        return model.bind(b,world)
     if w is None:
         svc=model.prepare(b,world,remaining=calls)
         if svc.path!="resident":raise ValueError("unexpected fallback "+svc.reason)
@@ -37,7 +39,8 @@ def prepare(ds,model,w,b,world,calls):
         svc.raw.fill(0);svc.capture()
     return svc
 
-def profile(ds,models,b,live,test,finish,betas=None):
+def profile(ds,models,b,live,test,finish,betas=None,*,reference=BASE):
+    if reference not in models:raise ValueError("missing timing reference")
     u,v=(ds.n,len(ds.d["x"])) if test else (ds.cut,ds.n)
     n=v-u;count=math.ceil(n/b)
     world=ds.world if live else None
@@ -66,12 +69,14 @@ def profile(ds,models,b,live,test,finish,betas=None):
     out={}
     for k,z in pred.items():
         if not np.isfinite(z).all():raise ArithmeticError("endpoint")
+        metrics={}
         if live and ds.name=="symbol":loss=beta=None
         else:
             # In closed control and forecasting only the trajectory metric is used.
-            _,loss,beta=tasks3.evaluate_split(ds.name,ds.d,u,v,z,z if live else None,
+            metrics,loss,beta=tasks3.evaluate_split(ds.name,ds.d,u,v,z,z if live else None,
                 None if betas is None else betas[k])
-        a=times[k];r=a/times[BASE]
+        if live:metrics.pop("teacher_mse",None)
+        a=times[k];r=a/times[reference]
         # Exact sensitivity of the sign of the median when one request is removed.
         sorted_r=np.sort(r)
         omit=[float(np.median(sorted_r[:-1])),float(np.median(sorted_r[1:]))] if count>1 else None
@@ -79,9 +84,17 @@ def profile(ds,models,b,live,test,finish,betas=None):
             mean_us=float(a.mean()/1000),median_us=float(np.median(a)/1000),
             ratio=float(np.median(r)),omit_one=omit,elapsed_s=float(a.sum()/1e9),
             earlier_or_equal=int((r<=1.).sum()))
+        if getattr(models[k][0],"hierarchy_service",False):
+            svc=bound[k]
+            out[k].update(metrics=metrics,lower=svc.bank.profile,
+                          workspace_pool_bytes=svc.pool.total_bytes(),
+                          state_exchange_bytes=svc.state_transfer(),
+                          period=models[k][0].period,hidden=svc.model.h,
+                          upper_threads=svc.model.cta(b)[1][0],
+                          lower_cells=1984*svc.bank.n)
     return out,pred
 
-def measure(ds,models,test,finish,valid=None):
+def measure(ds,models,test,finish,valid=None,*,reference=BASE):
     result={}
     for live in ([False,True] if ds.name=="symbol" else [bool(ds.world)]):
         mode="generate" if live and ds.name=="symbol" else "quality"
@@ -89,7 +102,7 @@ def measure(ds,models,test,finish,valid=None):
         for b in sorted({1,ds.q.batch}):
             slot=mode+"_"+str(b)
             beta={k:v["beta"] for k,v in valid[slot].items()} if valid else None
-            stats,pred=profile(ds,models,b,live,test,finish,beta)
+            stats,pred=profile(ds,models,b,live,test,finish,beta,reference=reference)
             result[slot]=stats
             if first is None:first=pred
             else:
