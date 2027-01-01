@@ -1,0 +1,144 @@
+{
+  "actual_AS_limit": 4175609856,
+  "actual_full_source_epochs": 4,
+  "all_in_seconds": 1200.2133196710056,
+  "cache_capacity": 0,
+  "cp_bytes": 226873,
+  "cp_cap": 230984,
+  "cp_sha256": "304041462337ace9cf9f1c0c64546fc4e3846cfd7861bc31b7c72beb41468eb4",
+  "fit_seconds_contract": 1200.0,
+  "full_fit": {
+    "actual_exposure": {
+      "padded_inputs": 60983424,
+      "steps": 3724,
+      "targets": 54434298
+    },
+    "completed_epochs": 4,
+    "epochs": [
+      {
+        "epoch": 1,
+        "online_NLL_bits_FP": 46173559.78286246,
+        "online_bpb_FP": 4.230344982715051,
+        "padded_model_inputs": 12400480,
+        "seconds_including_encode": 194.64001224099775,
+        "steps": 757,
+        "targets": 10914845
+      },
+      {
+        "epoch": 2,
+        "online_NLL_bits_FP": 35481497.91534562,
+        "online_bpb_FP": 3.2507560038961265,
+        "padded_model_inputs": 12281056,
+        "seconds_including_encode": 309.13212443099474,
+        "steps": 750,
+        "targets": 10914845
+      },
+      {
+        "epoch": 3,
+        "online_NLL_bits_FP": 32321148.815804504,
+        "online_bpb_FP": 2.961210059859256,
+        "padded_model_inputs": 13000704,
+        "seconds_including_encode": 265.8762745060085,
+        "steps": 794,
+        "targets": 10914845
+      },
+      {
+        "epoch": 4,
+        "online_NLL_bits_FP": 30407798.243396275,
+        "online_bpb_FP": 2.7859120531163084,
+        "padded_model_inputs": 12307520,
+        "seconds_including_encode": 253.0753546719934,
+        "steps": 752,
+        "targets": 10914845
+      }
+    ],
+    "optimizer": "PyTorch AdamW default, mean raw-byte CE, state retained/detached across actual truncation",
+    "seconds": 1193.2115837500023,
+    "status": "partial: Refused: source/evaluation deadline"
+  },
+  "lambda_": 0.0,
+  "layers": 2,
+  "params": 113420,
+  "peak_rss_kib": 500664,
+  "prior_same_source_directed_display": {
+    "DGR_CP_bytes": 231010,
+    "DGR_raw_gain_bits_display": [
+      1165.831669780782,
+      1165.831669780786
+    ],
+    "FNG_CP_bytes": 230984,
+    "FNG_NLL_bits_interval": [
+      21717664.41121304,
+      21717665.0617885
+    ],
+    "ICP_CP_bytes": 231030,
+    "ICP_NLL_bits_display": [
+      21716204.816468567,
+      21716205.796698608
+    ],
+    "ICP_additional_raw_gain_bits_interval": [
+      293.43342011008644,
+      293.76307469126186
+    ],
+    "ICP_bpb_display": [
+      1.9896026756649834,
+      1.9896027654720345
+    ]
+  },
+  "roundtrip": "verified actual selected CP",
+  "scope": "actual raw source two-layer tied byte LSTM, from scratch, fixed physical FP16 cap, optional out-of-split continuous cache selection; numerical FP, no unseen data",
+  "score": {
+    "actual_as_limit": 4175609856,
+    "block": 512,
+    "cp_bytes": 226873,
+    "cp_sha256": "304041462337ace9cf9f1c0c64546fc4e3846cfd7861bc31b7c72beb41468eb4",
+    "docs_completed": 629,
+    "elapsed_seconds_before_finalization": 244.06541005799954,
+    "model_targets": 10914845,
+    "numerical_NLL_bits": 31175661.978236623,
+    "numerical_bpb": 2.8562624552374882,
+    "peak_rss_kib": 361408,
+    "reader_stats": {
+      "model_calls": 21635,
+      "model_inputs": 10914845
+    },
+    "scope": "actual decoded BRM1 numerical source likelihood; no heldout, no certified FP rounding",
+    "seconds_contract": 1200.0,
+    "source": {
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256_le64": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642",
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+    },
+    "status": "complete",
+    "system_seconds": 51.490785,
+    "threads": 2,
+    "user_seconds": 431.14507,
+    "wall_deadline_exceeded": false,
+    "width": 76
+  },
+  "seconds_contract": 1200.0,
+  "seed": 0,
+  "soft_deadline_overrun": 0.21334034101164434,
+  "source": {
+    "bytes": 10914845,
+    "docs": 629,
+    "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+  },
+  "source_protocol": {
+    "batch": 32,
+    "cache_bytes": 0,
+    "calibration_bytes": 0,
+    "epoch_stop": "actual source wall; last complete CP, discarded partial work exposed",
+    "eval_block": 512,
+    "max_epochs": null,
+    "threads": 2,
+    "unroll": 512,
+    "workspace_bytes": 0
+  },
+  "status": "full-source frozen complete-epoch CP",
+  "system_seconds": 604.798147,
+  "theta": 0.0,
+  "user_seconds": 1753.813905,
+  "width": 76
+}
