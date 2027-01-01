@@ -22,7 +22,7 @@ def cycle(ring):
     while len(order)<12:order.append(route[order[-1]])
     return order
 
-def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=False,banks=0,rule=0,only=0,table=False):
+def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=False,banks=0,rule=0,only=0,table=False,vector=False):
     started=time.perf_counter()
     order=cycle(ring)
     folder=Path(path).resolve()
@@ -33,6 +33,9 @@ def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=Fa
            "-I"+str(ROOT),"-DHYBRID_REGION_RESIDENT_CTAS=46","-DHYBRID_REGION_COMPUTE_WARPS=11",
            "-DAMPLITUDE="+str(int(gain is not None)),"-DCONSTANT_LIF="+str(int(fixed))]
     if banks not in (0,1,4,62) or rule not in (0,1,2) or only not in (0,4,5,6,8):raise ValueError("code generation")
+    if vector:
+        if not adaptive:raise ValueError("vector kinetics need an adaptive current")
+        flags.append("-DVECTOR_LAW=1")
     if banks:flags.append("-DINPUT_BANKS="+str(banks))
     if table:
         if not banks or only not in (6,8):raise ValueError("closed categorical mixer required")
@@ -62,7 +65,7 @@ def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=Fa
         for body in sass.split("Function : ")[1:]:
             tag=body.splitlines()[0].strip()
             if "8resident" in tag:
-                stats[tag]=dict(hmma=body.count("HMMA."),hfma2=body.count("HFMA2"),
+                stats[tag]=dict(shared128=body.count("LDS.128"),hmma=body.count("HMMA."),hfma2=body.count("HFMA2"),
                                 local_load=body.count("LDL."),local_store=body.count("STL."))
         info=dict(compiler=version,arch=arch,compile_s=time.perf_counter()-started,sass=stats)
         meta.write_text(json.dumps(info));fresh=True
@@ -108,7 +111,7 @@ class Matmul:
                 V(ptr(a)),k,ct.c_longlong(m*k),*third,ct.c_longlong(m*n),len(a)))
 
 class Kernel:
-    def __init__(self,expert,*,cooperative=False,only=0,table=False):
+    def __init__(self,expert,*,cooperative=False,only=0,table=False,vector=False):
         self.table=table
         self.cooperative=cooperative
         self.expert=expert
@@ -124,7 +127,7 @@ class Kernel:
             if self.adapt.shape!=(3,N) or self.adapt.dtype!=F:raise ValueError("adaptive layout")
             self.fixed=False
         self.lib,self.profile=build(ring,self.gain,fixed=self.fixed,cooperative=cooperative,
-                                    adaptive=self.adapt is not None,banks=self.banks,rule=self.rule,only=only,table=table)
+                                    adaptive=self.adapt is not None,banks=self.banks,rule=self.rule,only=only,table=table,vector=vector)
         self.profile["constant_lif"]=self.fixed
         self.mm=Matmul()
         self.buf=cp.empty(self.lib.size_res(),cp.uint8)

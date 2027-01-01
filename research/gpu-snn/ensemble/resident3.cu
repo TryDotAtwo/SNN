@@ -209,6 +209,21 @@ __global__ void step(Job j,const Packed *__restrict__ p){
     __shared__ unsigned amp[use_amplitude?A*32:1];
     constexpr bool adaptive=ADAPTIVE_CURRENT && (Kind==COUNT || Kind==BITS || Kind==CLOSED || Kind==TEAM);
 #if ADAPTIVE_CURRENT
+#if VECTOR_LAW
+    // One aligned word of four half2 pairs per lane and update. Keep
+    // coefficients close to the update that consumes them, never all 31.
+    __shared__ uint4 joint[J*32];
+    if constexpr(adaptive){
+        for(int i=threadIdx.x;i<32*J;i+=blockDim.x){
+            int s=i/32,lane_id=lane();
+            joint[i]=make_uint4(pack_half2(p->kinetics[0][s][lane_id]),
+                                pack_half2(p->kinetics[1][s][lane_id]),
+                                pack_half2(p->kinetics[2][s][lane_id]),
+                                pack_half2(p->b[s][lane_id]));
+        }
+        __syncthreads();
+    }
+#else
     __shared__ unsigned law[4][J*32];
     if constexpr(adaptive){
         for(int i=threadIdx.x;i<32*J;i+=blockDim.x){
@@ -224,6 +239,7 @@ __global__ void step(Job j,const Packed *__restrict__ p){
         asm volatile("ld.shared.u32 %0,[%1];":"=r"(a):"r"(addr):"memory");
         return unpack_half2(a);
     };
+    #endif
     P slow[J]={};
 #endif
     constexpr bool team=Kind==TEAM;
@@ -243,11 +259,19 @@ __global__ void step(Job j,const Packed *__restrict__ p){
     for(int m=0;m<M;++m)row[m]=p->mm[m][l];
     #pragma unroll
     for(int s=0;s<J;++s)if constexpr(!adaptive)bias[s]=p->b[s][l];
-    auto bias_at=[&](int s){
-#if ADAPTIVE_CURRENT
-        if constexpr(adaptive)return delayed(3,s);
+    auto parameters=[&](int s){
+#if ADAPTIVE_CURRENT && VECTOR_LAW
+        if constexpr(adaptive){
+            uint4 a;
+            unsigned addr=static_cast<unsigned>(__cvta_generic_to_shared(joint+32*s+l));
+            asm volatile("ld.shared.v4.u32 {%0,%1,%2,%3},[%4];"
+                       :"=r"(a.x),"=r"(a.y),"=r"(a.z),"=r"(a.w):"r"(addr):"memory");
+            return a;
+        }
+#elif ADAPTIVE_CURRENT
+        if constexpr(adaptive)return make_uint4(0,0,0,pack_half2(delayed(3,s)));
 #endif
-        return bias[s];
+        return make_uint4(0,0,0,pack_half2(bias[s]));
     };
     #pragma unroll
     for(int g=0;g<G;++g){
@@ -287,7 +311,7 @@ __global__ void step(Job j,const Packed *__restrict__ p){
         }
         auto current=[&](int){return drive;};
 #endif
-        auto update=[&](int h,P input){
+        auto update=[&](int h,P input,uint4 params){
             P leak=__float2half2_rn(FAST_LIF_LEAK),threshold=__float2half2_rn(1.f);
             if constexpr(!literal){
                 unsigned a,b;
@@ -305,9 +329,15 @@ __global__ void step(Job j,const Packed *__restrict__ p){
             else v[h]=unpack_half2(pack_half2(value)&~f);
 #if ADAPTIVE_CURRENT
             if constexpr(adaptive){
+#if VECTOR_LAW
+                P q=__hmul2(unpack_half2(params.x),slow[h]);
+                q=__hfma2(unpack_half2(params.z),sp[h],q);
+                slow[h]=__hfma2(unpack_half2(params.y),CELL_RESET==1?v[h]:value,q);
+#else
                 P q=__hmul2(delayed(0,h),slow[h]);
                 q=__hfma2(delayed(2,h),sp[h],q);
                 slow[h]=__hfma2(delayed(1,h),CELL_RESET==1?v[h]:value,q);
+#endif
             }
 #endif
             if constexpr(Kind==COUNT)count[h]+=f&0x00010001u;
@@ -321,10 +351,11 @@ __global__ void step(Job j,const Packed *__restrict__ p){
         for(int g=0;g<G;++g){
             int u=region_snn::tensor_slot<1>(g);
             old[g]=sp[A+g];
-            P y=__hadd2(bias_at(A+g),current(A+g));
+            uint4 par=parameters(A+g);
+            P y=__hadd2(unpack_half2(par.w),current(A+g));
             y=__hfma2(edge[g][0],sp[u],y);
             y=__hfma2(edge[g][1],sp[u+2],y);
-            update(A+g,y);
+            update(A+g,y,par);
         }
         // Follow the selected cycle, keeping exactly two words across the wrap.
         P first=sp[2*order[0]],second=sp[2*order[0]+1];
@@ -337,14 +368,15 @@ __global__ void step(Job j,const Packed *__restrict__ p){
                 b=__hmul2(b,unpack_half2(amp[64*src+32+l]));
             }
             SpikeTile z={{pack_half2(a),pack_half2(b)}};
-            SpikeTile acc={{pack_half2(bias_at(2*m)),pack_half2(bias_at(2*m+1))}};
+            uint4 left=parameters(2*m),right=parameters(2*m+1);
+            SpikeTile acc={{left.w,right.w}};
             add_half_synapses(acc,row[m],z);
             #pragma unroll
             for(int k=0;k<2;++k){
                 int h=2*m+k;
                 P q=unpack_half2(acc.b[k]);
                 if(h<G)q=__hfma2(back[h],old[h],q);
-                update(h,__hadd2(q,current(h)));
+                update(h,__hadd2(q,current(h)),k?right:left);
             }
         }
         if constexpr(Kind==BITS){
