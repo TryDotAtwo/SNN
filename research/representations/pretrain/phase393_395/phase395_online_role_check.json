@@ -1,0 +1,13 @@
+{
+  "scope": "one shortest actual TRAIN source field from restored full RCP1 as exact reference parity, no quality/test",
+  "raw_bytes": 79,
+  "normalized_rows": 81,
+  "whole_field_directed_parity": true,
+  "exact_product_numerator_bits": 1856,
+  "exact_product_denominator_bits": 1919,
+  "peak_live_reference_states": 113,
+  "next_query_row_normalized": true,
+  "fields_after": 2001,
+  "seconds": 2.572744862000036,
+  "RSS_KiB": 30256
+}

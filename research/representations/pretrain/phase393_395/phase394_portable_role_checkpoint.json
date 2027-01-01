@@ -1,0 +1,18 @@
+{
+  "scope": "actual complete reset-boundary state replay and canonical decoded round trip of causal raw conditional grammar; no output/test, full sampler and GPU not validated",
+  "frames": 1000,
+  "raw_bytes": 320299,
+  "cp_bytes": 170,
+  "ppm_state_bytes": 204718,
+  "old_grammar_state_bytes": 8509,
+  "context_state_bytes": 192,
+  "portable_total_bytes": 213602,
+  "ppm_contexts": 17459,
+  "ppm_native_records": 60586,
+  "ppm_dropped": 0,
+  "max_ppm_count_bits": 16,
+  "next_ppm_law_exact_equal": true,
+  "restored_role_state_equal": true,
+  "seconds": 3.1314676259999032,
+  "RSS_KiB": 31292
+}

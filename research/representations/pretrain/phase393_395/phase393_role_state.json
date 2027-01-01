@@ -1,0 +1,28 @@
+{
+  "scope": "actual additional learned role state at complete TRAIN frame boundary, canonical atom-ID wire, old grammar+PPM common, no raw values or full wall/GPU claim",
+  "frames": 1000,
+  "old_grammar_frozen_wire_bytes": 8509,
+  "old_global_atoms": 485,
+  "conditional_rows": 19,
+  "conditional_nonzero": 51,
+  "conditional_count": 962,
+  "direct_nonzero": 9,
+  "direct_count": 1000,
+  "conditional_state_bytes": 192,
+  "direct_state_bytes": 32,
+  "actual_max_conditional_count_bits": 8,
+  "actual_max_direct_count_bits": 8,
+  "conditional_paid_after_add_state": [
+    4547.701090335846,
+    4547.703492641449
+  ],
+  "direct_paid_after_add_state": [
+    3395.8083600997925,
+    3395.8107504844666
+  ],
+  "conditional_advantage_after_add_state": [
+    1151.8903398513794,
+    1151.8951325416565
+  ],
+  "seconds": 0.4002037179998297
+}
