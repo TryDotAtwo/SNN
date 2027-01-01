@@ -1,0 +1,36 @@
+{
+  "scope": "actual same structured TRAIN source already accepted two physical JQG2 query renderers/extractors complete prior assignments, old query law reused; no new fit, labels or heldout",
+  "source_token": "95ec8ddb6400bdbb4bf16f2a6e4f788a724d7d1e5af29c15c84ab7e2a320d789",
+  "old_sha256": "039c342b3aaf00448aa804952251c7c2b5b95f4941afb9b978ddd0d1e72f4906",
+  "complete": true,
+  "frames": 1000,
+  "expected": 1000,
+  "recipe_count": 2,
+  "rows": [
+    {
+      "frames": 1000,
+      "assignments": 13031,
+      "hit_assignments": 446,
+      "all_output_values_have_atom": 7823,
+      "active_frames": 963,
+      "hit_frames": 446
+    },
+    {
+      "frames": 1000,
+      "assignments": 14049,
+      "hit_assignments": 431,
+      "all_output_values_have_atom": 8331,
+      "active_frames": 985,
+      "hit_frames": 431
+    }
+  ],
+  "peak_assignments_one_recipe": 39,
+  "reason": null,
+  "limits": {
+    "named_work": 4022521,
+    "peak_vector_cells": 522,
+    "live_vector_cells": 0
+  },
+  "seconds": 6.568425473000389,
+  "peak_RSS_KiB": 71448
+}

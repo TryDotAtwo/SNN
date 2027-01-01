@@ -1,0 +1,76 @@
+{
+  "scope": "actual same structured raw TRAIN source max-repeat dictionary from completed observed source, exact physical atom/literal nonoverlap capture factorization, query replay only selected source atoms; geometry/conditional descriptor saving, not generative score or semantic labels",
+  "frames": 1000,
+  "totals": {
+    "offered_atoms": 35752,
+    "source_literal_bytes": 214626,
+    "source_reference_bytes": 131749,
+    "source_capture_with_atom": 18763,
+    "selected_source_atoms": 18227,
+    "query_literal_bytes": 15723,
+    "query_reference_bytes": 9816,
+    "query_args": 2000,
+    "query_arg_with_selected_atom": 1051,
+    "query_all_args_with_selected_atom": 74,
+    "query_direct_selected_pairs": 0,
+    "query_two_edge_selected_pairs": 42,
+    "query_novel_composed_selected_pairs": 42,
+    "query_with_novel_composed_selected_pair": 19
+  },
+  "peak": {
+    "source_selected_atoms": 35,
+    "source_edges": 82
+  },
+  "selected_atom_length_histogram": [
+    [
+      1,
+      3658
+    ],
+    [
+      2,
+      5020
+    ],
+    [
+      3,
+      2133
+    ],
+    [
+      4,
+      1603
+    ],
+    [
+      5,
+      1295
+    ],
+    [
+      6,
+      1937
+    ],
+    [
+      7,
+      1519
+    ],
+    [
+      8,
+      730
+    ],
+    [
+      9,
+      271
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      44
+    ],
+    [
+      12,
+      3
+    ]
+  ],
+  "seconds": 2.2270936189888744,
+  "peak_RSS_KiB": 37424
+}

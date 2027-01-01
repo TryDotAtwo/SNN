@@ -1,0 +1,76 @@
+{
+  "scope": "actual authorized raw structured TRAIN input/query only, source-learned grammar arities/typed overlap/prior two-edge composition geometry; no semantic gold or source likelihood",
+  "frames": 1000,
+  "events": 322299,
+  "spans": 14438,
+  "stops": 2000,
+  "phase_argument_arity_counts": [
+    [
+      0,
+      1,
+      2512
+    ],
+    [
+      0,
+      2,
+      10926
+    ],
+    [
+      1,
+      2,
+      1000
+    ]
+  ],
+  "phase_typed_signatures": [
+    [
+      0,
+      [
+        0
+      ],
+      2512
+    ],
+    [
+      0,
+      [
+        0,
+        0
+      ],
+      10926
+    ],
+    [
+      1,
+      [
+        0,
+        0
+      ],
+      1000
+    ]
+  ],
+  "phase_geometry": [
+    {
+      "spans": 13438,
+      "args": 24364,
+      "arg_seen": 1624,
+      "all_args_seen": 0,
+      "spans_new_composed_relation": 0,
+      "ordered_pair_ports": 21852,
+      "prior_direct": 0,
+      "prior_two_edge_join": 0,
+      "join_not_direct": 0
+    },
+    {
+      "spans": 1000,
+      "args": 2000,
+      "arg_seen": 939,
+      "all_args_seen": 0,
+      "ordered_pair_ports": 2000,
+      "prior_direct": 0,
+      "prior_two_edge_join": 0,
+      "join_not_direct": 0,
+      "spans_new_composed_relation": 0
+    }
+  ],
+  "peak_unique_typed_edges": 36,
+  "seconds": 0.4949628960021073,
+  "peak_RSS_KiB": 34592
+}

@@ -1,0 +1,42 @@
+{
+  "scope": "one actual deterministic unique-effect positive-support trajectory vs strongest LDJ1; actual fixed-head source chart, refusal not exclusion",
+  "source_token": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+  "old_sha256": "bc73dcdd4a01cabf45af6e01a4b2a5f7f57b3a0dbf47f17418427123d5fd00eb",
+  "cp_bytes": 814,
+  "old_bytes": 284,
+  "cp_sha256": "edb7a06d4bcd9c7cb72bfdb0e2362d5e958cb2a6a7886a90ac4ac1f44ecc051a",
+  "events_completed": 51914,
+  "expected": 61185,
+  "complete": false,
+  "reason": "Refused: work/deadline",
+  "active": 14425,
+  "hits": 1819,
+  "raw_bits": null,
+  "paid_bits": null,
+  "prefix_raw_bits": [
+    -10132.582973659039,
+    -10132.579405903816
+  ],
+  "filter_stats": {
+    "events": 51915,
+    "peak_worlds": 1,
+    "no_render_effect": 49659,
+    "concrete": 73811,
+    "fallback_empty": 35766,
+    "unique_render_effect": 1786,
+    "fallback_ambiguous": 11
+  },
+  "witnesses": {
+    "builds": 145366,
+    "same_selector_reuses": 27836,
+    "direct_fallback": 0,
+    "current": null
+  },
+  "limits": {
+    "named_work": 293366220,
+    "peak_vector_cells": 46249,
+    "live_vector_cells": 0
+  },
+  "seconds": 240.00017022900283,
+  "peak_RSS_KiB": 65684
+}

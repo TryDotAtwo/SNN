@@ -1,0 +1,77 @@
+{
+  "scope": "actual source-only maximal repeat candidate atoms from prior raw source captures, all genuine repeated contiguous substrings at suffix-tree maximal boundaries, query candidate typed relation support overapprox; not semantic labels or likelihood",
+  "frames": 1000,
+  "events": 322299,
+  "totals": {
+    "atoms": 35752,
+    "atom_occurrences": 211903,
+    "capture_records": 24364,
+    "capture_records_with_repeat": 23074,
+    "query_arg_occurrences": 2000,
+    "query_arg_with_prior_repeat": 1999,
+    "query_all_args_with_prior_repeat": 999,
+    "query_candidate_keys": 11223,
+    "query_direct_candidate_pairs": 24988,
+    "query_two_edge_candidates": 45818,
+    "query_novel_composed_candidates": 20892,
+    "query_with_novel_composed_candidate": 902
+  },
+  "peak": {
+    "atoms": 55,
+    "atoms_per_capture": 29,
+    "query_candidates_one_arg": 19,
+    "source_edges": 1296
+  },
+  "atom_length_histogram": [
+    [
+      1,
+      15391
+    ],
+    [
+      2,
+      8996
+    ],
+    [
+      3,
+      3291
+    ],
+    [
+      4,
+      1728
+    ],
+    [
+      5,
+      1759
+    ],
+    [
+      6,
+      1993
+    ],
+    [
+      7,
+      1532
+    ],
+    [
+      8,
+      730
+    ],
+    [
+      9,
+      271
+    ],
+    [
+      10,
+      14
+    ],
+    [
+      11,
+      44
+    ],
+    [
+      12,
+      3
+    ]
+  ],
+  "seconds": 1.2124351270031184,
+  "peak_RSS_KiB": 36768
+}

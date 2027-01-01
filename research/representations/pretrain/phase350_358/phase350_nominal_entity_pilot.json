@@ -1,0 +1,45 @@
+{
+  "scope": "one actual nominal node coupling proposal on complete strongest LDJ1 old source; partial/refusal not an exclusion; fresh and detached physical controls priced, no separate fit or heldout",
+  "source_token": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+  "old_sha256": "bc73dcdd4a01cabf45af6e01a4b2a5f7f57b3a0dbf47f17418427123d5fd00eb",
+  "cp_sha256": "c01de290d44882a1103912f7d229417a81f7a372c7268fb7c7c01f8ea650906f",
+  "cp_bytes": [
+    844,
+    752,
+    830
+  ],
+  "coupled_extra_bytes": 560,
+  "events_completed": 32,
+  "expected": 61185,
+  "factor_covered_events": 9,
+  "factors": 3,
+  "resets": 1,
+  "peak_worlds": 2338,
+  "complete": false,
+  "reason": "Refused: retained vector cells",
+  "raw_bits": null,
+  "paid_bits": null,
+  "completed_factor_prefix_raw_bits": [
+    -0.5849289298057556,
+    -0.5849266648292542
+  ],
+  "filter_stats": {
+    "alpha": 8735,
+    "peak_worlds": 2338,
+    "events": 32
+  },
+  "witnesses": {
+    "builds": 59974,
+    "same_selector_reuses": 0,
+    "direct_fallback": 0,
+    "current": null
+  },
+  "canonical_records": 766,
+  "limits": {
+    "named_work": 23353960,
+    "peak_vector_cells": 1999980,
+    "live_vector_cells": 0
+  },
+  "seconds": 31.572038002996123,
+  "peak_RSS_KiB": 114724
+}

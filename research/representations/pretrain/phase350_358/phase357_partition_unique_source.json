@@ -1,0 +1,40 @@
+{
+  "scope": "actual exact same NDU1 deterministic source and occurrence partition view; general PGM parity complete actual prefix including unique effect; no new architecture/heldout",
+  "source_token": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+  "old_sha256": "bc73dcdd4a01cabf45af6e01a4b2a5f7f57b3a0dbf47f17418427123d5fd00eb",
+  "cp_sha256": "edb7a06d4bcd9c7cb72bfdb0e2362d5e958cb2a6a7886a90ac4ac1f44ecc051a",
+  "cp_bytes": 814,
+  "old_bytes": 284,
+  "events_completed": 61185,
+  "expected": 61185,
+  "complete": true,
+  "reason": null,
+  "parity_events": 138,
+  "parity_unique_effect_epoch_complete": true,
+  "active": 16891,
+  "hits": 2143,
+  "raw_bits": [
+    -11796.27434027195,
+    -11796.270108699799
+  ],
+  "prefix_raw_bits": [
+    -11796.27434027195,
+    -11796.270108699799
+  ],
+  "stats": {
+    "fresh": 31520,
+    "events": 61185,
+    "active": 16891,
+    "hit": 2143,
+    "ambiguous_render": 3,
+    "unique_address": 11179,
+    "unique_render_effect": 2102
+  },
+  "limits": {
+    "named_work": 569716,
+    "peak_vector_cells": 12931,
+    "live_vector_cells": 0
+  },
+  "seconds": 10.250326777008013,
+  "peak_RSS_KiB": 80704
+}

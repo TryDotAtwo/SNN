@@ -1,0 +1,30 @@
+{
+  "scope": "actual same source distinct compatible donor raw tuples, prior raw identity graph rooted vs detached direct; potential cross-spelling unique binding opportunities, not semantic identity or fitted score",
+  "events": 61185,
+  "rows": [
+    {
+      "events": 61185,
+      "active": 16899,
+      "render_hit": 2141,
+      "unique": 2127,
+      "unique_no_current_arg": 29,
+      "unique_same_raw_argument": 2075,
+      "unique_different_raw_argument": 23,
+      "ambiguous": 14,
+      "max_distinct": 2
+    },
+    {
+      "events": 61185,
+      "active": 60063,
+      "render_hit": 15183,
+      "unique": 14809,
+      "unique_no_current_arg": 1816,
+      "unique_same_raw_argument": 12752,
+      "unique_different_raw_argument": 241,
+      "ambiguous": 374,
+      "max_distinct": 2
+    }
+  ],
+  "seconds": 4.984101629990619,
+  "peak_RSS_KiB": 62636
+}
