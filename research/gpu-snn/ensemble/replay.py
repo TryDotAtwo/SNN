@@ -5,7 +5,7 @@ import cupy as cp
 import choice
 
 def pinned(a):
-    return np.frombuffer(cp.cuda.alloc_pinned_memory(a.nbytes),dtype=a.dtype).reshape(a.shape)
+    return np.frombuffer(cp.cuda.alloc_pinned_memory(a.nbytes),dtype=a.dtype,count=a.size).reshape(a.shape)
 
 class HostReplay:
     """Same shapes, detached CPU output. One caller at a time as in Bound."""
@@ -14,6 +14,7 @@ class HostReplay:
         self.bound=b;self.kernel=b.kernel;self.kind=b.kind
         self.host=pinned(b.out);self.input=pinned(b.raw) if action=="both" else None
         self.host_bytes=self.host.nbytes+(self.input.nbytes if self.input is not None else 0)
+        self.reserved_bytes=memoryview(self.host.base.base).nbytes+(memoryview(self.input.base.base).nbytes if self.input is not None else 0)
         self.path="resident";self.action=action
         self.stream=s=cp.cuda.Stream(non_blocking=True)
         rt=cp.cuda.runtime
@@ -50,7 +51,7 @@ def prepare(bound,*,remaining,history=(),action=None):
         select["used"]="original";return bound,select
     try:
         out=HostReplay(bound,action)
-        select.update(used=action,host_bytes=out.host_bytes)
+        select.update(used=action,host_bytes=out.host_bytes,reserved_bytes=out.reserved_bytes)
         return out,select
     except (RuntimeError,ValueError,NotImplementedError,AttributeError,MemoryError) as exc:
         select.update(used="original",failure=type(exc).__name__)
