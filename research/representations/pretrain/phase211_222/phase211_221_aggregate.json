@@ -1,0 +1,329 @@
+{
+  "phase211_binding_geometry": {
+    "scope": "actual input-only source-conditioned lossless span program geometry, no answer training and not PPM comparison",
+    "frames": 1000,
+    "raw_query_bytes": 31723,
+    "grammar_templates": 4,
+    "token_merges": 0,
+    "geometry": {
+      "baseline_bytes": 34723,
+      "coded_bytes": 24134,
+      "segments": 3000,
+      "copies": 2000,
+      "copied_bytes": 17723,
+      "candidate_visits": 1345892
+    },
+    "capture_geometry": {
+      "source_capture_occurrences": 24364,
+      "query_capture_occurrences": 2000,
+      "same_namespace_full_query_capture_matches": 939,
+      "any_full_query_capture_matches": 939,
+      "frames_with_copy": 1000,
+      "frames_strict_shorter": 1000
+    },
+    "observed_query_roles": 2,
+    "copied_span_length_histogram": {
+      "4": 189,
+      "5": 140,
+      "6": 139,
+      "7": 357,
+      "8": 273,
+      "9": 178,
+      "10": 157,
+      "11": 131,
+      "12": 116,
+      "13": 83,
+      "14": 79,
+      "15": 80,
+      "16": 18,
+      "17": 31,
+      "18": 15,
+      "19": 5,
+      "20": 9
+    },
+    "actual_method_code_bytes": 4,
+    "paid_raw_literal_saving_bytes": 10585,
+    "seconds": 2.467280290002236,
+    "peak_RSS_KiB": 33200
+  },
+  "phase212_span_query_probability": {
+    "scope": "actual TRAIN query-only proper all-path arbitrary source span copy vs strongest local JML; no answer or TEST",
+    "frames": 1000,
+    "expected_frames": 1000,
+    "events": 32723,
+    "expected_events": 32723,
+    "complete": true,
+    "reason": null,
+    "ledger_seconds": 11.405849571994622,
+    "fit": {
+      "scope": "actual local proper next-byte+STOP mixture, exact source rate scores and continuous upper; no TEST",
+      "events": 32723,
+      "offers": 8,
+      "native_calls": 19,
+      "best_bytes": 145,
+      "best_paid": [
+        0.0,
+        0.0
+      ],
+      "paid_winner": false,
+      "unresolved_intervals": 0,
+      "remaining_upper": null,
+      "reason": null,
+      "complete": true,
+      "seconds": 0.3137497669958975,
+      "peak_RSS_KiB": 55516
+    },
+    "seconds": 11.723812582000392,
+    "peak_RSS_KiB": 55516
+  },
+  "phase213_span_direct_fit": {
+    "scope": "actual source-born span relation graph scalar threshold direct control vs strongest JDL1, no TEST or external labels",
+    "frames": 1000,
+    "expected_frames": 1000,
+    "geometry": {
+      "atoms": 21372,
+      "edges": 90086,
+      "blocks": 13438,
+      "query_atoms": 2000
+    },
+    "stats": {
+      "thresholds": 334,
+      "free_excluded": 334
+    },
+    "complete": true,
+    "reason": null,
+    "max_free_paid_upper_bits": -99.16566467285156,
+    "winner": false,
+    "seconds": 19.539524345003883,
+    "peak_RSS_KiB": 37836
+  },
+  "phase214_inverse_geometry": {
+    "scope": "actual source-only inverse span witnesses, no answer or TEST; not semantic likelihood",
+    "frames": 1000,
+    "selected_copy_groups": 2000,
+    "capture_context_covered_groups": 1000,
+    "compatible_capture_occurrences": 1000,
+    "whole_capture_occurrences": 0,
+    "geometry_complete": true,
+    "reason": null,
+    "offers": 8366,
+    "offer_complete": true,
+    "inverse_records": 72613,
+    "best_global_extractor_coverage": 559,
+    "pareto": [
+      [
+        7,
+        559
+      ]
+    ],
+    "seconds": 6.934854279999854,
+    "peak_RSS_KiB": 43776
+  },
+  "phase215_block_binding_geometry": {
+    "scope": "actual source-only granularity of all-compatible dynamic span witnesses; no answer/TEST",
+    "frames": 1000,
+    "coverage": {
+      "field_groups": 2000,
+      "field_occurrences": 2297,
+      "field_full_context": 0,
+      "block_groups": 1000,
+      "block_occurrences": 1000,
+      "block_full_context": 0,
+      "block_with_terminator_groups": 2000,
+      "block_with_terminator_occurrences": 2297,
+      "block_with_terminator_full_context": 0,
+      "total_selected_groups": 2000
+    },
+    "compatible_block_route_count": 1,
+    "block_route_occurrence_histogram": [
+      1000
+    ],
+    "seconds": 1.9809057189995656,
+    "peak_RSS_KiB": 33192
+  },
+  "phase216_shared_binding_code": {
+    "scope": "actual source-only learned shared span extraction code, fixed observed canonical copy segmentation, no answer/TEST; not JML likelihood",
+    "frames": 1000,
+    "groups": 2000,
+    "compatible_occurrences": 2297,
+    "base_wire_bytes": 24134,
+    "reason": null,
+    "offer_complete": false,
+    "offer_reason": "actual retained shared extraction offer records",
+    "seconds": 4.728797460003989,
+    "peak_RSS_KiB": 101480
+  },
+  "phase217_stream_binding_code": {
+    "scope": "actual source-only learned shared span extraction code, fixed observed canonical copy segmentation, no answer/TEST; not JML likelihood",
+    "frames": 1000,
+    "groups": 2000,
+    "compatible_occurrences": 2297,
+    "base_wire_bytes": 24134,
+    "reason": null,
+    "offer_complete": true,
+    "offer_reason": null,
+    "offers": 90938,
+    "inverse_records": 254199,
+    "physical_bank_bytes": 29,
+    "chosen_operations": 3,
+    "actual_operation_references": 1134,
+    "baseline_paid_bytes": 24138,
+    "new_paid_bytes": 23029,
+    "paid_saving_bytes": 1109,
+    "canonical_decode_frames": 1000,
+    "iterations": 3,
+    "exact_marginal_tests": 158108,
+    "source_offer_pareto": [
+      [
+        4,
+        572
+      ],
+      [
+        10,
+        829
+      ]
+    ],
+    "seconds": 47.438479308999376,
+    "peak_RSS_KiB": 86984
+  },
+  "phase218_learned_operation_geometry": {
+    "scope": "actual decoded learned operator aggregate binding geometry, same TRAIN input only, no answer/TEST",
+    "frames": 1000,
+    "operations": 3,
+    "coverage": {
+      "groups": 2000,
+      "source_coverage": 1829,
+      "source_multi_operation_match": 0,
+      "source_total_matching_operation_block_occurrences": 1848,
+      "query_block_same_operation_coverage": 0,
+      "query_full_same_operation_coverage": 0
+    },
+    "per_operation": [
+      {
+        "source_values": 13438,
+        "source_nonempty_values": 12438,
+        "source_distinct_per_frame": 13284,
+        "source_repeated_values": 308,
+        "query_copy_groups_source_match": 559,
+        "query_copy_groups_same_op_query_block_match": 0,
+        "query_copy_groups_same_op_full_query_match": 0
+      },
+      {
+        "source_values": 13438,
+        "source_nonempty_values": 12438,
+        "source_distinct_per_frame": 13284,
+        "source_repeated_values": 308,
+        "query_copy_groups_source_match": 441,
+        "query_copy_groups_same_op_query_block_match": 0,
+        "query_copy_groups_same_op_full_query_match": 0
+      },
+      {
+        "source_values": 13438,
+        "source_nonempty_values": 12438,
+        "source_distinct_per_frame": 13375,
+        "source_repeated_values": 126,
+        "query_copy_groups_source_match": 829,
+        "query_copy_groups_same_op_query_block_match": 0,
+        "query_copy_groups_same_op_full_query_match": 0
+      }
+    ],
+    "seconds": 2.757067737999023,
+    "peak_RSS_KiB": 33644
+  },
+  "phase219_query_binding_bank": {
+    "scope": "actual source-only shared query span descriptor operation code, no answer/TEST/JML claim",
+    "frames": 1000,
+    "groups": 2000,
+    "base_descriptor_bytes": 7000,
+    "source_initial_ops": 3,
+    "offer_complete": true,
+    "reason": null,
+    "offers": 163018,
+    "exact_marginal_tests": 399323,
+    "new_operations": 4,
+    "total_operations": 7,
+    "full_bank_bytes": 69,
+    "base_bank_bytes": 29,
+    "operation_references": 2000,
+    "baseline_paid_bytes": 7029,
+    "new_paid_bytes": 5069,
+    "paid_saving_bytes": 1960,
+    "verified_frames": 1000,
+    "seconds": 97.52342914200563,
+    "peak_RSS_KiB": 108264
+  },
+  "phase220_learned_atom_probability": {
+    "scope": "actual TRAIN query-only proper finite learned source operation atom law vs strongest local JML, no answers/TEST",
+    "frames": 1000,
+    "expected_frames": 1000,
+    "events": 32723,
+    "expected_events": 32723,
+    "complete": true,
+    "reason": null,
+    "ledger_seconds": 10.64231481900788,
+    "initial_operation_bank_bytes": 24,
+    "fit": {
+      "scope": "actual local proper next-byte+STOP mixture, exact source rate scores and continuous upper; no TEST",
+      "events": 32723,
+      "offers": 6,
+      "native_calls": 13,
+      "best_bytes": 145,
+      "best_paid": [
+        0.0,
+        0.0
+      ],
+      "paid_winner": false,
+      "unresolved_intervals": 0,
+      "remaining_upper": null,
+      "reason": null,
+      "complete": true,
+      "seconds": 0.24693207400559913,
+      "peak_RSS_KiB": 56264
+    },
+    "seconds": 10.894221255002776,
+    "peak_RSS_KiB": 56264
+  },
+  "phase221_matched_span_direct": {
+    "scope": "actual matched learned-span direct control against strongest JDL1, no closure or TEST",
+    "frames": 1000,
+    "expected_frames": 1000,
+    "feature_offers": 646,
+    "stats": {
+      "thresholds": 272,
+      "free_excluded": 272
+    },
+    "complete": true,
+    "reason": null,
+    "max_free_paid_upper_bits": -194.87467575073242,
+    "winner": false,
+    "seconds": 2.139194706993294,
+    "peak_RSS_KiB": 40456
+  },
+  "phase222_composed_binding_geometry": {
+    "scope": "actual input-only compositional source-output substring coding, no answer/TEST; not raw JML likelihood",
+    "frames": 1000,
+    "expected_frames": 1000,
+    "complete": true,
+    "reason": null,
+    "geometry": {
+      "outputs": 40314,
+      "raw_output_bytes": 430618,
+      "baseline_bytes": 545560,
+      "coded_bytes": 424520,
+      "candidate_visits": 18312798,
+      "copy_segments": 34950,
+      "copied_bytes": 252846,
+      "cross_operation_refs": 16204
+    },
+    "query_geometry": {
+      "query_values": 4000,
+      "query_values_exact_shared_atom": 500,
+      "query_values_containing_shared_atom": 2380,
+      "distinct_shared_atoms": 25081,
+      "frames_with_shared_atoms": 1000
+    },
+    "paid_literal_saving_bytes": 121036,
+    "seconds": 34.54424931600806,
+    "peak_RSS_KiB": 33776
+  }
+}
