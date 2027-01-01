@@ -1,0 +1,33 @@
+{
+  "scope": "actual private packed source geometry, exact term vs independent causal runtime color parity and current source point receipt; no new fit/heldout",
+  "complete": true,
+  "geometry": {
+    "bytes": 7617227,
+    "events": 320722,
+    "terms": 469184,
+    "observed_terms": 311939,
+    "unique_public": 152,
+    "argument_ids": 703705,
+    "widths": [
+      1,
+      4,
+      4,
+      1,
+      4
+    ],
+    "seconds": 1.4485294960031752
+  },
+  "restored_summary": {
+    "events": 320722,
+    "terms": 469184,
+    "observed_terms": 311939,
+    "unique_public": 152
+  },
+  "actual_runtime_color_parity": true,
+  "reference_paid": [
+    3559.4643939733505,
+    3559.4643999934196
+  ],
+  "seconds": 10.308474730001763,
+  "peak_RSS_KiB": 258128
+}

@@ -1,0 +1,58 @@
+{
+  "scope": "actual same RSG natural TRAIN; exact matched previous-observed same frozen Code or pair-boundary only, no stack/hidden carried numerical axis; not all direct contexts",
+  "events": 320722,
+  "binding": {
+    "source_jsonl_sha256": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "raw_sha256": "2d3a9a4306763e8a11b83df271777e68c3a00f6168326b2479df6cc719fdf1cb",
+    "pbi_sha256": "38234d67e8bb9e8c493c1a5282366882f788ef02c5357feb4f963e4ba1e85b89",
+    "rli_sha256": "00589b6a4c1fe603ab21eb743907203f5856a3519b9fedfffa2b1b1bbc565363",
+    "bytes": 319600,
+    "fields": 1122,
+    "events": 320722,
+    "old_sha256": "fd06a6178402275ddc269931e1c700a0c43b243d63bc3bd843d79b1a67b2eebc"
+  },
+  "controls": [
+    {
+      "control": "same_code",
+      "active_paid_upper": 2464.0373046398163,
+      "upper": 2464.0373046398163,
+      "offers": 79,
+      "groups": 3,
+      "cp_bytes": 347,
+      "paid": [
+        1431.9351163506508,
+        1431.9351202845573
+      ],
+      "raw": [
+        2135.935116350651,
+        2135.9351202845573
+      ],
+      "cp_sha256": "e8f9221d935b12dd3a310e5f85f426205f5b59c91147e2613adfb7b42c501370"
+    },
+    {
+      "control": "boundary_only",
+      "active_paid_upper": 2165.2930948138237,
+      "upper": 2165.2930948138237,
+      "offers": 49,
+      "groups": 2,
+      "cp_bytes": 338,
+      "paid": [
+        1392.2820048332214,
+        1392.2820078730583
+      ],
+      "raw": [
+        2024.2820048332214,
+        2024.2820078730583
+      ],
+      "cp_sha256": "fa45423ee1cb8df7f9d4bf1bb7214e51c903f44b5b40b269313836a7f1e7b339"
+    }
+  ],
+  "seconds": 12.725925758000812,
+  "named_work": 559121833,
+  "limits": {
+    "named_work": 2561288,
+    "peak_vector_cells": 4500850,
+    "live_vector_cells": 0
+  },
+  "peak_RSS_KiB": 88804
+}

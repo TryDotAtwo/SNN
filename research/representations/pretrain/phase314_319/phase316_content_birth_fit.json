@@ -1,0 +1,165 @@
+{
+  "scope": "actual same RSG natural TRAIN; source-born compatible row demand, one selected content predicate, match two key orientations and transport controls; no heldout/runtime",
+  "binding": {
+    "source_jsonl_sha256": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "raw_sha256": "2d3a9a4306763e8a11b83df271777e68c3a00f6168326b2479df6cc719fdf1cb",
+    "pbi_sha256": "38234d67e8bb9e8c493c1a5282366882f788ef02c5357feb4f963e4ba1e85b89",
+    "rli_sha256": "00589b6a4c1fe603ab21eb743907203f5856a3519b9fedfffa2b1b1bbc565363",
+    "bytes": 319600,
+    "fields": 1122,
+    "events": 320722,
+    "old_sha256": "fd06a6178402275ddc269931e1c700a0c43b243d63bc3bd843d79b1a67b2eebc"
+  },
+  "geometry": {
+    "events": 320722,
+    "terms": 469184,
+    "observed_terms": 311939,
+    "unique_public": 152
+  },
+  "reference_paid": [
+    872.2820048332214,
+    872.2820078730583
+  ],
+  "constructor_groups": 1706,
+  "constructor_scopes": 4,
+  "constructor_demands": 263,
+  "content_offers": 132,
+  "residual_complete": true,
+  "residual_visited": 263,
+  "selected": {
+    "structural_op": 1,
+    "argument": 0,
+    "predicate": {
+      "kind": 3,
+      "ref": -1,
+      "args": [
+        0,
+        4
+      ]
+    },
+    "support_demands": 104,
+    "priority_ticks": 66384008023
+  },
+  "offers": [
+    {
+      "transport": false,
+      "code_key": [
+        1
+      ],
+      "physical_op": 3,
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 365,
+      "tangent_paid_upper": 117593417857.99323,
+      "excluded_vs_best": false,
+      "groups": 3,
+      "fitted_paid_upper": 3079.795335352421,
+      "head_offers": 73,
+      "raw": [
+        3642.4508974552155,
+        3642.450903534889
+      ],
+      "paid": [
+        1274.4508974552155,
+        1274.4509035348892
+      ],
+      "cp_bytes": 555,
+      "cp_sha256": "2de1e43bd9245b11ae8fb6b69822d84340d81c7bc9cef5843bd1910f5088cb8b"
+    },
+    {
+      "transport": true,
+      "code_key": [
+        1
+      ],
+      "physical_op": 3,
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 365,
+      "tangent_paid_upper": 117593417857.99323,
+      "excluded_vs_best": false,
+      "groups": 3,
+      "fitted_paid_upper": 5553.5276138186455,
+      "head_offers": 79,
+      "raw": [
+        6183.4643939733505,
+        6183.46439999342
+      ],
+      "paid": [
+        3559.4643939733505,
+        3559.4643999934196
+      ],
+      "cp_bytes": 587,
+      "cp_sha256": "ca12991d92d35bdf97e2fbd3233c4737dfc0ee47e155143f85e853cb33c9ec78"
+    },
+    {
+      "transport": false,
+      "code_key": [
+        2
+      ],
+      "physical_op": 3,
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 365,
+      "tangent_paid_upper": 115201699429.65834,
+      "excluded_vs_best": false,
+      "groups": 3,
+      "fitted_paid_upper": 1736.750522494316,
+      "head_offers": 79,
+      "raw": [
+        2101.9728298783302,
+        2101.9728338718414
+      ],
+      "paid": [
+        725.9728298783302,
+        725.9728338718414
+      ],
+      "cp_bytes": 431,
+      "cp_sha256": "5b813bc02123471fafb47239d354e4dbe23637340622efad208841f06895e105"
+    },
+    {
+      "transport": true,
+      "code_key": [
+        2
+      ],
+      "physical_op": 3,
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 365,
+      "tangent_paid_upper": 117593417857.99323,
+      "excluded_vs_best": false,
+      "groups": 3,
+      "fitted_paid_upper": 2373.401247739792,
+      "head_offers": 77,
+      "raw": [
+        2606.274157345295,
+        2606.274160385132
+      ],
+      "paid": [
+        1158.274157345295,
+        1158.2741603851318
+      ],
+      "cp_bytes": 440,
+      "cp_sha256": "6430204861a5b1993489f358f56eae36f00379a6823c34784e8b08e69b4025fe"
+    }
+  ],
+  "best_paid_lower": 3559.4643939733505,
+  "best_cp_bytes": 587,
+  "geometry_seconds": 5.105934530001832,
+  "proposal_seconds": 6.682320559993968,
+  "seconds": 42.718239723995794,
+  "limits": {
+    "named_work": 3122310,
+    "peak_vector_cells": 11863238,
+    "live_vector_cells": 6961008
+  },
+  "named_work": 1086725359,
+  "peak_RSS_KiB": 308128
+}

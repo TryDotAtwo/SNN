@@ -1,0 +1,47 @@
+{
+  "scope": "actual natural TRAIN content-aware deterministic source geometry and attempted source-born linked code/operator birth acquisition; no offer and no candidate tested, no heldout/runtime",
+  "binding": {
+    "source_jsonl_sha256": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "raw_sha256": "2d3a9a4306763e8a11b83df271777e68c3a00f6168326b2479df6cc719fdf1cb",
+    "pbi_sha256": "38234d67e8bb9e8c493c1a5282366882f788ef02c5357feb4f963e4ba1e85b89",
+    "rli_sha256": "00589b6a4c1fe603ab21eb743907203f5856a3519b9fedfffa2b1b1bbc565363",
+    "bytes": 319600,
+    "fields": 1122,
+    "events": 320722,
+    "old_sha256": "fd06a6178402275ddc269931e1c700a0c43b243d63bc3bd843d79b1a67b2eebc"
+  },
+  "geometry": {
+    "events": 320722,
+    "terms": 469184,
+    "observed_terms": 311939,
+    "unique_public": 152
+  },
+  "reference": {
+    "cp_bytes": 403,
+    "paid": [
+      872.2820048332214,
+      872.2820078730583
+    ],
+    "raw": [
+      2024.2820048332214,
+      2024.2820078730583
+    ],
+    "upper": 1621.2930948138237
+  },
+  "residual_demands": 152,
+  "content_offers": 0,
+  "residual_complete": true,
+  "residual_visited": 152,
+  "chosen": null,
+  "candidate": null,
+  "geometry_seconds": 10.183067844001926,
+  "reference_fit_seconds": 5.476161454003886,
+  "seconds": 25.162200919003226,
+  "limits": {
+    "named_work": 4813,
+    "peak_vector_cells": 11078683,
+    "live_vector_cells": 7618564
+  },
+  "named_work": 299983637,
+  "peak_RSS_KiB": 299744
+}

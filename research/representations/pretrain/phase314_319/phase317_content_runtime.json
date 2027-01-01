@@ -1,0 +1,28 @@
+{
+  "scope": "actual causal LCP public scheduler and deterministic rows replay independently of source term quotient; old targets owner directed; no heldout or full GPU/runtime throughput claim",
+  "complete": true,
+  "events": 320722,
+  "fields": 1122,
+  "resets": 561,
+  "operations": 473065,
+  "peak_typed_depth": 18,
+  "actual_raw": [
+    6183.4643939733505,
+    6183.46439999342
+  ],
+  "actual_paid": [
+    3559.4643939733505,
+    3559.4643999934196
+  ],
+  "cp_bytes": 587,
+  "cp_sha256": "ca12991d92d35bdf97e2fbd3233c4737dfc0ee47e155143f85e853cb33c9ec78",
+  "colors_sha256": "f65dfebb97e56c8c257092fc0e9abb0d2b49d17c8b12c47411b5611d2594a42d",
+  "named_work": 8558614,
+  "limits": {
+    "named_work": 4770291,
+    "peak_vector_cells": 1603618,
+    "live_vector_cells": 2
+  },
+  "seconds": 15.188737359989318,
+  "peak_RSS_KiB": 61236
+}
