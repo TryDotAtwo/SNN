@@ -1,0 +1,20 @@
+{
+  "scope": "actual first raw TRAIN reference, one free witnessed competitor fixed segment/old branches. Raw donor any valid same-field ordered start/end coupling preserving actual current two marginals; upper via sum min per-hit capacity, competitor raw lower0. Not exact optimal LP; no claims general model or heldout.",
+  "counts": {
+    "frames": 1000,
+    "witness_same": 8,
+    "raw_positions": 765763,
+    "target_hits": 1305,
+    "strict_excluded_same_marginals": 980,
+    "strict_excluded_start_end_only": 980,
+    "strict_excluded_start_fixed": 967,
+    "strict_excluded_end_fixed": 969,
+    "crossing_tightens": 0,
+    "raw_target_absent": 0
+  },
+  "upper_possible": 20,
+  "upper_without_crossing": 20,
+  "upper_start_fixed": 33,
+  "upper_end_fixed": 31,
+  "seconds": 23.14184659899911
+}

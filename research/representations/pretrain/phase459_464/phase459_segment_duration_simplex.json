@@ -1,0 +1,30 @@
+{
+  "scope": "complete actual witnessed deterministic fragment-duration columns plus old geometric law; fixed strongest actual learned start law, all-use source positive mixture, proper physical end censoring; no relational or heldout quality claim",
+  "frames": 1000,
+  "columns": 20,
+  "actual_hits": 713,
+  "terminal_hits": 2,
+  "selected": [
+    {
+      "kind": 0,
+      "duration_additional_fragments": 0,
+      "ticket": 1
+    }
+  ],
+  "raw": [
+    0.0,
+    0.0
+  ],
+  "paid": [
+    0.0,
+    0.0
+  ],
+  "cp_bytes": 0,
+  "fee_bits": 0,
+  "all_rate_raw_upper": 80.40740144252777,
+  "rounds": 1,
+  "points": 5,
+  "reason": "finite structural proposal not robustly better; all-rate gap remains",
+  "seconds": 19.542104009000468,
+  "RSS_KiB": 95716
+}

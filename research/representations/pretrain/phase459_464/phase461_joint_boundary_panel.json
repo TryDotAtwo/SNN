@@ -1,0 +1,11 @@
+{
+  "scope": "actual source/baseline normalized raw cut observer panel, variable raw start/end no fixed delimiter; all positive target-witnessed conjunctive rows; complete active miss semantics; no target annotation or heldout",
+  "counts": {
+    "scan_positions": 3075466,
+    "frames": 1000,
+    "target_pair_rows": 17324
+  },
+  "candidate_rows": 4259,
+  "seconds": 22.760830833,
+  "RSS_KiB": 154076
+}

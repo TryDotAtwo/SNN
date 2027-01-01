@@ -1,0 +1,8 @@
+# Joint raw boundary operation and actual source decoding (459–464)
+
+All results are on the same 1000 TRAIN frames/first raw reference. No raw data, selected private checkpoint, or heldout data are published.
+
+* Complete fixed-start segment duration simplex: no paid candidate, raw all-rate U80.407402 bits, fee min72; possible residual ≤8.408 bits.
+* RAW marginal impossibility for the existing copy donor with unchanged remaining branches: all 1000 references occur in earlier raw fields (1305 hits), but even arbitrary per-frame valid span laws preserving start only permit at most 33/1000 chosen-reference MAP, preserving endpoint only ≤31, preserving both ≤20. These are necessary one-competitor upper bounds, not attainable counts or a universal neural-model limit.
+* Actual new proper changed joint start/end conditional donor with native raw cut observers. Complete 4259 positive-witnessed rows incl neutral, input-only activation and active misses; 495 unary and 3763 joint. Exact neutral+Jensen and concavity screen; only 3 fitted. Best declared single joint operation pays +1395.2859 bits versus all single unary U847.0459, full 80-bit framed CP. No added query relation; current baseline already has learned query-dependent pointer. Exact free whole-model MAP 46/1000 first selected raw references, prior 8/1000; 998 unique full MAP certs, 954 true refs strictly below a witnessed competitor. Weak quality, not official EM/F1 or independent generalization.
+* Complete actual row simplex finite proposals: best unary mixture +972.8279 paid, joint retained the single row +1395.286; whole continuous bounds very loose and open. No overclaim against all unary mixtures. The code is direct matched control for genuine query-conditioned interval-transfer operations. 

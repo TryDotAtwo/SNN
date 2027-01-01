@@ -1,0 +1,62 @@
+{
+  "scope": "actual raw start/end cut conditioned donor, complete positively witnessed single shared gates and all active miss frames; strongest declared single unary vs joint row only, exact source paid lower and all-rate U; no heldout",
+  "rows": {
+    "unary_rows": 495,
+    "unary_positive_paid_tangent": 298,
+    "unary_positive_paid_jensen": 14,
+    "joint_rows": 3763,
+    "joint_positive_paid_tangent": 2727,
+    "joint_positive_paid_jensen": 33,
+    "dominated": 44
+  },
+  "fitted": 3,
+  "models": {
+    "unary": {
+      "row": [
+        33,
+        0
+      ],
+      "rate": [
+        15,
+        17
+      ],
+      "raw": [
+        918.6577831506729,
+        918.6595475673676
+      ],
+      "paid": [
+        846.6577831506729,
+        846.6595475673676
+      ],
+      "fee_bits": 72,
+      "active_frames": 1000
+    },
+    "joint": {
+      "row": [
+        33,
+        302
+      ],
+      "rate": [
+        1,
+        2
+      ],
+      "raw": [
+        1475.285914838314,
+        1475.2877198457718
+      ],
+      "paid": [
+        1395.285914838314,
+        1395.2877198457718
+      ],
+      "fee_bits": 80,
+      "active_frames": 991
+    }
+  },
+  "all_single_paid_upper": {
+    "unary": 847.0458343029022,
+    "joint": 1395.780430495739
+  },
+  "strict_joint_over_unary": true,
+  "seconds": 6.286071563001315,
+  "RSS_KiB": 90368
+}

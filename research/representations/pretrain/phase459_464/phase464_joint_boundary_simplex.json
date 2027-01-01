@@ -1,0 +1,79 @@
+{
+  "scope": "actual complete positive target-witnessed conditional endpoint mixture, no additional query relation; shared physical simplex, complete active miss, finite paid support proposals and open continuous bounds, no heldout",
+  "frames": 1000,
+  "columns": 4259,
+  "matrix_bits": 37,
+  "unary": {
+    "name": "unary",
+    "row": [
+      {
+        "a": 0,
+        "b": 0,
+        "ticket": 1
+      },
+      {
+        "a": 33,
+        "b": 0,
+        "ticket": 27
+      },
+      {
+        "a": 41,
+        "b": 0,
+        "ticket": 2
+      },
+      {
+        "a": 257,
+        "b": 0,
+        "ticket": 2
+      }
+    ],
+    "raw": [
+      1124.8278569579124,
+      1124.8296543955803
+    ],
+    "paid": [
+      972.8278569579124,
+      972.8296543955803
+    ],
+    "fee_bits": 152,
+    "cp_bytes": 18,
+    "all_rate_raw_upper": 62836.20316559076,
+    "active_paid_upper": 62764.20316559076,
+    "rounds": 4,
+    "points": 42,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains"
+  },
+  "joint": {
+    "name": "joint",
+    "row": [
+      {
+        "a": 0,
+        "b": 0,
+        "ticket": 1
+      },
+      {
+        "a": 33,
+        "b": 302,
+        "ticket": 1
+      }
+    ],
+    "raw": [
+      1475.2860189080238,
+      1475.2877198457718
+    ],
+    "paid": [
+      1395.2860189080238,
+      1395.2877198457718
+    ],
+    "fee_bits": 80,
+    "cp_bytes": 9,
+    "all_rate_raw_upper": 100471392.82690442,
+    "active_paid_upper": 100471320.82690442,
+    "rounds": 1,
+    "points": 6,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains"
+  },
+  "seconds": 5.6469353460015554,
+  "RSS_KiB": 164616,
+  "strict_joint_over_all_unary": false
+}
