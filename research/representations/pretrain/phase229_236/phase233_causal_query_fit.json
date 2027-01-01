@@ -1,0 +1,75 @@
+{
+  "scope": "same TRAIN raw query mixture, strongest JDL1 conditional answer unchanged; all finite direct source-only recipes; no TEST",
+  "response_frames": 1000,
+  "expected_frames": 1000,
+  "complete": true,
+  "reason": null,
+  "source_recipes": 3,
+  "source_NLL_bits": [
+    9307.509974002838,
+    9307.51200646162
+  ],
+  "candidates": [
+    {
+      "support_offer": 446,
+      "frames_provider_nonempty": 963,
+      "frames_exact_query_hit": 446,
+      "all_bindings": 13031,
+      "direct": true,
+      "candidate_bytes": 296,
+      "best_rate": [
+        433,
+        1000
+      ],
+      "paid_interval_bits": [
+        72.65502333641052,
+        72.6572899222374
+      ],
+      "certified_all_rate_paid_upper_bits": 88.74372392892838
+    },
+    {
+      "support_offer": 379,
+      "frames_provider_nonempty": 985,
+      "frames_exact_query_hit": 431,
+      "all_bindings": 14049,
+      "direct": true,
+      "candidate_bytes": 294,
+      "best_rate": [
+        52,
+        125
+      ],
+      "paid_interval_bits": [
+        703.2876215577126,
+        703.2898228168488
+      ],
+      "certified_all_rate_paid_upper_bits": 704.1469045877457
+    },
+    {
+      "support_offer": 23,
+      "frames_provider_nonempty": 1000,
+      "frames_exact_query_hit": 36,
+      "all_bindings": 6560,
+      "direct": true,
+      "candidate_bytes": 295,
+      "best_rate": [
+        1,
+        200
+      ],
+      "paid_interval_bits": [
+        -1024.7814153432846,
+        -1024.7800955176353
+      ],
+      "certified_all_rate_paid_upper_bits": -1016.5516123175621
+    }
+  ],
+  "global_all_rate_paid_upper_bits": 704.1469045877457,
+  "winner": true,
+  "best_bytes": 294,
+  "best_paid_bits": [
+    703.2876215577126,
+    703.2898228168488
+  ],
+  "verified": true,
+  "seconds": 8.677371929996298,
+  "peak_RSS_KiB": 57560
+}

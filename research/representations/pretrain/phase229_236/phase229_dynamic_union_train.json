@@ -1,0 +1,33 @@
+{
+  "scope": "actual TRAIN definition-only acquisition and union of source-born dynamic clauses, canonical semantic mode1; contextual JDC2 full physical code, matched direct and strongest JDL1; no TEST",
+  "frames_acquired": 1000,
+  "expected_frames": 1000,
+  "source_definitions": 829,
+  "witness_masks": null,
+  "definition_only": true,
+  "source_receipt": "95ec8ddb6400bdbb4bf16f2a6e4f788a724d7d1e5af29c15c84ab7e2a320d789",
+  "acquire_stats": {
+    "frames": 1000,
+    "raw_read_memo_hits": 44314,
+    "covered_fact_rectangles": 29392,
+    "covered_transport_families": 205068,
+    "complete_definition_frames": 1000
+  },
+  "augmented_query_values": 2127,
+  "acquire_seconds": 11.4450532799965,
+  "acquire_reason": null,
+  "physical_cap": 271,
+  "required_direct_paid_bits": 20.764266967773438,
+  "source_op_count": 4,
+  "query_op_count": 5,
+  "screened_definitions": 691,
+  "screen_price_certificate": true,
+  "response_frames": 0,
+  "response_stats": {},
+  "response_reason": "work/deadline",
+  "response_seconds": 286.84444997800165,
+  "complete": false,
+  "winner": false,
+  "seconds": 340.164778958002,
+  "peak_RSS_KiB": 217728
+}

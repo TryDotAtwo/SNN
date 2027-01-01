@@ -1,0 +1,25 @@
+{
+  "scope": "actual TRAIN source-only causal anonymous query recipe acquisition; no answers or TEST; complete minimum structural graph tree menu, arbitrary latent rows, all physical donor roles/ties, not all joins or physical code optima",
+  "source_frames": 1000,
+  "expected_frames": 1000,
+  "frames_without_copy_spans": 0,
+  "distinct_recipes": 2,
+  "matched_independent_offers": 1,
+  "acquisition_stats": {
+    "graph_solutions": 848,
+    "disconnected_groups": 846,
+    "uncovered_frames": 171,
+    "optimal_witnesses": 10,
+    "connected_frames": 2
+  },
+  "directed_query_NLL_bits": [
+    9307.509974002838,
+    9307.51200646162
+  ],
+  "max_paid_recipe_bytes": 1163,
+  "acquire_seconds": 6.893176686993684,
+  "complete": true,
+  "reason": null,
+  "seconds": 8.54768322801101,
+  "peak_RSS_KiB": 58112
+}

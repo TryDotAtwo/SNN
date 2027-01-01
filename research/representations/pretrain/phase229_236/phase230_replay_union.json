@@ -1,0 +1,20 @@
+{
+  "scope": "actual TRAIN full-panel union fit of COMPLETE input-only acquired definition bank; contextual JDC2; no claim on unacquired definitions; no TEST",
+  "source_definitions": 829,
+  "acquire_completed_prefix": 1000,
+  "acquire_expected": 1000,
+  "physical_cap": 271,
+  "required_direct_paid_bits": 20.764266967773438,
+  "fast_screen_price": true,
+  "screened_definitions": 691,
+  "screen_price_certificate": true,
+  "fast_fit_price": true,
+  "response_frames": 0,
+  "response_stats": {},
+  "response_reason": "retained vector cells",
+  "response_seconds": 13.322063110987074,
+  "complete": false,
+  "winner": false,
+  "seconds": 17.96289720099594,
+  "peak_RSS_KiB": 258052
+}

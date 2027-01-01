@@ -1,0 +1,18 @@
+{
+  "scope": "actual complete TRAIN fixed JQG2 strongest direct marginal+JDL1 answer; any one new genuine bridge branch, old fallback on zero providers; all-rate upper for fixed base only, not refitted arbitrary other architecture",
+  "frames": 1000,
+  "bridges": 1,
+  "cases": [
+    {
+      "provider_frames": 27,
+      "query_hits": 2,
+      "query_raw_upper_bits": 5.858611881732941,
+      "conditional_answer_raw_upper_bits": 2.0283154249191284,
+      "joint_raw_upper_bits": 7.886924922466278,
+      "minimum_incremental_query_cp_bytes": 52,
+      "query_paid_upper_bits": -410.14138811826706,
+      "joint_paid_upper_before_answer_code": -408.1130750775337
+    }
+  ],
+  "seconds": 6.377991650006152
+}

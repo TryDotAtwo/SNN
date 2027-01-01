@@ -1,0 +1,86 @@
+{
+  "scope": "actual TRAIN direct causal query-library fixed mixture + same JDL1 conditional answer, complete finite subsets, no TEST",
+  "subset_results": [
+    {
+      "recipes": 1,
+      "offers": 2,
+      "best_bytes": 295,
+      "best_paid": [
+        80.6550806760788,
+        80.65731626749039
+      ],
+      "continuous_paid_upper": 80.68501394987106
+    },
+    {
+      "recipes": 1,
+      "offers": 2,
+      "best_bytes": 295,
+      "best_paid": [
+        695.2876215577126,
+        695.2898228168488
+      ],
+      "continuous_paid_upper": 695.5230866074562
+    },
+    {
+      "recipes": 1,
+      "offers": 2,
+      "best_bytes": 295,
+      "best_paid": [
+        -1025.087361216545,
+        -1025.085978448391
+      ],
+      "continuous_paid_upper": -1022.9884236454964
+    },
+    {
+      "recipes": 2,
+      "offers": 3,
+      "best_bytes": 329,
+      "best_paid": [
+        2031.7171093821526,
+        2031.7192169427872
+      ],
+      "continuous_paid_upper": 2038.8513178229332
+    },
+    {
+      "recipes": 2,
+      "offers": 3,
+      "best_bytes": 329,
+      "best_paid": [
+        -200.9823055267334,
+        -200.98000824451447
+      ],
+      "continuous_paid_upper": -168.93540465831757
+    },
+    {
+      "recipes": 2,
+      "offers": 4,
+      "best_bytes": 329,
+      "best_paid": [
+        433.1632763147354,
+        433.1655312180519
+      ],
+      "continuous_paid_upper": 457.6783599257469
+    },
+    {
+      "recipes": 3,
+      "offers": 4,
+      "best_bytes": 363,
+      "best_paid": [
+        1739.3363616466522,
+        1739.3381721377373
+      ],
+      "continuous_paid_upper": 1791.0031945109367
+    }
+  ],
+  "query_recipe_count": 3,
+  "incumbent_single_paid_upper": 704.1469045877457,
+  "winner": true,
+  "best_paid": [
+    2031.7171093821526,
+    2031.7192169427872
+  ],
+  "best_bytes": 329,
+  "verified": true,
+  "seconds": 11.693653256996186,
+  "peak_RSS_KiB": 57392
+}
