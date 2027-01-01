@@ -1,0 +1,200 @@
+{
+  "scope": "actual complete natural TRAIN deterministic source schedules, exact directed sparse head fit; finite offered one-birth points, source quotient only",
+  "events": 320722,
+  "binding": {
+    "source_jsonl_sha256": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "raw_sha256": "2d3a9a4306763e8a11b83df271777e68c3a00f6168326b2479df6cc719fdf1cb",
+    "pbi_sha256": "38234d67e8bb9e8c493c1a5282366882f788ef02c5357feb4f963e4ba1e85b89",
+    "rli_sha256": "00589b6a4c1fe603ab21eb743907203f5856a3519b9fedfffa2b1b1bbc565363",
+    "bytes": 319600,
+    "fields": 1122,
+    "events": 320722,
+    "old_sha256": "11ac35966756b349d341067739e9786301018af0188158b96e8a5d08ae0b4407"
+  },
+  "offers": [
+    {
+      "id": 0,
+      "label": "unit",
+      "states": [
+        1,
+        1
+      ],
+      "groups": 2,
+      "raw_upper": 2906.4614285826683,
+      "paid_upper": 2346.4614285826683,
+      "offer_count": 49,
+      "seconds": 5.041161146989907,
+      "raw": [
+        2671.7880216240883,
+        2671.788025557995
+      ],
+      "paid": [
+        1599.7880216240883,
+        1599.7880255579948
+      ],
+      "cp_bytes": 362,
+      "cp_sha256": "ab139311a2bd95c7c6ec11c2ff2bc5d25ecd5520f9ae5e294f5afc64ae9c0fc8"
+    },
+    {
+      "id": 1,
+      "label": "op0_row",
+      "states": [
+        1,
+        2
+      ],
+      "groups": 3,
+      "raw_upper": 2982.0094136595726,
+      "paid_upper": 2342.0094136595726,
+      "offer_count": 61,
+      "seconds": 4.904958366998471,
+      "raw": [
+        2679.4872348308563,
+        2679.4872381687164
+      ],
+      "paid": [
+        1503.4872348308563,
+        1503.4872381687164
+      ],
+      "cp_bytes": 375,
+      "cp_sha256": "a279d5c943b4831f6326118cb4dcefee58618fb36e48168237b6060559be0e16"
+    },
+    {
+      "id": 2,
+      "label": "op0_default",
+      "states": [
+        1,
+        2
+      ],
+      "groups": 3,
+      "raw_upper": 2982.0094136595726,
+      "paid_upper": 2390.0094136595726,
+      "offer_count": 61,
+      "seconds": 0.19442421100393403,
+      "raw": [
+        2679.4872348308563,
+        2679.4872381687164
+      ],
+      "paid": [
+        1551.4872348308563,
+        1551.4872381687164
+      ],
+      "cp_bytes": 369,
+      "cp_sha256": "b07761c793f9e45382ffa983316cd0e1b705304bf32ddf2f520c46a7369f5d49"
+    },
+    {
+      "id": 3,
+      "label": "op1_row",
+      "states": [
+        1,
+        2
+      ],
+      "groups": 3,
+      "raw_upper": 3187.9050484895706,
+      "paid_upper": 2547.9050484895706,
+      "offer_count": 73,
+      "seconds": 3.4657410090003395,
+      "raw": [
+        2887.3871008753777,
+        2887.3871069550514
+      ],
+      "paid": [
+        1327.3871008753777,
+        1327.3871069550514
+      ],
+      "cp_bytes": 423,
+      "cp_sha256": "67ea063e645ea24d171e62a6802aa41bd3f3c89e79b50d5a42d7ae7415fd812e"
+    },
+    {
+      "id": 4,
+      "label": "op1_default",
+      "states": [
+        1,
+        2
+      ],
+      "groups": 3,
+      "raw_upper": 3579.32774579525,
+      "paid_upper": 2987.32774579525,
+      "offer_count": 73,
+      "seconds": 3.7361411250021774,
+      "raw": [
+        3297.0630425214767,
+        3297.0630494356155
+      ],
+      "paid": [
+        1417.0630425214767,
+        1417.0630494356155
+      ],
+      "cp_bytes": 463,
+      "cp_sha256": "309fbec7e64c6e5899485082d68fafc8889e2a35c96ab3e6a0014be0783dcaa7"
+    },
+    {
+      "id": 5,
+      "label": "op2_row",
+      "states": [
+        1,
+        2
+      ],
+      "groups": 3,
+      "raw_upper": 3057.886439681053,
+      "paid_upper": 2417.886439681053,
+      "offer_count": 79,
+      "seconds": 4.727654981004889,
+      "raw": [
+        2565.2873973846436,
+        2565.2874019145966
+      ],
+      "paid": [
+        1373.2873973846436,
+        1373.2874019145966
+      ],
+      "cp_bytes": 377,
+      "cp_sha256": "18c3b8ff6b6103a3d0657d186d375101d714a7824f88c3b1a231ef0ffc4dc1f5"
+    },
+    {
+      "id": 6,
+      "label": "op2_default",
+      "states": [
+        1,
+        2
+      ],
+      "groups": 3,
+      "raw_upper": 3655.9698747992516,
+      "paid_upper": 3063.9698747992516,
+      "offer_count": 73,
+      "seconds": 3.8976924849994248,
+      "raw": [
+        3334.4391846060753,
+        3334.439190685749
+      ],
+      "paid": [
+        1414.4391846060753,
+        1414.439190685749
+      ],
+      "cp_bytes": 468,
+      "cp_sha256": "d4cac21c6e38a8b5326e6b02d0dc7d91864f5338c0618c88a595af0b028164fd"
+    }
+  ],
+  "decoded_best": {
+    "id": 0,
+    "raw": [
+      2671.7880216240883,
+      2671.788025557995
+    ],
+    "paid": [
+      1599.7880216240883,
+      1599.7880255579948
+    ],
+    "cp_bytes": 362,
+    "cp_sha256": "ab139311a2bd95c7c6ec11c2ff2bc5d25ecd5520f9ae5e294f5afc64ae9c0fc8"
+  },
+  "actual_occurrence_groups": 12,
+  "named_work": 1666365782,
+  "work_cap": 16676261112,
+  "limits": {
+    "named_work": 0,
+    "peak_vector_cells": 6857724,
+    "live_vector_cells": 3966524
+  },
+  "seconds": 26.207679051993182,
+  "peak_RSS_KiB": 99636
+}

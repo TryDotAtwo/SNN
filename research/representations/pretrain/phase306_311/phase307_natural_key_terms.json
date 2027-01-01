@@ -1,0 +1,142 @@
+{
+  "scope": "actual natural TRAIN only; exact same public repeat-key schedule deterministic free-term relaxation; unit and one constructor birth offers, no stochastic exclusion",
+  "binding": {
+    "source_jsonl_sha256": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "raw_sha256": "2d3a9a4306763e8a11b83df271777e68c3a00f6168326b2479df6cc719fdf1cb",
+    "pbi_sha256": "38234d67e8bb9e8c493c1a5282366882f788ef02c5357feb4f963e4ba1e85b89",
+    "rli_sha256": "00589b6a4c1fe603ab21eb743907203f5856a3519b9fedfffa2b1b1bbc565363",
+    "bytes": 319600,
+    "fields": 1122,
+    "events": 320722
+  },
+  "offer_id": 0,
+  "neutral_bytes": 298,
+  "old_bytes": 228,
+  "free_terms": {
+    "events": 320722,
+    "terms": 463377,
+    "observed_terms": 307842,
+    "type_only_upper": 305367.0520859957,
+    "constructor_upper": 300368.29768002033,
+    "all_deterministic_upper": 706067.9040898085,
+    "raw_ceiling": 725926.6687185168,
+    "largest_term": 561,
+    "mandatory_same_schedule_bytes": 298,
+    "scope": "all deterministic finite typed operation interpretations of SAME public schedule and old-relative head, NOT stochastic latent"
+  },
+  "old_state_stats": {
+    "ambiguous_old_states": 0,
+    "peak_old_states": 1
+  },
+  "offers": [
+    {
+      "states": [
+        1,
+        1
+      ],
+      "neutral_bytes": 298,
+      "upper_bits": 305367.0520859957,
+      "paid_upper_bits": 304807.0520859957,
+      "lower_bits": 1095.2941099405289,
+      "paid_lower_bits": 495.29410994052887,
+      "cp_bytes": 303
+    },
+    {
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 308,
+      "upper_bits": 290339.2000051141,
+      "paid_upper_bits": 289699.2000051141,
+      "lower_bits": 1095.2941099405289,
+      "paid_lower_bits": 415.29410994052887,
+      "cp_bytes": 313
+    },
+    {
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 302,
+      "upper_bits": 299393.9733672142,
+      "paid_upper_bits": 298801.9733672142,
+      "lower_bits": 1095.2941099405289,
+      "paid_lower_bits": 463.29410994052887,
+      "cp_bytes": 307
+    },
+    {
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 308,
+      "upper_bits": 297316.07834786177,
+      "paid_upper_bits": 296676.07834786177,
+      "lower_bits": 1095.2941099405289,
+      "paid_lower_bits": 415.29410994052887,
+      "cp_bytes": 313
+    },
+    {
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 302,
+      "upper_bits": 298598.0293866396,
+      "paid_upper_bits": 298006.0293866396,
+      "lower_bits": 1095.2941099405289,
+      "paid_lower_bits": 463.29410994052887,
+      "cp_bytes": 307
+    },
+    {
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 308,
+      "upper_bits": 306665.7758253217,
+      "paid_upper_bits": 306025.7758253217,
+      "lower_bits": 1095.2941099405289,
+      "paid_lower_bits": 415.29410994052887,
+      "cp_bytes": 313
+    },
+    {
+      "states": [
+        1,
+        2
+      ],
+      "neutral_bytes": 302,
+      "upper_bits": 306665.7758253217,
+      "paid_upper_bits": 306073.7758253217,
+      "lower_bits": 1095.2941099405289,
+      "paid_lower_bits": 463.29410994052887,
+      "cp_bytes": 307
+    }
+  ],
+  "decoded_source_score": {
+    "raw": [
+      1105.344993531704,
+      1105.3461506962776
+    ],
+    "paid": [
+      505.34499353170395,
+      505.3461506962776
+    ],
+    "events": 320722,
+    "cp_bytes": 303,
+    "cp_sha256": "ac59f88ee497f665cfb762859c686ab8bc914db1aebbb8e40e3575256d71f1c3"
+  },
+  "limits": {
+    "named_work": 1602488,
+    "peak_vector_cells": 6002427,
+    "live_vector_cells": 6000539
+  },
+  "named_work": 18486012,
+  "work_cap": 26419477,
+  "acquisition_seconds": 38.54499648300407,
+  "summary_seconds": 12.958455164000043,
+  "fit_seconds": 45.40507849599817,
+  "seconds": 100.93949751500622,
+  "peak_RSS_KiB": 560132
+}
