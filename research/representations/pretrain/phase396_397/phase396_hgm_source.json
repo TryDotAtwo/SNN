@@ -1,0 +1,76 @@
+{
+  "scope": "actual full TRAIN input-only HGM nested raw role law over RCR1; same code/state and matched split vs pooled child namespaces, initial unit symmetric gate, not quality",
+  "fields": 2000,
+  "expected": 2000,
+  "reason": null,
+  "complete": true,
+  "old_cp_bytes": 170,
+  "candidate_cp_bytes": 392,
+  "lenses": 8,
+  "children": 10,
+  "named": {
+    "named_work": 191319306,
+    "peak_vector_cells": 33652,
+    "live_vector_cells": 0
+  },
+  "seconds": 80.97090299899992,
+  "RSS_KiB": 44800,
+  "receipt": {
+    "dense": 8000,
+    "flat": 8000,
+    "fields": 2000,
+    "child_mentions": 8273,
+    "matched_calls": 7761,
+    "child_rows": 10,
+    "child_distinct": 201,
+    "additional_state_bytes": 1525,
+    "compiled": {
+      "(0, 0)": 57,
+      "(0, 3)": 55,
+      "(1, 0)": 57,
+      "(1, 3)": 55
+    },
+    "named": {
+      "named_work": 191319306,
+      "peak_vector_cells": 33652,
+      "live_vector_cells": 5435
+    },
+    "scope": "same actual Phase170 whole-field law with paid hierarchical capture calls; no semantic quality claim"
+  },
+  "old_ratio": [
+    10131.802886486053,
+    10131.80531835556
+  ],
+  "results": [
+    {
+      "mode": "typed",
+      "raw_delta": [
+        1501.7704071998596,
+        1501.7728247642517
+      ],
+      "paid_initial": [
+        -274.2295928001404,
+        -274.2271752357483
+      ],
+      "full_add_state_paid": [
+        -12474.22959280014,
+        -12474.227175235748
+      ]
+    },
+    {
+      "mode": "pooled",
+      "raw_delta": [
+        587.799400806427,
+        587.8018116950989
+      ],
+      "paid_initial": [
+        -1188.200599193573,
+        -1188.1981883049011
+      ],
+      "full_add_state_paid": [
+        -13388.200599193573,
+        -13388.198188304901
+      ]
+    }
+  ]
+}
