@@ -1,6 +1,6 @@
 # Learned variable-length content operations: source evidence and limitations
 
-**Scope:** PrOntoQA TRAIN only. Frozen RNS6 checkpoints were built from source; no DEV/TEST was opened. The comparative diagnostic is not independent generalization. No GPU experiments or paid compute. Private raw examples, checkpoint bodies, per-example predictions, and input-code dictionaries are not included.
+**Scope:** Official SQuAD TRAIN only (Phase428 source acquisition). This is a separate corpus from earlier PrOntoQA experiments. Frozen RNS6 checkpoints were built from source; no DEV/TEST was opened. The comparative diagnostic is not independent generalization. No GPU experiments or paid compute. Private raw examples, checkpoint bodies, per-example predictions, and input-code dictionaries are not included.
 
 ## Actual grouped source diagnostic
 

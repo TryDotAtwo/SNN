@@ -1,0 +1,190 @@
+{
+  "scope": "actual SQuAD TRAIN positive normalized direct lexical expert, all-distance geometric salience (no window), finite exact directed source points proposed by floating search; t=1 length on anchor-bearing frames; no continuous global optimality, no heldout/model deploy yet",
+  "frames": 1000,
+  "numerical_t_proposal": 0.8941163770065479,
+  "numerical_calls": 15,
+  "offers": [
+    {
+      "t": [
+        0,
+        1
+      ],
+      "g": [
+        0,
+        1
+      ],
+      "raw": [
+        0.0,
+        0.0
+      ],
+      "paid": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0,
+      "fallback_frames": 23
+    },
+    {
+      "t": [
+        0,
+        1
+      ],
+      "g": [
+        1,
+        1
+      ],
+      "raw": [
+        -12741.412080645561,
+        -12741.410258054733
+      ],
+      "paid": [
+        -12813.412080645561,
+        -12813.410258054733
+      ],
+      "fee_bits": 72,
+      "fallback_frames": 23
+    },
+    {
+      "t": [
+        76,
+        85
+      ],
+      "g": [
+        0,
+        1
+      ],
+      "raw": [
+        0.0,
+        0.0
+      ],
+      "paid": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0,
+      "fallback_frames": 23
+    },
+    {
+      "t": [
+        76,
+        85
+      ],
+      "g": [
+        13,
+        72
+      ],
+      "raw": [
+        10.0731982588768,
+        10.074600279331207
+      ],
+      "paid": [
+        -61.9268017411232,
+        -61.92539972066879
+      ],
+      "fee_bits": 72,
+      "fallback_frames": 23
+    },
+    {
+      "t": [
+        76,
+        85
+      ],
+      "g": [
+        121,
+        670
+      ],
+      "raw": [
+        10.073196113109589,
+        10.074599027633667
+      ],
+      "paid": [
+        -69.92680388689041,
+        -69.92540097236633
+      ],
+      "fee_bits": 80,
+      "fallback_frames": 23
+    },
+    {
+      "t": [
+        76,
+        85
+      ],
+      "g": [
+        1,
+        1
+      ],
+      "raw": [
+        -164.5256068110466,
+        -164.5239577293396
+      ],
+      "paid": [
+        -236.5256068110466,
+        -236.5239577293396
+      ],
+      "fee_bits": 72,
+      "fallback_frames": 23
+    },
+    {
+      "t": [
+        1,
+        1
+      ],
+      "g": [
+        0,
+        1
+      ],
+      "raw": [
+        0.0,
+        0.0
+      ],
+      "paid": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0,
+      "fallback_frames": 23
+    },
+    {
+      "t": [
+        1,
+        1
+      ],
+      "g": [
+        1,
+        1
+      ],
+      "raw": [
+        -258.28872698545456,
+        -258.2870306968689
+      ],
+      "paid": [
+        -330.28872698545456,
+        -330.2870306968689
+      ],
+      "fee_bits": 72,
+      "fallback_frames": 23
+    }
+  ],
+  "best": {
+    "t": [
+      0,
+      1
+    ],
+    "g": [
+      0,
+      1
+    ],
+    "raw": [
+      0.0,
+      0.0
+    ],
+    "paid": [
+      0.0,
+      0.0
+    ],
+    "fee_bits": 0,
+    "fallback_frames": 23
+  },
+  "seconds": 2.891780084999482,
+  "RSS_KiB": 105128
+}

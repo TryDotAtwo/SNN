@@ -1,0 +1,17 @@
+{
+  "scope": "all globally target-absent observed type set, complete prior: joint zero limiting tickets maximize likelihood over ANY subset and any suppressive tickets in [0,1], unaltered target numerator. Proposed maximal set physical code not a lower bound for arbitrary subsets. Any standalone TCW2 wire has at least 21 bytes: TCW2 4, blob length 1, RTP1 4, nested blob length 1, minimum RCT2 leaf 6, two zero counts 2, direct gate 1 and two integer ticket extents 2. This does not exclude a shared pre-existing type code with smaller incremental fee.",
+  "beta_count": 63,
+  "observed_count": 160,
+  "target_count": 97,
+  "frames": 1000,
+  "zero_den_lower": 0,
+  "raw_gain": [
+    119.66852033138275,
+    119.66998136043549
+  ],
+  "maximal_set_min_fee_bits": 11616,
+  "maximal_set_paid_upper": 0,
+  "seconds": 19.62999257299998,
+  "any_subset_standalone_wire_min_bits": 168,
+  "any_subset_paid_upper": 0
+}

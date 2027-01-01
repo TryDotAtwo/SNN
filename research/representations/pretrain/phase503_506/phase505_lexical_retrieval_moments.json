@@ -1,0 +1,13 @@
+{
+  "scope": "complete actual TRAIN source direct lexical occurrence salience. Anchor exact raw identity and query frequency distributed over physical context aliases, normalized. Complete per-body prior and physical-hit visits with independent Phase500 total moment parity. No target used for anchors or heldout.",
+  "counts": {
+    "anchor_fields": 977,
+    "positive_anchors": 13574,
+    "bodies": 111318,
+    "target_physical_hits": 1705,
+    "frames": 1000
+  },
+  "seconds": 3.6438483469974017,
+  "RSS_KiB": 94236,
+  "private_bytes": 4692681
+}
