@@ -1,0 +1,89 @@
+{
+  "scope": "actual TRAIN full raw all-path HRC causal two-edge composition and matched detach/direct/neutral source laws over prior RCR, all shared rates upper only on selected operation; no frozen labels/test",
+  "fields": 2000,
+  "expected": 2000,
+  "complete": true,
+  "reason": null,
+  "old_cp_bytes": 170,
+  "candidate_cp_bytes": 257,
+  "initial_fee_bits": 696,
+  "projected_lenses": 0,
+  "seconds": 81.34348826199994,
+  "RSS_KiB": 51904,
+  "named": {
+    "named_work": 176258109,
+    "peak_vector_cells": 17959,
+    "live_vector_cells": 0
+  },
+  "receipt": {
+    "queries": 43314,
+    "active": {
+      "2": 9601,
+      "0": 1348,
+      "1": 2657
+    },
+    "match_positions": {
+      "0": 204,
+      "1": 379,
+      "2": 1535
+    },
+    "max_row": 4,
+    "witnesses": 14638,
+    "provider": {
+      "events": 14438,
+      "frames": 1000,
+      "live_edges": 9,
+      "values": 9,
+      "latest": 3,
+      "scope": "actual deterministic hierarchy projected occurrence graph, causal typed anchors; no semantic quality claim"
+    },
+    "named": {
+      "named_work": 176258109,
+      "peak_vector_cells": 17959,
+      "live_vector_cells": 1827
+    },
+    "scope": "same strongest RCR causal whole-field grammar + actual typed projected relation row; no reasoning quality claim"
+  },
+  "old_raw_ratio": [
+    10131.802889347076,
+    10131.805324554443
+  ],
+  "results": [
+    {
+      "mode": "linked",
+      "raw_delta": [
+        -105.91220760345459,
+        -105.90981769561768
+      ],
+      "paid": [
+        -801.9122076034546,
+        -801.9098176956177
+      ]
+    },
+    {
+      "mode": "detached",
+      "raw_delta": [
+        -235.25105953216553,
+        -235.24865674972534
+      ],
+      "paid": [
+        -931.2510595321655,
+        -931.2486567497253
+      ]
+    },
+    {
+      "mode": "direct_union",
+      "raw_delta": [
+        -870.3274502754211,
+        -870.3250451087952
+      ],
+      "paid": [
+        -1566.3274502754211,
+        -1566.3250451087952
+      ]
+    }
+  ],
+  "all_local_rate_linked_raw_upper": 12.531867027282715,
+  "all_local_rate_linked_paid_upper": -683.4681329727173,
+  "additional_persistent_state_bytes": 0
+}

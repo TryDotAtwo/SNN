@@ -1,0 +1,47 @@
+{
+  "scope": "complete offered chronological actual TRAIN typed positive direct/two-edge witness, no answer/test; HPR neutral observed writer, output root only",
+  "receipt": {
+    "events_completed": 14438,
+    "frames": 1000,
+    "mentions": 35539,
+    "edge_occurrences": 94341,
+    "target_roles": 12,
+    "offers": 2175,
+    "direct": 244,
+    "composed": 1931,
+    "novel": 364,
+    "complete": true,
+    "valid": true,
+    "scope": "positive canonical acquisition witnesses only; no actual whole-field likelihood or all-WRL exclusion"
+  },
+  "expected_events": 14438,
+  "reason": null,
+  "seconds": 4.279708231999848,
+  "named": {
+    "named_work": 3651497,
+    "peak_vector_cells": 79182,
+    "live_vector_cells": 75156
+  },
+  "RSS_KiB": 16688,
+  "strict_novel_candidates": 364,
+  "max_strict_novel_hits": 189,
+  "max_composed_hits": 902,
+  "max_direct_hits": 902,
+  "selected": {
+    "target_role": [
+      10
+    ],
+    "hits": 189,
+    "strict_novel": 189,
+    "novel": 189,
+    "target_occurrences": 1000,
+    "matched_witnesses": 189,
+    "all_witnesses_on_hit_uses": 227,
+    "projected_lenses": 0,
+    "writer_bytes": 7,
+    "schema_bytes": 23,
+    "candidate_wire_bytes": 20,
+    "proposal_cost_bytes": 50,
+    "max_novel_tie_count": 1
+  }
+}

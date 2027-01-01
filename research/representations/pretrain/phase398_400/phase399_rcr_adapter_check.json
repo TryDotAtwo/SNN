@@ -1,0 +1,48 @@
+{
+  "scope": "actual matched one TRAIN 79-byte source field + STOP, same trained RCP1, exact observed target probability every byte and full next-query law; one CPU control, no statistical speed/general GPU claim",
+  "raw_bytes": 79,
+  "observed_symbols": 80,
+  "exact_per_symbol_parity": true,
+  "exact_next_row_parity": true,
+  "reference_build_s": 0.27998849000005066,
+  "reference_observe_and_next_law_s": 2.009011277999889,
+  "reference_total_s": 2.2889997679999396,
+  "pooled_build_s": 0.31339956800002255,
+  "pooled_observe_and_next_law_s": 0.07171109199998682,
+  "pooled_total_s": 0.3851106600000094,
+  "receipt": {
+    "bytes": 79,
+    "stops": 1,
+    "active": true,
+    "current": {
+      "epsilon_gates": 11,
+      "ready": 14,
+      "kinds": {
+        "0": 1,
+        "2": 6,
+        "1": 3,
+        "3": 3,
+        "4": 1
+      },
+      "ready_named_cells": 111,
+      "static_words_named_cells": 93,
+      "primitive": {
+        "batches": 2,
+        "changed_prefixes": 2404,
+        "full_classes": 512,
+        "strict_classes": 486,
+        "full_edges": 1016,
+        "strict_edges": 991,
+        "named_class_cells": 12511,
+        "scope": "actual exact primitive proportional finite residual languages"
+      }
+    },
+    "named": {
+      "named_work": 46061,
+      "peak_vector_cells": 33425,
+      "live_vector_cells": 13045
+    },
+    "scope": "actual exact pooled RCR execution, no hardware throughput claim"
+  },
+  "RSS_KiB": 32280
+}
