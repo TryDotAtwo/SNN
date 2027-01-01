@@ -1,0 +1,132 @@
+{
+  "phase179": {
+    "scope": "TRAIN actual all-placement latent state finite event menu NUMERIC proposal only, no accepted result/test",
+    "frames": 1000,
+    "candidates": 86,
+    "head_offers": 1060,
+    "baseline_bytes": 109,
+    "best_numeric_paid_gain": -17.872393712218354,
+    "best_bytes": 110,
+    "max_mass_spread": 1.0,
+    "seconds": 120.6199800750037,
+    "peak_RSS_KiB": 75648
+  },
+  "phase180": {
+    "scope": "TRAIN actual all-placement latent state with canonical baseline branch same semantic operation menu NUMERIC proposal only, no accepted result/test",
+    "frames": 1000,
+    "candidates": 86,
+    "head_offers": 1025,
+    "baseline_bytes": 109,
+    "best_numeric_paid_gain": -17.872393712218354,
+    "best_bytes": 110,
+    "max_mass_spread": 1.0,
+    "seconds": 86.53914737899322,
+    "peak_RSS_KiB": 75052
+  },
+  "phase181": {
+    "scope": "actual TRAIN role capture proper input candidate only, no answer/test",
+    "preflight": {
+      "discovery": {
+        "captures": 26364,
+        "roles": 14,
+        "components": [
+          {
+            "active": 7,
+            "types": 4,
+            "canonical_proxy": 109593.47219330451,
+            "visited": 52,
+            "complete": true,
+            "bytes": 6
+          },
+          {
+            "active": 7,
+            "types": 7,
+            "canonical_proxy": 706643.3350386051,
+            "visited": 21,
+            "complete": true,
+            "bytes": 8
+          },
+          {
+            "active": 7,
+            "types": 6,
+            "canonical_proxy": 139768.48518865966,
+            "visited": 36,
+            "complete": true,
+            "bytes": 8
+          },
+          {
+            "active": 2,
+            "types": 2,
+            "canonical_proxy": 905.2924059101181,
+            "visited": 1,
+            "complete": true,
+            "bytes": 4
+          }
+        ],
+        "scope": "actual canonical input-only KT grouping proposal, NOT marginal gain/exclusion"
+      },
+      "fields": 2000,
+      "complete": true,
+      "reason": null,
+      "tick_bits": 26,
+      "peak_named_adaptive": 40012,
+      "source_state": 39809,
+      "scope": "canonical input-only proposal against same global PPM reserve; NOT actual all-placement gain or exclusion"
+    },
+    "offers": 16,
+    "active_components": [
+      true,
+      false,
+      true,
+      true
+    ],
+    "marginal": {
+      "fields": 2000,
+      "likelihood_complete": true,
+      "committed_fields": 2000,
+      "complete": true,
+      "reason": null,
+      "peak_named_adaptive": 39682,
+      "final_named_adaptive": 39479,
+      "initial_bytes": 119,
+      "scope": "actual proper role-conditioned capture all-placement ratio, no answers or TEST"
+    },
+    "fit": {
+      "fields": 2000,
+      "possible_better": 1746,
+      "oracle_upper": 25806.753007411957,
+      "paid_winner": true
+    },
+    "best_bytes": 147,
+    "best_paid": [
+      23733.76589345932,
+      23733.768312454224
+    ],
+    "increment_over_previous": [
+      21440.234028816223,
+      21440.238867282867
+    ],
+    "seconds": 48.3292286000069,
+    "peak_RSS_KiB": 55096
+  },
+  "phase182": {
+    "scope": "exact same role-input law and independently validated fixed answer CP, shared grammar once; source only, no new score",
+    "baseline_joint_bytes": 151,
+    "answer_joint_bytes": 168,
+    "input_only_bytes": 147,
+    "PPM_bare_joint_bytes": 45,
+    "answer_hits": 620,
+    "answer_NLL": [
+      850.0857162475586,
+      850.202522277832
+    ],
+    "answer_paid_gain_same_input": [
+      12.593482971191406,
+      12.824996948242188
+    ],
+    "combined_paid_gain_vs_PPM_bare": [
+      23930.35937643051,
+      23930.593309402466
+    ]
+  }
+}
