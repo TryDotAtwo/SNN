@@ -1,0 +1,147 @@
+{
+  "matched_moments": {
+    "actual_as_limit": 4175609856,
+    "actual_limb_bits": 513369708,
+    "bits": 35,
+    "candidate_max_bits": 9,
+    "candidate_raw_upper_ticks": 4644066450664192,
+    "complete": true,
+    "corrected_cp_sha256": "f6b8be8f307e8893b62ea79ed9c27e2ae46c9b837644dd49ac2164aec4893410",
+    "full_seconds_before_finalization": 41.12946176700643,
+    "matched_plan": {
+      "matched_query_bytes": 18602,
+      "matched_query_ranges": 10994,
+      "matched_test_events": 15671,
+      "max_range_bytes": 2
+    },
+    "observable": {
+      "observable_column_rank": 2,
+      "observable_order_swap": true,
+      "reachable_rank": 2,
+      "reachable_tensor_rank": 3,
+      "relative_static": false,
+      "scope": "explicit positive local I+T proposal with actual raw-count reset; relative future odds, not full raw across different reference histories or true population/SQA",
+      "static_witness_prefix_length": 1
+    },
+    "old_cp_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "peak_rss_kib": 326752,
+    "prepare_seconds": 5.295619518990861,
+    "prior_resident_forecast": 175341524,
+    "prior_selected_pass_seconds": 53.98674090500572,
+    "query": {
+      "actual_matched_packet_bytes": 1785792,
+      "consumer_post_seconds": 1.910288478989969,
+      "direct_retained_packet": true,
+      "full_sparse_acquire_seconds": 35.29766665700299,
+      "matched_events": 15671,
+      "matched_ranges": 10994,
+      "moment_grid_bits": 14,
+      "native": {
+        "caller_packet_bytes": 12970093,
+        "cap_scope": "native packet/scratch capacities + installed AS; soft deadline, hard wall external watchdog",
+        "chunk_minimum_fallback": false,
+        "combined_named_limit": 4020750401,
+        "complete": true,
+        "docs": 629,
+        "events_done": 18602,
+        "full_new_schedule_plus_export_seconds": 33.38379176599847,
+        "full_seconds": 33.35847531299805,
+        "observer_initial_named_cap": 4023810776,
+        "observer_named_cap": 4007780308,
+        "peak_rss_kib": 326752,
+        "physical_as_limit": 4175609856,
+        "queries_done": 37204,
+        "query_capacity": 37204,
+        "requested": 10914845,
+        "requested_route": "auto",
+        "scope": "actual fixed-source DGR set/moment intervals",
+        "seconds_contract": 48.84825651999563,
+        "selected_capacity": 18602,
+        "sink_calls": 0,
+        "sink_seconds": 0.0,
+        "streamed": false,
+        "valid_accumulator_bytes": 0,
+        "valid_full_target_bytes": 0,
+        "valid_prefix_bytes": 0,
+        "valid_query_bytes": 1190528,
+        "valid_selected_target_bytes": 595264,
+        "validated_target_rows": 10914845
+      },
+      "native_seconds": 33.3586074969935,
+      "query_bytes": 18602,
+      "selected_channels": 2
+    },
+    "scope": "matched-only directed empirical relative moment acquisition; no full model/source gain",
+    "source": {
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642",
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+    },
+    "system_seconds": 1.140514,
+    "user_seconds": 39.701716,
+    "wall_scope": "outer process/watchdog includes final atomic fsync"
+  },
+  "raw_support": {
+    "active_rows": 22431,
+    "active_tests": 23481,
+    "actual_as_limit": 4175609856,
+    "actual_blocks": 2005096,
+    "actual_trie_depth": 14,
+    "actual_trie_nodes": 30530,
+    "consumed_bytes": 10907528,
+    "corrected_cp_sha256": "f6b8be8f307e8893b62ea79ed9c27e2ae46c9b837644dd49ac2164aec4893410",
+    "decision": "empirical projected 2D support witness only; higher rank commuting/nonlinear alternatives and new paid likelihood remain unknown, no automatic query",
+    "dictionary_tests": 24284,
+    "distinct_support_keys": 4790245,
+    "explicit_count_offer_upper": {
+      "bits": 35,
+      "numerator_only_raw_gain_upper_ticks": 11605043220072064,
+      "scope": "only I+raw-count T relative action boost model; actual full CP fee and state resources still required"
+    },
+    "full_seconds_before_finalization": 17.87569222699676,
+    "matched_plan": {
+      "matched_query_bytes": 18602,
+      "matched_query_ranges": 10994,
+      "matched_test_events": 15671,
+      "max_range_bytes": 2
+    },
+    "new_query_cost_proxy": {
+      "coverage_bytes": 18602,
+      "observe_seconds": 15.778349849008176,
+      "query_seconds": 0.05067150896670844,
+      "scope": "same static-channel selected sparse pass, prior measured query scaling proxy; actual prep/target/sink/remaining work extra, no guaranteed wall"
+    },
+    "old_cp_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "peak_rss_kib": 359524,
+    "prior_selected_pass_seconds": 53.98674090500572,
+    "raw_support_full_seconds": 8.88631178200012,
+    "scan_seconds": 8.428208176002954,
+    "scope": "raw-only finite empirical relative-operator support; no probability, no likelihood/effect estimate",
+    "seconds_contract": 54.6802165,
+    "skipped_external_tail": 7317,
+    "source": {
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642",
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+    },
+    "structural_rank_upper": 22431,
+    "support_records": 17294365,
+    "support_search": {
+      "actual_induced_diagonals": 12,
+      "maximum_bottleneck_search_complete": true,
+      "offered": "rank-two diagonal empirical support witness; all other bases unresolved",
+      "pairs_examined": 231
+    },
+    "system_seconds": 0.46816199999999997,
+    "user_seconds": 17.360179,
+    "witness_aggregate": {
+      "bottleneck": 2931,
+      "core_counts": [
+        4677,
+        3386
+      ]
+    }
+  }
+}
