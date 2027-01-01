@@ -63,6 +63,15 @@
     for(int t=start_tick;t<stop_tick;++t){
         unsigned lo=0,hi=0;
         if(!team || threadIdx.x<32){
+#if BANK_PASS && ROLL_BANK
+        constexpr bool from_state=true;
+        float projection=j.encoder[j.channels*32+l];
+        for(int d=0;d<j.channels;d++)
+            projection=fmaf(j.initial[size_t(r)*j.channels+d],j.encoder[d*32+l],projection);
+        initial=tanhf(projection);
+#else
+        constexpr bool from_state=Kind==CLOSED || team;
+#endif
         P drive=__float2half2_rn(0.f);
 #if TOKEN_TABLE
         const P *incoming=t?j.token_drive+size_t(initial)*units:j.first_drive+size_t(r)*units;
@@ -70,7 +79,7 @@
         drive=__float2half2_rn(PORTAL_CURRENT(bits));
         auto current=[&](int h){return __hadd2(drive,incoming[(h%groups)*32+l]);};
 #elif INPUT_BANKS
-        cell_law::Input<Kind==CLOSED || team> feed;
+        cell_law::Input<from_state> feed;
         if constexpr(!bare){
             unsigned bits=__ballot_sync(ALL,l<region_snn::portal_lanes && (pack_half2(sp[A])&65535u));
             feed.start(j.x,j.mix,INPUT_BANKS,at(j,r,t),l,initial,PORTAL_CURRENT(bits));
@@ -78,7 +87,7 @@
         auto current=[&](int h){return bare?drive:feed.get(h);};
 #else
         if constexpr(!bare){
-            float x=(Kind==CLOSED || team)?initial:j.x[at(j,r,t)*32+l];
+            float x=from_state?initial:j.x[at(j,r,t)*32+l];
             unsigned bits=__ballot_sync(ALL,l<region_snn::portal_lanes && (pack_half2(sp[A])&65535u));
             drive=__hadd2(__float2half2_rn(PORTAL_CURRENT(bits)),__floats2half2_rn(x,-x));
         }
@@ -177,7 +186,11 @@
                     y=fmaf(float((pair>>16)&1),w[64*h+32+l],y);
                 }
                 y=reduce(y)+w[C];
+#if ROLL_BANK
+                if(!l)j.answers[size_t(r)*j.classes+k]=y;
+#else
                 if(!l)j.answers[at(j,r,t)*j.classes+k]=y;
+#endif
             }
 #else
             unsigned *dst=j.z+at(j,r,t)*64+l;

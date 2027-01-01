@@ -80,3 +80,28 @@ upper state drift including changes from projection shape. Compare actual
 served scores separately. Only open observation streams are supported
 here. No inferences about controlled rollouts, task quality, residency
 or time follow until measured. No CUDA qualification yet.
+
+## Closed trajectories and publication
+
+ClosedHierarchy specializes Bank with roll=True. It accepts only the
+initial observation, with a shared environment per record. The folded
+lower encoders use the current observation. The upper output drives the
+same projection, control bounds and symbol tie rule as resident::advance.
+Physical outputs are recorded before projection. Forecast adds the
+common state once, after aggregation of increment estimates. Every tick
+must reach the upper network to choose the next action. Only the return
+controller has a variable interval here. Its amplitude is held until the
+next exchange. Charge every spill of state across ticks to this method.
+The staged graph avoids inter-CTA progress assumptions and can be
+expensive at long horizons. Full unrolling also costs graph memory
+and setup. It is a reference for one common trajectory. It establishes
+no speed advantage. Evaluate the actual trajectory, since the address
+controller was fitted with fixed training observations.
+
+Ensemble.save emits the complete lower order and shared references,
+each distinct packed-model source checkpoint, upper parameters and
+normalization, controller, task, code revision and topology. No inputs,
+trajectory states or per-record messages enter the archive. Ensemble.load
+uses the published study engine and requires no training data. Supply
+the task's world definition from run3.world_for for rollout. Before
+release compare the restored service on the same input and shape.

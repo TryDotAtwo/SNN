@@ -16,7 +16,7 @@ class Bank:
     Output axes are warp, record, response time, output coordinate.
     Open input only. Never supply ground truth to simulate a closed roll-out.
     """
-    def __init__(self,experts,batch,width=1,link=False,*,split=False):
+    def __init__(self,experts,batch,width=1,link=False,*,split=False,roll=False):
         self.experts=list(experts)
         e=self.experts[0];p=e.p
         n=self.n=len(self.experts)
@@ -28,9 +28,11 @@ class Bank:
         _,_,rule,slow,banks=key
         if not isinstance(link,bool):raise TypeError("link must be boolean")
         self.width=width;self.link=link;self.batch=batch;self.p=p
+        self.roll=roll
+        if roll and (not split or p.end):raise ValueError("roll requires resumable temporal experts")
         self.kind=4 if p.end else 5
         lib,self.profile=build(e.weights[3],e.weights[4],adaptive=slow,banks=banks,rule=rule,
-                               only=self.kind,vector=slow,bank=True)
+                               only=self.kind,vector=slow,bank=True,roll=roll)
         self.lib=lib
         lib.plan7.argtypes=[I,I,I,V]
         lib.fire7.argtypes=[V,V,I,I,I,I,I,V,I,I,V,V]
@@ -46,10 +48,11 @@ class Bank:
         if self.profile["local"]:self.profile["inspect_spills"]=True
         self.pool=cp.empty((n,lib.size_res()),cp.uint8)
         self.saved=cp.empty((n,batch,2+int(slow)+int(p.end),N//2),cp.uint32) if split else None
-        self.raw=cp.empty((batch,p.t,p.d),F)
-        self.drive=cp.empty((n,batch*p.t,32),F)
-        self.inputs=cp.empty((n,batch*p.t,32*banks),F) if banks else self.drive
-        self.out=cp.empty((n,batch,p.h,p.k),F)
+        length=1 if roll else p.t
+        self.raw=cp.empty((batch,length,p.d),F)
+        self.drive=cp.empty((n,batch*length,32),F)
+        self.inputs=cp.empty((n,batch*length,32*banks),F) if banks else self.drive
+        self.out=cp.empty((n,batch,1 if roll else p.h,p.k),F)
         self.response=cp.empty((n,batch,N),F) if p.end else self.out
         self.mu,self.sd,self.a,self.h,self.centre,self.ys,self.y0=[
             cp.stack([cp.asarray(x,dtype=F) for x in seq]) for seq in zip(*[
@@ -63,6 +66,10 @@ class Bank:
             self.reader=cp.stack([cp.vstack([m.weights[2][:-1]*m.p.ys,
                 (m.weights[2][-1]-m.p.centre@m.weights[2][:-1])*m.p.ys+m.p.y0]).T
                 for m in self.experts]).copy(order="C")
+        if roll:
+            enc=self.a[:,:-1]/self.sd[:,:,None].reshape(n,p.d,1)
+            bias=self.a[:,None,-1]-self.mu@enc
+            self.folded=cp.ascontiguousarray(cp.concatenate((enc,bias),axis=1))
         self.descriptors=[]
         size=lib.job_bytes7()
         if size!=Job.token_drive.offset:raise RuntimeError("Job ABI")
@@ -70,6 +77,7 @@ class Bank:
             j=Job();self.descriptors.append(j)
             j.batch,j.ticks,j.channels,j.classes,j.portal=batch,p.t,p.d,p.k,m.p.gpu.portal
             j.w=ptr(m.weights[0]);j.gain=ptr(m.weights[4])
+            if roll:j.initial=ptr(self.raw);j.encoder=ptr(self.folded[i])
             if slow:j.adapt=ptr(m.adapt)
             if banks:j.mix=ptr(self.mix[i])
             if not p.end:j.reader=ptr(self.reader[i])
@@ -78,6 +86,7 @@ class Bank:
         self.jobs=cp.asarray(np.frombuffer(b"".join(bytes(j)[:size] for j in self.descriptors),np.uint8))
 
     def encode(self):
+        if self.roll:raise ValueError("use ClosedHierarchy")
         x=(self.raw.reshape(1,-1,self.p.d)-self.mu)/self.sd
         cp.matmul(x,self.a[:,:-1],out=self.drive)
         self.drive+=self.a[:,None,-1]
@@ -86,6 +95,7 @@ class Bank:
 
     def run(self,begin=0,end=None,feedback=None):
         if end is None:end=self.p.t
+        if self.roll and end!=begin+1:raise ValueError("one physical step required")
         if not 0<=begin<end<=self.p.t:raise ValueError("invalid segment")
         if self.saved is None and (begin or end!=self.p.t or feedback is not None):
             raise ValueError("enable split")

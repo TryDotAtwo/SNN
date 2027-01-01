@@ -22,7 +22,7 @@ def cycle(ring):
     while len(order)<12:order.append(route[order[-1]])
     return order
 
-def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=False,banks=0,rule=0,only=0,table=False,vector=False,bank=False):
+def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=False,banks=0,rule=0,only=0,table=False,vector=False,bank=False,roll=False):
     started=time.perf_counter()
     order=cycle(ring)
     folder=Path(path).resolve()
@@ -36,6 +36,7 @@ def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=Fa
     if bank:
         if table or (adaptive and not vector) or only not in (4,5):raise ValueError("bank mode")
         flags.append("-DBUILD_BANK=1")
+        if roll:flags.append("-DROLL_BANK=1")
     if vector:
         if not adaptive:raise ValueError("vector kinetics need an adaptive current")
         flags.append("-DVECTOR_LAW=1")

@@ -75,25 +75,36 @@ class Hierarchy:
         self.result=cp.empty((bank.batch,p.h,p.k),F)
         self.graph=None
 
-    def pipeline(self):
+    def advance(self,x,start):
         m=self.model;p=m.p;bank=self.bank
         inp,par,r,head=m.params
         grid,block,smem=m.cta(bank.batch)
+        drive=((x-p.mu)/p.sd).reshape(-1,p.d)@inp[:-1]
+        drive+=inp[-1]
+        z=cp.empty((bank.batch,x.shape[1],m.h),F)
+        self.resume(grid,block,(drive,par,r,z,z,z,I(bank.batch),I(x.shape[1]),I(m.h),
+            I(-1 if p.end else 0),self.state,I(start!=0)),shared_mem=smem)
+        return z
+
+    def address(self):
+        signal=self.state[:,2]@self.controller[:-1]+self.controller[-1]
+        self.buffer[:]=self.enabled*self.amplitude*cp.sign(signal[:,self.route])
+
+    def readout(self,z):
+        m=self.model;p=m.p;head=m.params[-1]
+        return ((z-m.centre)@head[:-1]+head[-1])*p.ys+p.y0
+
+    def pipeline(self):
+        p=self.model.p;bank=self.bank
         bank.encode()
         for start,stop in self.schedule:
             x=observe(bank,start,stop,self.buffer if start else None)
-            drive=((x-p.mu)/p.sd).reshape(-1,p.d)@inp[:-1]
-            drive+=inp[-1]
-            z=cp.empty((bank.batch,x.shape[1],m.h),F)
-            self.resume(grid,block,(drive,par,r,z,z,z,I(bank.batch),I(x.shape[1]),I(m.h),
-                I(-1 if p.end else 0),self.state,I(start!=0)),shared_mem=smem)
-            if stop<bank.p.t:
-                signal=self.state[:,2]@self.controller[:-1]+self.controller[-1]
-                self.buffer[:]=self.enabled*self.amplitude*cp.sign(signal[:,self.route])
+            z=self.advance(x,start)
+            if stop<bank.p.t:self.address()
             if p.end:
                 if stop<bank.p.t:continue
                 z=self.state[:,3:4]/F(math.sqrt(p.t))
-            y=((z-m.centre)@head[:-1]+head[-1])*p.ys+p.y0
+            y=self.readout(z)
             if p.increment:y+=bank.raw[:,start:stop]
             if p.end:self.result[:]=y
             else:self.result[:,start:stop]=y
@@ -116,7 +127,7 @@ class Hierarchy:
     def __call__(self,x):
         if self.graph is None:raise RuntimeError("capture before serving")
         if x.shape!=self.bank.raw.shape:raise ValueError("input shape")
-        self.bank.raw[:]=x
+        self.bank.raw[:]=cp.asarray(x,dtype=F)
         self.graph.launch(cp.cuda.get_current_stream())
         return self.result
 
@@ -182,3 +193,44 @@ def verify_schedule(bank,model,x,period):
     return dict(max_state_delta=float(cp.abs(expected-live.state[:,:3]).max()),
                 changed_final_spikes=int(cp.count_nonzero(z[:,-1]!=live.state[:,2])),
                 lower_exact=True)
+
+@lru_cache(None)
+def transition():
+    return cp.RawKernel(Path(__file__).with_name("world7.cu").read_text(),"transition")
+
+class ClosedHierarchy(Hierarchy):
+    """Only x[:, :1] crosses the inference boundary. No teacher forcing."""
+    def __init__(self,bank,model,period,controller,mode,world):
+        super().__init__(bank,model,period,controller,mode)
+        kind,law=world
+        p=bank.p
+        if (not bank.roll or p.end or kind not in (1,2,3) or
+            (p.d,p.k)!={1:(3,3),2:(2,1),3:(p.k,p.k)}[kind] or
+            bool(p.increment)!=(kind==1) or model.p.increment!=p.increment):
+            raise ValueError("world shape or response convention")
+        if kind!=3 and (law is None or law.dtype!=cp.float64 or law.size!=(4 if kind==1 else 11)):
+            raise ValueError("missing dynamics")
+        self.world_spec=world
+        self.world=kind
+        self.law=cp.ascontiguousarray(law) if kind!=3 else cp.empty(1,cp.float64)
+        self.next_state=transition()
+        props=cp.cuda.runtime.getDeviceProperties(cp.cuda.Device().id)
+        self.threads=props["warpSize"]
+        self.grid=(bank.batch+self.threads-1)//self.threads
+
+    def pipeline(self):
+        b=self.bank
+        for start,stop in self.schedule:
+            for t in range(start,stop):
+                b.run(t,t+1,self.buffer if start else None)
+                x=cp.ascontiguousarray(b.response.transpose(1,2,0,3)).reshape(b.batch,1,-1)
+                y=self.readout(self.advance(x,t))
+                if b.p.increment:y+=b.raw
+                self.result[:,t:t+1]=y
+                if t+1<b.p.t:
+                    self.next_state((self.grid,),(self.threads,),
+                        (b.raw,self.result,self.law,I(self.world),I(b.batch),I(b.p.t),I(b.p.k),I(t)))
+            if stop<b.p.t:self.address()
+
+    def __call__(self,x):
+        return super().__call__(x[:,:1])
