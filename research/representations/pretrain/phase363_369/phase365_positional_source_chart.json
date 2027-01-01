@@ -1,0 +1,79 @@
+{
+  "scope": "actual full natural same LDJ1 source, selected shared relative age guard, exact all-use positive donor reweight and finite decoded physical rates; no all-rate or independent quality claim",
+  "events": 61185,
+  "active_terms": 13076,
+  "prior_hit_tables": 17324,
+  "guard": [
+    1,
+    55
+  ],
+  "minimum_fee_bits": 80,
+  "offers": [
+    {
+      "rate": [
+        1,
+        61185
+      ],
+      "raw_bits": [
+        -0.003529071807861328,
+        0.012382328510284424
+      ],
+      "paid_bits": [
+        -96.00352907180786,
+        -95.98761767148972
+      ],
+      "cp_bytes": 296
+    },
+    {
+      "rate": [
+        1,
+        2
+      ],
+      "raw_bits": [
+        123.27252072095871,
+        123.28992372751236
+      ],
+      "paid_bits": [
+        43.27252072095871,
+        43.28992372751236
+      ],
+      "cp_bytes": 294
+    },
+    {
+      "rate": [
+        35168,
+        60205
+      ],
+      "raw_bits": [
+        128.89711582660675,
+        128.91485226154327
+      ],
+      "paid_bits": [
+        16.89711582660675,
+        16.914852261543274
+      ],
+      "cp_bytes": 298
+    },
+    {
+      "rate": [
+        61184,
+        61185
+      ],
+      "raw_bits": [
+        -1179.5621480941772,
+        -1179.5430796146393
+      ],
+      "paid_bits": [
+        -1291.5621480941772,
+        -1291.5430796146393
+      ],
+      "cp_bytes": 298
+    }
+  ],
+  "best_paid_bits": [
+    43.27252072095871,
+    43.28992372751236
+  ],
+  "seconds": 20.236510408009053,
+  "peak_RSS_KiB": 143864
+}

@@ -1,0 +1,141 @@
+{
+  "scope": "actual whole natural TRAIN additive position clock operation proposal from exact observed interval physical type counts and raw loss derivative, not finite fit; general all-clock relaxed support upper only",
+  "complete": false,
+  "events": 21224,
+  "expected": 61185,
+  "reason": "Refused: source work/record/wall cap",
+  "types": [
+    {
+      "id": 2,
+      "events": 167,
+      "phase": 0,
+      "pre": [],
+      "post": [
+        [],
+        [
+          0
+        ]
+      ],
+      "final": false
+    },
+    {
+      "id": 3,
+      "events": 77,
+      "phase": 0,
+      "pre": [],
+      "post": [
+        [],
+        [
+          0
+        ]
+      ],
+      "final": true
+    },
+    {
+      "id": 6,
+      "events": 3074,
+      "phase": 0,
+      "pre": [
+        0
+      ],
+      "post": [
+        [],
+        []
+      ],
+      "final": false
+    },
+    {
+      "id": 10,
+      "events": 8346,
+      "phase": 0,
+      "pre": [
+        0
+      ],
+      "post": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "final": false
+    },
+    {
+      "id": 11,
+      "events": 167,
+      "phase": 0,
+      "pre": [
+        0
+      ],
+      "post": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "final": true
+    },
+    {
+      "id": 18,
+      "events": 2340,
+      "phase": 1,
+      "pre": [
+        0
+      ],
+      "post": [
+        [],
+        []
+      ],
+      "final": false
+    },
+    {
+      "id": 22,
+      "events": 6810,
+      "phase": 1,
+      "pre": [
+        0
+      ],
+      "post": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "final": false
+    },
+    {
+      "id": 23,
+      "events": 243,
+      "phase": 1,
+      "pre": [
+        0
+      ],
+      "post": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "final": true
+    }
+  ],
+  "geometry": null,
+  "offers": null,
+  "best": null,
+  "all_clock_raw_upper_bits": null,
+  "limits": {
+    "named_work": 1870263,
+    "peak_vector_cells": 6355,
+    "live_vector_cells": 0
+  },
+  "named_work": 10926785,
+  "seconds": 180.19871910801157,
+  "peak_RSS_KiB": 78124
+}

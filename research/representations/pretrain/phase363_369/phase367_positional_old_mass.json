@@ -1,0 +1,14 @@
+{
+  "scope": "actual complete source stopped LDP1 old mass from exact same Phase365 signed donor coefficient chart; no new fitting or raw replay",
+  "events": 61185,
+  "source_token": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+  "old_ldj_sha256": "bc73dcdd4a01cabf45af6e01a4b2a5f7f57b3a0dbf47f17418427123d5fd00eb",
+  "old_ldp_sha256": "f106d66d49abc048572ee5bef8fb3a6be6919549d415997111f5958a34737ec1",
+  "mass_sha256": "04237a3dbd399788b44fa96e9cd07923c24873cfe6b8b13c63643c3ab0f09d50",
+  "raw_gain_over_ldj_bits": [
+    123.27252072095871,
+    123.28992372751236
+  ],
+  "seconds": 2.061074805998942,
+  "peak_RSS_KiB": 121276
+}

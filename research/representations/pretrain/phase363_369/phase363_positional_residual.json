@@ -1,0 +1,124 @@
+{
+  "scope": "actual complete natural relative event-age source derivative of proper rooted/detached donor score shared across both old experts, data-derived one-field guard proposal only; no fitted score",
+  "events": 61185,
+  "geometry": {
+    "active": 76962,
+    "hit": 17324
+  },
+  "actual_age_extents": 642,
+  "offers": 1926,
+  "positive": 790,
+  "best": {
+    "test": [
+      1,
+      55
+    ],
+    "derivative_ticks": [
+      866085062914,
+      866085624246
+    ],
+    "terms": 562317,
+    "guard_bytes": 2
+  },
+  "top": [
+    {
+      "test": [
+        1,
+        55
+      ],
+      "derivative_ticks": [
+        866085062914,
+        866085624246
+      ],
+      "terms": 562317,
+      "guard_bytes": 2
+    },
+    {
+      "test": [
+        1,
+        56
+      ],
+      "derivative_ticks": [
+        858030073098,
+        858030643705
+      ],
+      "terms": 571598,
+      "guard_bytes": 2
+    },
+    {
+      "test": [
+        1,
+        54
+      ],
+      "derivative_ticks": [
+        850875189032,
+        850875741115
+      ],
+      "terms": 553062,
+      "guard_bytes": 2
+    },
+    {
+      "test": [
+        1,
+        59
+      ],
+      "derivative_ticks": [
+        850335237153,
+        850335835544
+      ],
+      "terms": 599408,
+      "guard_bytes": 2
+    },
+    {
+      "test": [
+        1,
+        52
+      ],
+      "derivative_ticks": [
+        846582663223,
+        846583196475
+      ],
+      "terms": 534201,
+      "guard_bytes": 2
+    },
+    {
+      "test": [
+        1,
+        53
+      ],
+      "derivative_ticks": [
+        845261319180,
+        845261861883
+      ],
+      "terms": 543670,
+      "guard_bytes": 2
+    },
+    {
+      "test": [
+        1,
+        58
+      ],
+      "derivative_ticks": [
+        840424324192,
+        840424913277
+      ],
+      "terms": 590098,
+      "guard_bytes": 2
+    },
+    {
+      "test": [
+        1,
+        62
+      ],
+      "derivative_ticks": [
+        838639617496,
+        838640243200
+      ],
+      "terms": 626738,
+      "guard_bytes": 2
+    }
+  ],
+  "scale_bits": 32,
+  "seconds": 30.630775074998382,
+  "peak_RSS_KiB": 64348
+}
