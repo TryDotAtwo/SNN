@@ -27,6 +27,7 @@ def main(name,rev,origin,folder,finish):
         selected=ids,records=[])
     t0=time.monotonic()
     def model(tag):return Expert.load(root/("private-"+key)/(tag+".npz"),gpu)
+    per_item={k:np.empty(count,np.int32) for k in ids}
     for size in sorted({1,d["plan"]["batch"]}):
         n=math.ceil(count/size)
         runners={};details={};modes=["original","outputs","both"]
@@ -50,6 +51,7 @@ def main(name,rev,origin,folder,finish):
         keys=list(runners)
         z={k:np.zeros((n,2),np.int64) for k in keys}
         hits={k:0 for k in ids}
+        changes={k:dict(different=0,only_individual=0,only_packet=0) for k in ids}
         for i in range(n):
             check_time(finish)
             x=get(i*size,size)
@@ -64,7 +66,14 @@ def main(name,rev,origin,folder,finish):
                     else:first[k[0]]=a
             for alias,a in first.items():
                 y=ds.test.y[i*size:(i+1)*size]
-                hits[alias]+=int((a[:len(y),-1].argmax(-1)==y).sum())
+                ans=a[:len(y),-1].argmax(-1)
+                hits[alias]+=int((ans==y).sum())
+                if size==1:per_item[alias][i]=ans[0]
+                else:
+                    prev=per_item[alias][i*size:i*size+len(y)]
+                    changes[alias]["different"]+=int((ans!=prev).sum())
+                    changes[alias]["only_individual"]+=int(((prev==y)&(ans!=y)).sum())
+                    changes[alias]["only_packet"]+=int(((prev!=y)&(ans==y)).sum())
         def ratio(k,base):
             a=z[k]/z[base]
             earlier=np.asarray([(keys.index(k)-i)%len(keys)<(keys.index(base)-i)%len(keys)
@@ -75,12 +84,14 @@ def main(name,rev,origin,folder,finish):
                         mean_us=float((z[k]-z[base]).mean()/1000.))
         for k in keys:
             alias,mode=k;prior=next(u for u in d["rows"] if u["name"]==alias)
-            if hits[alias]!=round(count*(1-prior["served_loss"])):raise ValueError("deployed metric changed")
-            row=dict(batch=size,requests=n,correct=hits[alias],method=alias,mode=mode,exact=True,
+            packet_correct=round(count*(1-prior["served_loss"]))
+            if size==d["plan"]["batch"] and hits[alias]!=packet_correct:
+                raise ValueError(("deployed batch metric changed",alias,hits[alias],packet_correct))
+            row=dict(batch=size,requests=n,correct=hits[alias],previous_packet_correct=packet_correct,shape_changes=changes[alias] if size>1 else None,method=alias,mode=mode,exact=True,
                 us=float(np.median(z[k])/1000.),avg_us=float(z[k].mean()/1000.),
                 vs_original=ratio(k,(ids[0],"original")),vs_matched=ratio(k,(ids[0],mode)),
                 vs_self=ratio(k,(alias,"original")),details=details[k])
-            emit(size,alias,mode,round(row["us"],3),round(row["vs_original"]["median"],4),
+            emit(size,alias,mode,hits[alias],packet_correct,round(row["us"],3),round(row["vs_original"]["median"],4),
                    round(row["vs_matched"]["median"],4))
             report["records"].append(row)
         save(dest,report)
