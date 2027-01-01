@@ -1,0 +1,174 @@
+{
+  "scope": "actual complete TRAIN input-only feature chart, 2 symmetric anonymous classes, independent and KT shared bucket prior, persistent vs local different laws; explicit state table exclusion only",
+  "recipe": 1,
+  "features": [
+    1,
+    2
+  ],
+  "results": [
+    {
+      "buckets": false,
+      "cp_bytes": 371,
+      "complete": false,
+      "done": 4,
+      "total": 1000,
+      "constant_empty": 0,
+      "constant_present_nohit": 0,
+      "explicit_table_excluded": true,
+      "first_excluded_frame": 3,
+      "peak_required_states_lower": 4000001,
+      "state_cap": 4000000,
+      "peak_live_keys": 33,
+      "peak_blocks": 17,
+      "max_birth_block": 6,
+      "key_births": 33,
+      "split_blocks": 3,
+      "key_moves": 5,
+      "final_block_size_histogram": [
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "local": false,
+      "K": 2,
+      "refusal": null,
+      "named": {
+        "named_work": 4443160,
+        "peak_vector_cells": 300865,
+        "live_vector_cells": 298584
+      }
+    },
+    {
+      "buckets": true,
+      "cp_bytes": 375,
+      "complete": false,
+      "done": 4,
+      "total": 1000,
+      "constant_empty": 0,
+      "constant_present_nohit": 0,
+      "explicit_table_excluded": true,
+      "first_excluded_frame": 3,
+      "peak_required_states_lower": 4000001,
+      "state_cap": 4000000,
+      "peak_live_keys": 33,
+      "peak_blocks": 17,
+      "max_birth_block": 6,
+      "key_births": 33,
+      "split_blocks": 3,
+      "key_moves": 5,
+      "final_block_size_histogram": [
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "local": false,
+      "K": 2,
+      "refusal": null,
+      "named": {
+        "named_work": 4444651,
+        "peak_vector_cells": 300899,
+        "live_vector_cells": 298584
+      }
+    },
+    {
+      "buckets": false,
+      "cp_bytes": 371,
+      "complete": true,
+      "done": 1000,
+      "total": 1000,
+      "constant_empty": 15,
+      "constant_present_nohit": 0,
+      "explicit_table_excluded": false,
+      "first_excluded_frame": null,
+      "peak_required_states_lower": 104,
+      "state_cap": 4000000,
+      "peak_live_keys": 17,
+      "peak_blocks": 5,
+      "max_birth_block": 14,
+      "key_births": 8185,
+      "split_blocks": 0,
+      "key_moves": 0,
+      "final_block_size_histogram": [],
+      "local": true,
+      "K": 2,
+      "refusal": null,
+      "named": {
+        "named_work": 4733501,
+        "peak_vector_cells": 301770,
+        "live_vector_cells": 298584
+      }
+    },
+    {
+      "buckets": true,
+      "cp_bytes": 375,
+      "complete": true,
+      "done": 1000,
+      "total": 1000,
+      "constant_empty": 15,
+      "constant_present_nohit": 0,
+      "explicit_table_excluded": false,
+      "first_excluded_frame": null,
+      "peak_required_states_lower": 104,
+      "state_cap": 4000000,
+      "peak_live_keys": 17,
+      "peak_blocks": 5,
+      "max_birth_block": 14,
+      "key_births": 8185,
+      "split_blocks": 0,
+      "key_moves": 0,
+      "final_block_size_histogram": [],
+      "local": true,
+      "K": 2,
+      "refusal": null,
+      "named": {
+        "named_work": 5022351,
+        "peak_vector_cells": 301778,
+        "live_vector_cells": 298584
+      }
+    }
+  ],
+  "seconds": 8.719361705007032,
+  "peak_RSS_KiB": 65720
+}

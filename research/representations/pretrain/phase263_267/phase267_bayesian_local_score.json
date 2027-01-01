@@ -1,0 +1,40 @@
+{
+  "scope": "actual TRAIN local fresh maps with shared KT prior and learned head, proper chronological raw NLL, one interior rate; no TEST or complete claim on cap",
+  "recipe": 1,
+  "features": [
+    1,
+    2
+  ],
+  "result": {
+    "complete": false,
+    "done": 3,
+    "total": 1000,
+    "query": [
+      -1.2641408443450928,
+      -1.264132797718048
+    ],
+    "joint": [
+      -1.1846900582313538,
+      -1.1846818923950195
+    ],
+    "answer": [
+      0.07944804430007935,
+      0.07945448160171509
+    ],
+    "full_joint_lower": -998.1846900582314,
+    "full_joint_upper": 1985.8793252110481,
+    "paid": null,
+    "cp_bytes": 375,
+    "state_bytes": null,
+    "state_beta": null,
+    "full_paid_with_state": null,
+    "named": {
+      "named_work": 35806319,
+      "peak_vector_cells": 3999966,
+      "live_vector_cells": 349091
+    },
+    "refusal": "retained vector cells"
+  },
+  "seconds": 17.97487796700443,
+  "peak_RSS_KiB": 141100
+}

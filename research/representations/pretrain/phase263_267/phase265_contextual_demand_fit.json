@@ -1,0 +1,3247 @@
+{
+  "scope": "actual TRAIN contextual operation demand proposals, exact full priced joint upper and candidate replay, source only; no family-exhaustive general claim",
+  "geometry": {
+    "contexts": 1000,
+    "nodes": 46397,
+    "edges": 13438,
+    "ports": 53752,
+    "edge_arities": [
+      [
+        4,
+        13438
+      ]
+    ],
+    "namespaces": 1,
+    "rounds": 6,
+    "stable": true,
+    "color_counts": [
+      1,
+      45,
+      290,
+      604,
+      667,
+      670,
+      670
+    ],
+    "largest_color": 3093,
+    "reason": null
+  },
+  "ctx_families": 1,
+  "proposed": 230,
+  "priced": 229,
+  "refused": 1,
+  "complete": false,
+  "reason": "source work/record/wall cap",
+  "winner": false,
+  "best_paid_bits": null,
+  "offers": [
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 601,
+      "classes": 2,
+      "upper_bits": -2108.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2132.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2132.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 460,
+      "classes": 2,
+      "upper_bits": -1048.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 463,
+      "classes": 2,
+      "upper_bits": -1072.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 463,
+      "classes": 2,
+      "upper_bits": -1072.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1828.3877135515213,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1852.3877135515213,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1852.3877135515213,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1842.065956234932,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1866.065956234932,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1866.065956234932,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1938.5365229845047,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1962.5365229845047,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1962.5365229845047,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1881.8212224245071,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1905.8212224245071,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1905.8212224245071,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 684,
+      "classes": 2,
+      "upper_bits": -2619.612515628338,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2643.612515628338,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2643.612515628338,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 689,
+      "classes": 2,
+      "upper_bits": -2748.76282954216,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 692,
+      "classes": 2,
+      "upper_bits": -2772.76282954216,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 692,
+      "classes": 2,
+      "upper_bits": -2772.76282954216,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 710,
+      "classes": 2,
+      "upper_bits": -2915.616210281849,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2939.616210281849,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2939.616210281849,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 710,
+      "classes": 2,
+      "upper_bits": -2918.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 692,
+      "classes": 2,
+      "upper_bits": -2771.581286072731,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 695,
+      "classes": 2,
+      "upper_bits": -2795.581286072731,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 695,
+      "classes": 2,
+      "upper_bits": -2795.581286072731,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 684,
+      "classes": 2,
+      "upper_bits": -2710.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2734.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2734.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 460,
+      "classes": 2,
+      "upper_bits": -1048.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 463,
+      "classes": 2,
+      "upper_bits": -1072.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 463,
+      "classes": 2,
+      "upper_bits": -1072.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1830.265471816063,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1854.265471816063,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1854.265471816063,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -2072.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -2096.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -2096.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1919.2072377204895,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1943.2072377204895,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1943.2072377204895,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1948.2589761018753,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1972.2589761018753,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1972.2589761018753,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 580,
+      "classes": 2,
+      "upper_bits": -1884.8854069709778,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1908.8854069709778,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1908.8854069709778,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 601,
+      "classes": 2,
+      "upper_bits": -2046.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2070.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2070.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 601,
+      "classes": 2,
+      "upper_bits": -2108.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2132.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2132.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 710,
+      "classes": 2,
+      "upper_bits": -2942.105268239975,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2966.105268239975,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2966.105268239975,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2810.004800260067,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2834.004800260067,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2834.004800260067,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2806.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2830.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2830.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2812.416626572609,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2836.416626572609,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2836.416626572609,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 622,
+      "classes": 2,
+      "upper_bits": -2344.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2368.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2368.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 684,
+      "classes": 2,
+      "upper_bits": -2616.2806838154793,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2640.2806838154793,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2640.2806838154793,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 710,
+      "classes": 2,
+      "upper_bits": -2918.7408258914948,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7408258914948,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7408258914948,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 684,
+      "classes": 2,
+      "upper_bits": -2659.453594148159,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2683.453594148159,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2683.453594148159,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 684,
+      "classes": 2,
+      "upper_bits": -2601.920074760914,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2625.920074760914,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2625.920074760914,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 692,
+      "classes": 2,
+      "upper_bits": -2779.9478456377983,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 695,
+      "classes": 2,
+      "upper_bits": -2803.9478456377983,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 695,
+      "classes": 2,
+      "upper_bits": -2803.9478456377983,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2810.238203585148,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2834.238203585148,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2834.238203585148,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 622,
+      "classes": 2,
+      "upper_bits": -2344.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2368.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2368.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -2072.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -2096.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -2096.0,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 546,
+      "classes": 2,
+      "upper_bits": -1606.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 549,
+      "classes": 2,
+      "upper_bits": -1630.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 549,
+      "classes": 2,
+      "upper_bits": -1630.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1919.2072377204895,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1943.2072377204895,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1943.2072377204895,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 580,
+      "classes": 2,
+      "upper_bits": -1869.7856289744377,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1893.7856289744377,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1893.7856289744377,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 580,
+      "classes": 2,
+      "upper_bits": -1872.28981423378,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1896.28981423378,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1896.28981423378,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 601,
+      "classes": 2,
+      "upper_bits": -2108.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2132.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2132.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1948.2589761018753,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1972.2589761018753,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1972.2589761018753,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 460,
+      "classes": 2,
+      "upper_bits": -899.085724234581,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 463,
+      "classes": 2,
+      "upper_bits": -923.085724234581,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 463,
+      "classes": 2,
+      "upper_bits": -923.085724234581,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1916.806360065937,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1940.806360065937,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1940.806360065937,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1918.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1913.5403807163239,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1937.5403807163239,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1937.5403807163239,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 580,
+      "classes": 2,
+      "upper_bits": -1878.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1902.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1902.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 622,
+      "classes": 2,
+      "upper_bits": -2210.890252172947,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2234.890252172947,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2234.890252172947,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 622,
+      "classes": 2,
+      "upper_bits": -2199.6446782946587,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2223.6446782946587,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2223.6446782946587,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 580,
+      "classes": 2,
+      "upper_bits": -1878.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1902.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1902.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1966.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1966.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 689,
+      "classes": 2,
+      "upper_bits": -2750.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 692,
+      "classes": 2,
+      "upper_bits": -2774.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 692,
+      "classes": 2,
+      "upper_bits": -2774.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 710,
+      "classes": 2,
+      "upper_bits": -2918.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2806.138753414154,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2830.138753414154,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2830.138753414154,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2810.004800260067,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2834.004800260067,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2834.004800260067,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.2140939831734,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1966.2140939831734,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1966.2140939831734,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1966.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 591,
+      "classes": 2,
+      "upper_bits": -1966.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2806.3755838871,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2830.3755838871,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2830.3755838871,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2806.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2830.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2830.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 684,
+      "classes": 2,
+      "upper_bits": -2710.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2734.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2734.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 684,
+      "classes": 2,
+      "upper_bits": -2706.5652901530266,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2730.5652901530266,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 687,
+      "classes": 2,
+      "upper_bits": -2730.5652901530266,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2804.806360065937,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2828.806360065937,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2828.806360065937,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 710,
+      "classes": 2,
+      "upper_bits": -2910.0251756310463,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2934.0251756310463,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2934.0251756310463,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 724,
+      "classes": 2,
+      "upper_bits": -3030.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 710,
+      "classes": 2,
+      "upper_bits": -2918.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 710,
+      "classes": 2,
+      "upper_bits": -2916.806360065937,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2940.806360065937,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2940.806360065937,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 696,
+      "classes": 2,
+      "upper_bits": -2812.379225075245,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2836.379225075245,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 699,
+      "classes": 2,
+      "upper_bits": -2836.379225075245,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 698,
+      "classes": 2,
+      "upper_bits": -2822.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 701,
+      "classes": 2,
+      "upper_bits": -2846.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 701,
+      "classes": 2,
+      "upper_bits": -2846.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 710,
+      "classes": 2,
+      "upper_bits": -2918.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 713,
+      "classes": 2,
+      "upper_bits": -2942.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 546,
+      "classes": 2,
+      "upper_bits": -1283.0449357628822,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 549,
+      "classes": 2,
+      "upper_bits": -1307.0449357628822,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 549,
+      "classes": 2,
+      "upper_bits": -1307.0449357628822,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 454,
+      "classes": 2,
+      "upper_bits": -878.2154967784882,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 457,
+      "classes": 2,
+      "upper_bits": -902.2154967784882,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 457,
+      "classes": 2,
+      "upper_bits": -902.2154967784882,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 458,
+      "classes": 2,
+      "upper_bits": -877.7947207689285,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 461,
+      "classes": 2,
+      "upper_bits": -901.7947207689285,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 461,
+      "classes": 2,
+      "upper_bits": -901.7947207689285,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 458,
+      "classes": 2,
+      "upper_bits": -579.0449357628822,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 461,
+      "classes": 2,
+      "upper_bits": -603.0449357628822,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 461,
+      "classes": 2,
+      "upper_bits": -603.0449357628822,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1918.138753414154,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.138753414154,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.138753414154,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 580,
+      "classes": 2,
+      "upper_bits": -1878.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1902.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 583,
+      "classes": 2,
+      "upper_bits": -1902.7176832556725,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1918.3755838871002,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.3755838871002,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.3755838871002,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 585,
+      "classes": 2,
+      "upper_bits": -1918.4243065714836,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.4243065714836,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 588,
+      "classes": 2,
+      "upper_bits": -1942.4243065714836,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 622,
+      "classes": 2,
+      "upper_bits": -2210.890252172947,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2234.890252172947,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2234.890252172947,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 622,
+      "classes": 2,
+      "upper_bits": -2199.6446782946587,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2223.6446782946587,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 625,
+      "classes": 2,
+      "upper_bits": -2223.6446782946587,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 601,
+      "classes": 2,
+      "upper_bits": -2108.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2132.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "cp_min_bytes": 604,
+      "classes": 2,
+      "upper_bits": -2132.251298069954,
+      "offers": 0,
+      "best_paid_bits": null,
+      "verified": false,
+      "reason": null
+    }
+  ],
+  "seconds": 180.0515086929954,
+  "peak_RSS_KiB": 81828
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "actual TRAIN stable local contextual incidence quotient, all offered source port choices, shared two-expert ideal answer upper, no physical fee or candidate fit",
+  "geometry": {
+    "contexts": 1000,
+    "nodes": 46397,
+    "edges": 13438,
+    "ports": 53752,
+    "edge_arities": [
+      [
+        4,
+        13438
+      ]
+    ],
+    "namespaces": 1,
+    "rounds": 6,
+    "stable": true,
+    "color_counts": [
+      1,
+      45,
+      290,
+      604,
+      667,
+      670,
+      670
+    ],
+    "largest_color": 3093,
+    "reason": null
+  },
+  "complete": true,
+  "reason": null,
+  "frames": 1000,
+  "upper": {
+    "upper_bits": 3178.792133152485,
+    "stats": {
+      "certified_tangents": 2,
+      "numeric_iterations": 3,
+      "route": "exact tangent + optional numeric reference",
+      "reason": null
+    }
+  },
+  "seconds": 13.354892059986014,
+  "peak_RSS_KiB": 82212
+}
