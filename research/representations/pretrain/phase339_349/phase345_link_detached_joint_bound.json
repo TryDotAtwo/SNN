@@ -1,0 +1,32 @@
+{
+  "scope": "all real proper convex stopped expert rates, exact directed tangent to aligned source, no physical code price or global architecture claim",
+  "events": 61185,
+  "weights": [
+    [
+      261,
+      8192
+    ],
+    [
+      3159,
+      65536
+    ]
+  ],
+  "raw_bits": [
+    5830.322869539261,
+    5830.410648226738
+  ],
+  "all_rate_raw_upper_bits": 5991.981357872486,
+  "gradient_ticks": [
+    [
+      1932841645,
+      1932858544
+    ],
+    [
+      -158516810,
+      -158456747
+    ]
+  ],
+  "numeric_proposal_converged": true,
+  "seconds": 3.943619445009972,
+  "peak_RSS_KiB": 103568
+}

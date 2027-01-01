@@ -1,0 +1,13 @@
+{
+  "scope": "same complete source deterministic stopped LCP/STM composition, existing decoded colors and target ratios only; raw chart not fitted",
+  "events": 320722,
+  "spans": 61185,
+  "lcp_raw_bits": [
+    6410.612698554993,
+    6410.716557443142
+  ],
+  "lcp_initial_bytes": 596,
+  "rsg_initial_bytes": 259,
+  "seconds": 7.250102767997305,
+  "peak_RSS_KiB": 97124
+}

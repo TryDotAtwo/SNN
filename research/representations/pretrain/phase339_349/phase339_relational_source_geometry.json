@@ -1,0 +1,25 @@
+{
+  "scope": "complete same natural TRAIN causal typed observed-link vs same-provider root-detached control, actual proper template render; free independent gate upper only, not learned relation model or reasoning",
+  "events": 320722,
+  "spans": 61185,
+  "stops": 1122,
+  "observed_links": 44801,
+  "repeated_links": 2089,
+  "peak_pair_unique_links": 435,
+  "rows": [
+    {
+      "active": 16899,
+      "hit": 2141,
+      "positive": 1621,
+      "free_per_span_upper_bits": 5800.59705132246
+    },
+    {
+      "active": 60063,
+      "hit": 15183,
+      "positive": 7310,
+      "free_per_span_upper_bits": 26863.108014404774
+    }
+  ],
+  "seconds": 107.10239608200209,
+  "peak_RSS_KiB": 102512
+}

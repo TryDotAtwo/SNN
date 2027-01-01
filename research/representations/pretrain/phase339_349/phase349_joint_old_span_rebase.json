@@ -1,0 +1,15 @@
+{
+  "scope": "actual complete same raw source stopped-span LDJ1 old mass from previously owner verified controls; no new raw replay, no fitting",
+  "source_token": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+  "old_cp_sha256": "bc73dcdd4a01cabf45af6e01a4b2a5f7f57b3a0dbf47f17418427123d5fd00eb",
+  "old_rsg_sha256": "fd06a6178402275ddc269931e1c700a0c43b243d63bc3bd843d79b1a67b2eebc",
+  "spans": 61185,
+  "events": 320722,
+  "chart_sha256": "50eb16eef09cb6a698616a10c5afa18c6df2ae0a1b960cdc400759c63c699a55",
+  "raw_over_rsg_bits": [
+    14194.660419940948,
+    14194.772424042225
+  ],
+  "seconds": 12.661962944999686,
+  "peak_RSS_KiB": 122676
+}

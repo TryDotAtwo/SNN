@@ -1,0 +1,23 @@
+{
+  "scope": "actual full causal lexical span fixed-rate point and continuous all-rate bound, no physical code charge or trained checkpoint yet",
+  "rows": [
+    {
+      "context": 0,
+      "events": 61185,
+      "active": 61185,
+      "lambda_num": 12003,
+      "lambda_den": 32768,
+      "raw_bits": [
+        2541.336755514145,
+        2541.4285979270935
+      ],
+      "all_rate_raw_upper_bits": 2541.4422746896744,
+      "gradient_ticks": [
+        -434198,
+        -373013
+      ]
+    }
+  ],
+  "seconds": 3.0106793040031334,
+  "peak_RSS_KiB": 78840
+}
