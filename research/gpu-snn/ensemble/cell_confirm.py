@@ -47,12 +47,15 @@ def endpoint(name,d):
         return np.ascontiguousarray(x,dtype=np.float32)
     return obj,batch
 
-def compare(b,c,batch,n,total,finish):
+def compare(b,c,batch,n,total,finish,answers=None):
+    last={}
     # Alternating orders within each real request remove the need to
     # match different inputs by length or sparsity. Only aggregates leave.
     def one(s,x):
         t=time.perf_counter_ns();out=s.predict(x)
-        return time.perf_counter_ns()-t
+        elapsed=time.perf_counter_ns()-t
+        if answers is not None:last[s]=out
+        return elapsed
     def pair(x,forward):
         if forward:aa=one(b,x);bb=one(c,x)
         else:bb=one(c,x);aa=one(b,x)
@@ -68,6 +71,10 @@ def compare(b,c,batch,n,total,finish):
         else:
             first=pair(a,True);second=pair(a,False)
         times.append([first,second])
+        if answers is not None:
+            for k,s in enumerate((b,c)):
+                part=answers[k,i:i+n]
+                part[:]=last[s][:len(part),-1].argmax(-1)
     z=np.asarray(times,float)
     ratio=z[:,:,1]/z[:,:,0]
     return dict(n=n,requests=len(times),tail=total%n,order_ratio=np.median(ratio,axis=0).tolist(),
@@ -106,6 +113,7 @@ def run(name,origin,revision,root,finish):
             else:
                 result=ds.evaluate(model,None,True,r.get("beta"),native_service=True)
                 item.update(served_loss=result["loss"],reused=False)
+            predictions={}
             for label,idx in [("one",0),("batch",-1)]:
                 if label=="one" and s not in (picks["single_both"],picks["training"],picks["joint"]):continue
                 if label=="batch" and s not in (picks["batch_both"],picks["training"],picks["joint"]):continue
@@ -113,7 +121,13 @@ def run(name,origin,revision,root,finish):
                 n=record["batch"];count=math.ceil(d["test_n"]/n)
                 if n not in panels:panels[n]=bind(base,n,ds.world,count)[0]
                 c,_=bind(model,n,ds.world,count)
-                a=compare(panels[n],c,data,n,d["test_n"],finish)
+                pred=None
+                if ds.native:pred=predictions[label]=np.empty((2,d["test_n"]),np.int32)
+                a=compare(panels[n],c,data,n,d["test_n"],finish,pred)
+                if pred is not None:
+                    a["correct"]=(pred==ds.test.y).sum(1).tolist()
+                    if label=="batch" and "one" in predictions:
+                        item["shape_changed"]=(pred!=predictions["one"]).sum(1).tolist()
                 a.update(original_ratio=record["median_ratio"],original_orders=record["orders"])
                 if r["path"]==REFERENCE.path and not a["same_kernel"]:raise ValueError("different baseline binary")
                 item["timing"][label]=a
