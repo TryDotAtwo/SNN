@@ -1,0 +1,194 @@
+{
+  "scope": "frozen independently generated new raw input-only pairs, not reasoning or answer accuracy; exact training checkpoint reset PER PAIR, causal within-pair adaptive state, all paths and STOP",
+  "pairs": 1000,
+  "expected_pairs": 1000,
+  "complete": true,
+  "input_bytes": 319339,
+  "longest_field": 452,
+  "segments": {
+    "source": {
+      "fields": 1000,
+      "raw_bytes": 287449,
+      "ppm_NLL_bits": [
+        157651.0760528408,
+        157651.07820195332
+      ],
+      "models": [
+        {
+          "model": "old_grammar",
+          "raw_gain_vs_ppm": [
+            -954.5540609359741,
+            -954.5516719818115
+          ],
+          "NLL_bits": [
+            158605.6277248226,
+            158605.6322628893
+          ]
+        },
+        {
+          "model": "direct_role",
+          "raw_gain_vs_ppm": [
+            -954.5540609359741,
+            -954.5516719818115
+          ],
+          "NLL_bits": [
+            158605.6277248226,
+            158605.6322628893
+          ]
+        },
+        {
+          "model": "contextual_role",
+          "raw_gain_vs_ppm": [
+            -954.5540609359741,
+            -954.5516719818115
+          ],
+          "NLL_bits": [
+            158605.6277248226,
+            158605.6322628893
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "comparator": "old_grammar",
+          "context_raw_delta": [
+            -0.0012054443359375,
+            0.0012054443359375
+          ]
+        },
+        {
+          "comparator": "direct_role",
+          "context_raw_delta": [
+            -0.0012054443359375,
+            0.0012054443359375
+          ]
+        }
+      ]
+    },
+    "query": {
+      "fields": 1000,
+      "raw_bytes": 31890,
+      "ppm_NLL_bits": [
+        19455.987569123507,
+        19455.98952960968
+      ],
+      "models": [
+        {
+          "model": "old_grammar",
+          "raw_gain_vs_ppm": [
+            3495.2694387435913,
+            3495.271821975708
+          ],
+          "NLL_bits": [
+            15960.715747147799,
+            15960.720090866089
+          ]
+        },
+        {
+          "model": "direct_role",
+          "raw_gain_vs_ppm": [
+            7250.860445976257,
+            7250.862865447998
+          ],
+          "NLL_bits": [
+            12205.124703675508,
+            12205.129083633423
+          ]
+        },
+        {
+          "model": "contextual_role",
+          "raw_gain_vs_ppm": [
+            9872.696739196777,
+            9872.699166297913
+          ],
+          "NLL_bits": [
+            9583.288402825594,
+            9583.292790412903
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "comparator": "old_grammar",
+          "context_raw_delta": [
+            6377.426097869873,
+            6377.428519248962
+          ]
+        },
+        {
+          "comparator": "direct_role",
+          "context_raw_delta": [
+            2621.835104942322,
+            2621.8375120162964
+          ]
+        }
+      ]
+    },
+    "whole_pair": {
+      "fields": 2000,
+      "raw_bytes": 319339,
+      "ppm_NLL_bits": [
+        177107.06467137486,
+        177107.06706553698
+      ],
+      "models": [
+        {
+          "model": "old_grammar",
+          "raw_gain_vs_ppm": [
+            2540.7165422439575,
+            2540.7189950942993
+          ],
+          "NLL_bits": [
+            174566.34567628056,
+            174566.35052329302
+          ]
+        },
+        {
+          "model": "direct_role",
+          "raw_gain_vs_ppm": [
+            6296.3075914382935,
+            6296.309959411621
+          ],
+          "NLL_bits": [
+            170810.75471196324,
+            170810.75947409868
+          ]
+        },
+        {
+          "model": "contextual_role",
+          "raw_gain_vs_ppm": [
+            8918.143887519836,
+            8918.1462931633
+          ],
+          "NLL_bits": [
+            168188.91837821156,
+            168188.92317801714
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "comparator": "old_grammar",
+          "context_raw_delta": [
+            6377.426105499268,
+            6377.428517341614
+          ]
+        },
+        {
+          "comparator": "direct_role",
+          "context_raw_delta": [
+            2621.835102558136,
+            2621.837498664856
+          ]
+        }
+      ]
+    }
+  },
+  "paired_sign_counts": {
+    "context_better_direct_pairs": 937,
+    "direct_better_context_pairs": 63,
+    "unresolved_or_equal_pairs": 0
+  },
+  "seconds": 71.83875264900007,
+  "RSS_KiB": 61144
+}
