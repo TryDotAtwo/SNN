@@ -1,0 +1,16 @@
+{
+  "scope": "actual frozen inherited grammar joint raw atom dictionary reversible codec with all input-only role alias metadata, ordinary exact front-code control; no full model likelihood or runtime",
+  "atoms": 485,
+  "old_wire_bytes": 8509,
+  "front_control_bytes": 4051,
+  "alias_wire_bytes": 8031,
+  "alias_roster_bytes": 194,
+  "alias_entries": {
+    "literal": 391,
+    "derived": 94
+  },
+  "alias_saves_vs_old": 478,
+  "alias_saves_vs_front": -3980,
+  "exact_roundtrip": true,
+  "seconds": 0.2987669120002465
+}

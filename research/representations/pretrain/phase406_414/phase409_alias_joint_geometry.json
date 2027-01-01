@@ -1,0 +1,29 @@
+{
+  "scope": "actual prior source graph with separately selectable reversible alias edges, raw parent retained, all-length minimal supports; matched event-private split, shared direct actual last input structural phase d; no target",
+  "frames": 1000,
+  "expected": 1000,
+  "complete": true,
+  "reason": null,
+  "route_types": 79,
+  "alias_route_types": 9,
+  "anchor_pairs": 472,
+  "direct_shape_classes": 2,
+  "max_antichain": 720,
+  "stats": {
+    "ordinary_edges": 94280,
+    "alias_edges": 10954,
+    "blocks": 14498,
+    "mentions": 35602,
+    "shared_co_present": 243330,
+    "shared_reachable": 115852,
+    "split_co_present": 243330,
+    "split_reachable": 36546
+  },
+  "seconds": 28.92910208899957,
+  "named": {
+    "named_work": 262530489,
+    "peak_vector_cells": 4627031,
+    "live_vector_cells": 4627031
+  },
+  "RSS_KiB": 82672
+}

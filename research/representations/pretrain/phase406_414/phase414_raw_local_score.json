@@ -1,0 +1,110 @@
+{
+  "scope": "actual TRAIN raw local associative suffix cache proper source whole-field mixture vs strongest same raw field donor baseline, fixed direct cache law not novel learned operation; no persistent local reset state/GPU/test",
+  "fields": 3000,
+  "native": {
+    "events": 329349,
+    "fields": 3000,
+    "active": 328349,
+    "hits": 233477,
+    "peak_local_rows": 1845,
+    "peak_local_counts": 2246,
+    "named_visits": 4550789,
+    "depth_hits": [
+      32831,
+      63175,
+      39115,
+      27365,
+      24321,
+      25155,
+      24751,
+      22660,
+      68976
+    ],
+    "seconds": 0.494098,
+    "RSS_KiB": 17112
+  },
+  "incremental_cp_bytes": 16,
+  "selected_active": [
+    false,
+    false,
+    false
+  ],
+  "raw_gain": [
+    0,
+    0
+  ],
+  "paid": [
+    -128,
+    -128
+  ],
+  "phases": [
+    {
+      "phase": 0,
+      "fields": 1000,
+      "pure_local_raw_gain": [
+        -232085.78242325783,
+        -232085.7803772688
+      ],
+      "best_gate": [
+        1,
+        1000
+      ],
+      "point_raw_gain": [
+        -1.4445185661315918,
+        -1.4432668685913086
+      ],
+      "paid_gate_only": [
+        -25.444518566131592,
+        -25.44326686859131
+      ],
+      "shared_gate_raw_upper": 0.5587352514266968,
+      "active": false
+    },
+    {
+      "phase": 1,
+      "fields": 1000,
+      "pure_local_raw_gain": [
+        -47988.53389573097,
+        -47988.53183144331
+      ],
+      "best_gate": [
+        1,
+        1000
+      ],
+      "point_raw_gain": [
+        -1.4445182085037231,
+        -1.44326651096344
+      ],
+      "paid_gate_only": [
+        -25.444518208503723,
+        -25.44326651096344
+      ],
+      "shared_gate_raw_upper": 0.5587350130081177,
+      "active": false
+    },
+    {
+      "phase": 2,
+      "fields": 1000,
+      "pure_local_raw_gain": [
+        3.255518138408661,
+        3.256782591342926
+      ],
+      "best_gate": [
+        1,
+        2
+      ],
+      "point_raw_gain": [
+        2.4729138016700745,
+        2.4741782546043396
+      ],
+      "paid_gate_only": [
+        -13.527086198329926,
+        -13.52582174539566
+      ],
+      "shared_gate_raw_upper": 3.2572123408317566,
+      "active": false
+    }
+  ],
+  "seconds": 2.1234595900004933,
+  "RSS_KiB": 53572
+}

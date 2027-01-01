@@ -1,0 +1,130 @@
+{
+  "scope": "actual raw-field causal one-bit learned shared operation bank over bytes+STOP, complete observed one/two-nonidentity separator birth menu, physical state/CP tariff, optional exact all-symbol coordinate ascent if positive; not all finite-state learner",
+  "frames": 1000,
+  "fields": 3000,
+  "observed_symbols": 46,
+  "admitted_phases": [
+    2
+  ],
+  "phase_fee_geometry": [
+    {
+      "phase": 0,
+      "min_state_fee_bits": 2203440,
+      "old_NLL_upper": 171506.6642227769,
+      "admitted": false
+    },
+    {
+      "phase": 1,
+      "min_state_fee_bits": 36208,
+      "old_NLL_upper": 20671.046720683575,
+      "admitted": false
+    },
+    {
+      "phase": 2,
+      "min_state_fee_bits": 0,
+      "old_NLL_upper": 1050.9712641835213,
+      "admitted": true
+    }
+  ],
+  "operation_births": 6307,
+  "offered_tests": 9453,
+  "evaluated": 6307,
+  "complete": true,
+  "reason": null,
+  "distinct_state_vectors": 5708,
+  "positive_paid_births": 0,
+  "matched_constant_direct": {
+    "paid": [
+      -56.0,
+      -56.0
+    ],
+    "cp_bytes": 7,
+    "state_bytes": 0,
+    "physical_nonidentity_cells": 0,
+    "phases": [
+      {
+        "phase": 2,
+        "raw": [
+          7.328642904758453,
+          7.329921066761017
+        ],
+        "state_bytes": 13,
+        "paid": [
+          -104.67135709524155,
+          -104.67007893323898
+        ],
+        "uses": [
+          1000,
+          0
+        ],
+        "active": false
+      }
+    ]
+  },
+  "best": {
+    "paid": [
+      -72.0,
+      -72.0
+    ],
+    "cp_bytes": 9,
+    "state_bytes": 0,
+    "physical_nonidentity_cells": 1,
+    "phases": [
+      {
+        "phase": 2,
+        "raw": [
+          2.9772899746894836,
+          2.9786922335624695
+        ],
+        "state_bytes": 19,
+        "paid": [
+          -157.02271002531052,
+          -157.02130776643753
+        ],
+        "uses": [
+          340,
+          660
+        ],
+        "active": false
+      }
+    ]
+  },
+  "raw_best": {
+    "paid": [
+      -88.0,
+      -88.0
+    ],
+    "cp_bytes": 11,
+    "state_bytes": 0,
+    "physical_nonidentity_cells": 2,
+    "phases": [
+      {
+        "phase": 2,
+        "raw": [
+          12.114748239517212,
+          12.116064131259918
+        ],
+        "state_bytes": 15,
+        "paid": [
+          -115.88525176048279,
+          -115.88393586874008
+        ],
+        "uses": [
+          993,
+          7
+        ],
+        "active": false
+      }
+    ]
+  },
+  "coordinate_rounds": 0,
+  "coordinate_evals": 0,
+  "score_cache": {
+    "hits": 1386,
+    "misses": 4922,
+    "maxsize": null,
+    "currsize": 4922
+  },
+  "seconds": 94.2584178219995,
+  "RSS_KiB": 716548
+}

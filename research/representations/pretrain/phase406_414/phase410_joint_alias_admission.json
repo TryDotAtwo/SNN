@@ -1,0 +1,51 @@
+{
+  "scope": "actual all-length alias+relation support and adaptive coarsening bound relative same causal direct shape head, nonempty active alias-dependency subsets fixed code/head/update, actual witnessed fixed unit point only, no new representations ruled out",
+  "frames": 1000,
+  "pairs": 472,
+  "processed": 472,
+  "complete": true,
+  "reason": null,
+  "stats": {
+    "pairs": 472,
+    "all_rate_closed": 388,
+    "open": 84,
+    "actual_alias_witness_offers": 63852,
+    "point_fee_pruned": 63852
+  },
+  "direct_shape_classes": 2,
+  "direct_shape_raw_gain_vs_global": [
+    6.711445927619934,
+    6.712951421737671
+  ],
+  "max_paid_upper": 437.55361235141754,
+  "associated_raw_upper": 893.5536123514175,
+  "associated_min_fee": 456,
+  "raw_best": {
+    "raw_gain": [
+      118.79136574268341,
+      118.79303616285324
+    ],
+    "min_code_bits": 1128,
+    "positive": 116,
+    "present": 1000,
+    "aliases": 1,
+    "routes": 5,
+    "same_selected_no_alias_raw": [
+      47.545691192150116,
+      47.54715073108673
+    ],
+    "event_private_split_raw": [
+      -1.689368188381195,
+      -1.6881043910980225
+    ]
+  },
+  "paid_best": null,
+  "score_cache": {
+    "hits": 58060,
+    "misses": 5794,
+    "maxsize": null,
+    "currsize": 5794
+  },
+  "seconds": 49.1063226210008,
+  "RSS_KiB": 361068
+}

@@ -1,0 +1,156 @@
+{
+  "scope": "actual same raw query opposing raw response TRAIN pairs, constructive anonymous typed CQ proof deletion, complete all-source paid proper raw field point score for finite born candidates; no test/semantic labels",
+  "frames": 1000,
+  "query_groups": 476,
+  "opposite_pairs": 497,
+  "directions_expected": 994,
+  "directions": 994,
+  "birth_stats": {
+    "witness": 909,
+    "deletion_tests": 18038,
+    "complete_minimal": 994,
+    "direct": 85
+  },
+  "distinct_candidate_code": 102,
+  "scored": 102,
+  "complete": true,
+  "reason": null,
+  "positive_paid": 0,
+  "mode_best": [
+    {
+      "mode": "composed",
+      "bindings": 0,
+      "atoms": 2,
+      "variables": 1,
+      "writer_lenses": 0,
+      "cp_bytes": 49,
+      "state_bytes": 23,
+      "raw_gain": [
+        4.541347920894623,
+        4.542673766613007
+      ],
+      "paid": [
+        -571.4586520791054,
+        -571.457326233387
+      ],
+      "positive": 896,
+      "missing": 0,
+      "births": 1
+    },
+    {
+      "mode": "direct",
+      "bindings": 2,
+      "atoms": 0,
+      "variables": 1,
+      "writer_lenses": 0,
+      "cp_bytes": 49,
+      "state_bytes": 30,
+      "raw_gain": [
+        2.8548726439476013,
+        2.856238543987274
+      ],
+      "paid": [
+        -629.1451273560524,
+        -629.1437614560127
+      ],
+      "positive": 84,
+      "missing": 143,
+      "births": 7
+    },
+    {
+      "mode": "one_atom",
+      "bindings": 0,
+      "atoms": 1,
+      "variables": 1,
+      "writer_lenses": 0,
+      "cp_bytes": 33,
+      "state_bytes": 23,
+      "raw_gain": [
+        5.52116858959198,
+        5.522529780864716
+      ],
+      "paid": [
+        -442.478831410408,
+        -442.4774702191353
+      ],
+      "positive": 857,
+      "missing": 0,
+      "births": 25
+    }
+  ],
+  "raw_best": [
+    {
+      "mode": "composed",
+      "bindings": 0,
+      "atoms": 2,
+      "variables": 1,
+      "writer_lenses": 1,
+      "cp_bytes": 72,
+      "state_bytes": 23,
+      "raw_gain": [
+        7.548530638217926,
+        7.54997843503952
+      ],
+      "paid": [
+        -752.4514693617821,
+        -752.4500215649605
+      ],
+      "positive": 196,
+      "missing": 0,
+      "births": 12
+    },
+    {
+      "mode": "direct",
+      "bindings": 2,
+      "atoms": 0,
+      "variables": 1,
+      "writer_lenses": 1,
+      "cp_bytes": 72,
+      "state_bytes": 32,
+      "raw_gain": [
+        5.691547632217407,
+        5.693094432353973
+      ],
+      "paid": [
+        -826.3084523677826,
+        -826.306905567646
+      ],
+      "positive": 42,
+      "missing": 604,
+      "births": 3
+    },
+    {
+      "mode": "one_atom",
+      "bindings": 0,
+      "atoms": 1,
+      "variables": 1,
+      "writer_lenses": 0,
+      "cp_bytes": 33,
+      "state_bytes": 23,
+      "raw_gain": [
+        5.52116858959198,
+        5.522529780864716
+      ],
+      "paid": [
+        -442.478831410408,
+        -442.4774702191353
+      ],
+      "positive": 857,
+      "missing": 0,
+      "births": 63
+    }
+  ],
+  "score_cache": {
+    "hits": 13,
+    "misses": 89,
+    "maxsize": null,
+    "currsize": 89
+  },
+  "named": {
+    "named_work": 12528441,
+    "peak_vector_cells": 8016,
+    "live_vector_cells": 0
+  },
+  "seconds": 25.820581197000138,
+  "RSS_KiB": 85124
+}

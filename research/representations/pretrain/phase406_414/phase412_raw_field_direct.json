@@ -1,0 +1,76 @@
+{
+  "scope": "actual fresh TRAIN ordered raw fields, proper full PPM+STOP and unit prior complete same-phase raw donor, full actual incremental state charge, no grammar or semantic output names",
+  "frames": 1000,
+  "arity": 3,
+  "fields": 3000,
+  "old_cp_bytes": 22,
+  "direct_cp_bytes": 31,
+  "state_container_bytes": 26,
+  "phases": [
+    {
+      "phase": 0,
+      "fields": 1000,
+      "distinct": 1000,
+      "old_full_NLL_bits": [
+        171506.66218733788,
+        171506.6642227769
+      ],
+      "unit_raw_gain_bits": [
+        -8529.399261891842,
+        -8529.397142529488
+      ],
+      "state_bytes": 275430,
+      "incremental_paid": [
+        -2211977.399261892,
+        -2211977.3971425295
+      ],
+      "active": false
+    },
+    {
+      "phase": 1,
+      "fields": 1000,
+      "distinct": 476,
+      "old_full_NLL_bits": [
+        20671.044679045677,
+        20671.046720683575
+      ],
+      "unit_raw_gain_bits": [
+        2250.5436373353004,
+        2250.5457041859627
+      ],
+      "state_bytes": 4526,
+      "incremental_paid": [
+        -33965.4563626647,
+        -33965.45429581404
+      ],
+      "active": false
+    },
+    {
+      "phase": 2,
+      "fields": 1000,
+      "distinct": 2,
+      "old_full_NLL_bits": [
+        8651.980671405792,
+        8651.982719480991
+      ],
+      "unit_raw_gain_bits": [
+        7601.010662317276,
+        7601.012696385384
+      ],
+      "state_bytes": 18,
+      "incremental_paid": [
+        7449.010662317276,
+        7449.012696385384
+      ],
+      "active": true
+    }
+  ],
+  "selected_active": [
+    false,
+    false,
+    true
+  ],
+  "field_tape_sha256": "489762f45aab970598162ad17bf99492567fddb650b85779580c2635d1acf030",
+  "seconds": 18.014029007999852,
+  "RSS_KiB": 65536
+}

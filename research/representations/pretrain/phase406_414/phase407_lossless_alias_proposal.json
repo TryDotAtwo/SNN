@@ -1,0 +1,120 @@
+{
+  "scope": "actual complete pretarget role raw-span cross-role substring incidence, source-only reversible dictionary alias proposals; parent raw identity retained; no response semantic claim",
+  "frames": 1000,
+  "roles": 22,
+  "distinct_global_values": 470,
+  "distinct_role_value_sum": 895,
+  "actual_containment_pair_visits": 102791,
+  "offered_transforms": 395,
+  "positive_descriptor_transforms": 103,
+  "selected_roles": 9,
+  "selected_descriptor_gain_bytes": 1886,
+  "selected_wire_bytes": 220,
+  "actual_derived_geometry": {
+    "events": 34602,
+    "raw_cross_role_prior": 7318,
+    "derived_cross_role_prior": 9996,
+    "new_prior": 2678,
+    "lost_prior": 0,
+    "changed": 5477
+  },
+  "top": [
+    {
+      "desc_gain": 531,
+      "role": [
+        0,
+        0
+      ],
+      "path_bytes": 2,
+      "affix_bytes": 13,
+      "distinct_paid": 29
+    },
+    {
+      "desc_gain": 233,
+      "role": [
+        0,
+        2
+      ],
+      "path_bytes": 2,
+      "affix_bytes": 4,
+      "distinct_paid": 33
+    },
+    {
+      "desc_gain": 233,
+      "role": [
+        0,
+        4
+      ],
+      "path_bytes": 2,
+      "affix_bytes": 4,
+      "distinct_paid": 33
+    },
+    {
+      "desc_gain": 233,
+      "role": [
+        0,
+        5
+      ],
+      "path_bytes": 2,
+      "affix_bytes": 4,
+      "distinct_paid": 33
+    },
+    {
+      "desc_gain": 233,
+      "role": [
+        1,
+        6
+      ],
+      "path_bytes": 2,
+      "affix_bytes": 4,
+      "distinct_paid": 33
+    },
+    {
+      "desc_gain": 223,
+      "role": [
+        0,
+        0
+      ],
+      "path_bytes": 4,
+      "affix_bytes": 4,
+      "distinct_paid": 32
+    },
+    {
+      "desc_gain": 88,
+      "role": [
+        0,
+        1
+      ],
+      "path_bytes": 2,
+      "affix_bytes": 13,
+      "distinct_paid": 9
+    },
+    {
+      "desc_gain": 77,
+      "role": [
+        0,
+        3
+      ],
+      "path_bytes": 2,
+      "affix_bytes": 4,
+      "distinct_paid": 10
+    },
+    {
+      "desc_gain": 35,
+      "role": [
+        0,
+        2
+      ],
+      "path_bytes": 2,
+      "affix_bytes": 6,
+      "distinct_paid": 10
+    }
+  ],
+  "seconds": 1.720048418999795,
+  "named": {
+    "named_work": 3475637,
+    "peak_vector_cells": 114,
+    "live_vector_cells": 0
+  },
+  "RSS_KiB": 24920
+}

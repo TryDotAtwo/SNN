@@ -1,0 +1,90 @@
+{
+  "scope": "actual raw causal shared per-context read-gate operation learned on full fresh TRAIN, unit local empirical cache vs old PPM, strong matched global symbol gate, fixed direct whole-field donor output unchanged, sparse CP no persistent local state",
+  "events": 328349,
+  "eligible_events": 322845,
+  "context_cells": 2254,
+  "complete": true,
+  "reason": null,
+  "stats": {
+    "cells": 2254,
+    "fit_cells": 46,
+    "oracle_pruned": 2208,
+    "positive_cells": 15
+  },
+  "global_control": [
+    {
+      "phase": 0,
+      "events": 290169,
+      "best_gate": [
+        1,
+        290169
+      ],
+      "raw_gain": [
+        -0.49205929040908813,
+        -0.12655532360076904
+      ],
+      "shared_rate_raw_upper": 0.3301451802253723,
+      "active": false
+    },
+    {
+      "phase": 1,
+      "events": 32676,
+      "best_gate": [
+        1,
+        32676
+      ],
+      "raw_gain": [
+        -0.3994985818862915,
+        -0.3583288788795471
+      ],
+      "shared_rate_raw_upper": 0.16440868377685547,
+      "active": false
+    }
+  ],
+  "global_cp_bytes": 17,
+  "global_raw_gain": [
+    0.0,
+    0.0
+  ],
+  "global_paid": [
+    -136.0,
+    -136.0
+  ],
+  "selected_overrides": 15,
+  "cp_bytes": 167,
+  "raw_gain": [
+    3788.885067820549,
+    3788.9288849830627
+  ],
+  "paid": [
+    2452.885067820549,
+    2452.9288849830627
+  ],
+  "incremental_paid_vs_global": [
+    2588.885067820549,
+    2588.9288849830627
+  ],
+  "best_cell": {
+    "events": 3560,
+    "phase": 0,
+    "address_bytes": 2,
+    "gate": [
+      1,
+      1
+    ],
+    "raw_vs_default": [
+      851.4354417324066,
+      851.4412796497345
+    ],
+    "paid": [
+      803.4354417324066,
+      803.4412796497345
+    ]
+  },
+  "max_gate_num_bits": 12,
+  "max_gate_den_bits": 13,
+  "actual_max_local_row_count": 482,
+  "actual_max_local_distinct": 41,
+  "seconds": 45.09713452300002,
+  "RSS_KiB": 173696
+}

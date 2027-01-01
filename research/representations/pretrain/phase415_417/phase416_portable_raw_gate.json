@@ -1,0 +1,23 @@
+{
+  "scope": "actual trained full portable K-field raw PPM + direct word donor + sparse learned local gates; exact canonical frame-boundary restore and native parity first TRAIN frame; no independent quality",
+  "frames": 1000,
+  "raw_bytes": 326349,
+  "ppm_state_bytes": 167924,
+  "direct_cp_bytes": 31,
+  "direct_state_bytes": 26,
+  "learned_gate_cp_bytes": 167,
+  "portable_bytes": 168159,
+  "ppm_contexts": 14156,
+  "ppm_native_records": 49618,
+  "ppm_drops": 0,
+  "ppm_max_count_bits": 16,
+  "gate_overrides": 15,
+  "gate_local_persistent": 0,
+  "exact_restore": true,
+  "exact_next_law": true,
+  "first_frame_events": 238,
+  "first_frame_directed_native_parity": true,
+  "portable_sha256": "c36321f3435c5eab74839ba02231caded8eb92161e733cdb1cd576f73a0a8d05",
+  "seconds": 2.495886026000335,
+  "RSS_KiB": 46560
+}
