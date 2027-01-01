@@ -12,7 +12,7 @@ import choice
 I,V=ct.c_int,ct.c_void_p
 class Job(ct.Structure):
     _fields_=([(s,V) for s in "w gain x reader encoder initial law z answers".split()]+
-              [(s,I) for s in "batch ticks channels classes world".split()]+[("portal",ct.c_float),("adapt",V),("mix",V)])
+              [(s,I) for s in "batch ticks channels classes world".split()]+[("portal",ct.c_float),("adapt",V),("mix",V),("token_drive",V),("first_drive",V)])
 
 def cycle(ring):
     if ring is None:return list(range(12))
@@ -22,7 +22,7 @@ def cycle(ring):
     while len(order)<12:order.append(route[order[-1]])
     return order
 
-def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=False,banks=0,rule=0,only=0):
+def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=False,banks=0,rule=0,only=0,table=False):
     started=time.perf_counter()
     order=cycle(ring)
     folder=Path(path).resolve()
@@ -34,6 +34,9 @@ def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=Fa
            "-DAMPLITUDE="+str(int(gain is not None)),"-DCONSTANT_LIF="+str(int(fixed))]
     if banks not in (0,1,4,62) or rule not in (0,1,2) or only not in (0,4,5,6,8):raise ValueError("code generation")
     if banks:flags.append("-DINPUT_BANKS="+str(banks))
+    if table:
+        if not banks or only not in (6,8):raise ValueError("closed categorical mixer required")
+        flags.append("-DTOKEN_TABLE=1")
     if rule:flags.append("-DCELL_RESET="+str(rule))
     if only:flags.append("-DSINGLE_JOB="+str(only))
     if adaptive:flags.append("-DADAPTIVE_CURRENT=1")
@@ -68,6 +71,8 @@ def build(ring,gain,path="resident3",*,fixed=False,cooperative=False,adaptive=Fa
     for name,args in dict(size_res=[],prep_res=[V,V,V],layout_res=[I,I,I,V],
                           launch_res=[V,V,I,I,V]).items():
         f=getattr(lib,name);f.argtypes=args;f.restype=I
+    if table:
+        lib.prepare_tokens.argtypes=[V,V];lib.prepare_tokens.restype=I
     if cooperative:
         lib.layout_team.argtypes=[I,I,I,V]
         lib.layout_team.restype=I
@@ -103,7 +108,8 @@ class Matmul:
                 V(ptr(a)),k,ct.c_longlong(m*k),*third,ct.c_longlong(m*n),len(a)))
 
 class Kernel:
-    def __init__(self,expert,*,cooperative=False,only=0):
+    def __init__(self,expert,*,cooperative=False,only=0,table=False):
+        self.table=table
         self.cooperative=cooperative
         self.expert=expert
         self.p=p=expert.p
@@ -118,7 +124,7 @@ class Kernel:
             if self.adapt.shape!=(3,N) or self.adapt.dtype!=F:raise ValueError("adaptive layout")
             self.fixed=False
         self.lib,self.profile=build(ring,self.gain,fixed=self.fixed,cooperative=cooperative,
-                                    adaptive=self.adapt is not None,banks=self.banks,rule=self.rule,only=only)
+                                    adaptive=self.adapt is not None,banks=self.banks,rule=self.rule,only=only,table=table)
         self.profile["constant_lif"]=self.fixed
         self.mm=Matmul()
         self.buf=cp.empty(self.lib.size_res(),cp.uint8)
@@ -187,6 +193,13 @@ class Bound:
                 self.a=cp.vstack([enc,self.a[-1]-p.mu@enc])
                 j.encoder=ptr(self.a);j.initial=ptr(self.raw)
                 j.world=kind;j.law=ptr(law)
+                if kernel.table:
+                    if kind!=3:raise ValueError("only categorical feedback can be tabulated")
+                    width=max(1,kernel.banks//2)*32
+                    self.token_drive=cp.empty((p.k,width),cp.uint32)
+                    self.first_drive=cp.empty((batch,width),cp.uint32)
+                    j.token_drive=ptr(self.token_drive);j.first_drive=ptr(self.first_drive)
+                    check(kernel.lib.prepare_tokens(ct.byref(j),cp.cuda.get_current_stream().ptr))
             else:
                 self.z=cp.empty((batch,p.t,64),cp.uint32)
                 j.z=ptr(self.z)
@@ -244,7 +257,43 @@ class Bound:
         self.load(x)
         return self.launch().get()
 
-def bind_service(expert,batch,world,*,remaining=1,history=()):
+def book_plan(expert,batch,world,remaining):
+    """Compare closed-loop rows avoided with complete table construction.
+    No input identity or test labels. Price the first row on every request.
+    """
+    mix=getattr(expert,"mix",None)
+    p=expert.p
+    if mix is None or not world or world[0]!=3 or p.d!=p.k or p.k<2 or p.end:
+        return dict(action="direct",reason="no finite nonlinear feedback mixer")
+    banks=mix.shape[1]//32
+    words=max(banks//2,1)*32
+    # Shape and grid bounds, plus live memory. Bind failure still falls back.
+    fixed=4*(p.k+batch)*words
+    free=int(cp.cuda.runtime.memGetInfo()[0])+cp.get_default_memory_pool().free_bytes()
+    extra=4*(batch*(2*p.d+32+p.t*p.k)+expert.weights[1].size+expert.weights[2].size)
+    errors=[]
+    if max(p.k,batch)*(words//32)>=2**31:errors.append("CUDA x grid")
+    if fixed+extra>free:errors.append("estimated free memory")
+    saved=remaining*batch*(p.t-1)
+    if saved<=p.k:errors.append("no projected reduction in mixed rows")
+    return dict(action="direct" if errors else "table",reason=errors,covered=saved,
+                setup_rows=p.k,additional_bytes=fixed)
+
+def bind_service(expert,batch,world,*,remaining=1,history=(),table=None):
+    if batch<=0 or remaining<=0:raise ValueError("positive requests and batch required")
+    plan=book_plan(expert,batch,world,remaining)
+    use=plan["action"]=="table" if table is None else table
+    try:
+        b=_bind(expert,batch,world,remaining=remaining,history=history,table=use)
+    except (OSError,RuntimeError,ValueError,AttributeError,subprocess.CalledProcessError,
+            cp.cuda.memory.OutOfMemoryError) as exc:
+        if not use or table is not None:raise
+        b=_bind(expert,batch,world,remaining=remaining,history=history,table=False)
+        plan.update(fallback=type(exc).__name__)
+    b.mixer_plan=dict(plan,used_table=b.kernel.table)
+    return b
+
+def _bind(expert,batch,world,*,remaining,history,table):
     """Choose a resident readout. A shape-only estimate is used when there
     is no applicable paired timing history. Both variants share the same
     build, packed weights and captured inputs. No benchmark is run on bind.
@@ -256,11 +305,11 @@ def bind_service(expert,batch,world,*,remaining=1,history=()):
         # Include any path-specific compilation or switching costs.
         plan=choice.schedule(history,["serial","cooperative"],remaining,probes=["additional_timing"])
         if plan["action"]=="serial":
-            b=Kernel(expert).bind(batch,world)
+            b=Kernel(expert,only=6 if table else 0,table=table).bind(batch,world)
             b.readout_plan=plan
             return b
     try:
-        kernel=Kernel(expert,cooperative=True,only=8 if hasattr(expert,"rule") else 0)
+        kernel=Kernel(expert,cooperative=True,only=8 if hasattr(expert,"rule") else 0,table=table)
         team=kernel.team_layout(batch)
         old=kernel.layout(6,batch)
         classes=expert.p.k
@@ -278,7 +327,7 @@ def bind_service(expert,batch,world,*,remaining=1,history=()):
         if plan["action"]=="serial":b.kind=6;b.width=old["threads"]
     except (OSError,RuntimeError,ValueError,AttributeError,subprocess.CalledProcessError,
             cp.cuda.memory.OutOfMemoryError) as exc:
-        b=Kernel(expert).bind(batch,world)
+        b=Kernel(expert,only=6 if table else 0,table=table).bind(batch,world)
         plan=dict(action="serial",fallback=type(exc).__name__)
     b.readout_plan=plan
     return b

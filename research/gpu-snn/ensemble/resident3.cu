@@ -40,6 +40,9 @@ struct Job {
     int batch,ticks,channels,classes,world;
     float portal;
     const float *adapt,*mix;
+#if TOKEN_TABLE
+    P *token_drive,*first_drive;
+#endif
 };
 __device__ __forceinline__ size_t at(Job j,int r,int t){return size_t(r)*j.ticks+t;}
 __device__ __forceinline__ int lane(){return threadIdx.x&31;}
@@ -49,7 +52,28 @@ __device__ __forceinline__ float reduce(float x){
     for(int d=16;d;d>>=1)x+=__shfl_xor_sync(ALL,x,d);
     return x;
 }
-__device__ __noinline__ float advance(Job j,int r,int t,float *state,unsigned lo,unsigned hi){
+#if TOKEN_TABLE
+// Closed, one-hot feedback. Keep the recurrent arithmetic and the exact
+// scalar FMA order of the original per-tick mixer. An arbitrary first input
+// still uses the encoder. Subsequent input rows are packed once per model.
+using Feedback=int;
+constexpr int groups=INPUT_BANKS==1?1:INPUT_BANKS/2;
+constexpr int units=groups*32;
+template<bool Initial>
+__global__ void precompute(Job j){
+    int id=blockIdx.x/groups,h=blockIdx.x%groups,l=lane();
+    float x=Initial?j.x[size_t(id)*32+l]:
+                    tanhf(j.encoder[size_t(id)*32+l]+j.encoder[size_t(j.channels)*32+l]);
+    int w=32*INPUT_BANKS;
+    float a=cell_law::row(x,j.mix,w,h*64+l);
+    float b=INPUT_BANKS==1?a:cell_law::row(x,j.mix,w,h*64+l+32);
+    P *out=Initial?j.first_drive:j.token_drive;
+    out[size_t(id)*units+h*32+l]=__floats2half2_rn(a,-b);
+}
+#else
+using Feedback=float;
+#endif
+__device__ __noinline__ Feedback advance(Job j,int r,int t,float *state,unsigned lo,unsigned hi){
     int l=lane(),token=0;
     float best=-INFINITY,u[3]={};
     for(int k=0;k<j.classes;++k){
@@ -68,6 +92,9 @@ __device__ __noinline__ float advance(Job j,int r,int t,float *state,unsigned lo
         if(y>best){best=y;token=k;}
         if(!l)j.answers[at(j,r,t)*j.classes+k]=y;
     }
+#if TOKEN_TABLE
+    return token;
+#else
     if(j.world==3)return tanhf(j.encoder[token*32+l]+j.encoder[j.channels*32+l]);
     auto a=j.law;
     if(j.world==1){
@@ -84,6 +111,7 @@ __device__ __noinline__ float advance(Job j,int r,int t,float *state,unsigned lo
     float x=j.encoder[j.channels*32+l];
     for(int d=0;d<j.channels;++d)x=fmaf(state[d],j.encoder[32*d+l],x);
     return tanhf(x);
+#endif
 }
 
 
@@ -122,7 +150,7 @@ struct Votes {
     float values[32];
     int ids[32];
 };
-__device__ __forceinline__ float parallel_token(Job j,int r,int t,Votes *box,unsigned lo,unsigned hi){
+__device__ __forceinline__ Feedback parallel_token(Job j,int r,int t,Votes *box,unsigned lo,unsigned hi){
     int l=lane(),w=threadIdx.x/32,n=blockDim.x/32;
     if(!w){box->bits[l]=lo;box->bits[32+l]=hi;}
     __syncthreads();
@@ -154,7 +182,11 @@ __device__ __forceinline__ float parallel_token(Job j,int r,int t,Votes *box,uns
         if(other>best || (other==best && id<token)){token=id;best=other;}
     }
     if(token==j.classes)token=0;
+#if TOKEN_TABLE
+    return token;
+#else
     return tanhf(j.encoder[token*32+l]+j.encoder[j.channels*32+l]);
+#endif
 }
 
 enum { FIXED, VARIABLE, CORE, COUNT, BITS, CLOSED, TEAM };
@@ -223,17 +255,24 @@ __global__ void step(Job j,const Packed *__restrict__ p){
     }
     P v[J]={},sp[J]={};
     unsigned count[J]={};
-    float state[3]={},initial=0.f;
+    float state[3]={};Feedback initial=0;
     if constexpr(Kind==CLOSED || team){
         if(j.world!=3)for(int k=0;k<j.channels;++k)state[k]=j.initial[r*j.channels+k];
+#if !TOKEN_TABLE
         initial=j.x[r*32+l];
+#endif
     }
     #pragma unroll 1
     for(int t=0;t<j.ticks;++t){
         unsigned lo=0,hi=0;
         if(!team || threadIdx.x<32){
         P drive=__float2half2_rn(0.f);
-#if INPUT_BANKS
+#if TOKEN_TABLE
+        const P *incoming=t?j.token_drive+size_t(initial)*units:j.first_drive+size_t(r)*units;
+        unsigned bits=__ballot_sync(ALL,l<region_snn::portal_lanes && (pack_half2(sp[A])&65535u));
+        drive=__float2half2_rn(__popc(bits)*j.portal);
+        auto current=[&](int h){return __hadd2(drive,incoming[(h%groups)*32+l]);};
+#elif INPUT_BANKS
         cell_law::Input<Kind==CLOSED || team> feed;
         if constexpr(!bare){
             unsigned bits=__ballot_sync(ALL,l<region_snn::portal_lanes && (pack_half2(sp[A])&65535u));
@@ -414,12 +453,26 @@ extern "C" int layout_res(int k,int count,int sm,int *a){
     std::copy_n(v,7,a);
     return 0;
 }
+#if TOKEN_TABLE
+extern "C" int prepare_tokens(Job *j,cudaStream_t st){
+    if(j->world!=3 || j->classes!=j->channels || !j->mix || !j->token_drive)
+        return int(cudaErrorInvalidValue);
+    precompute<false><<<j->classes*groups,32,0,st>>>(*j);
+    return int(cudaGetLastError());
+}
+#endif
 extern "C" int launch_res(Job* j,Packed *p,int k,int block,cudaStream_t st){
 #if ADAPTIVE_CURRENT
     if(k<4)return int(cudaErrorNotSupported);
 #endif
 #if INPUT_BANKS
     if(!j->mix && k!=7)return int(cudaErrorInvalidValue);
+#endif
+#if TOKEN_TABLE
+    if((k!=6 && k!=8) || j->world!=3 || j->classes!=j->channels || !j->first_drive)
+        return int(cudaErrorInvalidValue);
+    precompute<true><<<j->batch*groups,32,0,st>>>(*j);
+    CHECK(cudaGetLastError());
 #endif
     int count=j->batch*(k==7?j->ticks*j->classes:1);
     if(count<=0 || block<32 || block%32)return int(cudaErrorInvalidConfiguration);
