@@ -1,0 +1,42 @@
+{
+  "scope": "actual TRAIN completed source virtual birth from chronological linked source pairs only, observed query proposals for existing renderer variables, no answer targets; geometry not likelihood",
+  "projection_menu": {
+    "complete": true,
+    "reason": null,
+    "source_witnesses": 4776,
+    "posting_records": 40,
+    "visited": 30,
+    "priced": 0,
+    "excluded": 0
+  },
+  "projections": 30,
+  "geometry_complete": true,
+  "geometry_receipt": {
+    "prior_events": 13438,
+    "old_postings": 43520,
+    "linked_distinct_old_rows": 5090,
+    "linked_occurrences": 5090,
+    "trie_visits": 15280,
+    "birth_rows": 12706,
+    "frames": 1000,
+    "candidates": 30
+  },
+  "geometry_reason": null,
+  "max_active_frames": 644,
+  "max_projection_hit_frames": 45,
+  "substitutions": {
+    "complete": true,
+    "source_complete": true,
+    "arbitrary_renderer_deferred": 0,
+    "frames": 1000,
+    "witnesses": 1280,
+    "reason": null
+  },
+  "actual_distinct_donors": 60,
+  "cp_range": [
+    379,
+    385
+  ],
+  "seconds": 1.889540889998898,
+  "peak_RSS_KiB": 52920
+}

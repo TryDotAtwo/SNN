@@ -1,0 +1,72 @@
+{
+  "scope": "actual complete natural TRAIN held-in two-part candidate evidence, causal prior-comparison state reset observed STOP, symmetric shared finite rate bank; raw directed source gain only before portable model physical fee and exact reader replay",
+  "events": 320722,
+  "fields": 1122,
+  "old_rate": "43/123",
+  "rates": [
+    "43/123",
+    "0",
+    "89/128"
+  ],
+  "tickets": [
+    1,
+    1,
+    1
+  ],
+  "machine_bytes": 25,
+  "groups": [
+    {
+      "group": 1,
+      "events": 1122,
+      "mixture_gain_bits": [
+        647.9446853995323,
+        647.9470990896225
+      ],
+      "best_fixed_rate": "0",
+      "best_fixed_gain_bits": [
+        649.5296491980553,
+        649.5320613384247
+      ]
+    },
+    {
+      "group": 2,
+      "events": 136712,
+      "mixture_gain_bits": [
+        -1.5849637389183044,
+        -1.584961712360382
+      ],
+      "best_fixed_rate": "43/123",
+      "best_fixed_gain_bits": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "group": 0,
+      "events": 182888,
+      "mixture_gain_bits": [
+        -1.5849637389183044,
+        -1.584961712360382
+      ],
+      "best_fixed_rate": "43/123",
+      "best_fixed_gain_bits": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "persistent_group_raw_bits": [
+    644.7747579216957,
+    644.7771756649017
+  ],
+  "context_free_same_bank_raw_bits": [
+    -1.5849637389183044,
+    -1.584961712360382
+  ],
+  "best_fixed_group_raw_bits": [
+    649.5296491980553,
+    649.5320613384247
+  ],
+  "seconds": 28.896051931995316,
+  "peak_RSS_KiB": 44984
+}

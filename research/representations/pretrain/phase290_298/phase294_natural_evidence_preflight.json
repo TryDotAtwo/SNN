@@ -1,0 +1,201 @@
+{
+  "scope": "actual complete natural TRAIN prequential per-group fixed-rate continuous upper, causal previous observed evidence and field phase only; not adaptive posterior optimum or paid model",
+  "events": 320722,
+  "fields": 1122,
+  "bytes": 319600,
+  "old_initial_bytes": 185,
+  "old_rate": "43/123",
+  "threshold": null,
+  "tag_certified": true,
+  "conditional_groups": [
+    {
+      "reset": false,
+      "phase": false,
+      "uses_evidence": false,
+      "events": 320722,
+      "groups": 1,
+      "raw_all_rate_upper_bits": 0.0010142922401428223,
+      "operation_descriptor_bytes": 23,
+      "group_rows": [
+        {
+          "group": 0,
+          "events": 320722,
+          "raw_U_bits": 0.0010142922401428223,
+          "alpha_upper_proposal": "3774984035699/10792874336762"
+        }
+      ]
+    },
+    {
+      "reset": false,
+      "phase": true,
+      "uses_evidence": false,
+      "events": 320722,
+      "groups": 2,
+      "raw_all_rate_upper_bits": 23.010722517967224,
+      "operation_descriptor_bytes": 23,
+      "group_rows": [
+        {
+          "group": 0,
+          "events": 174055,
+          "raw_U_bits": 10.614719927310944,
+          "alpha_upper_proposal": "1868445642403/5742796315169"
+        },
+        {
+          "group": 1,
+          "events": 146667,
+          "raw_U_bits": 12.39600259065628,
+          "alpha_upper_proposal": "519964367603/1377294005889"
+        }
+      ]
+    },
+    {
+      "reset": false,
+      "phase": false,
+      "uses_evidence": true,
+      "events": 320722,
+      "groups": 3,
+      "raw_all_rate_upper_bits": 4975.005620658398,
+      "operation_descriptor_bytes": 25,
+      "group_rows": [
+        {
+          "group": 1,
+          "events": 1,
+          "raw_U_bits": 1.1781240105628967,
+          "alpha_upper_proposal": "1"
+        },
+        {
+          "group": 2,
+          "events": 137047,
+          "raw_U_bits": 2128.1770498752594,
+          "alpha_upper_proposal": "38621727533237/57129156350202"
+        },
+        {
+          "group": 0,
+          "events": 183674,
+          "raw_U_bits": 2845.6504467725754,
+          "alpha_upper_proposal": "0"
+        }
+      ]
+    },
+    {
+      "reset": false,
+      "phase": true,
+      "uses_evidence": true,
+      "events": 320722,
+      "groups": 5,
+      "raw_all_rate_upper_bits": 5004.35678589344,
+      "operation_descriptor_bytes": 25,
+      "group_rows": [
+        {
+          "group": 1,
+          "events": 1,
+          "raw_U_bits": 1.1781240105628967,
+          "alpha_upper_proposal": "1"
+        },
+        {
+          "group": 5,
+          "events": 64543,
+          "raw_U_bits": 1264.4469630122185,
+          "alpha_upper_proposal": "6410068994831/8942801478717"
+        },
+        {
+          "group": 3,
+          "events": 82124,
+          "raw_U_bits": 1301.834604382515,
+          "alpha_upper_proposal": "0"
+        },
+        {
+          "group": 2,
+          "events": 72504,
+          "raw_U_bits": 893.0812520980835,
+          "alpha_upper_proposal": "19391520548744/30300751914051"
+        },
+        {
+          "group": 0,
+          "events": 101550,
+          "raw_U_bits": 1543.8158423900604,
+          "alpha_upper_proposal": "0"
+        }
+      ]
+    },
+    {
+      "reset": true,
+      "phase": false,
+      "uses_evidence": true,
+      "events": 320722,
+      "groups": 3,
+      "raw_all_rate_upper_bits": 5433.247198045254,
+      "operation_descriptor_bytes": 25,
+      "group_rows": [
+        {
+          "group": 1,
+          "events": 1122,
+          "raw_U_bits": 713.780582010746,
+          "alpha_upper_proposal": "0"
+        },
+        {
+          "group": 2,
+          "events": 136712,
+          "raw_U_bits": 2379.3577868938446,
+          "alpha_upper_proposal": "39369011270132/56511903564489"
+        },
+        {
+          "group": 0,
+          "events": 182888,
+          "raw_U_bits": 2340.108829140663,
+          "alpha_upper_proposal": "0"
+        }
+      ]
+    },
+    {
+      "reset": true,
+      "phase": true,
+      "uses_evidence": true,
+      "events": 320722,
+      "groups": 6,
+      "raw_all_rate_upper_bits": 5465.7177720069885,
+      "operation_descriptor_bytes": 25,
+      "group_rows": [
+        {
+          "group": 1,
+          "events": 561,
+          "raw_U_bits": 356.9506332874298,
+          "alpha_upper_proposal": "0"
+        },
+        {
+          "group": 4,
+          "events": 561,
+          "raw_U_bits": 356.82994878292084,
+          "alpha_upper_proposal": "0"
+        },
+        {
+          "group": 5,
+          "events": 64371,
+          "raw_U_bits": 1410.9306975007057,
+          "alpha_upper_proposal": "19613240869813/26512377518346"
+        },
+        {
+          "group": 3,
+          "events": 81735,
+          "raw_U_bits": 1052.1218401789665,
+          "alpha_upper_proposal": "0"
+        },
+        {
+          "group": 0,
+          "events": 101153,
+          "raw_U_bits": 1287.9869889616966,
+          "alpha_upper_proposal": "0"
+        },
+        {
+          "group": 2,
+          "events": 72341,
+          "raw_U_bits": 1000.897663295269,
+          "alpha_upper_proposal": "19755770400319/29999526046143"
+        }
+      ]
+    }
+  ],
+  "rate_proposals": 30,
+  "seconds": 34.242918527990696,
+  "peak_RSS_KiB": 53972
+}

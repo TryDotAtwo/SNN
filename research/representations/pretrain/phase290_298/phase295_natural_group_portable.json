@@ -1,0 +1,16 @@
+{
+  "scope": "actual Phase295 same causal group persistent finite prior ECP1 portable initial CP canonical decode, two-part source fee; no full runtime replay",
+  "cp_bytes": 224,
+  "fee_bits": 312,
+  "context_free_cp_bytes": 222,
+  "context_free_fee_bits": 296,
+  "paid_bits": [
+    332.7747579216957,
+    332.77717566490173
+  ],
+  "control_paid_bits": [
+    -297.5849637389183,
+    -297.5849617123604
+  ],
+  "exact_roundtrip": true
+}

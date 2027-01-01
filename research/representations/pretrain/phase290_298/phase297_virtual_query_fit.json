@@ -1,0 +1,28 @@
+{
+  "scope": "actual full TRAIN completed-source proper virtual whole-query donor, same strongest JQG2 and answer law, exact full candidate fee; coupled and detached same marginals, single donor all-rate continuum upper",
+  "complete": true,
+  "frames": 1000,
+  "donors": 120,
+  "scored": 120,
+  "count_receipt": {
+    "prior_events": 13438,
+    "old_postings": 43520,
+    "linked_distinct_old_rows": 5090,
+    "linked_occurrences": 5090,
+    "trie_visits": 15280,
+    "birth_rows": 12706,
+    "frames": 1000,
+    "candidates": 120
+  },
+  "perfect_screen_survivors": 0,
+  "all_rate_excluded": 120,
+  "max_perfect_paid_upper_bits": -278.19129490852356,
+  "max_all_rate_paid_upper_bits": -278.19129490852356,
+  "winner": false,
+  "best_paid_bits": null,
+  "best_bytes": null,
+  "verified": false,
+  "reason": null,
+  "seconds": 23.941323594001005,
+  "peak_RSS_KiB": 69776
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "all continuous common global simplex mixtures over actual 120 fixed source donor laws + strongest old, exact directed tangent; not data-dependent gate or unseen donor/provider nor alternative physical codec",
+  "frames": 1000,
+  "donors": 120,
+  "frames_any_donor_can_improve": 223,
+  "raw_any_donor_per_frame_upper_bits": 725.286017537117,
+  "min_actual_single_code_fee_bits": 400,
+  "paid_if_at_least_single_code_fee_bits": 325.286017537117,
+  "global_simplex_raw_upper_bits": 87.98464524745941,
+  "global_simplex_paid_if_min_fee_bits": -312.0153547525406,
+  "numeric_steps": 33,
+  "exact_tangent_gap_bits": 8.12647932767868,
+  "support": 7,
+  "seconds": 0.9164148920099251
+}
