@@ -94,10 +94,13 @@ class Predictor:
     def __init__(self,expert):self.expert=expert
     def predict(self,x,w=None,world=None):return self.expert.predict(x,world)
 
-def one_fit(ds,spec,folder,finish):
+def one_fit(ds,spec,folder,finish,*,objective=None):
     check_time(finish);p=ds.q
     t=timed()
-    m=CellModel(p,spec)
+    if objective is None:m=CellModel(p,spec)
+    else:
+        from ctc_loss import SequenceCell
+        m=SequenceCell(p,spec,objective)
     def measure(model,w):
         check_time(finish)
         return ds.evaluate(model,w)

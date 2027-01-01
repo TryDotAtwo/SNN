@@ -135,7 +135,7 @@ class CellExpert(Expert):
 
 def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
         start=None,metric=None,increment=False,engine=None,wall_s=None,
-        deadline_s=None,remaining=1,history=()):
+        deadline_s=None,remaining=1,history=(),ctc_blank=None,anchored=False):
     """Fit a classifier or a teacher-forced sequence, validating only on its suffix.
 
     pass a constraint in seconds on serving one item to require a measured
@@ -160,6 +160,13 @@ def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
     if passes is not None:
         if int(passes)!=passes or passes<1:raise ValueError("positive number of passes")
         q.passes=int(passes)
+    objective=None
+    if ctc_blank is not None:
+        if family!="step_class":raise ValueError("CTC needs one prediction per frame")
+        from ctc_loss import Transcripts,SequenceCell,edit_loss
+        objective=Transcripts(y[:q.fit],mask[:q.fit],ctc_blank,anchored)
+        if metric is None:metric=lambda a,b,v:edit_loss(a,b,v,ctc_blank)
+    elif anchored:raise ValueError("anchor requires CTC")
     automatic=plans is None
     if plans is None:
         if start is None:
@@ -221,7 +228,7 @@ def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
         if budget is not None and budget<=0:
             ledger.extend(dict(method=z.name,status="deferred",reason="wall budget") for z in plans[i:])
             break
-        model=CellModel(q,spec,start)
+        model=(CellModel(q,spec,start) if objective is None else SequenceCell(q,spec,objective,start))
         try:
             rec,model,w,_=optimize(q,2,score,model=model,seconds=budget)
         except ArithmeticError:
