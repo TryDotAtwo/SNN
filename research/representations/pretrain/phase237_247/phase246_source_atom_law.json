@@ -1,0 +1,49 @@
+{
+  "scope": "actual TRAIN proper causal source compound atom generator, normalized occurrence tickets on prior learned operations, all target paths marginalized, same JQG2 query/answer unchanged; no TEST",
+  "frames": 1000,
+  "source_events": 13438,
+  "nonempty_provider_events": 12438,
+  "matched_atom_edges": 19634,
+  "old_raw_symbol_events": 289576,
+  "neutral_derivative_proposal": 1218636.364441293,
+  "ledger_seconds": 26.659784814008162,
+  "rate_offers": [
+    {
+      "rate": [
+        1,
+        209715
+      ],
+      "bytes": 344,
+      "paid_bits": [
+        -118.1391676068306,
+        -118.12344986200333
+      ]
+    },
+    {
+      "rate": [
+        1,
+        289576
+      ],
+      "bytes": 344,
+      "paid_bits": [
+        -118.23090827465057,
+        -118.21520072221756
+      ]
+    },
+    {
+      "rate": [
+        289575,
+        289576
+      ],
+      "bytes": 346,
+      "paid_bits": [
+        -3439950.0481313467,
+        -3439950.0235726237
+      ]
+    }
+  ],
+  "winner": false,
+  "verified": false,
+  "seconds": 34.72659942001337,
+  "peak_RSS_KiB": 80112
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "actual complete source-only fixed JSG1 single recipe exact target-support raw upper, invalid branches optimistically old; no full likelihood fit, no TEST",
+  "frames": 1000,
+  "expected": 1000,
+  "delimiter_events": 12438,
+  "complete": true,
+  "reason": null,
+  "anchor_survivors": 991,
+  "exact_count_calls": 212964,
+  "excluded": 983,
+  "survivors": 8,
+  "max_paid_upper_bits": 190.64671850204468,
+  "top_actual_hit_count": 48,
+  "seconds": 31.31105210799433,
+  "peak_RSS_KiB": 60460
+}

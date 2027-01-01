@@ -1,0 +1,108 @@
+{
+  "scope": "actual TRAIN proper source first-delimiter single recipe+fixed old reserve; same JQG2 query/answer control, invalid branch old; no TEST",
+  "frames": 1000,
+  "recipes": 8,
+  "results": [
+    {
+      "provider_events": 11400,
+      "hit_events": 48,
+      "bindings": 47616,
+      "invalid_fallback_bindings": 0,
+      "bytes": 355,
+      "paid_bits": [
+        -196.69197458028793,
+        -196.67768156528473
+      ],
+      "all_rate_paid_upper": -188.52784496545792
+    },
+    {
+      "provider_events": 11400,
+      "hit_events": 42,
+      "bindings": 47616,
+      "invalid_fallback_bindings": 0,
+      "bytes": 355,
+      "paid_bits": [
+        -200.7736844420433,
+        -200.75940120220184
+      ],
+      "all_rate_paid_upper": -192.55845665931702
+    },
+    {
+      "provider_events": 11400,
+      "hit_events": 38,
+      "bindings": 47616,
+      "invalid_fallback_bindings": 0,
+      "bytes": 357,
+      "paid_bits": [
+        -205.0089077949524,
+        -204.99461352825165
+      ],
+      "all_rate_paid_upper": -196.67421770095825
+    },
+    {
+      "provider_events": 11400,
+      "hit_events": 38,
+      "bindings": 47616,
+      "invalid_fallback_bindings": 0,
+      "bytes": 356,
+      "paid_bits": [
+        -198.92780923843384,
+        -198.91351634263992
+      ],
+      "all_rate_paid_upper": -190.8050565123558
+    },
+    {
+      "provider_events": 11400,
+      "hit_events": 37,
+      "bindings": 47616,
+      "invalid_fallback_bindings": 0,
+      "bytes": 354,
+      "paid_bits": [
+        -189.874640583992,
+        -189.86035519838333
+      ],
+      "all_rate_paid_upper": 35.141008138656616
+    },
+    {
+      "provider_events": 11400,
+      "hit_events": 36,
+      "bindings": 47616,
+      "invalid_fallback_bindings": 0,
+      "bytes": 354,
+      "paid_bits": [
+        -192.95817160606384,
+        -192.9438887834549
+      ],
+      "all_rate_paid_upper": 39.83465266227722
+    },
+    {
+      "provider_events": 11400,
+      "hit_events": 30,
+      "bindings": 47616,
+      "invalid_fallback_bindings": 0,
+      "bytes": 354,
+      "paid_bits": [
+        -195.65217912197113,
+        -195.6372208595276
+      ],
+      "all_rate_paid_upper": -187.61661195755005
+    },
+    {
+      "provider_events": 11400,
+      "hit_events": 29,
+      "bindings": 47616,
+      "invalid_fallback_bindings": 0,
+      "bytes": 356,
+      "paid_bits": [
+        -202.7212654352188,
+        -202.7069814801216
+      ],
+      "all_rate_paid_upper": -194.5727596282959
+    }
+  ],
+  "global_paid_upper_bits": 39.83465266227722,
+  "winner": false,
+  "verified": false,
+  "seconds": 31.735206386001664,
+  "peak_RSS_KiB": 74948
+}

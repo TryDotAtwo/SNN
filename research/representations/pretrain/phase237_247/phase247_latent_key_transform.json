@@ -1,0 +1,31 @@
+{
+  "scope": "actual source TRAIN one simplest highest relaxed bound feature family, structural latent map proposals and same-input direct comparator; no answer/TEST; source partition equivalence only",
+  "recipe": 1,
+  "features": [
+    2,
+    2
+  ],
+  "frames": 1000,
+  "raw_all_class_upper": 2150.5637786984444,
+  "transform_offers": 177,
+  "acquisition_complete": true,
+  "acquisition_reason": null,
+  "acquire_stats": {
+    "positive_hyperedges": 312,
+    "common_subsymbols": 1565
+  },
+  "priced_transform_offers": 177,
+  "source_partitions": 61,
+  "partition_complete": true,
+  "partition_reason": null,
+  "fitted_partitions": 61,
+  "screened_partitions": 58,
+  "unresolved_rate_partitions": 0,
+  "fit_complete": true,
+  "fit_reason": null,
+  "max_offered_paid_upper_bits": -2.4731245040893555,
+  "winner": false,
+  "verified": false,
+  "seconds": 38.99646325300273,
+  "peak_RSS_KiB": 63696
+}

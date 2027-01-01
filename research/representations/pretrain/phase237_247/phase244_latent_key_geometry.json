@@ -1,0 +1,11 @@
+{
+  "scope": "actual source TRAIN all source-op feature pairs for two fixed strongest direct recipes; exact all-class raw upper (no physical fee), matched independent feature extension all-rate paid control; no class fit/TEST",
+  "frames": 1000,
+  "feature_families": 0,
+  "expected": 32,
+  "complete": false,
+  "reason": "retained vector cells",
+  "families": [],
+  "seconds": 16.058231414994225,
+  "peak_RSS_KiB": 96944
+}

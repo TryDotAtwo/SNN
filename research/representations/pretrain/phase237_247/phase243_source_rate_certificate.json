@@ -1,0 +1,19 @@
+{
+  "scope": "actual unresolved JSG1 single source-segment recipes; directed continuous rate bracket, all old/same data; no TEST",
+  "refined": [
+    {
+      "candidate": 4,
+      "paid_upper_bits": -44.8925216794014,
+      "iterations": 7,
+      "reason": "strict paid exclusion"
+    },
+    {
+      "candidate": 5,
+      "paid_upper_bits": -48.66281259059906,
+      "iterations": 7,
+      "reason": "strict paid exclusion"
+    }
+  ],
+  "all_original_offers_excluded": true,
+  "seconds": 14.528426378004951
+}

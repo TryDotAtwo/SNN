@@ -1,0 +1,17 @@
+{
+  "scope": "actual same-input JQG2 posterior branch conditional answer refinement vs strongest JDL1, source TRAIN all frames; not intrinsic latent reasoning; no TEST",
+  "frames": 1000,
+  "query_cp_bytes": 329,
+  "physical_cap": 435,
+  "baseline_answer_nll_upper": 850.1332712173462,
+  "complete_menu": true,
+  "upper_paid_bits": -26.39923322200775,
+  "stats": {
+    "physical_offers": 3,
+    "all_rate_excluded": true
+  },
+  "verified_replays": 0,
+  "winner": false,
+  "seconds": 15.89001467700291,
+  "peak_RSS_KiB": 58916
+}

@@ -1,0 +1,16 @@
+{
+  "scope": "actual complete source-only fixed JSG1 incremental recipe anchor-support bound, not complete generated witness/likelihood; no TEST",
+  "frames": 1000,
+  "expected": 1000,
+  "delimiter_events": 12438,
+  "complete": true,
+  "reason": null,
+  "recipes": 3117,
+  "anchor_groups": 2802,
+  "matched_group_events": 148382,
+  "physical_anchor_exclusions": 2126,
+  "survivors": 991,
+  "max_paid_upper_bits": 149222.44060271978,
+  "seconds": 8.011438888002886,
+  "peak_RSS_KiB": 61064
+}

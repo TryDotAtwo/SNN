@@ -1,0 +1,621 @@
+{
+  "scope": "actual source TRAIN all source-op feature pairs for two fixed strongest direct recipes; exact all-class raw upper (no physical fee), matched independent feature extension all-rate paid control; no class fit/TEST",
+  "frames": 1000,
+  "expected_frames": 1000,
+  "feature_families": 32,
+  "expected": 32,
+  "complete": true,
+  "reason": null,
+  "families": [
+    {
+      "recipe": 0,
+      "features": [
+        0,
+        0
+      ],
+      "summed_actual_cells": 7620,
+      "all_classes_raw_upper": 2113.725266098976,
+      "direct_best_paid": [
+        -343.65543657541275,
+        -343.65416353940964
+      ],
+      "direct_paid_upper": -343.1104063987732,
+      "direct_bytes": 372,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        0,
+        1
+      ],
+      "summed_actual_cells": 7620,
+      "all_classes_raw_upper": 2113.725266098976,
+      "direct_best_paid": [
+        -343.65543657541275,
+        -343.65416353940964
+      ],
+      "direct_paid_upper": -343.1104063987732,
+      "direct_bytes": 372,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        0,
+        2
+      ],
+      "summed_actual_cells": 7720,
+      "all_classes_raw_upper": 2126.725266098976,
+      "direct_best_paid": [
+        -327.65543657541275,
+        -327.65416353940964
+      ],
+      "direct_paid_upper": -327.1104063987732,
+      "direct_bytes": 370,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        0,
+        7
+      ],
+      "summed_actual_cells": 6506,
+      "all_classes_raw_upper": 2030.756227195263,
+      "direct_best_paid": [
+        -343.65543657541275,
+        -343.65416353940964
+      ],
+      "direct_paid_upper": -343.1104063987732,
+      "direct_bytes": 372,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        1,
+        0
+      ],
+      "summed_actual_cells": 7620,
+      "all_classes_raw_upper": 2113.725266098976,
+      "direct_best_paid": [
+        -359.65543657541275,
+        -359.65416353940964
+      ],
+      "direct_paid_upper": -359.1104063987732,
+      "direct_bytes": 374,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        1,
+        1
+      ],
+      "summed_actual_cells": 7620,
+      "all_classes_raw_upper": 2113.725266098976,
+      "direct_best_paid": [
+        -359.65543657541275,
+        -359.65416353940964
+      ],
+      "direct_paid_upper": -359.1104063987732,
+      "direct_bytes": 374,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        1,
+        2
+      ],
+      "summed_actual_cells": 7720,
+      "all_classes_raw_upper": 2126.725266098976,
+      "direct_best_paid": [
+        -343.65543657541275,
+        -343.65416353940964
+      ],
+      "direct_paid_upper": -343.1104063987732,
+      "direct_bytes": 372,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        1,
+        7
+      ],
+      "summed_actual_cells": 6506,
+      "all_classes_raw_upper": 2030.756227195263,
+      "direct_best_paid": [
+        -359.65543657541275,
+        -359.65416353940964
+      ],
+      "direct_paid_upper": -359.1104063987732,
+      "direct_bytes": 374,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        2,
+        0
+      ],
+      "summed_actual_cells": 7620,
+      "all_classes_raw_upper": 2113.725266098976,
+      "direct_best_paid": [
+        -359.65543657541275,
+        -359.65416353940964
+      ],
+      "direct_paid_upper": -359.1104063987732,
+      "direct_bytes": 374,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        2,
+        1
+      ],
+      "summed_actual_cells": 7620,
+      "all_classes_raw_upper": 2113.725266098976,
+      "direct_best_paid": [
+        -359.65543657541275,
+        -359.65416353940964
+      ],
+      "direct_paid_upper": -359.1104063987732,
+      "direct_bytes": 374,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        2,
+        2
+      ],
+      "summed_actual_cells": 7684,
+      "all_classes_raw_upper": 2126.725266098976,
+      "direct_best_paid": [
+        -343.65543657541275,
+        -343.65416353940964
+      ],
+      "direct_paid_upper": -343.1104063987732,
+      "direct_bytes": 372,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        2,
+        7
+      ],
+      "summed_actual_cells": 6506,
+      "all_classes_raw_upper": 2030.756227195263,
+      "direct_best_paid": [
+        -359.65543657541275,
+        -359.65416353940964
+      ],
+      "direct_paid_upper": -359.1104063987732,
+      "direct_bytes": 374,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        7,
+        0
+      ],
+      "summed_actual_cells": 7620,
+      "all_classes_raw_upper": 2113.725266098976,
+      "direct_best_paid": [
+        -359.65543657541275,
+        -359.65416353940964
+      ],
+      "direct_paid_upper": -359.1104063987732,
+      "direct_bytes": 374,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        7,
+        1
+      ],
+      "summed_actual_cells": 7620,
+      "all_classes_raw_upper": 2113.725266098976,
+      "direct_best_paid": [
+        -359.65543657541275,
+        -359.65416353940964
+      ],
+      "direct_paid_upper": -359.1104063987732,
+      "direct_bytes": 374,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        7,
+        2
+      ],
+      "summed_actual_cells": 7720,
+      "all_classes_raw_upper": 2126.725266098976,
+      "direct_best_paid": [
+        -343.65543657541275,
+        -343.65416353940964
+      ],
+      "direct_paid_upper": -343.1104063987732,
+      "direct_bytes": 372,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 0,
+      "features": [
+        7,
+        7
+      ],
+      "summed_actual_cells": 6496,
+      "all_classes_raw_upper": 2030.756227195263,
+      "direct_best_paid": [
+        -359.65543657541275,
+        -359.65416353940964
+      ],
+      "direct_paid_upper": -359.1104063987732,
+      "direct_bytes": 374,
+      "rate": [
+        1,
+        50
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        0,
+        0
+      ],
+      "summed_actual_cells": 8176,
+      "all_classes_raw_upper": 2148.5637786984444,
+      "direct_best_paid": [
+        -367.9804673194885,
+        -367.9792246222496
+      ],
+      "direct_paid_upper": -359.22894805669785,
+      "direct_bytes": 375,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        0,
+        1
+      ],
+      "summed_actual_cells": 8176,
+      "all_classes_raw_upper": 2148.5637786984444,
+      "direct_best_paid": [
+        -367.9804673194885,
+        -367.9792246222496
+      ],
+      "direct_paid_upper": -359.22894805669785,
+      "direct_bytes": 375,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        0,
+        2
+      ],
+      "summed_actual_cells": 8230,
+      "all_classes_raw_upper": 2150.5637786984444,
+      "direct_best_paid": [
+        -351.9804673194885,
+        -351.9792246222496
+      ],
+      "direct_paid_upper": -343.22894805669785,
+      "direct_bytes": 373,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        0,
+        7
+      ],
+      "summed_actual_cells": 6713,
+      "all_classes_raw_upper": 2064.7467417120934,
+      "direct_best_paid": [
+        -367.9804673194885,
+        -367.9792246222496
+      ],
+      "direct_paid_upper": -359.22894805669785,
+      "direct_bytes": 375,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        0
+      ],
+      "summed_actual_cells": 8176,
+      "all_classes_raw_upper": 2148.5637786984444,
+      "direct_best_paid": [
+        -351.9804673194885,
+        -351.9792246222496
+      ],
+      "direct_paid_upper": -343.22894805669785,
+      "direct_bytes": 373,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        1
+      ],
+      "summed_actual_cells": 8176,
+      "all_classes_raw_upper": 2148.5637786984444,
+      "direct_best_paid": [
+        -351.9804673194885,
+        -351.9792246222496
+      ],
+      "direct_paid_upper": -343.22894805669785,
+      "direct_bytes": 373,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        2
+      ],
+      "summed_actual_cells": 8230,
+      "all_classes_raw_upper": 2150.5637786984444,
+      "direct_best_paid": [
+        -335.9804673194885,
+        -335.9792246222496
+      ],
+      "direct_paid_upper": -327.22894805669785,
+      "direct_bytes": 371,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        1,
+        7
+      ],
+      "summed_actual_cells": 6713,
+      "all_classes_raw_upper": 2064.7467417120934,
+      "direct_best_paid": [
+        -351.9804673194885,
+        -351.9792246222496
+      ],
+      "direct_paid_upper": -343.22894805669785,
+      "direct_bytes": 373,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        2,
+        0
+      ],
+      "summed_actual_cells": 8176,
+      "all_classes_raw_upper": 2148.5637786984444,
+      "direct_best_paid": [
+        -367.9804673194885,
+        -367.9792246222496
+      ],
+      "direct_paid_upper": -359.22894805669785,
+      "direct_bytes": 375,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        2,
+        1
+      ],
+      "summed_actual_cells": 8176,
+      "all_classes_raw_upper": 2148.5637786984444,
+      "direct_best_paid": [
+        -367.9804673194885,
+        -367.9792246222496
+      ],
+      "direct_paid_upper": -359.22894805669785,
+      "direct_bytes": 375,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        2,
+        2
+      ],
+      "summed_actual_cells": 8203,
+      "all_classes_raw_upper": 2150.5637786984444,
+      "direct_best_paid": [
+        -351.9804673194885,
+        -351.9792246222496
+      ],
+      "direct_paid_upper": -343.22894805669785,
+      "direct_bytes": 373,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        2,
+        7
+      ],
+      "summed_actual_cells": 6713,
+      "all_classes_raw_upper": 2064.7467417120934,
+      "direct_best_paid": [
+        -367.9804673194885,
+        -367.9792246222496
+      ],
+      "direct_paid_upper": -359.22894805669785,
+      "direct_bytes": 375,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        7,
+        0
+      ],
+      "summed_actual_cells": 8176,
+      "all_classes_raw_upper": 2148.5637786984444,
+      "direct_best_paid": [
+        -367.9804673194885,
+        -367.9792246222496
+      ],
+      "direct_paid_upper": -359.22894805669785,
+      "direct_bytes": 375,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        7,
+        1
+      ],
+      "summed_actual_cells": 8176,
+      "all_classes_raw_upper": 2148.5637786984444,
+      "direct_best_paid": [
+        -367.9804673194885,
+        -367.9792246222496
+      ],
+      "direct_paid_upper": -359.22894805669785,
+      "direct_bytes": 375,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        7,
+        2
+      ],
+      "summed_actual_cells": 8230,
+      "all_classes_raw_upper": 2150.5637786984444,
+      "direct_best_paid": [
+        -351.9804673194885,
+        -351.9792246222496
+      ],
+      "direct_paid_upper": -343.22894805669785,
+      "direct_bytes": 373,
+      "rate": [
+        2,
+        455
+      ]
+    },
+    {
+      "recipe": 1,
+      "features": [
+        7,
+        7
+      ],
+      "summed_actual_cells": 6713,
+      "all_classes_raw_upper": 2064.7467417120934,
+      "direct_best_paid": [
+        -367.9804673194885,
+        -367.9792246222496
+      ],
+      "direct_paid_upper": -359.22894805669785,
+      "direct_bytes": 375,
+      "rate": [
+        2,
+        455
+      ]
+    }
+  ],
+  "seconds": 34.13570302199514,
+  "peak_RSS_KiB": 59456
+}

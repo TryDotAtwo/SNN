@@ -1,0 +1,16 @@
+{
+  "scope": "actual source-only self-supervised prior-completed delimiter event recipe acquisition, no query/answer targets or TEST; finite source-compatible menu",
+  "frames": 1000,
+  "expected_frames": 1000,
+  "delimiter_events": 12438,
+  "acquisition_events": 7227,
+  "recipes": 3117,
+  "independent_recipes": 3093,
+  "stats": {
+    "witness_frames": 7227
+  },
+  "complete": true,
+  "reason": null,
+  "seconds": 9.104683552999632,
+  "peak_RSS_KiB": 38824
+}

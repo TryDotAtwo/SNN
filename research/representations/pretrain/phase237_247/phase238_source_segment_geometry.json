@@ -1,0 +1,26 @@
+{
+  "scope": "actual source-only causal first-delimiter/STOP events, prior completed learned operations only; descriptor geometry not raw likelihood gain; no answers/TEST",
+  "frames": 1000,
+  "expected_frames": 1000,
+  "complete": true,
+  "reason": null,
+  "source_segment_events": 13438,
+  "field_STOP_events": 1000,
+  "raw_source_nll_bits": [
+    157227.0733999014,
+    157227.10104572773
+  ],
+  "prior_exact_repeat_hits": 0,
+  "prior_repeat_positive_frames": 0,
+  "prior_repeat_all_rate_raw_upper_bits": 0.0,
+  "descriptor_complete_events_with_copy": 7227,
+  "descriptor_events_with_multiple_refs": 268,
+  "descriptor_bytes_covered": 74798,
+  "old_literal_descriptor_bytes": 325890,
+  "new_operation_descriptor_bytes": 283949,
+  "seconds": 11.993476881005336,
+  "peak_RSS_KiB": 54824,
+  "actual_tokenizer_block_parity_frames_including_empty_trailing_block": 0,
+  "actual_nonempty_tokenizer_block_parity_frames": 1000,
+  "parity_note": "Separate exact aggregate check: tokenizer includes trailing empty block; all nonempty causal delimiter/STOP segments agree on all frames."
+}
