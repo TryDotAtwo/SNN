@@ -1,0 +1,324 @@
+{
+  "scope": "resumed same finite source-born operation menu, previous verified static gate unchanged, no repeated static profile/score; other gates/grid/grammar unresolved",
+  "source": {
+    "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+    "bytes": 10914845,
+    "docs": 629,
+    "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+  },
+  "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+  "bits": 35,
+  "accepted": {
+    "origin": "same-source best static cold point",
+    "gate": [
+      524288,
+      5
+    ],
+    "grid": 1,
+    "score": {
+      "raw_lo": 12345069861918,
+      "raw_hi": 12345080776763,
+      "fee": 8796093022208,
+      "paid_lo": 3548976839710,
+      "paid_hi": 3548987754555,
+      "cp_bytes": 231042
+    }
+  },
+  "cp_sha256": "ee01a6bc9a09b35e5226892d999fa3838822f2bac6c2560f69f77e649908fd2d",
+  "cp_bytes": 231042,
+  "partial": false,
+  "reason": null,
+  "work": 140,
+  "seconds": 82.98646390100475,
+  "peak_rss_kib": 387588,
+  "resources": {
+    "as_limit": 1445650432,
+    "memory": 1445650432,
+    "bit_cap": 477,
+    "state_bytes": 863269638,
+    "scratch_bytes": 5068,
+    "field_bits": 67,
+    "work": 9223372036854775807,
+    "records": 17338,
+    "profile_bytes": 863269638,
+    "grid_max": 6139601,
+    "source_bytes": 10914845,
+    "source_docs": 629,
+    "max_nll_ceiling": 41,
+    "static_support_count": 17337,
+    "static_misses": 10897508,
+    "packet_bytes": 436593808,
+    "actual_preflight_vms": 135921664,
+    "profile_record_named_estimate": 569,
+    "profile_named_estimated_bytes": 9865322,
+    "scope": "actual semantic and arithmetic geometry, conservative named profile estimate; hard AS and native combined cap authoritative; source gate finite tickets only; native adapts requested state ceiling after actual prep and fixed scratch/tick reserve",
+    "measured_mem_available": 5621260288,
+    "reserved_existing_as": 4175609856,
+    "actual_width_admission": {
+      "rows": 10914845,
+      "grid_bound": 6139601,
+      "invalid": 0,
+      "width_violations": 0,
+      "strict_D_times_width_lt_4lo": true
+    },
+    "breakpoint_upper": 11,
+    "scratch_base": 3308
+  },
+  "rows": [
+    {
+      "origin": "same-source best static cold point",
+      "grid": 1,
+      "grid_rule": "exact dimension-one",
+      "gate": [
+        524288,
+        5
+      ],
+      "complete": true,
+      "result": {
+        "raw_lo": 12345069861918,
+        "raw_hi": 12345080776763,
+        "fee": 8796093022208,
+        "paid_lo": 3548976839710,
+        "paid_hi": 3548987754555,
+        "cp_bytes": 231042
+      },
+      "preparation": {},
+      "native": {},
+      "full_seconds": null,
+      "old_observer_replays": null,
+      "physical_as_limit": null
+    },
+    {
+      "origin": "raw-count relative action / measurement hold",
+      "grid": 6139601,
+      "grid_rule": "one-byte path rounding tariff sufficient",
+      "gate": [
+        524288,
+        5
+      ],
+      "complete": true,
+      "result": {
+        "raw_lo": 17035365823650,
+        "raw_hi": 17035376738495,
+        "fee": 23364622090240,
+        "paid_lo": -6329256266590,
+        "paid_hi": -6329245351745,
+        "cp_bytes": 231095
+      },
+      "preparation": {
+        "packet_bytes": 53,
+        "typed_actions": 3,
+        "positive_entries": 5,
+        "compiler_actual_checked_magnitude_bits": 23,
+        "compiler_named_scratch_peak_bytes": 854,
+        "full_prepare_seconds": 0.005495337987667881
+      },
+      "native": {
+        "requested": 10914845,
+        "events": 10914845,
+        "docs": 629,
+        "complete": 1,
+        "reason": 0,
+        "active": 17435,
+        "unknown": 0,
+        "recovered": 0,
+        "ambiguous": 0,
+        "narrow": 10512158,
+        "wide": 13316,
+        "common_cell": 17435,
+        "crossing_cells": 0,
+        "peak_states": 1,
+        "peak_named_state": 176,
+        "named_prepare": 4432,
+        "named_limit": 871174144,
+        "log_calls": 34872,
+        "log_hits": 0,
+        "passive_skipped": 406806,
+        "state_admitted": 863269638,
+        "scratch_admitted": 5068,
+        "lo": 17035365823650,
+        "hi": 17035376738495,
+        "seconds": 22.333612069
+      },
+      "full_seconds": 22.351662937988294,
+      "old_observer_replays": 0,
+      "physical_as_limit": 1445650432
+    },
+    {
+      "origin": "raw-count relative action / measurement reset",
+      "grid": 6139601,
+      "grid_rule": "one-byte path rounding tariff sufficient",
+      "gate": [
+        524288,
+        5
+      ],
+      "complete": true,
+      "result": {
+        "raw_lo": 16613827902894,
+        "raw_hi": 16613838817739,
+        "fee": 47004122087424,
+        "paid_lo": -30390294184530,
+        "paid_hi": -30390283269685,
+        "cp_bytes": 231181
+      },
+      "preparation": {
+        "packet_bytes": 64,
+        "typed_actions": 3,
+        "positive_entries": 7,
+        "compiler_actual_checked_magnitude_bits": 23,
+        "compiler_named_scratch_peak_bytes": 854,
+        "full_prepare_seconds": 0.010259050002787262
+      },
+      "native": {
+        "requested": 10914845,
+        "events": 10914845,
+        "docs": 629,
+        "complete": 1,
+        "reason": 0,
+        "active": 17435,
+        "unknown": 0,
+        "recovered": 0,
+        "ambiguous": 0,
+        "narrow": 10437031,
+        "wide": 34869,
+        "common_cell": 17435,
+        "crossing_cells": 0,
+        "peak_states": 1,
+        "peak_named_state": 176,
+        "named_prepare": 4512,
+        "named_limit": 870379520,
+        "log_calls": 34872,
+        "log_hits": 0,
+        "passive_skipped": 460380,
+        "state_admitted": 863269638,
+        "scratch_admitted": 5068,
+        "lo": 16613827902894,
+        "hi": 16613838817739,
+        "seconds": 24.064539099
+      },
+      "full_seconds": 24.08095465200313,
+      "old_observer_replays": 0,
+      "physical_as_limit": 1445650432
+    },
+    {
+      "origin": "raw-count relative action",
+      "grid": 6139601,
+      "grid_rule": "one-byte path rounding tariff sufficient",
+      "gate": [
+        524288,
+        5
+      ],
+      "complete": true,
+      "result": {
+        "raw_lo": 2626293313275,
+        "raw_hi": 2626304228120,
+        "fee": 67619965108224,
+        "paid_lo": -64993671794949,
+        "paid_hi": -64993660880104,
+        "cp_bytes": 231256
+      },
+      "preparation": {
+        "packet_bytes": 86,
+        "typed_actions": 2,
+        "positive_entries": 8,
+        "compiler_actual_checked_magnitude_bits": 39,
+        "compiler_named_scratch_peak_bytes": 854,
+        "full_prepare_seconds": 0.012924157999805175
+      },
+      "native": {
+        "requested": 10914845,
+        "events": 10914845,
+        "docs": 629,
+        "complete": 1,
+        "reason": 0,
+        "active": 370336,
+        "unknown": 0,
+        "recovered": 0,
+        "ambiguous": 0,
+        "narrow": 10156604,
+        "wide": 740672,
+        "common_cell": 370336,
+        "crossing_cells": 0,
+        "peak_states": 1,
+        "peak_named_state": 176,
+        "named_prepare": 4184,
+        "named_limit": 870612992,
+        "log_calls": 740674,
+        "log_hits": 0,
+        "passive_skipped": 387905,
+        "state_admitted": 863269638,
+        "scratch_admitted": 5068,
+        "lo": 2626293313275,
+        "hi": 2626304228120,
+        "seconds": 21.655048598
+      },
+      "full_seconds": 21.669226402998902,
+      "old_observer_replays": 0,
+      "physical_as_limit": 1445650432
+    },
+    {
+      "origin": "prior corrected relative rational action",
+      "grid": 6139601,
+      "grid_rule": "one-byte path rounding tariff sufficient",
+      "gate": [
+        524288,
+        5
+      ],
+      "complete": true,
+      "result": {
+        "raw_lo": 2475916035159,
+        "raw_hi": 2475926950004,
+        "fee": 72567767433216,
+        "paid_lo": -70091851398057,
+        "paid_hi": -70091840483212,
+        "cp_bytes": 231274
+      },
+      "preparation": {
+        "packet_bytes": 81,
+        "typed_actions": 2,
+        "positive_entries": 8,
+        "compiler_actual_checked_magnitude_bits": 34,
+        "compiler_named_scratch_peak_bytes": 854,
+        "full_prepare_seconds": 0.00592393999977503
+      },
+      "native": {
+        "requested": 10914845,
+        "events": 10914845,
+        "docs": 629,
+        "complete": 1,
+        "reason": 0,
+        "active": 370336,
+        "unknown": 0,
+        "recovered": 0,
+        "ambiguous": 0,
+        "narrow": 10156604,
+        "wide": 740672,
+        "common_cell": 370336,
+        "crossing_cells": 0,
+        "peak_states": 1,
+        "peak_named_state": 176,
+        "named_prepare": 4184,
+        "named_limit": 869916672,
+        "log_calls": 740674,
+        "log_hits": 0,
+        "passive_skipped": 387905,
+        "state_admitted": 863269638,
+        "scratch_admitted": 5068,
+        "lo": 2475916035159,
+        "hi": 2475926950004,
+        "seconds": 12.722901731
+      },
+      "full_seconds": 12.729582314001163,
+      "old_observer_replays": 0,
+      "physical_as_limit": 1445650432
+    }
+  ],
+  "prior_partial": {
+    "first_attempt": "Python ABI mismatch before native score; no score",
+    "second_attempt": "one actual complete static native score then Python ABI mismatch in optional tariff; charged but exact stage wall unavailable",
+    "static_verified_reused": true,
+    "static_profile_repeated_on_second_attempt": true,
+    "resume_no_profile_or_static_replay": true,
+    "scope": "do not claim full discovery time from resume only"
+  }
+}

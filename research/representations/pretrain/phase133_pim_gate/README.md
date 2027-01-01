@@ -1,0 +1,15 @@
+# Phase 133 — actual deployed finite proper PIM common-gate comparison
+
+Same Phase131 full source, retained DGR, shared frozen directed target packet and five actual source-born PIM bodies. A strong supplied dimension-one point uses an actual source-derived finite rate (reserve/native tickets524288,5). Four nonstatic bodies evaluated at the SAME rate with finite grid6,139,601, not an arbitrary gate sweep; possible alternative rates, precision and structures unresolved. Actual complete diagonal-invariant native deployed rounded law, not cold derivative or unrounded surrogate.
+
+| Actual candidate | CP bytes | Raw gain bits | Extra code bits | Paid gain bits |
+|---|---:|---:|---:|---:|
+| supplied static point | 231042 | 359.28882…359.28914 | 256 | 103.28882…103.28914 |
+| raw count / measurement hold | 231095 | 495.79440…495.79472 | 680 | −184.20560…−184.20528 |
+| raw count / measurement reset | 231181 | 483.52603…483.52635 | 1368 | −884.47397…−884.47365 |
+| raw count instrument | 231256 | 76.43520…76.43551 | 1968 | −1891.56480…−1891.56449 |
+| prior corrected rational action | 231274 | 72.05864…72.05896 | 2112 | −2039.94136…−2039.94104 |
+
+All four actual nonstatic replays complete N10,914,845/629, each singleton directed state, unknown0 and ambiguous0. Exact conservative interval width scan on existing R32 shows no violations of D(h−l)<4l for maxD6,139,601; diagonal fractional-linear posterior coordinate bound gives at most11 crossing breakpoints, 477-bit integer contract and5068B scratch. State cap adapted after actual native preparation within measured concurrent hard AS1,445,650,432 B while Phase132 retained its full4,175,609,856 B reservation. Native pass times22.3336/24.0645/21.6550/12.7229 s, resumed full82.9865 s RSS387,588 KiB. These are source scores under concurrent actual workloads and not GPU inference throughput.
+
+Two initial Python interface failures: first before native scoring (keyword mismatch), second after a complete strict static score and before first nonstatic during optional tariff. Fixed same API semantics and resumed from actual verified immutable static CP/sidecar (SHA ee01a6bc9a09b35e5226892d999fa3838822f2bac6c2560f69f77e649908fd2d), with **no repeated static profile or score in resume**. Both earlier attempts incur real cost; only resume wall is separately reported and not full discovery cost. No new old observer. Final CP matches static; it is a source-priced minor static improvement, not learned state. All four nonstatic alternatives fail to repay physical cost at that shared actual rate despite their cold scores. No global all-rate negative claim, no new validation/test, no large-model claim. Independent critic PASS final aggregate. Hold and reset are actual same-effect poststate alternatives; their ~12.268-bit raw difference demonstrates a source-level semantic consequence of the state update, but neither pays its code and this is not nonlocal generalization. The stronger already verified short Phase132 incumbent adds 743.293 paid bits over the same DGR; future source-trained recurrence should clear that or separately demonstrate an actual matched nonlocal contribution.

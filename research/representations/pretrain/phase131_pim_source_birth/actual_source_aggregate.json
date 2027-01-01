@@ -1,0 +1,224 @@
+{
+  "actual_as_limit": 4175609856,
+  "arithmetic": {
+    "actual_as_headroom": 3600195584,
+    "bit_cap": 166,
+    "bit_components": {
+      "all_inverse_state_moment": 166,
+      "initial_count_product": 77,
+      "reciprocal_shift": 141,
+      "scales": 99,
+      "stochastic_shadow_product": 69
+    },
+    "bits": 35,
+    "bound_seconds": 1.8888416010013316,
+    "doc_cap": null,
+    "doc_payload_upper": 34298112,
+    "doc_transient_single_upper": 54528,
+    "maximum_old_nll_bit_ceiling": 41,
+    "maximum_old_nll_upper_ticks": 1408670378930,
+    "named_packed_current_int_bytes": 65184,
+    "scope": "actual max native p_LO NLL bound + typed source geometry; named packed int payload not Python RSS",
+    "state_precision_upper": 61
+  },
+  "candidate_summaries": [
+    {
+      "cold_derivative_lower": [
+        5044967458781071840865253990228457833776310387,
+        34660452509503221454468218309339774976
+      ],
+      "cold_derivative_upper": [
+        1261241864695344889075575988401703086278699563,
+        8665113127375805363617054577334943744
+      ],
+      "latent_dimension": 2,
+      "minimum_extra_cp_bytes": 242,
+      "minimum_grid": 4676,
+      "origin": "raw-count relative action",
+      "structural_nonstatic_effect": true
+    },
+    {
+      "cold_derivative_lower": [
+        838486654330302614771864603749096334855,
+        309485009821345068724781056
+      ],
+      "cold_derivative_upper": [
+        838486654330302724715456230297325704423,
+        309485009821345068724781056
+      ],
+      "latent_dimension": 2,
+      "minimum_extra_cp_bytes": 81,
+      "minimum_grid": 4676,
+      "origin": "raw-count relative action / measurement hold",
+      "structural_nonstatic_effect": true
+    },
+    {
+      "cold_derivative_lower": [
+        838486654330302614771864603749096334855,
+        309485009821345068724781056
+      ],
+      "cold_derivative_upper": [
+        838486654330302724715456230297325704423,
+        309485009821345068724781056
+      ],
+      "latent_dimension": 2,
+      "minimum_extra_cp_bytes": 167,
+      "minimum_grid": 4676,
+      "origin": "raw-count relative action / measurement reset",
+      "structural_nonstatic_effect": true
+    },
+    {
+      "cold_derivative_lower": [
+        82713380666706946051273,
+        34359738368
+      ],
+      "cold_derivative_upper": [
+        82713380666706946083971,
+        34359738368
+      ],
+      "latent_dimension": 1,
+      "minimum_extra_cp_bytes": 30,
+      "minimum_grid": 1,
+      "origin": "same-source best static cold point",
+      "structural_nonstatic_effect": false
+    },
+    {
+      "cold_derivative_lower": [
+        126825158691584420341723228643171256263607249,
+        905447319467955051872138458354941952
+      ],
+      "cold_derivative_upper": [
+        31706289672898054062886612519718049185719151,
+        226361829866988762968034614588735488
+      ],
+      "latent_dimension": 2,
+      "minimum_extra_cp_bytes": 260,
+      "minimum_grid": 4676,
+      "origin": "prior corrected relative rational action",
+      "structural_nonstatic_effect": true
+    }
+  ],
+  "cold_scan": {
+    "actual_integer_peak_bits": 140,
+    "actual_nonidentity_occurrences": 45600,
+    "doc_payload_upper": 34298112,
+    "doc_retention_bytes": 0,
+    "doc_retention_cap": null,
+    "doc_retention_complete": false,
+    "events": 10914845,
+    "origins": 2,
+    "reciprocal_bits": 35,
+    "runs": 46229,
+    "scope": "actual directed UNROUNDED neutral shadow moments; rounded state requires actual PIM replay",
+    "seconds": 53.274855954994564
+  },
+  "complete": true,
+  "full_seconds_before_finalization": 56.309476911003,
+  "named_peak_records": 2284,
+  "named_work": 25163706,
+  "old_cp_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+  "origins": [
+    {
+      "actual_action_uses": 45600,
+      "all_real_effect_first_upper": [
+        838490032311214748174572875630210880743,
+        309485009821345068724781056
+      ],
+      "chosen_distinct_outcomes": 2,
+      "cold_all_real_effect_can_beat_old": true,
+      "cold_proposal_strict_vs_every_static": true,
+      "dynamic_proposal_first_lower": [
+        838490032311214638230981249081981511175,
+        309485009821345068724781056
+      ],
+      "dynamic_proposal_over_static_lower": [
+        93470753632031834000718277798808495623,
+        309485009821345068724781056
+      ],
+      "latent_dimension": 2,
+      "origin": "raw-count relative action",
+      "source_state_separation": [
+        1306172358750577,
+        2251799813685248
+      ],
+      "state_interval_width_upper": [
+        1,
+        4503599627370496
+      ],
+      "static_best_first_lower": [
+        82713755697925473324233,
+        34359738368
+      ],
+      "static_best_first_upper": [
+        82713755697925473356931,
+        34359738368
+      ]
+    },
+    {
+      "actual_action_uses": 45600,
+      "all_real_effect_first_upper": [
+        838490032311214748174572875630210880743,
+        309485009821345068724781056
+      ],
+      "chosen_distinct_outcomes": 2,
+      "cold_all_real_effect_can_beat_old": true,
+      "cold_proposal_strict_vs_every_static": true,
+      "dynamic_proposal_first_lower": [
+        838490032311214638230981249081981511175,
+        309485009821345068724781056
+      ],
+      "dynamic_proposal_over_static_lower": [
+        93470753632031834000718277798808495623,
+        309485009821345068724781056
+      ],
+      "latent_dimension": 2,
+      "origin": "prior corrected relative rational action",
+      "source_state_separation": [
+        1306172358750577,
+        2251799813685248
+      ],
+      "state_interval_width_upper": [
+        1,
+        4503599627370496
+      ],
+      "static_best_first_lower": [
+        82713755697925473324233,
+        34359738368
+      ],
+      "static_best_first_upper": [
+        82713755697925473356931,
+        34359738368
+      ]
+    }
+  ],
+  "peak_rss_kib": 470644,
+  "scope": "actual unrounded cold evidence and actual proper CP body proposals; no finite rounded source gain/acceptance yet",
+  "seconds_contract": 1200.0,
+  "source": {
+    "bytes": 10914845,
+    "docs": 629,
+    "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642",
+    "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+  },
+  "system_seconds": 0.57923,
+  "user_seconds": 55.64947,
+  "shared_old_ledger": {
+    "scope": "actual same TRAIN DGR target observer reusable private complete R32 + NLL-upper prefix",
+    "complete": true,
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "cp_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "cp_bytes": 231010,
+    "bits": 35,
+    "raw_upper": 746173220632130885,
+    "write_seconds": 0.734448639996117,
+    "total_seconds": 41.723206308990484,
+    "peak_rss_kib": 740928,
+    "target_packet_bytes": 349275040,
+    "prefix_packet_bytes": 87318768
+  }
+}
