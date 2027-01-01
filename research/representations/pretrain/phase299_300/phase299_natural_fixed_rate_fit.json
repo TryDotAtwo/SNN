@@ -1,0 +1,97 @@
+{
+  "scope": "actual complete natural TRAIN same causal earlier evidence and simple field-start control, fixed per-group rates, actual physical CP and independent original ledger score; no heldout or full runtime claim",
+  "events": 320722,
+  "fields": 1122,
+  "unique_occurrence_groups": 4,
+  "results": [
+    {
+      "kind": "boundary_only",
+      "cp_bytes": 196,
+      "magic": "ECB1",
+      "fee_bits": 88.0,
+      "rate_assignment": [
+        "4/11",
+        "0"
+      ],
+      "groups": 2,
+      "raw_directed_bits": [
+        665.7678843736649,
+        666.1803033351898
+      ],
+      "paid_directed_bits": [
+        577.7678843736649,
+        578.1803033351898
+      ],
+      "all_rate_raw_upper_bits": 666.1855100989342,
+      "visited": 22,
+      "reason": null,
+      "verified": true,
+      "points": [
+        {
+          "group": 0,
+          "events": 319600,
+          "offers": 7,
+          "best_rate": "3935/10814",
+          "raw_upper_bits": 16.65343749523163
+        },
+        {
+          "group": 1,
+          "events": 1122,
+          "offers": 2,
+          "best_rate": "0",
+          "raw_upper_bits": 649.5320726037025
+        }
+      ]
+    },
+    {
+      "kind": "previous_observed_evidence",
+      "cp_bytes": 228,
+      "magic": "ECF1",
+      "fee_bits": 344.0,
+      "rate_assignment": [
+        "7/36",
+        "0",
+        "53/108"
+      ],
+      "groups": 3,
+      "raw_directed_bits": [
+        2550.443418741226,
+        2550.897719681263
+      ],
+      "paid_directed_bits": [
+        2206.443418741226,
+        2206.897719681263
+      ],
+      "all_rate_raw_upper_bits": 2550.900212287903,
+      "visited": 62,
+      "reason": null,
+      "verified": true,
+      "points": [
+        {
+          "group": 0,
+          "events": 182888,
+          "offers": 7,
+          "best_rate": "10936/56213",
+          "raw_upper_bits": 931.1711018681526
+        },
+        {
+          "group": 1,
+          "events": 1122,
+          "offers": 2,
+          "best_rate": "0",
+          "raw_upper_bits": 649.5320726037025
+        },
+        {
+          "group": 2,
+          "events": 136712,
+          "offers": 7,
+          "best_rate": "7545/15376",
+          "raw_upper_bits": 970.1970378160477
+        }
+      ]
+    }
+  ],
+  "paid_best": "previous_observed_evidence",
+  "seconds": 120.73607011300919,
+  "peak_RSS_KiB": 64496
+}

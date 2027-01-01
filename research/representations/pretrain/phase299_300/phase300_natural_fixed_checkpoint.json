@@ -1,0 +1,15 @@
+{
+  "scope": "actual complete 1122-field natural trained portable ECI1 fixed context continuation, prior old states exact and same immutable source, free model-chosen byte+STOP execution only; not independent quality",
+  "initial_bytes": 228,
+  "trained_checkpoint_bytes": 5337519,
+  "old_trained_checkpoint_bytes": 5337473,
+  "incremental_state_bytes": 46,
+  "fields": 1122,
+  "canonical_restore": true,
+  "whole_row_normalized": true,
+  "free_byte_stop_events": 2,
+  "exact_prediction_observation_parity": true,
+  "reset_state_parity": true,
+  "seconds": 1.338508325003204,
+  "peak_RSS_KiB": 116324
+}
