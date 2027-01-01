@@ -1,0 +1,55 @@
+{
+  "scope": "actual fresh TRAIN all raw ordered fields, no grammar; inherited previous source-selected PPM depth8, generic field clock and STOP from actual source; no output semantics or validation",
+  "frames": 1000,
+  "fields": 3000,
+  "arity": 3,
+  "raw_bytes": 783282,
+  "symbols": 786282,
+  "observed_symbol_types": 185,
+  "bytes_per_field": [
+    709910,
+    53853,
+    19519
+  ],
+  "stop_hazards": [
+    [
+      100,
+      71091
+    ],
+    [
+      1000,
+      54853
+    ],
+    [
+      1000,
+      20519
+    ]
+  ],
+  "depth": 8,
+  "cap": 234984624,
+  "cp_bytes": 24,
+  "ppm_nll_by_field": [
+    [
+      1716295.6824038625,
+      1716296.9617140293
+    ],
+    [
+      110615.06530475616,
+      110615.16523140669
+    ],
+    [
+      37328.88416570425,
+      37328.919826090336
+    ]
+  ],
+  "ppm_nll_total": [
+    1864239.631874323,
+    1864241.0467715263
+  ],
+  "tape_bytes": 29092454,
+  "raw_sha256": "81d5ed6ab0843658554f623767bc93e82ea0724222bfe90d5a94afe9773007f2",
+  "pbi_sha256": "f7c55f0468b066b93a6b2c57c2a1a267da5a2a415ba9e5e8d2b043c29a795ebb",
+  "event_tape_sha256": "10ba99d133c103dada2a9320fe14ba975db0c70f40906fb9e1c06fd804ec7f84",
+  "seconds": 30.311411624000357,
+  "RSS_KiB": 70888
+}

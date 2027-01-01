@@ -1,0 +1,5 @@
+# Natural raw source and matched substring-copy baseline
+
+Official [SQuAD 1.1 TRAIN](https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json), [primary paper](https://aclanthology.org/D16-1264/). One unique paragraph per frame, original article round-robin and first raw question/answer text, fixed 1000 matched-source frames across all 442 training articles, no answer_start metadata or dev/test access. Raw data not published here.
+
+Actual fresh PPM-C source depth8 inherited prior design; phase hazards and capacity derived from source; full whole-field empirical donor comparator inactive all fields. A proper uniform all-prior-starts substring donor (including each right boundary; same-phase geometric STOP, forced endpoint) gives 1000/1000 extractive training matches and response raw gain 22307.067 bits, paid 22227.067 after full 10-byte gate. This is a strong known copy baseline, not learned answer selection, semantic reasoning, independent generalization or GPU performance. Prior query is included as an additional raw donor field; no learned query-conditioned context-span selection yet. No answer correctness or new heldout claim.

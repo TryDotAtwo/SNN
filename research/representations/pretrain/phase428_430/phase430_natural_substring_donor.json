@@ -1,0 +1,96 @@
+{
+  "scope": "official natural TRAIN raw sequence, proper all-position prior-field substring donor, exact all-use source likelihood; learned whole-field gate, old raw PPM plus fully-priced prior same-phase whole-field empirical literal control; no semantic features, answer accuracy, or heldout",
+  "frames": 1000,
+  "direct_rows": [
+    {
+      "phase": 0,
+      "distinct": 1000,
+      "raw_gain": null,
+      "state_bytes": 0,
+      "paid_row": null,
+      "active": false
+    },
+    {
+      "phase": 1,
+      "distinct": 1000,
+      "raw_gain": [
+        -8529.399261891842,
+        -8529.397142529488
+      ],
+      "state_bytes": 47098,
+      "paid_row": [
+        -385321.39926189184,
+        -385321.3971425295
+      ],
+      "active": false
+    },
+    {
+      "phase": 2,
+      "distinct": 963,
+      "raw_gain": [
+        -7875.09969329834,
+        -7875.097579181194
+      ],
+      "state_bytes": 19788,
+      "paid_row": [
+        -166187.09969329834,
+        -166187.0975791812
+      ],
+      "active": false
+    }
+  ],
+  "direct_selected": [
+    false,
+    false,
+    false
+  ],
+  "direct_full_incremental_bits": 0,
+  "direct_raw_gain": [
+    0,
+    0
+  ],
+  "substring_rows": [
+    {
+      "phase": 1,
+      "frames": 1000,
+      "raw_match_frames": 1,
+      "rate": [
+        0,
+        1
+      ],
+      "raw_gain": [
+        0.0,
+        0.0
+      ],
+      "all_rate_raw_upper": 0.5389857292175293,
+      "active": false
+    },
+    {
+      "phase": 2,
+      "frames": 1000,
+      "raw_match_frames": 1000,
+      "rate": [
+        999,
+        1000
+      ],
+      "raw_gain": [
+        22307.0667591691,
+        22307.06878745556
+      ],
+      "all_rate_raw_upper": 22308.864582896233,
+      "active": true
+    }
+  ],
+  "substring_cp_bytes": 10,
+  "substring_raw_gain": [
+    22307.0667591691,
+    22307.06878745556
+  ],
+  "substring_paid_gain": [
+    22227.0667591691,
+    22227.06878745556
+  ],
+  "accepted": true,
+  "seconds": 1.4301086710001982,
+  "RSS_KiB": 53280
+}

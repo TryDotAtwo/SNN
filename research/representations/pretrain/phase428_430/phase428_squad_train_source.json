@@ -1,0 +1,18 @@
+{
+  "scope": "official SQuAD v1.1 TRAIN raw reading-comprehension pilot, one distinct paragraph/frame, round-robin articles, first actual raw question/answer, no answer_start or dev/test, no target based admission",
+  "source_url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/train-v1.1.json",
+  "source_sha256": "3527663986b8295af4f7fcdff1ba1ff3f72d07d61a20f487cb238a6ef92fd955",
+  "source_bytes": 30288272,
+  "original_articles": 442,
+  "participating_articles": 442,
+  "candidate_paragraphs": 1001,
+  "duplicate_contexts_skipped": 1,
+  "frames": 1000,
+  "raw_by_field": [
+    709910,
+    53853,
+    19519
+  ],
+  "raw_bytes": 783282,
+  "input_sha256": "b288b7591c9d50c4ad85506e2491ff4bde318a5e3e610fae8d9c9d4f6acc4999"
+}
