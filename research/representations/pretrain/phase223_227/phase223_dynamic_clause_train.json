@@ -1,0 +1,46 @@
+{
+  "scope": "actual TRAIN dynamic source-born clauses, canonical semantic mode1; same strongest JML input and JDL1 control; no TEST",
+  "frames_acquired": 1000,
+  "expected_frames": 1000,
+  "source_definitions": 86,
+  "witness_masks": 112,
+  "acquire_stats": {
+    "frames": 1000,
+    "query_role_witnesses": 4000
+  },
+  "acquire_seconds": 66.74801097999443,
+  "acquire_reason": null,
+  "physical_cap": 271,
+  "required_direct_paid_bits": 20.764266967773438,
+  "source_op_count": 3,
+  "query_op_count": 4,
+  "admitted_structures": 25,
+  "offer_complete": true,
+  "offer_reason": null,
+  "offer_stats": {
+    "frames": 1000,
+    "query_role_witnesses": 4000,
+    "priced_structures": 112,
+    "physical_excluded": 87
+  },
+  "offer_seconds": 0.8221715910040075,
+  "response_frames": 1000,
+  "response_stats": {
+    "compiled_DBs": 1000,
+    "ground_clauses": 80476,
+    "ground_goals": 4000,
+    "derived_atoms": 37626,
+    "boolean_nodes": 97217
+  },
+  "response_reason": null,
+  "response_seconds": 14.53986789000919,
+  "complete": true,
+  "winner": false,
+  "upper_bits": 15.357379913330078,
+  "fit_stats": {
+    "boxes": 26,
+    "box_exclusions": 25
+  },
+  "seconds": 83.30213815000025,
+  "peak_RSS_KiB": 47344
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "actual TRAIN union of source-born dynamic clauses, canonical semantic mode1; contextual JDC2 full physical code, matched direct and strongest JDL1; no TEST",
+  "frames_acquired": 0,
+  "expected_frames": 1000,
+  "source_definitions": 97,
+  "witness_masks": 0,
+  "acquire_stats": {
+    "frames": 1
+  },
+  "augmented_query_values": 2,
+  "acquire_seconds": 339.5203832350089,
+  "acquire_reason": "source work/record/wall cap",
+  "physical_cap": 271,
+  "required_direct_paid_bits": 20.764266967773438,
+  "source_op_count": 4,
+  "query_op_count": 5,
+  "complete": false,
+  "seconds": 340.0347331499943,
+  "peak_RSS_KiB": 42156
+}

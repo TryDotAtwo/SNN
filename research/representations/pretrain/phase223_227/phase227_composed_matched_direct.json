@@ -1,0 +1,16 @@
+{
+  "scope": "actual matched learned-span direct control against strongest JDL1, no closure or TEST",
+  "frames": 1000,
+  "expected_frames": 1000,
+  "feature_offers": 1713,
+  "stats": {
+    "thresholds": 351,
+    "free_excluded": 351
+  },
+  "complete": true,
+  "reason": null,
+  "max_free_paid_upper_bits": -194.87467575073242,
+  "winner": false,
+  "seconds": 6.111196946003474,
+  "peak_RSS_KiB": 42516
+}

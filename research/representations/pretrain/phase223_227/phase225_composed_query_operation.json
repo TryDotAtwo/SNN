@@ -1,0 +1,23 @@
+{
+  "scope": "actual source-only composed query extraction from actual source repeated sub-symbol matches, no answer/TEST",
+  "frames": 1000,
+  "groups": 1660,
+  "geometry_reason": null,
+  "offer_complete": true,
+  "offer_reason": null,
+  "witnessed_operation_uses": 460810,
+  "distinct_operations": 15983,
+  "priced_operations": 15983,
+  "base_descriptor_bytes": 4980,
+  "base_bank_bytes": 82,
+  "winner": true,
+  "new_operations": 1,
+  "total_operations": 9,
+  "new_bank_bytes": 92,
+  "used_descriptors": 1000,
+  "verified_descriptors": 1660,
+  "paid_saving_bytes": 990,
+  "new_descriptor_bytes": 3980,
+  "seconds": 9.435105277996627,
+  "peak_RSS_KiB": 45164
+}
