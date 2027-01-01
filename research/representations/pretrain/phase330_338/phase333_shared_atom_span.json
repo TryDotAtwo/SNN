@@ -1,0 +1,24 @@
+{
+  "scope": "actual same source stopped span law reusing only admitted old prior-field atom/old delimiter counts; actual valid-render conditioning, no new mutable learned storage, no fitted gate yet",
+  "events": 320722,
+  "spans": 61185,
+  "stops": 1122,
+  "active": 61184,
+  "hits": 22194,
+  "positive": 8023,
+  "free_per_span_upper_bits": 18975.583091199398,
+  "old_distinct_atoms": 8060,
+  "phase_cut_total_tickets": [
+    [
+      45362,
+      45362
+    ],
+    [
+      45362,
+      45362
+    ]
+  ],
+  "same_final_exact_count": true,
+  "seconds": 2.974273202009499,
+  "peak_RSS_KiB": 91384
+}

@@ -1,0 +1,63 @@
+{
+  "scope": "actual same complete causal first-delimiter/STOP span raw geometry, exact rendering and lexical reuse upper; not learned rates, not physical CP or generalization",
+  "events": 320722,
+  "spans": 61185,
+  "stops": 1122,
+  "span_phase_delimiter_counts": [
+    [
+      0,
+      0,
+      561
+    ],
+    [
+      0,
+      1,
+      32661
+    ],
+    [
+      1,
+      0,
+      561
+    ],
+    [
+      1,
+      1,
+      27402
+    ]
+  ],
+  "distinct_phase_words": 12377,
+  "role_classes": 40,
+  "argument_arity_counts": [
+    [
+      0,
+      15823
+    ],
+    [
+      1,
+      45362
+    ]
+  ],
+  "max_span_events": 34,
+  "lexical": [
+    {
+      "rows": 61185,
+      "active": 61183,
+      "hits": 48808,
+      "positive": 22522,
+      "free_per_event_upper_bits": 50067.7735940218,
+      "contexts": 2,
+      "distinct_words": 12377
+    },
+    {
+      "rows": 61185,
+      "active": 61143,
+      "hits": 37520,
+      "positive": 22468,
+      "free_per_event_upper_bits": 46679.78179311752,
+      "contexts": 42,
+      "distinct_words": 23665
+    }
+  ],
+  "seconds": 2.771505543991225,
+  "peak_RSS_KiB": 95960
+}

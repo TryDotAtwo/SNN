@@ -1,0 +1,80 @@
+{
+  "scope": "actual complete direct lexical source state and independent restored full next laws, initial and separately trained snapshot tariffs; not independent quality",
+  "events": 320722,
+  "spans": 61185,
+  "initial_bytes": 272,
+  "old_initial_bytes": 259,
+  "state_bytes": 57610,
+  "trained_bytes": 5395443,
+  "old_trained_bytes": 5337548,
+  "table_words": [
+    6583,
+    5794
+  ],
+  "table_nodes": [
+    28267,
+    24869
+  ],
+  "raw_bits": [
+    13510.05417495966,
+    13510.16384112835
+  ],
+  "initial_paid_bits": [
+    13406.05417495966,
+    13406.16384112835
+  ],
+  "trained_paid_bits": [
+    -449649.94582504034,
+    -449649.83615887165
+  ],
+  "restored_model_chosen_byte_two_stops_full_next_law": true,
+  "seconds": 5.033684009002172,
+  "peak_RSS_KiB": 194620,
+  "limits": {
+    "work": 1308920,
+    "peak_named_bytes": 31669147,
+    "cap": 250000000,
+    "integer_bits": 1000000,
+    "stages": {
+      "actual stopped span state decompression": 0,
+      "actual stopped table restore": 192518,
+      "actual field work": 0,
+      "actual PPM continuation copy and records": 0,
+      "actual PPM state validation": 219670,
+      "actual role state payload": 50184,
+      "actual role state raw reconstruction": 16120,
+      "actual dense role state count visits": 16120,
+      "actual role state shared raw count conversion": 33970,
+      "actual role state sparse IDs": 17850,
+      "actual role state atom trie restore": 97584,
+      "actual role continuation output preadmission": 101910,
+      "actual role continuation output bytes": 594,
+      "actual grammar closure program": 0,
+      "actual role field donor preadmission": 0,
+      "actual capture role normalization validation": 40,
+      "actual distinct positive capture ticket map validation": 68060,
+      "actual role field snapshot": 0,
+      "actual role atom subtree projection": 474888,
+      "actual frontier mass record": 690,
+      "actual role epsilon gate": 210,
+      "actual PPM suffix context": 80,
+      "actual PPM context arc": 4258,
+      "actual empirical global suffix raw count": 3356,
+      "actual global suffix row packet": 0,
+      "actual PPM symbol record": 1600,
+      "actual full PPM law": 1280,
+      "actual role ready prefix query": 287,
+      "actual role sparse byte correction": 4850,
+      "actual normalized local role mixture row": 1280,
+      "actual shared suffix full law": 1285,
+      "actual role ready marginal transition": 41,
+      "actual role input commit": 0,
+      "actual PPM update begin": 1,
+      "actual PPM transactional scratch": 156,
+      "actual PPM journal record": 12,
+      "actual lexical table insertion": 3,
+      "actual complete raw field adaptation": 23,
+      "actual post-field role count/storage and donor scratch preadmission": 0
+    }
+  }
+}
