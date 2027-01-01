@@ -1,0 +1,225 @@
+{
+  "actual_as_limit_bytes": 4175609856,
+  "admission_records": [
+    {
+      "actual_work_before": 66323027,
+      "count": 116,
+      "docs": 42,
+      "elapsed": 119.17294502300501,
+      "event": "admit"
+    },
+    {
+      "actual_seconds": 1.0581303669896442,
+      "actual_work": 135073840,
+      "actual_work_before": 66323027,
+      "count": 116,
+      "docs": 42,
+      "elapsed": 120.23097478999989,
+      "event": "finish"
+    },
+    {
+      "actual_work_before": 201396983,
+      "count": 116,
+      "docs": 84,
+      "elapsed": 120.23680089600384,
+      "event": "admit"
+    },
+    {
+      "actual_seconds": 0.7967417589970864,
+      "actual_work": 232885749,
+      "actual_work_before": 201396983,
+      "count": 116,
+      "docs": 84,
+      "elapsed": 121.03354076400865,
+      "event": "finish"
+    },
+    {
+      "actual_work_before": 434282848,
+      "count": 116,
+      "docs": 95,
+      "elapsed": 121.03635870400467,
+      "event": "admit"
+    },
+    {
+      "actual_seconds": 0.6591835700091906,
+      "actual_work": 245264129,
+      "actual_work_before": 434282848,
+      "count": 116,
+      "docs": 95,
+      "elapsed": 121.69472964400484,
+      "event": "finish"
+    },
+    {
+      "actual_work_before": 679547093,
+      "count": 116,
+      "docs": 64,
+      "elapsed": 121.69993947200419,
+      "event": "admit"
+    },
+    {
+      "actual_seconds": 1.1759373469976708,
+      "actual_work": 141982593,
+      "actual_work_before": 679547093,
+      "count": 116,
+      "docs": 64,
+      "elapsed": 122.87747628299985,
+      "event": "finish"
+    },
+    {
+      "actual_work_before": 821529803,
+      "count": 117,
+      "docs": 63,
+      "elapsed": 122.88059907899878,
+      "event": "admit"
+    },
+    {
+      "actual_seconds": 0.7192568729951745,
+      "actual_work": 200173201,
+      "actual_work_before": 821529803,
+      "count": 117,
+      "docs": 63,
+      "elapsed": 123.5998603390035,
+      "event": "finish"
+    },
+    {
+      "actual_work_before": 1021703121,
+      "count": 117,
+      "docs": 66,
+      "elapsed": 123.60612769800355,
+      "event": "admit"
+    },
+    {
+      "actual_seconds": 605.5427068120043,
+      "actual_work": 191337953,
+      "actual_work_before": 1021703121,
+      "count": 117,
+      "docs": 66,
+      "elapsed": 729.1488872379996,
+      "event": "finish"
+    },
+    {
+      "actual_work_before": 1213041191,
+      "count": 117,
+      "docs": 48,
+      "elapsed": 729.1543853030016,
+      "event": "admit"
+    },
+    {
+      "actual_seconds": 470.8466955920012,
+      "actual_work": 15300941,
+      "actual_work_before": 1213041191,
+      "count": 117,
+      "docs": 48,
+      "elapsed": 1200.003050209998,
+      "event": "finish"
+    }
+  ],
+  "base_cp_sha256": "ed3544a04164b57ed78142364f1271e53e61a1b58ed54d65edc0bfe45cecff03",
+  "cp_bytes": 231032,
+  "cp_sha256": "ad196e2f0b39d0f7e65c078cf5ec14c591c89156b9f000f9bea94ef6489637fd",
+  "elapsed_seconds": 1200.3602083260048,
+  "fit": {
+    "bits": 35,
+    "copy_control_lower": {
+      "copy_same_state": 0,
+      "identity_copy": 0
+    },
+    "cp_cap": 2945672,
+    "max_guard_fields": 1,
+    "max_term_nodes": 3,
+    "memory_scope": "as",
+    "old_cp_bytes": 231013,
+    "optimistic_global_paid_upper": 746199995080925133,
+    "paid_lower": 530162169122,
+    "peak_named": 50336017,
+    "physical_cap": 4175609856,
+    "stats": {
+      "guard_refined_admitted": 7,
+      "guards": 7,
+      "key_profiles": 18,
+      "postings_reused": 1,
+      "proper_guard_plans": 24468,
+      "root_offers_composed_capture": 26,
+      "root_offers_copy_same_state": 90,
+      "root_offers_identity_copy": 124,
+      "root_offers_structured_memory": 16,
+      "strict_incumbents": 1,
+      "term_beyond_offer_depth": 8381,
+      "term_contexts_excluded": 54,
+      "term_value_quotient": 218,
+      "writer_routes": 144
+    },
+    "status": "resource partial: source work/record/wall cap",
+    "visited_copy_control_upper": {
+      "copy_same_state": 0,
+      "identity_copy": 0
+    },
+    "visited_gate_upper": 569794804635,
+    "work": 1228342132
+  },
+  "incumbent": {
+    "bits": 35,
+    "classification": "composed_capture",
+    "cp_bytes": 231032,
+    "cp_sha256": "ad196e2f0b39d0f7e65c078cf5ec14c591c89156b9f000f9bea94ef6489637fd",
+    "elapsed": 728.4454572710092,
+    "gate_status": "complete finite positive physical rate widths (directed interval, ties may overlap)",
+    "gate_tickets": [
+      47,
+      68
+    ],
+    "paid_lower": 530162169122,
+    "paid_upper": 530162180151
+  },
+  "named_work": 1228342132,
+  "old_cp_bytes": 231013,
+  "old_cp_sha256": "fd5cb5905cdd4846b781b77ea069ca22091c3a6dece9c3aaf4e16d2e6d659407",
+  "peak_named_records": 50336017,
+  "peak_rss_kib": 577028,
+  "scope": "same actual WikiText raw source, old trained PST fixed, first typed structured operation birth; finite offered grammar, no unseen or global optimum",
+  "seconds_contract": 1200.0,
+  "separate_verified_copy_controls": 0,
+  "source": {
+    "bytes": 10914845,
+    "docs": 629,
+    "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3"
+  },
+  "stages": {
+    "compact_public_tape_seconds": 22.77228401399043,
+    "shared_guard_postings_seconds": 17.571550123000634
+  },
+  "status": "resource partial: source work/record/wall cap",
+  "verified_callbacks": 1,
+  "work_by_kind": {
+    "compact_native_preflight": 0,
+    "event_cursor_actual_code": 97,
+    "event_cursor_actual_match": 55629,
+    "event_cursor_boundary": 29784,
+    "event_cursor_continuous_upper": 6238,
+    "event_cursor_derivative": 57357,
+    "event_cursor_exact_rate_lattice": 2550,
+    "event_cursor_match_score": 6656,
+    "event_cursor_raw_ceiling": 9736,
+    "event_cursor_width_tier": 5,
+    "incumbent_trace": 10914845,
+    "map_code_menu": 6,
+    "mop_actual_guard_evidence": 815,
+    "mop_private_guard_counts": 10914845,
+    "mop_public_guard_catalog": 166767,
+    "mop_public_guard_count": 667068,
+    "mop_shared_postings_extent": 0,
+    "packed_postings_preflight": 0,
+    "packed_source_postings": 10914845,
+    "public_tape": 0,
+    "raw_base_compile_native": 10914845,
+    "raw_source_named_preflight": 0,
+    "source_atoms": 10914845,
+    "structured_decoded_full_replay": 20269428,
+    "structured_key_context_refinement": 2094,
+    "structured_lazy_boundary": 263967,
+    "structured_old_targets": 10914845,
+    "structured_source_preflight": 0,
+    "structured_word_vectors": 1141298113,
+    "structured_writer_posting": 16752
+  }
+}
