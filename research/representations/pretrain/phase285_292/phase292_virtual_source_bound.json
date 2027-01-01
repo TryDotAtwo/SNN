@@ -1,0 +1,30 @@
+{
+  "scope": "all 65 actual independent projected count readouts + full original 24 count bank broad free-head source bound, single-operation paid min neutral tariffs, not all virtual programs",
+  "frames": 1000,
+  "complete": true,
+  "geometry": {
+    "target_rows": 78994,
+    "events": 14438,
+    "old_postings": 35290,
+    "trigger_groups": 3392,
+    "linked_distinct_old_rows": 5046,
+    "linked_occurrences": 5046,
+    "trie_visits": 96444,
+    "terminal_lookups": 108938,
+    "groups": 11,
+    "trie_nodes": 68,
+    "target_projections": 15,
+    "completed": 1000,
+    "candidates": 65
+  },
+  "offers": 65,
+  "broad_raw_upper_bits": 673.6696149110794,
+  "broad_same_schema_floor_paid_bits": 337.6696149110794,
+  "max_single_raw_upper_bits": 474.6655310988426,
+  "max_single_after_neutral_fee_bits": -285.3344689011574,
+  "max_single_after_ideal_raw_schema_floor_bits": 138.66553109884262,
+  "single_open_neutral": 0,
+  "max_single_classes": 553,
+  "seconds": 5.9495841519965325,
+  "peak_RSS_KiB": 56032
+}

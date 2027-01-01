@@ -1,0 +1,19 @@
+{
+  "scope": "exact minimum active JRA2 physical bytes for each existing single offered edit, no readout fee; does not exclude linked edits or other codecs",
+  "offers": 647,
+  "admitted": 647,
+  "excluded": 0,
+  "by_kind": {
+    "merge": 45,
+    "merge_union": 4,
+    "retire": 13,
+    "rewire": 585
+  },
+  "complete": true,
+  "reason": null,
+  "cp_range": [
+    392,
+    422
+  ],
+  "seconds": 3.8570816139981616
+}

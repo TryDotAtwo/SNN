@@ -1,0 +1,34 @@
+{
+  "scope": "same actual complete projected shape menu, neutral PGM and exact new match-readout physical code, smallest JRA3 portable bytes; no likelihood",
+  "complete": true,
+  "reason": null,
+  "source_witnesses": 4776,
+  "posting_records": 49,
+  "visited": 65,
+  "priced": 0,
+  "excluded": 0,
+  "offers": 65,
+  "physical_cap": 435,
+  "full_range": [
+    440,
+    454
+  ],
+  "neutral_range": [
+    424,
+    428
+  ],
+  "neutral_admitted": 65,
+  "full_admitted": 0,
+  "full_price_counts": {
+    "440": 37,
+    "447": 20,
+    "454": 8
+  },
+  "codec": {
+    "bytes": 440,
+    "magic": "JRA3",
+    "program_bytes": 69,
+    "extra_routes": 1,
+    "roundtrip": true
+  }
+}

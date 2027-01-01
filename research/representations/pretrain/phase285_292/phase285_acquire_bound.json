@@ -1,0 +1,20 @@
+{
+  "scope": "actual TRAIN input-only source/query bound connected short-path proposal, no target; no all-pattern claim",
+  "receipt": {
+    "frames": 1000,
+    "complete": true,
+    "reason": null,
+    "patterns": 15,
+    "pair_paths": 3006,
+    "trees": 3002,
+    "scope": "actual single-source incidence and shortest connected query anchors only"
+  },
+  "physical_admitted": 15,
+  "unbound": 9,
+  "patterns": 23,
+  "reads": 24,
+  "physical_cap": 435,
+  "neutral": 371,
+  "seconds": 1.1292775080073625,
+  "peak_RSS_KiB": 50628
+}

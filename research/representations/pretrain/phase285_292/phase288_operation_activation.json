@@ -1,0 +1,27 @@
+{
+  "scope": "all 647 actual single existing edit offers against same fixed 24 count readouts; perfect affected frames and free unchanged head bound, actual mandatory active CP; not new patterns or linked edits",
+  "frames": 1000,
+  "offers": 647,
+  "screened": 647,
+  "complete": true,
+  "excluded": 504,
+  "open": 143,
+  "by_kind": {
+    "merge": 45,
+    "merge_union": 4,
+    "retire": 13,
+    "rewire": 81
+  },
+  "fine": 634,
+  "distinct_masks": 26,
+  "base_raw_upper_bits": 217.75061637163162,
+  "max_open_paid_bits": 346.1332712173462,
+  "min_open_affected": 953,
+  "max_open_affected": 1000,
+  "stats": {
+    "fine_masks": 634
+  },
+  "reason": null,
+  "seconds": 25.69799461099319,
+  "peak_RSS_KiB": 54256
+}

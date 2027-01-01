@@ -1,0 +1,28 @@
+{
+  "scope": "actual TRAIN append-only recurrent answer, source-born query-bound relational reads, fixed accepted input, full physical JRA2 fit, owner source control",
+  "frames": 1000,
+  "patterns": 23,
+  "reads": 24,
+  "max_full_cp_bytes": 435,
+  "results": [
+    {
+      "prior_only": false,
+      "upper_bits": -118.24938362836838,
+      "excluded": true,
+      "trace": {
+        "replayed_events": 14438,
+        "frames": 1000,
+        "changed_routes": 0,
+        "cache": false
+      },
+      "stats": {
+        "route": "full exact observer-vector proper head upper"
+      },
+      "reason": null
+    }
+  ],
+  "winner": false,
+  "best_paid_bits": null,
+  "seconds": 3.3713351549959043,
+  "peak_RSS_KiB": 51380
+}

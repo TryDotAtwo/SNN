@@ -1,0 +1,30 @@
+{
+  "scope": "actual complete TRAIN equality-only positive existential support after exact typed one-vertex retractions and graph iso over same declared schema and physical JRA2 code floor, not arbitrary lexical observers",
+  "frames": 1000,
+  "min_active_fee_bits": 336.0,
+  "results": [
+    {
+      "upper": 741.3713940382004,
+      "paid_upper": 405.3713940382004,
+      "excluded": false,
+      "frames": 1000,
+      "classified": 1000,
+      "unknown_frames": 0,
+      "complete": true,
+      "proved_classes": 877,
+      "mixed_classes": 37,
+      "largest_class": 10,
+      "strict_vertex_retractions": 0,
+      "fold_tests": 4135210,
+      "exact_iso_tests": 123,
+      "proved_merges": 123,
+      "reason": null,
+      "prior_only": false,
+      "query_binding_markers": false,
+      "consumer": "positive existential equality-only Boolean/support readouts (including closed Boolean functions and complete-binding existence); NOT arbitrary count/inequality/recurrence",
+      "quotient": "mutual homomorphism via exact typed one-vertex retractions, then exact iso; not claimed global minimal core"
+    }
+  ],
+  "seconds": 11.453841280002962,
+  "peak_RSS_KiB": 83684
+}

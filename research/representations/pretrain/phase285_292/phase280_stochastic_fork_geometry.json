@@ -1,0 +1,58 @@
+{
+  "scope": "actual frozen pre-answer TRAIN input-only fork geometry; ordered linear rewrite pair interactions exact on append-only baseline; no repeated posterior reads or answer likelihood claim",
+  "complete": true,
+  "frames": 1000,
+  "total_frames": 1000,
+  "events": 14438,
+  "offered": 647,
+  "classified": {
+    "merge": 49,
+    "retire": 13,
+    "rewire_index": 585
+  },
+  "counts": {
+    "merge_uses": 163818,
+    "merge_forks": 151505,
+    "retire_uses": 45498,
+    "retire_forks": 45498,
+    "rewire_index_uses": 2159350,
+    "merge_future_reuse": 30736,
+    "retire_future_reuse": 3861,
+    "rewire_forks": 191077,
+    "rewire_pair_interactions": 1353235,
+    "rewire_pair_erases_earlier_effect": 208333,
+    "rewire_pair_retains_earlier_effect": 1144902,
+    "merge_future_query_reuse": 14875,
+    "rewire_query_visible_forks": 111222,
+    "max_active_effect_groups": 334,
+    "active_effect_groups_sum": 131502,
+    "retire_future_query_reuse": 482,
+    "rewire_pair_query_visible_interaction": 38454,
+    "rewire_pair_query_visible_survival": 48567
+  },
+  "distinct_active_offers": 609,
+  "distinct_interacting_rewrite_offer_pairs": 21984,
+  "distinct_query_visible_interaction_pairs": 3093,
+  "max_pair_frame_support": 370,
+  "max_pair_interaction_uses": 999,
+  "refusal": null,
+  "seconds": 38.345967871005996,
+  "peakRSS_KiB": 54940,
+  "named": {
+    "named_work": 84097226,
+    "peak_vector_cells": 1194961,
+    "live_vector_cells": 0
+  },
+  "receipt": {
+    "exit_code": 0,
+    "logical_cell_cap": 8000000,
+    "pair_record_cap": 418609,
+    "outer_seconds": 118,
+    "inner_seconds": 112,
+    "virtual_address_cap_KiB": 524288,
+    "compute": "cloud CPU, one BLAS thread, no GPU/paid allocation",
+    "source_script": "pgm_fork_geometry_phase280.py",
+    "inputs": "owner Phase280 input-only event tape and operation offers, private references only"
+  },
+  "limitations": "No target/answer/heldout read; current graph-dependent observer terminal only. Exact linear rewrite pair effects and local rooted count visibility on append-only baseline, no all-observer or nonlinear pair exclusion, no measured response quality."
+}

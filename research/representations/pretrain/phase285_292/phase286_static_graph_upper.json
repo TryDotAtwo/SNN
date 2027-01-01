@@ -1,0 +1,45 @@
+{
+  "scope": "actual complete TRAIN final typed weighted incidence graph exact isomorphism, arbitrary static equivariant append-only observer over same declared schema and physical JRA2 code floor, not arbitrary lexical observers",
+  "frames": 1000,
+  "min_active_fee_bits": 336.0,
+  "results": [
+    {
+      "upper": 741.3713940382004,
+      "paid_upper": 405.3713940382004,
+      "excluded": false,
+      "frames": 1000,
+      "classified": 1000,
+      "unknown_frames": 0,
+      "complete": true,
+      "proved_classes": 877,
+      "mixed_classes": 37,
+      "largest_class": 10,
+      "exact_iso_tests": 123,
+      "proved_merges": 123,
+      "reason": null,
+      "prior_only": false,
+      "query_binding_markers": false,
+      "scope": "all static opaque equivariant final append graph observers, fixed actual typed provider and weighted incidence; explicit query marker contract; not structural recurrence or arbitrary lexical observers"
+    },
+    {
+      "upper": 741.3713940382004,
+      "paid_upper": 405.3713940382004,
+      "excluded": false,
+      "frames": 1000,
+      "classified": 1000,
+      "unknown_frames": 0,
+      "complete": true,
+      "proved_classes": 877,
+      "mixed_classes": 37,
+      "largest_class": 10,
+      "exact_iso_tests": 123,
+      "proved_merges": 123,
+      "reason": null,
+      "prior_only": false,
+      "query_binding_markers": true,
+      "scope": "all static opaque equivariant final append graph observers, fixed actual typed provider and weighted incidence; explicit query marker contract; not structural recurrence or arbitrary lexical observers"
+    }
+  ],
+  "seconds": 6.124001422998845,
+  "peak_RSS_KiB": 83720
+}

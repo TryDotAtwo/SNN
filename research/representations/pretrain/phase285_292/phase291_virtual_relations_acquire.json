@@ -1,0 +1,17 @@
+{
+  "scope": "actual prior TRAIN adjacent linked inverse projection witnesses, positive-support nonempty target projection + origin mappings, exact physical JRA3 candidate with one derived/observed match readout, not all virtual patterns",
+  "frames": 1000,
+  "complete": true,
+  "reason": null,
+  "source_witnesses": 4776,
+  "posting_records": 49,
+  "visited": 65,
+  "priced": 65,
+  "excluded": 65,
+  "admitted": 0,
+  "arity": {},
+  "cp_range": null,
+  "one_portable_codec": null,
+  "seconds": 1.0913798559922725,
+  "peak_RSS_KiB": 50104
+}
