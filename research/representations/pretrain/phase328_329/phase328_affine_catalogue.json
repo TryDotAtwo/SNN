@@ -1,0 +1,43 @@
+{
+  "scope": "actual same TRAIN complete declared finite shared affine coefficient family, exact response/physical code dominance, not all architecture or future law",
+  "events": 320722,
+  "variables": 6,
+  "bdd_nodes": 2496,
+  "observed_universal_classes": 239,
+  "catalogue": {
+    "points": 64,
+    "materialized": 64,
+    "physical_excluded": 0,
+    "deferred": 0,
+    "reason": null,
+    "complete": true,
+    "source_classes": 19,
+    "geometry": {
+      "points": 64,
+      "classes": 239,
+      "variables": 6,
+      "reason": null,
+      "reachable": 1309,
+      "packed_quote": 1378,
+      "direct_quote": 91776,
+      "route": "packed"
+    },
+    "scope": "exact finite declared source coefficient response classes, cheapest offered same-codec nonhead price; no runtime/future dominance"
+  },
+  "representatives": 19,
+  "geometry_sha256": "4b9e2b52344917d63ad62dd066742bbbdea79811141b300724bfd98352a126c7",
+  "source_token": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+  "old_token": "fd06a6178402275ddc269931e1c700a0c43b243d63bc3bd843d79b1a67b2eebc",
+  "seconds": 18.999458724007127,
+  "named_work": 5776531,
+  "limits": {
+    "named_work": 4211085,
+    "peak_vector_cells": 4015923,
+    "live_vector_cells": 2738498
+  },
+  "peak_RSS_KiB": 122164,
+  "physical_floor_range": [
+    370,
+    428
+  ]
+}

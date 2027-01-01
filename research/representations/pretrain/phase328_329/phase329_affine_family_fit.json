@@ -1,0 +1,466 @@
+{
+  "scope": "actual complete declared finite affine source response family; all-rate upper of each exact source-equivalence representative with physical code floor, finite actual head points only; no global architecture or heldout claim",
+  "events": 320722,
+  "reference_paid": [
+    3714.671261012554,
+    3714.671267449856
+  ],
+  "declared_assignments": 64,
+  "representatives": 19,
+  "bound_completed": 19,
+  "complete_bounds": true,
+  "complete_fit_pass": true,
+  "reason": null,
+  "universal_classes": 239,
+  "sufficient_cells": 191347,
+  "rows": [
+    {
+      "id": 0,
+      "members": 20,
+      "floor_bytes": 370,
+      "upper_paid": 5513.563546419144,
+      "merged_bins": 53517,
+      "universal_cells": 191347,
+      "groups": 3,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5513.5275893211365,
+      "fit_offers": 35,
+      "cp_bytes": 616,
+      "cp_sha256": "71033cd71f8518f3ea538bacecba86ddafd464c47bf80190af0cd3a350fbe8c1",
+      "raw": [
+        6222.056302785873,
+        6222.056308150291
+      ],
+      "paid": [
+        3366.0563027858734,
+        3366.0563081502914
+      ]
+    },
+    {
+      "id": 1,
+      "members": 4,
+      "floor_bytes": 370,
+      "upper_paid": 5831.491145849228,
+      "merged_bins": 53643,
+      "universal_cells": 191347,
+      "groups": 4,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5831.490306079388,
+      "fit_offers": 43,
+      "cp_bytes": 618,
+      "cp_sha256": "96c6e2121e2250609cfecbe62a95df70fae52cbcb0639108470d6faa048e7f0c",
+      "raw": [
+        6440.155083119869,
+        6440.155088841915
+      ],
+      "paid": [
+        3568.1550831198692,
+        3568.155088841915
+      ]
+    },
+    {
+      "id": 2,
+      "members": 2,
+      "floor_bytes": 370,
+      "upper_paid": 5660.847343683243,
+      "merged_bins": 61768,
+      "universal_cells": 191347,
+      "groups": 4,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5660.811385571957,
+      "fit_offers": 47,
+      "cp_bytes": 611,
+      "cp_sha256": "a53a220211840545dd885379e892f1c475dd48918233e3bbe3d79f27314ce662",
+      "raw": [
+        6235.4904916882515,
+        6235.490497767925
+      ],
+      "paid": [
+        3419.4904916882515,
+        3419.4904977679253
+      ]
+    },
+    {
+      "id": 3,
+      "members": 2,
+      "floor_bytes": 370,
+      "upper_paid": 5978.774943113327,
+      "merged_bins": 61894,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5978.774102330208,
+      "fit_offers": 55,
+      "cp_bytes": 613,
+      "cp_sha256": "ad3cfdf4ff023b4da34a54ff8e9954e0a774eaaaec5f8cda11979f6c0cb08a80",
+      "raw": [
+        6453.589272022247,
+        6453.589278459549
+      ],
+      "paid": [
+        3621.5892720222473,
+        3621.589278459549
+      ]
+    },
+    {
+      "id": 4,
+      "members": 2,
+      "floor_bytes": 370,
+      "upper_paid": 5865.271471261978,
+      "merged_bins": 54532,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5865.270631492138,
+      "fit_offers": 47,
+      "cp_bytes": 616,
+      "cp_sha256": "a8dba264de289743328be77d55ec098aaa3e43fe0019bdecaa80a34d9f5db39b",
+      "raw": [
+        6448.872357845306,
+        6448.872364699841
+      ],
+      "paid": [
+        3592.8723578453064,
+        3592.8723646998405
+      ]
+    },
+    {
+      "id": 5,
+      "members": 2,
+      "floor_bytes": 379,
+      "upper_paid": 6035.886146247387,
+      "merged_bins": 67425,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 6035.885222733021,
+      "fit_offers": 51,
+      "cp_bytes": 600,
+      "cp_sha256": "0649b18a17fd44448a33a6ca906ecec78037e964b22aa77f52711268f6aacc66",
+      "raw": [
+        6362.033750474453,
+        6362.03375595808
+      ],
+      "paid": [
+        3634.033750474453,
+        3634.0337559580803
+      ]
+    },
+    {
+      "id": 6,
+      "members": 4,
+      "floor_bytes": 379,
+      "upper_paid": 5504.892997145653,
+      "merged_bins": 67687,
+      "universal_cells": 191347,
+      "groups": 4,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5504.857040047646,
+      "fit_offers": 43,
+      "cp_bytes": 602,
+      "cp_sha256": "8e63a005dd2b04d8869a0334acb10217d757edba4a7462da853bec276b0b2c61",
+      "raw": [
+        5950.7210639715195,
+        5950.721070289612
+      ],
+      "paid": [
+        3206.7210639715195,
+        3206.721070289612
+      ]
+    },
+    {
+      "id": 7,
+      "members": 2,
+      "floor_bytes": 379,
+      "upper_paid": 5602.602812051773,
+      "merged_bins": 75028,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5602.590630054474,
+      "fit_offers": 55,
+      "cp_bytes": 735,
+      "cp_sha256": "ecf2ae686d8d3128345ad441e4ac424254122fdb9b4700c5e70b478ebfd5852d",
+      "raw": [
+        5902.51499581337,
+        5902.515003204346
+      ],
+      "paid": [
+        2094.5149958133698,
+        2094.5150032043457
+      ]
+    },
+    {
+      "id": 8,
+      "members": 2,
+      "floor_bytes": 379,
+      "upper_paid": 5715.190668463707,
+      "merged_bins": 67314,
+      "universal_cells": 191347,
+      "groups": 4,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5715.1546286940575,
+      "fit_offers": 43,
+      "cp_bytes": 596,
+      "cp_sha256": "9262b88c7e9767c126706af6640b2ebe76ccaccc2900731ca321e92204e13b4d",
+      "raw": [
+        6141.484514415264,
+        6141.484520614147
+      ],
+      "paid": [
+        3445.484514415264,
+        3445.484520614147
+      ]
+    },
+    {
+      "id": 9,
+      "members": 2,
+      "floor_bytes": 419,
+      "upper_paid": 5280.376464307308,
+      "merged_bins": 74999,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5280.364282310009,
+      "fit_offers": 55,
+      "cp_bytes": 735,
+      "cp_sha256": "ab0225509069cfaa1664aabf91ce4623240659c8d9e71f5592f1cbd60bf1ce7b",
+      "raw": [
+        5572.051123559475,
+        5572.051129043102
+      ],
+      "paid": [
+        1764.051123559475,
+        1764.0511290431023
+      ]
+    },
+    {
+      "id": 10,
+      "members": 2,
+      "floor_bytes": 419,
+      "upper_paid": 5255.688980638981,
+      "merged_bins": 74890,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5255.679882466793,
+      "fit_offers": 55,
+      "cp_bytes": 731,
+      "cp_sha256": "6229a4b1e954175d540ea9d8ddebf3569fa4672b19057f1145c675d7f2ee88f5",
+      "raw": [
+        5574.599348127842,
+        5574.599352836609
+      ],
+      "paid": [
+        1798.599348127842,
+        1798.599352836609
+      ]
+    },
+    {
+      "id": 11,
+      "members": 4,
+      "floor_bytes": 419,
+      "upper_paid": 5319.9943180680275,
+      "merged_bins": 65970,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5319.982136070728,
+      "fit_offers": 59,
+      "cp_bytes": 798,
+      "cp_sha256": "a51c465fa3ff0a6e49d9bf246e1d70202fcf35140bfc05ed3d7ad7fdf55c94d4",
+      "raw": [
+        6224.9059982299805,
+        6224.9060062766075
+      ],
+      "paid": [
+        1912.9059982299805,
+        1912.9060062766075
+      ]
+    },
+    {
+      "id": 12,
+      "members": 4,
+      "floor_bytes": 419,
+      "upper_paid": 5306.208125591278,
+      "merged_bins": 67163,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5306.19902741909,
+      "fit_offers": 59,
+      "cp_bytes": 797,
+      "cp_sha256": "1009a441c298a23b99f4c8debef7ee397786100bcb6152f841d7d356277b4316",
+      "raw": [
+        6250.0321534872055,
+        6250.03216022253
+      ],
+      "paid": [
+        1946.0321534872055,
+        1946.0321602225304
+      ]
+    },
+    {
+      "id": 13,
+      "members": 2,
+      "floor_bytes": 419,
+      "upper_paid": 5406.60171943903,
+      "merged_bins": 65712,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5406.600902497768,
+      "fit_offers": 59,
+      "cp_bytes": 798,
+      "cp_sha256": "bd90f1b46458e3aac47339dd49cf2eb84fd67c66d7d2349820fe78a000342975",
+      "raw": [
+        6339.146418333054,
+        6339.146425008774
+      ],
+      "paid": [
+        2027.1464183330536,
+        2027.1464250087738
+      ]
+    },
+    {
+      "id": 14,
+      "members": 2,
+      "floor_bytes": 419,
+      "upper_paid": 5521.977074384689,
+      "merged_bins": 65650,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5521.962333917618,
+      "fit_offers": 59,
+      "cp_bytes": 799,
+      "cp_sha256": "58d1bc06942182ea88fdf7df329a6a78893e66a4dcbb74914f73e830425e4366",
+      "raw": [
+        6458.943812310696,
+        6458.943820178509
+      ],
+      "paid": [
+        2138.9438123106956,
+        2138.9438201785088
+      ]
+    },
+    {
+      "id": 15,
+      "members": 2,
+      "floor_bytes": 419,
+      "upper_paid": 5461.605219244957,
+      "merged_bins": 55153,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5461.560466229916,
+      "fit_offers": 47,
+      "cp_bytes": 668,
+      "cp_sha256": "436863d86dca58e44b5ea42e2ef810c004fd03a8f6eb59dfd5e5fcf00cfc7c23",
+      "raw": [
+        6452.785817325115,
+        6452.785822451115
+      ],
+      "paid": [
+        3180.785817325115,
+        3180.7858224511147
+      ]
+    },
+    {
+      "id": 16,
+      "members": 2,
+      "floor_bytes": 428,
+      "upper_paid": 5428.096142947674,
+      "merged_bins": 74461,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5428.07992130518,
+      "fit_offers": 55,
+      "cp_bytes": 788,
+      "cp_sha256": "4b991f87ae5d24712fdd8e949b9333f9c205cbf49c016b087fd7cf59c8585eb9",
+      "raw": [
+        6203.989674568176,
+        6203.989682674408
+      ],
+      "paid": [
+        1971.9896745681763,
+        1971.989682674408
+      ]
+    },
+    {
+      "id": 17,
+      "members": 2,
+      "floor_bytes": 428,
+      "upper_paid": 5178.867853939533,
+      "merged_bins": 74992,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5178.858755767345,
+      "fit_offers": 55,
+      "cp_bytes": 778,
+      "cp_sha256": "7283610481ee0824c683f94e2fbaddc50bd48abacab6a1e775a0286d63ace7c1",
+      "raw": [
+        5908.474859178066,
+        5908.474866449833
+      ],
+      "paid": [
+        1756.4748591780663,
+        1756.474866449833
+      ]
+    },
+    {
+      "id": 18,
+      "members": 2,
+      "floor_bytes": 428,
+      "upper_paid": 5481.217746257782,
+      "merged_bins": 74384,
+      "universal_cells": 191347,
+      "groups": 5,
+      "bound_complete": true,
+      "excluded_vs_feasible": false,
+      "fit_paid_upper": 5481.210141956806,
+      "fit_offers": 55,
+      "cp_bytes": 791,
+      "cp_sha256": "304051b9ccd39dc13a2b2745b44bab6aafe6a142dee69e76b6321a9215d46a84",
+      "raw": [
+        6272.894026815891,
+        6272.894033193588
+      ],
+      "paid": [
+        2016.8940268158913,
+        2016.8940331935883
+      ]
+    }
+  ],
+  "best_paid_lower": 3714.671261012554,
+  "global_family_paid_upper": 6035.885222733021,
+  "new_strict_point": false,
+  "seconds": 30.042817095003556,
+  "named_work": 584704726,
+  "limits": {
+    "named_work": 0,
+    "peak_vector_cells": 13558220,
+    "live_vector_cells": 11954600
+  },
+  "peak_RSS_KiB": 129096
+}
