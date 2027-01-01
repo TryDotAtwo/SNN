@@ -1,0 +1,15 @@
+{
+  "scope": "same recovered historical PPM-C JPP1 raw TRAIN SOURCE NLL, exact directed old per-span target probabilities; historical old JML score only comparator",
+  "events": 13438,
+  "source_token": "95ec8ddb6400bdbb4bf16f2a6e4f788a724d7d1e5af29c15c84ab7e2a320d789",
+  "source_nll_bits": [
+    174748.507242918,
+    174748.53409302235
+  ],
+  "historical_JML_source_nll_bits": [
+    157227.0733999014,
+    157227.10104572773
+  ],
+  "seconds": 6.280519958000241,
+  "peak_RSS_KiB": 24820
+}

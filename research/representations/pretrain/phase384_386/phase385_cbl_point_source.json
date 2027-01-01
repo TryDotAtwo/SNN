@@ -1,0 +1,99 @@
+{
+  "scope": "actual full same recovered public TRAIN source, historical JPP1 (not lost JML), source-born point form and open fresh old-symbol generator, exact matched no-binding/direct/no-fresh, held-in only",
+  "complete": true,
+  "events": 13438,
+  "expected": 13438,
+  "reason": null,
+  "observations": {
+    "hits_0": 9447,
+    "hits_1": 9447,
+    "hits_2": 0,
+    "hits_3": 0,
+    "active": 12438,
+    "frames": 1000
+  },
+  "geometry": {
+    "events": 13438,
+    "donors": 12438,
+    "arcs": 28062,
+    "atoms_born": 0,
+    "form_states_peak": 58,
+    "relation_occurrences": 0,
+    "prefix_memo_peak": 363,
+    "point_matches": 5208,
+    "named": {
+      "named_work": 21082145,
+      "peak_vector_cells": 4617,
+      "live_vector_cells": 259
+    },
+    "scope": "actual normalized sequential binding/first-cut source law, exact target prefix with old symbol ledger"
+  },
+  "initial_cp_bytes": 116,
+  "old_cp_bytes": 18,
+  "scores": [
+    {
+      "mode": "open_role_policy_no_binding",
+      "min_fee_bits": 784,
+      "free_event_raw_upper_bits": 903.4645743966103,
+      "all_rate_paid_or_direct_raw_upper_bits": -783.7183146476746,
+      "point_paid_or_direct_raw_bits": [
+        -792.7106002569199,
+        -792.6949748396873
+      ],
+      "raw_bits": [
+        -0.7106002569198608,
+        -0.6949748396873474
+      ],
+      "rate": [
+        1,
+        13438
+      ],
+      "cp_bytes": 117
+    },
+    {
+      "mode": "direct_prior_lexical_unpriced",
+      "min_fee_bits": 0,
+      "free_event_raw_upper_bits": 0.0,
+      "all_rate_paid_or_direct_raw_upper_bits": 0.5168535709381104,
+      "point_paid_or_direct_raw_bits": [
+        -1.350021243095398,
+        -1.3344526290893555
+      ],
+      "raw_bits": [
+        -1.350021243095398,
+        -1.3344526290893555
+      ],
+      "rate": [
+        1,
+        13438
+      ],
+      "cp_bytes": null
+    },
+    {
+      "mode": "same_policy_no_fresh",
+      "min_fee_bits": 704,
+      "free_event_raw_upper_bits": 0.0,
+      "all_rate_paid_or_direct_raw_upper_bits": -703.4831464290619,
+      "point_paid_or_direct_raw_bits": [
+        -713.3500212430954,
+        -713.3344526290894
+      ],
+      "raw_bits": [
+        -1.350021243095398,
+        -1.3344526290893555
+      ],
+      "rate": [
+        1,
+        13438
+      ],
+      "cp_bytes": 107
+    }
+  ],
+  "limits": {
+    "named_work": 21082145,
+    "peak_vector_cells": 4617,
+    "live_vector_cells": 0
+  },
+  "seconds": 76.24827641000002,
+  "peak_RSS_KiB": 58428
+}

@@ -1,0 +1,18 @@
+{
+  "scope": "actual recovered historical PPM-C base first full raw source/query pair PBI target interval parity, portable exact same future row at true boundary, not restored later CP",
+  "source_sha256": "95ec8ddb6400bdbb4bf16f2a6e4f788a724d7d1e5af29c15c84ab7e2a320d789",
+  "ppm_ledger_sha256": "23f98beed10384313d7c39d3497823231bfa17df41248d2aa0fa8fded663ad50",
+  "cp_bytes": 18,
+  "snapshot_bytes": 15474,
+  "observed_raw_bytes": 399,
+  "STOP_events": 2,
+  "all_target_parity": true,
+  "full_next_row_parity": true,
+  "contexts": 1555,
+  "named_native_records": 4998,
+  "dropped": 0,
+  "max_context_count_bits": 9,
+  "native_record_count_bits": 32,
+  "seconds": 0.1288629690000107,
+  "peak_RSS_KiB": 25288
+}
