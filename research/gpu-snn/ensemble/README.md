@@ -4,7 +4,9 @@ Research log, starting from [the original project](https://github.com/TryDotAtwo
 
 ## Качество и время ответа при разных размерах запроса
 
-[Протокол выдачи](shape_protocol.md) · [Загрузка весов](checkpoints.md) · [Открытые результаты](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/main/research/gpu-snn/ensemble/generation6)
+[Результаты 41 обучения](shape_results.md) · [Протокол выдачи](shape_protocol.md) · [Загрузка весов](checkpoints.md) · [Открытые результаты](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/main/research/gpu-snn/ensemble/generation6)
+
+При поштучной выдаче спайковые контроли тратили меньше времени на один верный ответ на всех четырёх классификациях. С пакетами исходный гибридный варп выигрывал на трёх. На аномалиях мягкий сброс улучшил F1 и сократил медианную задержку при обеих формах входа. Веса 13 доступных контрольных точек загружены обратно из открытого набора и восстановлены.
 
 ## Обучение одного варпа при ограничении скорости
 
