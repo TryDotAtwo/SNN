@@ -9,7 +9,7 @@ def verify(root,snapshot,files):
     if not re.fullmatch("[a-f0-9]{40}",snapshot):raise ValueError("expected immutable HF snapshot")
     gpu=None
     for filename in files:
-        if not re.fullmatch("weights_(?:shape_[a-z]+|cell_api)-[a-f0-9]{40}\\.zip",filename):raise ValueError("archive name")
+        if not re.fullmatch("weights_(?:initial_shape_[a-z]+|shape_[a-z]+|cell_api)-[a-f0-9]{40}\\.zip",filename):raise ValueError("archive name")
         u="https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/resolve/"+snapshot+"/research/gpu-snn/ensemble/generation6/"+filename
         with urllib.request.urlopen(u,timeout=60) as f:data=f.read()
         expected=(Path(root)/filename).read_bytes()

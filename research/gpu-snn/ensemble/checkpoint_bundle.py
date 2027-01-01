@@ -32,12 +32,17 @@ def clean(path,model,peer):
 def package(root,task,rev):
     root=Path(root)
     if not re.fullmatch("[a-f0-9]{40}",rev):raise ValueError("revision")
+    initial=task.startswith("initial_shape_")
+    if initial:task=task[len("initial_"):]
     if not re.fullmatch("shape_[a-z]+|cell_api",task):raise ValueError("task")
     key=task+"-"+rev
     d=json.loads((root/(key+".json")).read_text())
     if d["task"]!=task or d["status"]!="complete" or d["revision"]!=rev:raise ValueError("incomplete")
     folder=root/("private-"+key)
-    if task=="cell_api":
+    if initial:
+        if BASE not in d["fits"]:raise ValueError("base fit unavailable")
+        rows={BASE:BASE}
+    elif task=="cell_api":
         rows={"initial":d["first"],"continued":d["winner"]}
     else:
         rows={k:k for k in d["fits"]}
@@ -46,7 +51,8 @@ def package(root,task,rev):
         revision=rev,seed=d.get("seed",42),checkpoint="selected weights, optimizer reset",
         code="https://github.com/TryDotAtwo/SNN/tree/"+rev+"/research/gpu-snn/ensemble",
         license="CC BY 4.0",models={})
-    dest=root/("weights_"+key+".zip")
+    manifest["scope"]="initial" if initial else "complete"
+    dest=root/("weights_"+("initial_" if initial else "")+key+".zip")
     with zipfile.ZipFile(dest.with_suffix(".tmp"),"w") as z:
         def put(name,content):
             zi=zipfile.ZipInfo(name,(2027,1,1,0,0,0))
