@@ -153,6 +153,8 @@ def main(name,rev,folder,finish):
     d["test_n"]=ds.unlock()
     d["test"]=measure(ds,models,True,finish,d["valid"])
     d["status"]="complete";record()
+    from checkpoint_bundle import package
+    package(root,task,rev)
     emit("complete",name,d["picks"],round(d["elapsed_s"],2))
 
 if __name__=="__main__":

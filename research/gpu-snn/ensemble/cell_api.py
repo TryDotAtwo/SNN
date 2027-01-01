@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 """Exercise one full fit, weight-only resume, native export and strict fallback."""
-import sys,tempfile,json
+import sys,json
 from pathlib import Path
 from threadpoolctl import threadpool_limits
 import numpy as np
@@ -20,15 +20,17 @@ def run(rev,root):
     if first.plan!=REFERENCE or len(first.evidence)!=1:raise ValueError("automatic first action")
     probe=x[cut:]
     before=first.predict(probe)
-    with tempfile.TemporaryDirectory(dir=root) as private:
-        path=Path(private)/"portable.npz"
-        first.save(path);saved=Expert.load(path,first.p.gpu)
-        if (not isinstance(saved,CellExpert) or saved.plan!=first.plan or
-                not np.array_equal(before,saved.predict(probe))):raise ValueError("restore")
-        nbytes=path.stat().st_size
+    folder=Path(root)/("private-cell_api-"+rev)
+    folder.mkdir(mode=0o700,exist_ok=True)
+    path=folder/"initial.npz"
+    first.save(path);saved=Expert.load(path,first.p.gpu)
+    if (not isinstance(saved,CellExpert) or saved.plan!=first.plan or
+            not np.array_equal(before,saved.predict(probe))):raise ValueError("restore")
+    nbytes=path.stat().st_size
     # Exercise a nonempty final partial packet if at least three rows exist.
     batch=max(1,len(probe)-1)
     best=saved.finetune(x,y,preserve_kernel=True,service_batch=batch,**cfg)
+    best.save(folder/'continued.npz')
     checked=[]
     for candidate,nrows in ((first,1),(best,batch)):
         svc=candidate.prepare(nrows)
@@ -59,6 +61,8 @@ def run(rev,root):
         ("method","status","val_loss","steps","best_step","train_s","changed") if k in r} for r in evidence])
     if not all(r.get("steps",0)>0 for r in evidence[1:]) or len(evidence)!=2:raise ValueError("continuation")
     save(Path(root)/("cell_api-"+rev+".json"),data)
+    from checkpoint_bundle import package
+    package(root,"cell_api",rev)
     print("api",data["winner"],data["changed"],data["max_abs"],nbytes)
 
 if __name__=="__main__":
