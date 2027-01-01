@@ -1,0 +1,48 @@
+# SPDX-License-Identifier: Apache-2.0
+"""Exercise one full fit, weight-only resume, native export and strict fallback."""
+import sys,tempfile,json
+from pathlib import Path
+from threadpoolctl import threadpool_limits
+import numpy as np
+from cells import fit,CellExpert
+from contacts3 import Expert
+from run3 import save
+import tasks3
+
+def run(rev,root):
+    seed=42
+    d,cut=tasks3.load("image",seed)
+    # Only training and validation inputs. Use nontrivial mixing, alternate
+    # reset and gradient so a lost config or frozen tensor affects the service.
+    n=d["ntrain"];x=d["x"][:n];y=d["y"][:n]
+    cfg=dict(fit_count=cut,mask=d["mask"][:n],seed=seed,passes=1)
+    first=fit(x,y,family=d["family"],plans=["post-4-box-direct"],**cfg)
+    probe=x[cut:]
+    before=first.predict(probe)
+    with tempfile.TemporaryDirectory(dir=root) as private:
+        path=Path(private)/"portable.npz"
+        first.save(path);saved=Expert.load(path,first.p.gpu)
+        if (not isinstance(saved,CellExpert) or saved.plan!=first.plan or
+                not np.array_equal(before,saved.predict(probe))):raise ValueError("restore")
+        nbytes=path.stat().st_size
+    best=saved.finetune(x,y,**cfg)
+    strict=best.prepare(len(probe),strict=True)
+    resident=best.prepare(len(probe))
+    ref=best.predict(probe)
+    if not np.array_equal(ref,strict.predict(probe)):raise ValueError("strict path")
+    if resident.path!="resident":raise ValueError("resident export: "+resident.reason)
+    native=resident.predict(probe)
+    if not np.isfinite(native).all():raise ValueError("nonfinite service")
+    evidence=best.evidence
+    data=dict(task="cell_api",status="complete",revision=rev,gpu=first.p.gpu.profile["gpu"],
+        fit=cut,validation_n=n-cut,first=first.plan.name,winner=best.plan.name,restored=True,
+        strict=True,resident=True,checkpoint_bytes=nbytes,selection_s=best.selection_s,
+        max_abs=float(np.max(np.abs(native-ref))),changed=int((native.argmax(-1)!=ref.argmax(-1)).sum()),
+        decisions=int(np.prod(native.shape[:-1])),continuations=[{k:r[k] for k in
+        ("method","status","val_loss","steps","best_step","train_s","changed") if k in r} for r in evidence])
+    if not all(r.get("steps",0)>0 for r in evidence[1:]) or len(evidence)!=5:raise ValueError("continuation")
+    save(Path(root)/("cell_api-"+rev+".json"),data)
+    print("api",data["winner"],data["changed"],data["max_abs"],nbytes)
+
+if __name__=="__main__":
+    with threadpool_limits(limits=1):run(*sys.argv[1:])
