@@ -1,0 +1,297 @@
+{
+  "natural_field": {
+    "scope": "actual natural WikiText TRAIN source-only role capture preflight and proper marginal, same PPM, no TEST",
+    "grammar_bytes": 127,
+    "templates": 20,
+    "seconds": 106.81593943599728,
+    "peak_RSS_KiB": 57804,
+    "fit": {
+      "fields": 1122,
+      "oracle_upper": 107.0068359375,
+      "paid_winner": false
+    }
+  },
+  "old_online": {
+    "scope": "TRAIN-only causal online prefix/STOP replay, frozen actual CP, no target field length in model, actual whole-string MAP policy",
+    "status": "complete",
+    "complete": true,
+    "cp_bytes": 126,
+    "old_cp_bytes": 18,
+    "baseline_bytes": 109,
+    "source_frames_completed": 1000,
+    "input_bytes_reference_complete": 320299,
+    "input_fields_reference_complete": 2000,
+    "answer_fields_complete": 1000,
+    "input_score": {
+      "fields": 2000,
+      "tick_bits": 23,
+      "ticks": [
+        1614251193711,
+        1614251198498
+      ],
+      "NLL": [
+        192433.73795878884,
+        192433.73852944377
+      ],
+      "maximum_factor_bits": 1240
+    },
+    "answer_score": {
+      "fields": 1000,
+      "tick_bits": 23,
+      "ticks": [
+        7131423170,
+        7131425020
+      ],
+      "NLL": [
+        850.1318895816802,
+        850.1321101188661
+      ],
+      "maximum_factor_bits": 51
+    },
+    "answer_map_hits": 620,
+    "answer_map_denominator": 1000,
+    "matched_baseline_hits": 530,
+    "paid_answer_gain": [
+      12.711222410202025,
+      12.71174454689026
+    ],
+    "prior_checks": {
+      "input_prior_overlap": true,
+      "answer_prior_overlap": true,
+      "answer_prior_map_equal": true,
+      "answer_paid_prior_overlap": true
+    },
+    "stage_seconds": {
+      "directed_online_input_seconds": 151.1524441495858,
+      "independent_input_reference_seconds": 8.472834408341441,
+      "answer_map_and_exact_score_seconds": 4.6234047433245
+    },
+    "total_seconds": 167.16026810300536,
+    "peak_RSS_KiB": 50396
+  },
+  "structured_local": {
+    "scope": "actual chronological raw TRAIN local per-byte+STOP proper gate; no answers/TEST",
+    "seconds": 133.02552044999902,
+    "peak_RSS_KiB": 72280,
+    "ledger_seconds": 40.63274652900873,
+    "field_parity": {
+      "complete": true,
+      "prior_overlap": true,
+      "paid": [
+        23733.765892982483,
+        23733.768315315247
+      ]
+    },
+    "local_minus_prior_field_paid": [
+      4146.905512925005,
+      4146.9079319208395
+    ],
+    "ledger": {
+      "fields": 2000,
+      "committed_fields": 2000,
+      "events": 322299,
+      "expected_events": 322299,
+      "complete": true,
+      "reason": null,
+      "packet_bytes": 10313580,
+      "peak_named": 81654,
+      "ticket_cache_routes": {
+        "chart_pass": 4000,
+        "projected": 7007,
+        "updated": 13981
+      },
+      "final_named_adaptive": 39479,
+      "scope": "actual local role grammar target G/B directed ratios, complete raw bytes and STOP, same causal old PPM; no answer/test"
+    },
+    "score": {
+      "events": 322299,
+      "offers": 222,
+      "native_calls": 653,
+      "best_bytes": 145,
+      "best_paid": [
+        27880.67382537923,
+        27880.67382538016
+      ],
+      "remaining_upper": 27882.284434217494,
+      "complete": false,
+      "reason": "TimeoutExpired",
+      "seconds": 90.00227102600911
+    }
+  },
+  "natural_local": {
+    "scope": "actual chronological raw TRAIN local per-byte+STOP proper gate; no answers/TEST",
+    "seconds": 302.77204126599827,
+    "peak_RSS_KiB": 83128,
+    "ledger_seconds": 95.96354428501218,
+    "field_parity": {
+      "complete": true,
+      "prior_overlap": true,
+      "paid": [
+        -1291.01096534729,
+        -1291.0095534324646
+      ]
+    },
+    "local_minus_prior_field_paid": [
+      14156.508068851428,
+      14156.50948076765
+    ],
+    "ledger": {
+      "fields": 1122,
+      "committed_fields": 1122,
+      "events": 320722,
+      "expected_events": 320722,
+      "complete": true,
+      "reason": null,
+      "packet_bytes": 10263116,
+      "peak_named": 533609,
+      "ticket_cache_routes": {
+        "chart_pass": 2244,
+        "projected": 10,
+        "updated": 11178
+      },
+      "final_named_adaptive": 237300,
+      "scope": "actual local role grammar target G/B directed ratios, complete raw bytes and STOP, same causal old PPM; no answer/test"
+    },
+    "score": {
+      "events": 320722,
+      "offers": 263,
+      "native_calls": 777,
+      "best_bytes": 185,
+      "best_paid": [
+        12865.498515418964,
+        12865.49851542036
+      ],
+      "remaining_upper": 12897.639805132989,
+      "complete": false,
+      "reason": "TimeoutError",
+      "seconds": 90.02728067499993
+    }
+  },
+  "phase193_structural_direct": {
+    "scope": "actual complete direct structural split CP with explicit shared grammar structural header, independent source replay; no TEST",
+    "old_underpriced_bytes": 162,
+    "schema_bytes": 5,
+    "full_bytes": 167,
+    "baseline_bytes": 151,
+    "hits": 620,
+    "raw_gain_bits": [
+      148.66268157958984,
+      148.76426696777344
+    ],
+    "paid_gain_same_input": [
+      20.662681579589844,
+      20.764266967773438
+    ],
+    "paid_gain_over_learned_RTA": [
+      7.837684631347656,
+      8.170783996582031
+    ],
+    "strictly_beats_RTA": true,
+    "seconds": 0.39640442599193193,
+    "peak_RSS_KiB": 34308
+  },
+  "phase194_local_joint": {
+    "scope": "exact same independently measured proper local input and fixed answer laws, complete shared contextual CP; source only, no new runtime score",
+    "input_initial_bytes": 145,
+    "baseline_initial_bytes": 149,
+    "RTA_initial_bytes": 166,
+    "direct_initial_bytes": 165,
+    "old_PPM_bare_initial_bytes": 45,
+    "local_input_paid": [
+      27880.67382537923,
+      27880.67382538016
+    ],
+    "answer_RTA_gain": [
+      12.593482971191406,
+      12.824996948242188
+    ],
+    "answer_direct_gain": [
+      20.662681579589844,
+      20.764266967773438
+    ],
+    "combined_RTA_paid": [
+      28077.26730835042,
+      28077.4988223284
+    ],
+    "combined_direct_paid": [
+      28085.336506958818,
+      28085.438092347933
+    ],
+    "answer_hits": 620
+  },
+  "phase195_input_transfer_result": {
+    "ledger": {
+      "fields": 2000,
+      "committed_fields": 2000,
+      "events": 321926,
+      "expected_events": 321926,
+      "complete": true,
+      "reason": null,
+      "packet_bytes": 10301644,
+      "peak_named": 78111,
+      "ticket_cache_routes": {
+        "chart_pass": 4000,
+        "projected": 7007,
+        "updated": 13981
+      },
+      "final_named_adaptive": 36965,
+      "scope": "actual local role grammar target G/B directed ratios, complete raw bytes and STOP, same causal old PPM; no answer/test"
+    },
+    "scope": "frozen prospective INPUT-ONLY transfer, no fitting, no answer, no future reuse",
+    "frames": 1000,
+    "bytes": 319926,
+    "PPM_NLL": [
+      195119.37876929203,
+      195119.38116782787
+    ],
+    "local_raw_gain": [
+      29085.078989509493,
+      29085.078989510424
+    ],
+    "local_paid_gain": [
+      28069.078989509493,
+      28069.078989510424
+    ],
+    "field_raw_gain": [
+      24887.785903453827,
+      24887.788333892822
+    ],
+    "field_paid_gain": [
+      23855.785903453827,
+      23855.788333892822
+    ],
+    "local_minus_field_paid": [
+      4213.290655616671,
+      4213.2930860565975
+    ],
+    "initial_CP_bytes": {
+      "PPM": 18,
+      "local": 145,
+      "field": 147
+    },
+    "seconds": 32.086139512990485,
+    "peak_RSS_KiB": 60212
+  },
+  "phase196_role_state": {
+    "structured": {
+      "initial_role_bytes": 119,
+      "trained_role_state_bytes": 6199,
+      "initial_joint_input_bytes": 145,
+      "fields": 2000,
+      "raw_bytes": 320299,
+      "final_named_records": 39479,
+      "canonical_restore": true,
+      "seconds": 0.5719432059995597
+    },
+    "natural": {
+      "initial_role_bytes": 157,
+      "trained_role_state_bytes": 63932,
+      "initial_joint_input_bytes": 185,
+      "fields": 1122,
+      "raw_bytes": 319600,
+      "final_named_records": 237300,
+      "canonical_restore": true,
+      "seconds": 1.9434687739994843
+    }
+  }
+}
