@@ -1,0 +1,55 @@
+{
+  "scope": "actual causal neutral old-posterior successor transport all-use proper raw law; only inactive-direct-donor phases, matching selected origin refs vs same-mass detached all-prior raw-symbol refs. Exact all-source held-in fit, not latent persistence/response reasoning/independent quality",
+  "events": 329349,
+  "active_successor_events": 29815,
+  "phase_events": [
+    28849,
+    966,
+    0
+  ],
+  "matching_successor_events": 25626,
+  "detached_matching_events": 26929,
+  "physical_parent_count": 158347,
+  "variants": [
+    {
+      "mode": "coupled",
+      "rate": [
+        0,
+        1
+      ],
+      "raw_gain": [
+        0.0,
+        0.0
+      ],
+      "paid_gain": [
+        -56.0,
+        -56.0
+      ],
+      "cp_bytes": 7,
+      "all_rate_raw_upper": 0.06958889961242676
+    },
+    {
+      "mode": "detached",
+      "rate": [
+        0,
+        1
+      ],
+      "raw_gain": [
+        0.0,
+        0.0
+      ],
+      "paid_gain": [
+        -56.0,
+        -56.0
+      ],
+      "cp_bytes": 7,
+      "all_rate_raw_upper": 0.2038535475730896
+    }
+  ],
+  "coupled_paid_vs_detached": [
+    0.0,
+    0.0
+  ],
+  "seconds": 22.149684958999387,
+  "RSS_KiB": 56288
+}

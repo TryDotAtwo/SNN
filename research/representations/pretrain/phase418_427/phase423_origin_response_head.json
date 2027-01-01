@@ -1,0 +1,50 @@
+{
+  "scope": "source-only stationary raw literal ticket heads; exact same raw direct prior, 1-mode no latent matched, 2-mode actual existential cross-origin posterior; low-bit integer ticket coordinate replacement and directed all-continuous raw upper; no reasoning claim or independent quality",
+  "direct": {
+    "modes": 1,
+    "source_frames": 1000,
+    "raw_word_support": 2,
+    "tickets_per_row": 1001,
+    "steps": 7,
+    "complete_stationary_proposal": true,
+    "actual_candidates": 140,
+    "cp_bytes": 24,
+    "raw_gain": [
+      37.33966368436813,
+      37.340950548648834
+    ],
+    "paid_gain": [
+      -154.66033631563187,
+      -154.65904945135117
+    ],
+    "all_continuous_row_raw_upper": 67.73995545985815,
+    "paid_upper_min_extension": -116.26004454014185
+  },
+  "latent": {
+    "modes": 2,
+    "source_frames": 1000,
+    "raw_word_support": 2,
+    "tickets_per_row": 1001,
+    "steps": 18,
+    "complete_stationary_proposal": true,
+    "actual_candidates": 697,
+    "cp_bytes": 28,
+    "raw_gain": [
+      37.33966368436813,
+      37.340950548648834
+    ],
+    "paid_gain": [
+      -186.66033631563187,
+      -186.65904945135117
+    ],
+    "all_continuous_row_raw_upper": 67.74000938925948,
+    "paid_upper_min_extension": -140.25999061074052
+  },
+  "latent_incremental_paid_vs_direct": [
+    -32.0012868642807,
+    -31.9987131357193
+  ],
+  "accepted": false,
+  "seconds": 68.39536793800016,
+  "RSS_KiB": 64512
+}

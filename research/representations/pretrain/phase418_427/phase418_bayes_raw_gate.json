@@ -1,0 +1,34 @@
+{
+  "scope": "actual complete causal raw training source; Bayesian latent old/local read mode per actual physical route within true frame, no cross-frame posterior, same accepted JLG1 static baseline, full additional code charge, output donor untouched; train only",
+  "frames": 1000,
+  "events": 329349,
+  "eligible_cells": 2254,
+  "processed": 2254,
+  "pruned": 2235,
+  "fitted": 19,
+  "complete": true,
+  "selected_overrides": 0,
+  "candidate_extension_bytes": 5,
+  "raw_delta": [
+    0.0,
+    0.0
+  ],
+  "paid_delta": [
+    -40.0,
+    -40.0
+  ],
+  "best": {
+    "paid_lower": -9.701677680015564,
+    "raw_delta": [
+      54.298322319984436,
+      54.298557460308075
+    ],
+    "frames": 156,
+    "events": 169,
+    "key_bytes": 4,
+    "phase": 0
+  },
+  "accepted": false,
+  "seconds": 9.67454321599962,
+  "RSS_KiB": 218612
+}

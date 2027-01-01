@@ -1,0 +1,20 @@
+{
+  "scope": "actual source-only accepted RLG2 mapped raw key operator + learned raw-at-mapped-depth gate, exact canonical portable restore and actual first TRAIN frame native ratio parity; not independent quality",
+  "frames": 1000,
+  "portable_bytes": 168177,
+  "prior_portable_bytes": 168159,
+  "mapped_descriptor_bytes": 24,
+  "mode": 0,
+  "gate_bytes": 159,
+  "extension_and_gate_bytes": 185,
+  "gate_overrides": 14,
+  "mapped_bindings": 3,
+  "persistent_local_bytes": 0,
+  "exact_restore": true,
+  "exact_next_law": true,
+  "first_frame_events": 238,
+  "first_frame_directed_native_parity": true,
+  "portable_sha256": "87bdd5741047189d071cf988d697f9a1d235b0b2e91928a9f3ee220202cbd4cc",
+  "seconds": 0.5099286810000194,
+  "RSS_KiB": 45820
+}

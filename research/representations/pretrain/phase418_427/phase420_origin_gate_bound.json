@@ -1,0 +1,16 @@
+{
+  "scope": "TRAIN only causal posterior gate bound; not a bound on learned arbitrary provenance programs or conditioning on nonuniform origin choice",
+  "rows": [
+    {
+      "phase": 2,
+      "frames": 1000,
+      "nonzero_origin": 597,
+      "posterior_mean_upper": 0.022332167872478714,
+      "all_conditional_heads_raw_gain_upper_bits": 62.19806867837906,
+      "whole_extension_min_code_bytes": 5,
+      "paid_upper_if_five_byte_code": 22.19806867837906,
+      "scope": "uniform prior-field occurrence root earlier, any conditional head, old law otherwise"
+    }
+  ],
+  "seconds": 2.158226153999749
+}

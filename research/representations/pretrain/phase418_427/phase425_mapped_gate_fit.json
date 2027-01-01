@@ -1,0 +1,72 @@
+{
+  "scope": "selected actual shared symbol quotient, complete native mapped support and all-use source gate fit; strongest prior actual JLG1, fixed raw gate, two selector contracts; physical map descriptor blob+selector+gate bytes; CPU source only, no independent quality or portable new decoder yet",
+  "old_raw_gain": [
+    3788.885067820549,
+    3788.9288849830627
+  ],
+  "old_gate_bytes": 167,
+  "fixed_raw_gate_gain": [
+    3938.0815559625626,
+    3938.124710559845
+  ],
+  "fixed_raw_gate_paid_vs_old": [
+    -58.84732902050018,
+    -58.76035726070404
+  ],
+  "variants": [
+    {
+      "selector": "raw_at_mapped_depth",
+      "actual_cells": 2313,
+      "stats": {
+        "cells": 2313,
+        "fit": 46,
+        "pruned": 2267,
+        "selected": 14
+      },
+      "complete": true,
+      "gate_bytes": 159,
+      "map_and_selector_bytes": 26,
+      "raw_gain": [
+        4070.9082686305046,
+        4070.9515882730484
+      ],
+      "paid_gain": [
+        2590.9082686305046,
+        2590.9515882730484
+      ],
+      "paid_vs_old": [
+        137.97938364744186,
+        138.0665204524994
+      ],
+      "seconds": 55.459202293999624
+    },
+    {
+      "selector": "projected",
+      "actual_cells": 2097,
+      "stats": {
+        "cells": 2097,
+        "fit": 45,
+        "pruned": 2052,
+        "selected": 14
+      },
+      "complete": true,
+      "gate_bytes": 161,
+      "map_and_selector_bytes": 26,
+      "raw_gain": [
+        4039.5347485542297,
+        4039.580116212368
+      ],
+      "paid_gain": [
+        2543.5347485542297,
+        2543.580116212368
+      ],
+      "paid_vs_old": [
+        90.60586357116699,
+        90.695048391819
+      ],
+      "seconds": 70.02551484600008
+    }
+  ],
+  "seconds": 70.02591543899962,
+  "RSS_KiB": 258200
+}

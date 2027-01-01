@@ -1,0 +1,28 @@
+{
+  "scope": "actual JLG1 source complete existential cross-field ancestry event; no observed target used in preceding-field event; independent posterior choices on fixed observed raw prefix; not reasoning",
+  "events": 329349,
+  "frames": 1000,
+  "cross_parent_events": 966,
+  "phase_nonzero": [
+    0,
+    597,
+    0
+  ],
+  "phase_expected_existential": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      544.9881069115495,
+      544.9881069116228
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "fixed_point_bits": 43,
+  "seconds": 3.539469026999541,
+  "RSS_KiB": 32680
+}

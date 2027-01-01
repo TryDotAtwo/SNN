@@ -1,0 +1,34 @@
+{
+  "scope": "actual JLG1 posterior origin attribution on all TRAIN raw source events; no response target used in attribution, earlier field is causal. Ultimate root phase and uniform event origin posterior; intervals only, no reasoning claim",
+  "events": 329349,
+  "frames": 1000,
+  "gate_active": 30200,
+  "gate_hit": 29815,
+  "posterior_expected_parent_draws": [
+    22083.01475430196,
+    22083.01475430535
+  ],
+  "phase_events": [
+    291169,
+    32676,
+    5504
+  ],
+  "expected_root_in_earlier_phase": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      749.5289139598137,
+      749.5289139599236
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "peak_count_records": 2246,
+  "fixed_point_bits": 43,
+  "seconds": 6.591506455999479,
+  "RSS_KiB": 34184
+}
