@@ -1,0 +1,108 @@
+{
+  "scope": "fixed already selected CP607 exact source point and deterministic endpoint; no new exposure or fitting or heldout",
+  "binding": {
+    "source_token": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "old_token": "fd06a6178402275ddc269931e1c700a0c43b243d63bc3bd843d79b1a67b2eebc",
+    "schedule_token": "b6addb112a041075c69306a89870edd8d5f813cff0599002b84f43190596bb6d",
+    "target_token": "4277fece71ecf93ec3324ae44f908da65610c1002406f0d7eb7e3e5b26489401",
+    "events": 320722,
+    "fields": 1122,
+    "reference": "af7123c242653b21a9a3dd9a161405c92e74e54bfb5c69822a35fd562be0d41c"
+  },
+  "anchor_raw_ticks": [
+    107553216451,
+    107553216559
+  ],
+  "prior_finite_proof": {
+    "rate": "1/4",
+    "cp_bytes": 607,
+    "cp_sha256": "05dcec82a9c323f7faeb67f250e1663bfbea3b222ac05c10cab4fc4881c6e080",
+    "fee_bits": 88,
+    "finite_raw_lower_ticks": 17113333291,
+    "finite_paid_lower_ticks": 15636938283,
+    "point": null,
+    "refusal": "work/deadline"
+  },
+  "complete_route": true,
+  "interior": {
+    "absolute_raw_ticks": [
+      124666550815,
+      124666569584
+    ],
+    "raw_delta_ticks": [
+      17113334256,
+      17113353133
+    ],
+    "paid_delta_ticks": [
+      15636939248,
+      15636958125
+    ],
+    "cp_bytes": 607,
+    "cp_sha256": "05dcec82a9c323f7faeb67f250e1663bfbea3b222ac05c10cab4fc4881c6e080",
+    "fee_bits": 88,
+    "scale_bits": 24,
+    "receipt": {
+      "events": 320722,
+      "epochs": 561,
+      "nodes_rebuilt": 1116174,
+      "max_chunk_nodes": 11466,
+      "named": {
+        "named_work": 21454134,
+        "peak_vector_cells": 2718689,
+        "live_vector_cells": 796032
+      }
+    }
+  },
+  "endpoint": {
+    "absolute_raw_ticks": [
+      120224297552,
+      120224297641
+    ],
+    "raw_delta_ticks": [
+      12671080993,
+      12671081190
+    ],
+    "paid_delta_ticks": [
+      11463121441,
+      11463121638
+    ],
+    "cp_bytes": 605,
+    "cp_sha256": "764ad52e9c7ce9655fc2d3547673b5a9ca6e5b4232fc5a5118c95c42f3c6ba8c",
+    "fee_bits": 72,
+    "scale_bits": 24,
+    "receipt": {
+      "mode": "deterministic native exact point on actual routed source",
+      "events": 320722,
+      "colors_sha256": "4e0db83c41c0e33714dedb77c7525173fc89d31941bb022fa56dc9b767b4c8d9",
+      "named": {
+        "named_work": 5483456,
+        "peak_vector_cells": 2718689,
+        "live_vector_cells": 1115071
+      }
+    }
+  },
+  "route": {
+    "events": 320722,
+    "fields": 1122,
+    "resets": 561,
+    "op_calls": 473065,
+    "peak_post_event_depth": 18,
+    "max_segment_events": 3284,
+    "route_sha256": "f4659a537363f1b1d4c2090cb8c9da7d9338cc1f362c891fe8ce7714a8b602a9",
+    "packed_bytes": 3043337,
+    "named": 794349,
+    "segments": 561,
+    "scope": "packed actual physical route, true reset epochs"
+  },
+  "route_seconds": 5.799987374004559,
+  "limits": {
+    "named_work": 21454695,
+    "peak_vector_cells": 2718689,
+    "live_vector_cells": 0
+  },
+  "extra_native_work": 7697328,
+  "seconds": 71.57109457900515,
+  "peak_RSS_KiB": 70896,
+  "beats_original": true,
+  "beats_selected_deterministic_endpoint": true
+}

@@ -1,0 +1,49 @@
+{
+  "scope": "actual full stochastic CP607 LCT0 at true complete TRAIN reset; exact restore/continuation, no heldout; STM separate same-RSG direct law",
+  "complete": true,
+  "cp_sha256": "05dcec82a9c323f7faeb67f250e1663bfbea3b222ac05c10cab4fc4881c6e080",
+  "initial_bytes": 607,
+  "old_initial_bytes": 259,
+  "trained_bytes": 5337896,
+  "old_trained_bytes": 5337548,
+  "initial_extra_bytes": 348,
+  "trained_extra_bytes": 348,
+  "absolute_raw_ticks": [
+    124666550815,
+    124666569584
+  ],
+  "paid_initial_ticks": [
+    77958781471,
+    77958800240
+  ],
+  "paid_trained_ticks": [
+    77958781471,
+    77958800240
+  ],
+  "scale_bits": 24,
+  "old_state_parity": true,
+  "full_restored_row_parity": true,
+  "extra_mutable_latent_state_at_reset": 0,
+  "continuation_events": 3,
+  "continuation_multi_support_seen": true,
+  "trained_sha256": "6165c7088e9ba72a3ea6c17d1f7cec331f9c8ca6c03c5eed0309adf881983ac5",
+  "reference_STM": {
+    "cp_bytes": 269,
+    "initial_extra_bytes": 10,
+    "trained_extra_bytes": 12,
+    "raw_bits": [
+      8364.273605942726,
+      8364.380881249905
+    ],
+    "paid_initial_bits": [
+      8284.273605942726,
+      8284.380881249905
+    ],
+    "paid_trained_bits": [
+      8268.273605942726,
+      8268.380881249905
+    ]
+  },
+  "seconds": 3.1891239490068983,
+  "peak_RSS_KiB": 156852
+}

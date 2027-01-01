@@ -1,0 +1,118 @@
+{
+  "binding": {
+    "source_token": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "old_token": "fd06a6178402275ddc269931e1c700a0c43b243d63bc3bd843d79b1a67b2eebc",
+    "schedule_token": "b6addb112a041075c69306a89870edd8d5f813cff0599002b84f43190596bb6d",
+    "target_token": "4277fece71ecf93ec3324ae44f908da65610c1002406f0d7eb7e3e5b26489401",
+    "events": 320722,
+    "fields": 1122,
+    "reference": "af7123c242653b21a9a3dd9a161405c92e74e54bfb5c69822a35fd562be0d41c"
+  },
+  "scope": "root-only complete original TRAIN source; no new raw observer, frozen/heldout excluded",
+  "complete_trace": true,
+  "trace_build_seconds": 26.559386981010903,
+  "probe": {
+    "scope": "whole actual TRAIN tied absent-outcome local proposal; no all-rate, all-map or all-history exclusion",
+    "trace": {
+      "nodes": 1113722,
+      "roots": 545,
+      "segments": 561,
+      "events": 320722,
+      "dense": 53957456
+    },
+    "scale_bits": 24,
+    "original_bytes": 596,
+    "original_sha256": "af7123c242653b21a9a3dd9a161405c92e74e54bfb5c69822a35fd562be0d41c",
+    "complete_exposure": true,
+    "cache_offer": {
+      "functional": true,
+      "matrix_cells_upper": 16604396,
+      "scope": "retained matrix cells only; reverse/scratch/limbs/AS separate"
+    },
+    "exposure": {
+      "rows": 11,
+      "row_outputs": 44,
+      "paths": 235883,
+      "one_break_paths": 943512,
+      "receipt": {
+        "base_route": "cache",
+        "base_recomputed_nodes": 0,
+        "source_nodes": 1113722
+      },
+      "named": {
+        "named_work": 31306190,
+        "peak_vector_cells": 31411034,
+        "live_vector_cells": 25835780
+      }
+    },
+    "offer_geometry": {
+      "offers": 33,
+      "positive_lower": 24,
+      "positive_upper": 24
+    },
+    "selected": {
+      "edit": {
+        "op": 3,
+        "kind": "input",
+        "row": 1,
+        "output": 0
+      },
+      "derivative_ln": [
+        "226904492250681545794560766337801839999999999956559999999994771431740532943361/80000000000000000000000000000",
+        "28363061531337022175053871597050849999999999994570000000000653571032432686050071/10000000000000000000000000000000"
+      ]
+    },
+    "single": {
+      "derivative_ln": [
+        "141815307656675966121600478961124897806135365878949010274746199936985043952087431542181/50000000000000000000000000000000000000",
+        "283630615313370221750538715970508713383856482758502386432217208435027842714892432287013/100000000000000000000000000000000000000"
+      ],
+      "anchor_raw_ticks": [
+        107553207724,
+        107553227156
+      ],
+      "native_anchor_interval_overlap": true,
+      "marks_receipt": {
+        "evaluated": 1113722,
+        "named": {
+          "named_work": 36837070,
+          "peak_vector_cells": 31411034,
+          "live_vector_cells": 31409840
+        }
+      },
+      "segments": 561,
+      "max_structural_uses": 2448,
+      "rate_menu": {
+        "points": 162,
+        "complete": true,
+        "refusal": null,
+        "scope": "finite lower offer only; not all-rate likelihood exclusion"
+      },
+      "interior": {
+        "rate": "1/4",
+        "cp_bytes": 607,
+        "cp_sha256": "05dcec82a9c323f7faeb67f250e1663bfbea3b222ac05c10cab4fc4881c6e080",
+        "fee_bits": 88,
+        "finite_raw_lower_ticks": 17113333291,
+        "finite_paid_lower_ticks": 15636938283,
+        "point": null,
+        "refusal": "work/deadline"
+      },
+      "endpoint_refusal": "work/deadline"
+    },
+    "paired_refusal": "work/deadline",
+    "named": {
+      "named_work": 49942175,
+      "peak_vector_cells": 31411034,
+      "live_vector_cells": 9231197
+    }
+  },
+  "native_anchor_interval_overlap": true,
+  "limits": {
+    "named_work": 49942175,
+    "peak_vector_cells": 31411034,
+    "live_vector_cells": 0
+  },
+  "seconds": 241.61783371400088,
+  "peak_RSS_KiB": 2438164
+}
