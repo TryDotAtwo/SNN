@@ -157,7 +157,7 @@ def test_peers(ds,folder,record):
         stats=ds.evaluate(m,w,True)
         row.update(test_loss=stats["loss"],test=stats["metrics"])
 
-def run(name,revision,folder,finish,transfer=()):
+def run(name,revision,folder,finish,transfer=(),parallelize=None):
     if name not in TASKS+list(NATIVE):raise ValueError(name)
     seed=42;root=Path(folder)
     title="cells_"+name;key=title+"-"+revision
@@ -198,6 +198,8 @@ def run(name,revision,folder,finish,transfer=()):
     def load(tag):return Expert.load(private/(tag+".npz"),gpu)
     rows=rep["rows"]
     paths=rep["paths"]
+    if parallelize is not None and rep["status"]=="training":
+        parallelize(ds,plans,rep,private,finish,record)
     for spec in plans:
         if any(r["name"]==spec.name for r in rows):continue
         start=timed()
