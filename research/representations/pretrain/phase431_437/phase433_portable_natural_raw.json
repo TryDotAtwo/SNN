@@ -1,0 +1,27 @@
+{
+  "scope": "actual full natural raw PPM + learned JLG gates + geometric span donor portable state; exact canonical restore/full next-row parity, actual first TRAIN frame source ratio enclosed; no independent answer quality or GPU",
+  "frames": 1000,
+  "raw_bytes": 783282,
+  "portable_bytes": 13824747,
+  "ppm_state_bytes": 13823810,
+  "gate_bytes": 916,
+  "span_cp_bytes": 10,
+  "ppm_contexts": 1205146,
+  "ppm_native_records": 4106289,
+  "ppm_drops": 0,
+  "ppm_max_count_bits": 17,
+  "gate_overrides": 107,
+  "persistent_local_bytes": 0,
+  "first_frame_events": 795,
+  "exact_first_frame_native_ratio": true,
+  "exact_restore": true,
+  "exact_next_law": true,
+  "portable_sha256": "113c84934efb4ea94c02f180d114f69fe7dc08f0d5f4e1c70d78f9bf344a6901",
+  "named": {
+    "named_work": 1056,
+    "peak_vector_cells": 40,
+    "live_vector_cells": 0
+  },
+  "seconds": 42.39196153300054,
+  "RSS_KiB": 1063916
+}

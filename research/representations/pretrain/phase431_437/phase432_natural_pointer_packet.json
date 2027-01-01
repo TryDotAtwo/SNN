@@ -1,0 +1,16 @@
+{
+  "scope": "actual source pretarget query matching prior-field physical occurrence posterior, normalized conditional on positive direct cross-field copies. All raw answer occurrences only used in source scoring packet, no supplied offset metadata, no test",
+  "frames": 1000,
+  "active_anchor_frames": 999,
+  "positive_cross_parent_events": 35467,
+  "total_anchor_positions": 62885,
+  "peak_anchor_positions": 293,
+  "expected_cross_parent_count": [
+    12953.207318230949,
+    12953.207318230949
+  ],
+  "actual_answer_hit_positions": 1305,
+  "fixed_point_bits": 44,
+  "seconds": 20.597642414999427,
+  "RSS_KiB": 75800
+}

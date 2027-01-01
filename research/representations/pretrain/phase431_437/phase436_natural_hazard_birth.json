@@ -1,0 +1,76 @@
+{
+  "scope": "actual all observed emitted-prefix suffix contexts, single causal stop operation row with uniform geometric copy and strict old reserve; exact all-use source fit finite rates and free all-rate price prune, no complete family/multiple rows or independent quality",
+  "frames": 1000,
+  "actual_prefix_suffix_visits": 439572,
+  "actual_context_cells": 346041,
+  "stats": {
+    "processed": 346041,
+    "fit": 29,
+    "points": 91,
+    "all_rate_price_pruned": 346012,
+    "positive": 3
+  },
+  "complete": true,
+  "global_hazard": {
+    "key_bytes": 0,
+    "affected_frames": 1000,
+    "continue_events": 19519,
+    "stop_events": 1000,
+    "rate": [
+      813,
+      16715
+    ],
+    "raw_gain": [
+      0.002130568027496338,
+      0.003399074077606201
+    ],
+    "paid_gain": [
+      -87.9978694319725,
+      -87.9966009259224
+    ],
+    "cp_bytes": 10,
+    "free_all_rate_raw_upper": 5765.867234289646
+  },
+  "best_nonempty": {
+    "key_bytes": 1,
+    "affected_frames": 468,
+    "continue_events": 718,
+    "stop_events": 177,
+    "rate": [
+      177,
+      895
+    ],
+    "raw_gain": [
+      181.17071360349655,
+      181.1715492606163
+    ],
+    "paid_gain": [
+      93.17071360349655,
+      93.1715492606163
+    ],
+    "cp_bytes": 10,
+    "free_all_rate_raw_upper": 823.2786829471588
+  },
+  "raw_largest": {
+    "key_bytes": 1,
+    "affected_frames": 468,
+    "continue_events": 718,
+    "stop_events": 177,
+    "rate": [
+      177,
+      895
+    ],
+    "raw_gain": [
+      181.17071360349655,
+      181.1715492606163
+    ],
+    "paid_gain": [
+      93.17071360349655,
+      93.1715492606163
+    ],
+    "cp_bytes": 10,
+    "free_all_rate_raw_upper": 823.2786829471588
+  },
+  "seconds": 3.960416989000805,
+  "RSS_KiB": 169688
+}

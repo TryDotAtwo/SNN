@@ -1,0 +1,77 @@
+{
+  "scope": "actual natural TRAIN proper learned joint start and suffix STOP operation, exact full all-use raw target score and causal first-byte MAP certificates; no full free decoded answer accuracy or heldout",
+  "frames": 1000,
+  "variants": [
+    {
+      "start_zero": true,
+      "suffix": false,
+      "code_bytes": 8,
+      "full_fee_bits": 72,
+      "raw_gain": [
+        72.07383608818054,
+        72.07520473003387
+      ],
+      "paid_gain": [
+        0.07383608818054199,
+        0.07520473003387451
+      ],
+      "empty_not_MAP_certified": 961,
+      "actual_target_not_MAP_certified": 1000,
+      "worst_empty_nonempty_first_byte_margin": -0.004700641804879029
+    },
+    {
+      "start_zero": false,
+      "suffix": true,
+      "code_bytes": 12,
+      "full_fee_bits": 104,
+      "raw_gain": [
+        181.17071360349655,
+        181.1715492606163
+      ],
+      "paid_gain": [
+        77.17071360349655,
+        77.1715492606163
+      ],
+      "empty_not_MAP_certified": 0,
+      "actual_target_not_MAP_certified": 1000,
+      "worst_empty_nonempty_first_byte_margin": -0.05099946057343365
+    },
+    {
+      "start_zero": true,
+      "suffix": true,
+      "code_bytes": 14,
+      "full_fee_bits": 120,
+      "raw_gain": [
+        253.24466532468796,
+        253.24623334407806
+      ],
+      "paid_gain": [
+        133.24466532468796,
+        133.24623334407806
+      ],
+      "empty_not_MAP_certified": 991,
+      "actual_target_not_MAP_certified": 1000,
+      "worst_empty_nonempty_first_byte_margin": -0.002380138916250071
+    }
+  ],
+  "best": {
+    "start_zero": true,
+    "suffix": true,
+    "code_bytes": 14,
+    "full_fee_bits": 120,
+    "raw_gain": [
+      253.24466532468796,
+      253.24623334407806
+    ],
+    "paid_gain": [
+      133.24466532468796,
+      133.24623334407806
+    ],
+    "empty_not_MAP_certified": 991,
+    "actual_target_not_MAP_certified": 1000,
+    "worst_empty_nonempty_first_byte_margin": -0.002380138916250071
+  },
+  "accepted": true,
+  "seconds": 1.5801068199998554,
+  "RSS_KiB": 27604
+}

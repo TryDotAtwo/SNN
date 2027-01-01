@@ -1,0 +1,168 @@
+{
+  "scope": "actual complete source witnessed relative displacement derivative incl all misses, strongest certified derivative and same-offset controls exact all-use shared-rate fit, fixed strongest uniform span donor, finite fits not global optimizer; no heldout or correctness",
+  "packet_sha256": "c8c1e3cddfeca0a13f1d63d16a77e91fdfdc6133979feb0cb0da6954f80d9605",
+  "controls": {
+    "linked": {
+      "witnesses": 2536,
+      "positive_lower": 1421,
+      "open_upper": 1421,
+      "all_rate_raw_upper": 6708.878307838205,
+      "best_direction": {
+        "offset": 8,
+        "derivative": [
+          4472.58553854334,
+          4472.585538558804
+        ],
+        "raw_upper": 6708.878307838205,
+        "hit_pairs": 310
+      }
+    },
+    "detached": {
+      "witnesses": 3433,
+      "positive_lower": 2059,
+      "open_upper": 2059,
+      "all_rate_raw_upper": 578.8381672325195,
+      "best_direction": {
+        "offset": -419,
+        "derivative": [
+          385.89211148828394,
+          385.8921114883463
+        ],
+        "raw_upper": 578.8381672325195,
+        "hit_pairs": 853
+      }
+    },
+    "detached_active": {
+      "witnesses": 3433,
+      "positive_lower": 2059,
+      "open_upper": 2059,
+      "all_rate_raw_upper": 578.4536838352351,
+      "best_direction": {
+        "offset": -419,
+        "derivative": [
+          385.6357892234278,
+          385.63578922349006
+        ],
+        "raw_upper": 578.4536838352351,
+        "hit_pairs": 852
+      }
+    }
+  },
+  "fit": [
+    {
+      "mode": "linked",
+      "offset": 8,
+      "rate": [
+        17,
+        75
+      ],
+      "raw_gain": [
+        326.44608175754547,
+        326.448038816452
+      ],
+      "paid_gain": [
+        254.44608175754547,
+        254.44803881645203
+      ],
+      "fee_bits": 72,
+      "all_rate_raw_upper": 326.84966892004013,
+      "active_paid_upper": 254.84966892004013,
+      "finite_offers": 9,
+      "endpoint_resolved": true
+    },
+    {
+      "mode": "detached",
+      "offset": -419,
+      "rate": [
+        1,
+        1
+      ],
+      "raw_gain": [
+        389.94121009111404,
+        389.94316840171814
+      ],
+      "paid_gain": [
+        309.94121009111404,
+        309.94316840171814
+      ],
+      "fee_bits": 80,
+      "all_rate_raw_upper": 389.94316840171814,
+      "active_paid_upper": 309.94316840171814,
+      "finite_offers": 2,
+      "endpoint_resolved": true
+    },
+    {
+      "mode": "detached_active",
+      "offset": -419,
+      "rate": [
+        1,
+        1
+      ],
+      "raw_gain": [
+        389.61200416088104,
+        389.6139606833458
+      ],
+      "paid_gain": [
+        309.61200416088104,
+        309.6139606833458
+      ],
+      "fee_bits": 80,
+      "all_rate_raw_upper": 389.6139606833458,
+      "active_paid_upper": 309.6139606833458,
+      "finite_offers": 2,
+      "endpoint_resolved": true
+    },
+    {
+      "mode": "detached",
+      "offset": 8,
+      "rate": [
+        0,
+        1
+      ],
+      "raw_gain": [
+        0.0,
+        0.0
+      ],
+      "paid_gain": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0,
+      "all_rate_raw_upper": 0.0,
+      "active_paid_upper": -72.0,
+      "finite_offers": 2,
+      "endpoint_resolved": true
+    },
+    {
+      "mode": "detached_active",
+      "offset": 8,
+      "rate": [
+        0,
+        1
+      ],
+      "raw_gain": [
+        0.0,
+        0.0
+      ],
+      "paid_gain": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0,
+      "all_rate_raw_upper": 0.0,
+      "active_paid_upper": -72.0,
+      "finite_offers": 2,
+      "endpoint_resolved": true
+    }
+  ],
+  "complete_acquire": true,
+  "receipt": {
+    "work": 16871229,
+    "peak_named_cells": 41849,
+    "live": 0
+  },
+  "limb_cap": 14912,
+  "prior_limb_refused": 1024,
+  "seconds": 2.918849175000105,
+  "RSS_KiB": 31332
+}

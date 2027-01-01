@@ -1,0 +1,90 @@
+{
+  "scope": "actual raw causal shared per-context read-gate operation learned on full fresh TRAIN, unit local empirical cache vs old PPM, strong matched global symbol gate, fixed proper uniform substring donor output unchanged, sparse CP no persistent local state",
+  "events": 785282,
+  "eligible_events": 764763,
+  "context_cells": 75511,
+  "complete": true,
+  "reason": null,
+  "stats": {
+    "cells": 75511,
+    "fit_cells": 389,
+    "positive_cells": 107,
+    "oracle_pruned": 75122
+  },
+  "global_control": [
+    {
+      "phase": 0,
+      "events": 709910,
+      "best_gate": [
+        45211,
+        435930
+      ],
+      "raw_gain": [
+        25265.23230600357,
+        25266.287921071053
+      ],
+      "shared_rate_raw_upper": 25266.31105417013,
+      "active": true
+    },
+    {
+      "phase": 1,
+      "events": 54853,
+      "best_gate": [
+        19363,
+        52875
+      ],
+      "raw_gain": [
+        6969.464372694492,
+        6969.560514450073
+      ],
+      "shared_rate_raw_upper": 6969.779630303383,
+      "active": true
+    }
+  ],
+  "global_cp_bytes": 25,
+  "global_raw_gain": [
+    32234.696678698063,
+    32235.848435521126
+  ],
+  "global_paid": [
+    32034.696678698063,
+    32035.848435521126
+  ],
+  "selected_overrides": 107,
+  "cp_bytes": 916,
+  "raw_gain": [
+    52562.02111262083,
+    52564.109476447105
+  ],
+  "paid": [
+    45234.02111262083,
+    45236.109476447105
+  ],
+  "incremental_paid_vs_global": [
+    13199.324433922768,
+    13200.26104092598
+  ],
+  "best_cell": {
+    "events": 2693,
+    "phase": 1,
+    "address_bytes": 0,
+    "gate": [
+      0,
+      1
+    ],
+    "raw_vs_default": [
+      1367.918838083744,
+      1367.9246749281883
+    ],
+    "paid": [
+      1335.918838083744,
+      1335.9246749281883
+    ]
+  },
+  "max_gate_num_bits": 11,
+  "max_gate_den_bits": 16,
+  "actual_max_local_row_count": 2151,
+  "actual_max_local_distinct": 100,
+  "seconds": 236.04211594700064,
+  "RSS_KiB": 392352
+}

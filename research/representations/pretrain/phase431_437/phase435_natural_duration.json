@@ -1,0 +1,51 @@
+{
+  "scope": "actual natural TRAIN uniform-start geometric donor response MAP guard and two source-derived proper duration codecs, old reserve unchanged; exact whole response gains, no query-conditioned reasoning or independent quality",
+  "frames": 1000,
+  "empty_unique_MAP_certified": 1000,
+  "minimum_empty_vs_all_nonempty_margin": 0.0388889784689399,
+  "actual_duration_distinct": 96,
+  "observed_min_length": 1,
+  "observed_max_length": 144,
+  "raw_hit_positions": 1305,
+  "terminal_hit_positions": 2,
+  "variants": [
+    {
+      "mode": "minimum_shift_geometric",
+      "duration_wire_bytes": 11,
+      "rate": [
+        0,
+        1
+      ],
+      "raw_gain": [
+        0.0,
+        0.0
+      ],
+      "paid_gain": [
+        0.0,
+        0.0
+      ],
+      "code_bytes": 0,
+      "all_rate_raw_upper": 73.81570553779602
+    },
+    {
+      "mode": "empirical_duration",
+      "duration_wire_bytes": 203,
+      "rate": [
+        0,
+        1
+      ],
+      "raw_gain": [
+        0.0,
+        0.0
+      ],
+      "paid_gain": [
+        0.0,
+        0.0
+      ],
+      "code_bytes": 0,
+      "all_rate_raw_upper": 329.398376762867
+    }
+  ],
+  "seconds": 0.7921299330000693,
+  "RSS_KiB": 27592
+}
