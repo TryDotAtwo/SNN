@@ -1,0 +1,726 @@
+{
+  "phase135_context_fit": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "tree_nodes": 3228,
+    "context_calls": 2189,
+    "materialized": 1,
+    "fit_seconds": 0.30075030800071545,
+    "results": [
+      {
+        "route": "direct",
+        "status": "neutral/off proposal",
+        "rules": 0
+      },
+      {
+        "route": "optimistic_shared",
+        "status": "actual decoded policy source geometry and full directed positive forest",
+        "rules": 3,
+        "ops": 3,
+        "active_nonzero_calls": 301,
+        "extra_bytes": 140,
+        "cp_bytes": 231150,
+        "cp_sha256": "44c98225e042cc3b3ed1a9987042aeb8e4f6ed2f19a89b1cf40357abbdd8322f",
+        "neutral_jensen_lower": 4414383453402,
+        "neutral_jensen_upper": 4414383464054,
+        "raw_lower": 5328876867459,
+        "raw_upper": 5328876886547,
+        "paid_lower": -33154030104701,
+        "paid_upper": -33154030085613,
+        "detached_raw_lower": 5330727031570,
+        "detached_raw_upper": 5330727045746,
+        "detached_paid_lower": -33152179940590,
+        "detached_paid_upper": -33152179926414,
+        "score_seconds": 0.8339816810039338
+      }
+    ],
+    "best": {
+      "route": "optimistic_shared",
+      "status": "actual decoded policy source geometry and full directed positive forest",
+      "rules": 3,
+      "ops": 3,
+      "active_nonzero_calls": 301,
+      "extra_bytes": 140,
+      "cp_bytes": 231150,
+      "cp_sha256": "44c98225e042cc3b3ed1a9987042aeb8e4f6ed2f19a89b1cf40357abbdd8322f",
+      "neutral_jensen_lower": 4414383453402,
+      "neutral_jensen_upper": 4414383464054,
+      "raw_lower": 5328876867459,
+      "raw_upper": 5328876886547,
+      "paid_lower": -33154030104701,
+      "paid_upper": -33154030085613,
+      "detached_raw_lower": 5330727031570,
+      "detached_raw_upper": 5330727045746,
+      "detached_paid_lower": -33152179940590,
+      "detached_paid_upper": -33152179926414,
+      "score_seconds": 0.8339816810039338
+    },
+    "accepted": false,
+    "full_seconds": 3.0050560910021886,
+    "peak_rss_kib": 176064
+  },
+  "phase135_context_tree": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "scope": {
+      "original_roles": 2683,
+      "original_calls": 2202,
+      "retained_roles": 2594,
+      "retained_calls": 2189,
+      "retained_components": 405,
+      "omitted_informative": 76,
+      "additional_required_counterparts": 0
+    },
+    "tree": {
+      "nodes": 3228,
+      "leaves": 2189,
+      "branch_nodes": 1039,
+      "multi_occurrence_leaves": 0,
+      "equivalent_full_prefix_occurrences": 0,
+      "max_minimum_literal_depth": 108,
+      "max_common_depth": 108,
+      "terminal_leaves": 0,
+      "max_branch_children": 51,
+      "observed_occurrences": 2189,
+      "scope": "actual finite observed suffix partitions; same-support longer literals and unobserved histories remain unresolved"
+    },
+    "source_tree_seconds": 0.018354932995862328,
+    "named_work": 33416,
+    "peak_named_records": 8757,
+    "full_seconds": 0.806738832994597,
+    "peak_rss_kib": 44108
+  },
+  "phase135_role_joint_upper": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "incumbent_lower_ticks": 25539363093185,
+    "incumbent_upper_ticks": 25539371829051,
+    "status": "complete",
+    "bound": {
+      "raw_upper_ticks": 29095679460635,
+      "rows": 2,
+      "components": 405,
+      "coefficient_count": 23014,
+      "max_component_degree": 46,
+      "max_component_coefficients": 1463,
+      "original_roles": 2683,
+      "original_calls": 2202,
+      "retained_roles": 2594,
+      "retained_calls": 2189,
+      "retained_components": 405,
+      "omitted_informative": 76,
+      "additional_required_counterparts": 0,
+      "min_nonzero_fee_ticks": 11269994184704,
+      "paid_upper_ticks": 17825685275931,
+      "strictly_below_incumbent_lower": true,
+      "not_excluded_by_incumbent_upper": false
+    },
+    "full_seconds": 1.7656454509997275,
+    "peak_rss_kib": 180576
+  },
+  "phase135_role_support": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "scope": {
+      "original_roles": 2683,
+      "original_calls": 2202,
+      "retained_roles": 2594,
+      "retained_calls": 2189,
+      "retained_components": 405,
+      "omitted_informative": 76,
+      "additional_required_counterparts": 0
+    },
+    "projection": {
+      "roles": 2594,
+      "forced_roles": 890,
+      "nontrivial_support_roles": 1704,
+      "conditional_factor_arity": {
+        "2": 1080,
+        "1": 713,
+        "0": 396
+      },
+      "root_factor_arity": {
+        "1": 293,
+        "0": 112
+      },
+      "stochastic_components": 624,
+      "max_stochastic_component": 24,
+      "original_offline_peak_live_roles": 1,
+      "projected_offline_peak_live_stochastic_roles": 1,
+      "scope": "actual observed-source support geometry; fixed-state values still stored when needed; no runtime or unseen-future memory claim",
+      "neutral_roles": 9,
+      "ambiguous_informative_roles": 1695
+    },
+    "full_seconds": 0.6871337390039116,
+    "peak_rss_kib": 178036
+  },
+  "phase136_inverse_bound": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "incumbent_lower_ticks": 25539363093185,
+    "incumbent_upper_ticks": 25539371829051,
+    "status": "complete",
+    "bound": {
+      "raw_upper_ticks": 27969182942860,
+      "rows": 2,
+      "components": 470,
+      "coefficient_count": 15886,
+      "max_component_degree": 35,
+      "max_component_coefficients": 734,
+      "original_roles": 2683,
+      "original_calls": 1953,
+      "retained_roles": 2417,
+      "retained_calls": 1947,
+      "retained_components": 470,
+      "omitted_informative": 244,
+      "additional_required_counterparts": 0,
+      "min_nonzero_fee_ticks": 11819749998592,
+      "paid_upper_ticks": 16149432944268,
+      "strictly_below_incumbent_lower": true,
+      "not_excluded_by_incumbent_upper": false
+    },
+    "full_seconds": 1.642111023000325,
+    "peak_rss_kib": 161224
+  },
+  "phase136_inverse_source": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "status": "first inverse source plan; others deferred",
+    "offers": [
+      {
+        "roles": 2683,
+        "calls": 1953,
+        "upper_ticks": 38125733936379,
+        "fee": 44,
+        "new_support_complete": true,
+        "required_queries": 2417,
+        "additional_queries": 0
+      }
+    ],
+    "full_seconds": 4.335747492004884,
+    "peak_rss_kib": 400532
+  },
+  "phase137_broad_partition": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "full_seconds": 7.304135986996698,
+    "peak_rss_kib": 171464
+  },
+  "phase137_broad_mass": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "query_events": 10914845,
+    "query_docs": 629,
+    "prepare_seconds": 0.0005529490008484572,
+    "full_seconds": 55.81504757399671,
+    "peak_rss_kib": 658436,
+    "scope": "actual complete OLD DGR uniform source-born set mass, no duplicate old target packet or full alphabet rows"
+  },
+  "phase137_broad_means": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "profile": {
+      "rows": 10914845,
+      "forced": 1423800,
+      "positive": 5724695,
+      "negative": 5190150,
+      "lower_zero": 0,
+      "wide": 0
+    },
+    "row_counts": {
+      "calls": 10913587,
+      "docs": 629,
+      "roles": 10914216,
+      "celllo": [
+        12890302363840164826096276028,
+        12885495534534310465027041493,
+        12885165273917825145304655877,
+        12876994283085229419331208491
+      ],
+      "cellhi": [
+        12890302364492630736986326315,
+        12885495535186841235195308037,
+        12885165274569647218190313685,
+        12876994283737116351495082556
+      ],
+      "count_denominator": 4722366482869645213696,
+      "mu_sum_ticks": [
+        99909148576573,
+        99909158067618
+      ],
+      "pair_sum_ticks": [
+        -841040470822589287043028,
+        -841040292548093167467385
+      ]
+    },
+    "prepare_seconds": 0.626932585000759,
+    "count_seconds": 0.3030411959916819,
+    "full_seconds": 1.9726771139976336,
+    "peak_rss_kib": 554256,
+    "scope": "exact directed broad binary set mean grid, all actual BRC1 causal role calls with first raw byte skipped and first role fair; no old replay"
+  },
+  "phase137_broad_context_counts": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "full_seconds": 1.025963462991058,
+    "peak_rss_kib": 276940,
+    "scope": "actual causal prebyte FNG leaf broad neutral expected joint rows, no old replay, exact complete pool recovers prior full counts"
+  },
+  "phase137_broad_context_fit": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "all_contexts": 24285,
+    "calls": 10913587,
+    "fit_stats": {
+      "fit_context_nodes": 541,
+      "duplicate_empty_literal_deferred": 1,
+      "context_surrogate_priority_deferred": 23743
+    },
+    "outcomes": [
+      {
+        "route": "direct",
+        "status": "actual canonical BRC1 context proposal; full score pending",
+        "rules": 1,
+        "operations": 1,
+        "selected_source_contexts": 1,
+        "cp_bytes": 231109,
+        "cp_sha256": "89c6c4486a0cd7de81b0109b6344e90b3c962c8900c9428e72d3a45ed696b9ec",
+        "extra_bytes": 99,
+        "neutral_jensen_lower_ticks": 13879069213697,
+        "neutral_jensen_upper_ticks": 13879070176855,
+        "neutral_jensen_paid_lower_ticks": -13333843573759
+      },
+      {
+        "route": "optimistic_shared",
+        "status": "actual canonical BRC1 context proposal; full score pending",
+        "rules": 120,
+        "operations": 112,
+        "selected_source_contexts": 120,
+        "cp_bytes": 234877,
+        "cp_sha256": "cdd877f298002c2b813bc0bfac30a3dcbbe187e55f4c5f73ce12845acc69978c",
+        "extra_bytes": 3867,
+        "neutral_jensen_lower_ticks": 186667491387482,
+        "neutral_jensen_upper_ticks": 186667507901099,
+        "neutral_jensen_paid_lower_ticks": -876285374764966
+      }
+    ],
+    "materialized": 2,
+    "full_seconds": 1.4334933089994593,
+    "peak_rss_kib": 86320,
+    "scope": "actual natural old causal suffix-tree data source neutral EM proposal; local code proxies not exclusion, full BRC CP tariff, direct positive causal scoring required; no old replay or heldout"
+  },
+  "phase137_broad_score": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "score": {
+      "complete": true,
+      "scores": [
+        {
+          "raw_lo": 33363936131,
+          "raw_hi": 33363936763,
+          "mode": 0,
+          "cp_bytes": 231103,
+          "fee": 25563645345792,
+          "paid_lo": -25530281409661,
+          "paid_hi": -25530281409029,
+          "candidate": "simple",
+          "sha256": "0c24005ede3635a84d2ffd0a4cd0490ae505ff9075a32edb30041e92604ce51e"
+        },
+        {
+          "raw_lo": 33363018056,
+          "raw_hi": 33363018685,
+          "mode": 1,
+          "cp_bytes": 231103,
+          "fee": 25563645345792,
+          "paid_lo": -25530282327736,
+          "paid_hi": -25530282327107,
+          "candidate": "simple",
+          "sha256": "ebe54cb6923059be67cd3ba2154c705708ba9e686aefa0a4f847c0ea378dcfa1"
+        },
+        {
+          "raw_lo": 17939055500,
+          "raw_hi": 17939056131,
+          "mode": 2,
+          "cp_bytes": 231103,
+          "fee": 25563645345792,
+          "paid_lo": -25545706290292,
+          "paid_hi": -25545706289661,
+          "candidate": "simple",
+          "sha256": "533a69b3bc77a82d7ff84137e9884a580894ed76c9aa9894729b194f425ffe87"
+        },
+        {
+          "raw_lo": 21576979836960,
+          "raw_hi": 21576979837608,
+          "mode": 0,
+          "cp_bytes": 231109,
+          "fee": 27212912787456,
+          "paid_lo": -5635932950496,
+          "paid_hi": -5635932949848,
+          "candidate": "direct",
+          "sha256": "89c6c4486a0cd7de81b0109b6344e90b3c962c8900c9428e72d3a45ed696b9ec"
+        },
+        {
+          "raw_lo": 21576979836959,
+          "raw_hi": 21576979837608,
+          "mode": 1,
+          "cp_bytes": 231109,
+          "fee": 27212912787456,
+          "paid_lo": -5635932950497,
+          "paid_hi": -5635932949848,
+          "candidate": "direct",
+          "sha256": "5a445b78445d20bd7e6cb5a644be7374cc102349e8cdfbcecacd106396f83d13"
+        },
+        {
+          "raw_lo": 22847866996807,
+          "raw_hi": 22847866997455,
+          "mode": 2,
+          "cp_bytes": 231109,
+          "fee": 27212912787456,
+          "paid_lo": -4365045790649,
+          "paid_hi": -4365045790001,
+          "candidate": "direct",
+          "sha256": "000388c97978c8e71daa5de772e74b0086ce4678dd5ffc1b836c67b9607580d0"
+        },
+        {
+          "raw_lo": 262104243088768,
+          "raw_hi": 262104243089403,
+          "mode": 0,
+          "cp_bytes": 234877,
+          "fee": 1062952866152448,
+          "paid_lo": -800848623063680,
+          "paid_hi": -800848623063045,
+          "candidate": "optimistic_shared",
+          "sha256": "cdd877f298002c2b813bc0bfac30a3dcbbe187e55f4c5f73ce12845acc69978c"
+        },
+        {
+          "raw_lo": 262078006682455,
+          "raw_hi": 262078006683091,
+          "mode": 1,
+          "cp_bytes": 234877,
+          "fee": 1062952866152448,
+          "paid_lo": -800874859469993,
+          "paid_hi": -800874859469357,
+          "candidate": "optimistic_shared",
+          "sha256": "b290797d1ed56a78a4b8a417c4cd2e30815964d107dfbbbfe99d313ddbe889d8"
+        },
+        {
+          "raw_lo": 253173083840313,
+          "raw_hi": 253173083840948,
+          "mode": 2,
+          "cp_bytes": 234877,
+          "fee": 1062952866152448,
+          "paid_lo": -809779782312135,
+          "paid_hi": -809779782311500,
+          "candidate": "optimistic_shared",
+          "sha256": "27b97972173eb9cfd16cc780cfb0511062db544c7b130e8fc2d800b85edd4b80"
+        }
+      ],
+      "native": {
+        "requested": 10914845,
+        "events": 10914216,
+        "transitions": 10913587,
+        "docs": 629,
+        "complete": 1,
+        "reason": 0,
+        "named": 1938,
+        "emission_evals": 10914216,
+        "matrix_edges": 392889132,
+        "count_updates": 0,
+        "models": 9,
+        "states": 2,
+        "slots": 0,
+        "count_complete": 1,
+        "reward_updates": 0,
+        "forced_events": 1423171,
+        "max_unforced": 125,
+        "prepare_seconds": 0.000470716,
+        "scan_seconds": 65.268898815,
+        "seconds": 65.269383979
+      },
+      "called": true,
+      "seconds": 65.33602427500591,
+      "old_observer_replays": 0,
+      "bits": 35,
+      "scope": "actual BRC1 decoded chronological role/library equivalence; exact directed old set ledger, no DGR replay",
+      "decoded_routes": 113,
+      "full_seconds": 65.56092340199393
+    },
+    "scope": "actual decoded BRC1 source chain and natural suffix policy bank, same frozen old q packet, all full/detached/hard controls; no accepted gain absent complete score and stronger public odds, no heldout",
+    "full_seconds": 66.87141707999399,
+    "peak_rss_kib": 450320
+  },
+  "phase138_leaf_policy_recode": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "full_seconds": 1.2049766840063967,
+    "scope": "same causal suffix policy on every history, exact same operation channel bank and role clock; only physical old dictionary reference representation changed; reuse verified raw scores, no new source replay"
+  },
+  "phase138_shared_bank": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "contexts": 24285,
+    "source_rates": 683,
+    "materialized": 683,
+    "rules": 177,
+    "active_calls": 67960,
+    "cp_bytes": 231368,
+    "extra_bytes": 358,
+    "cp_sha256": "96cbe09023f671e4ff25d3f6e66a58d4e3004b69db0f03c48911bc3a1a7e8732",
+    "neutral_jensen_lower_ticks": 195951719780288,
+    "neutral_jensen_upper_ticks": 195951722873591,
+    "neutral_jensen_paid_lower_ticks": 97545429094336,
+    "full_seconds": 30.513990502993693,
+    "peak_rss_kib": 400032,
+    "scope": "one shared actual source-derived conditional table dictionary, inherited arbitrary old-leaf contexts; FP DP priority under explicit fixed-width bitpack tariff, exact per-materialized policy counts and canonical complete CP; larger bank/other rates unmet"
+  },
+  "phase138_shared_score": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "score": {
+      "complete": true,
+      "scores": [
+        {
+          "raw_lo": 275724942150140,
+          "raw_hi": 275724942150786,
+          "mode": 0,
+          "cp_bytes": 231368,
+          "fee": 98406290685952,
+          "paid_lo": 177318651464188,
+          "paid_hi": 177318651464834,
+          "cp_sha256": "96cbe09023f671e4ff25d3f6e66a58d4e3004b69db0f03c48911bc3a1a7e8732"
+        },
+        {
+          "raw_lo": 275716055749484,
+          "raw_hi": 275716055750131,
+          "mode": 1,
+          "cp_bytes": 231368,
+          "fee": 98406290685952,
+          "paid_lo": 177309765063532,
+          "paid_hi": 177309765064179,
+          "cp_sha256": "7c3f90382753ee73ade4f4ef5ee22254e2c06d9d93cca534b4f9623c056521ea"
+        },
+        {
+          "raw_lo": 276802003083604,
+          "raw_hi": 276802003084250,
+          "mode": 2,
+          "cp_bytes": 231368,
+          "fee": 98406290685952,
+          "paid_lo": 178395712397652,
+          "paid_hi": 178395712398298,
+          "cp_sha256": "e2503af37b4387a7b9af021586f6346a399e63018ccea3d557c8a3b789a22c26"
+        }
+      ],
+      "native": {
+        "requested": 10914845,
+        "events": 10914216,
+        "transitions": 10913587,
+        "docs": 629,
+        "complete": 1,
+        "reason": 0,
+        "named": 774,
+        "emission_evals": 10914216,
+        "matrix_edges": 130963044,
+        "count_updates": 0,
+        "models": 3,
+        "states": 2,
+        "slots": 0,
+        "count_complete": 1,
+        "reward_updates": 0,
+        "forced_events": 1423171,
+        "max_unforced": 125,
+        "prepare_seconds": 4.2732e-05,
+        "scan_seconds": 24.877712552,
+        "seconds": 24.877798643
+      },
+      "called": true,
+      "seconds": 24.88756628500414,
+      "old_observer_replays": 0,
+      "bits": 35,
+      "scope": "actual BRC1 decoded chronological role/library equivalence; exact directed old set ledger, no DGR replay",
+      "decoded_routes": 2,
+      "full_seconds": 25.623144616998616
+    },
+    "full_seconds": 26.987328606002848,
+    "peak_rss_kib": 460580,
+    "scope": "actual decoded shared BRC leaf-ID policy, full/detached/hard controls on same frozen q; stronger ordinary public odds and independent heldout unresolved"
+  },
+  "phase138_public_odds": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "bits": 35,
+    "calls": 67960,
+    "prior_group_counts": [
+      30092,
+      37868
+    ],
+    "moment_profile": {
+      "events": 67960,
+      "contexts": 2,
+      "precision": 31,
+      "retained_integer_records": 12
+    },
+    "offered_rate_counts": [
+      34,
+      35
+    ],
+    "continuous_moment_raw_upper_ticks": 559693089462892,
+    "control": {
+      "raw": [
+        346903091111342,
+        346903095330080
+      ],
+      "paid": [
+        256743137633710,
+        256743141852448
+      ],
+      "fee": 90159953477632,
+      "calls": 67960,
+      "cp_bytes": 231338
+    },
+    "cp_sha256": "11e2dd8c997f36f0e1192856faf737a188644d4f4db3fbdbb4bb24ee397d3cbf",
+    "cp_bytes": 231338,
+    "extra_bytes": 328,
+    "scope": "same causal active leaf-ID mask and two public prior observed group odds rates, warmup2, exact directed q-grid endpoint raw+physical CP; finite rate proposals, stronger public calibration, no latent state or old replay",
+    "full_seconds": 5.081098156006192,
+    "peak_rss_kib": 476360
+  },
+  "phase139_corrected_broad_means": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_dgr_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+    "corrected_bop_sha256": "11e2dd8c997f36f0e1192856faf737a188644d4f4db3fbdbb4bb24ee397d3cbf",
+    "bits": 35,
+    "complete": true,
+    "active_corrected_rows": 67960,
+    "affected_transitions": 135041,
+    "profile": {
+      "rows": 10914845,
+      "forced": 1418153
+    },
+    "row_counts": {
+      "calls": 10913587,
+      "roles": 10914216,
+      "docs": 629,
+      "celllo": [
+        12835936429429230002665593020,
+        12885318783555343568051908409,
+        12884988522938811057982195588,
+        12931713719453369109289238389
+      ],
+      "cellhi": [
+        12835936430080691289814073205,
+        12885318784208215206757975940,
+        12884988523591068380100308793,
+        12931713720107036782964938940
+      ],
+      "count_denominator": 4722366482869645213696,
+      "mu_sum_ticks": [
+        -693791385552413,
+        -693791376055721
+      ],
+      "pair_sum_ticks": [
+        -664289491498220144537277,
+        -664289314279536897499975
+      ]
+    },
+    "sparse_transform_seconds": 1.929604573000688,
+    "full_seconds": 5.3542046479997225,
+    "peak_rss_kib": 650476,
+    "scope": "exact directed corrected broad neutral means under actual verified BOP1 public old base, sparse overlay, only affected source transitions recomputed, no old observer"
+  }
+}
