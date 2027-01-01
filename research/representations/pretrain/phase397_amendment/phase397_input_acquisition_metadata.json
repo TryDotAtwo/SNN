@@ -1,0 +1,15 @@
+{
+  "scope": "new input-only independent source pairs, no answer/proof access or prior heldout",
+  "generator_commit": "066f73fc70bfaa92ed2476fd3c41b4951ad6e63a",
+  "seed_tag": "NEW_RCR1_RAW_INPUT_VALIDATION_20270101",
+  "candidate_pairs": 1000,
+  "retained_pairs": 1000,
+  "exact_train_overlap": 0,
+  "within_new_duplicates": 0,
+  "raw_bytes": 319339,
+  "input_sha256": "ab5ff9cf62012cb0e147c887b8ec9e5982cba76368455f2372723c8aa3f4e65b",
+  "generator_output_sha256": {
+    "1": "6404c4ea85e7b320129f6807beebf77790554ff8b948574d6d2976ce94d41b4d",
+    "2": "0fd813f077eed1223c79424164b70c0313dfeac6bec494fd09bdcc1b45d35e4d"
+  }
+}

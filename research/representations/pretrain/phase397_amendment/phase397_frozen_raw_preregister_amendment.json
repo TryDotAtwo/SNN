@@ -1,0 +1,74 @@
+{
+  "scope": "Prospective frozen RCR1 input-only independent validation on new generator trials. No answer/proof access; no old frozen data. Same generator distribution h1/h2, 500 each, round-robin exact IDs, exclude EXACT source-query pairs already present in TRAIN or duplicate within new candidate set; report exclusions; no replacements. Every retained pair resets full trained state, permits causal source\u2192query and raw-prefix updates within pair only. Compare existing old JMR, matched direct RDR, context RCR at SAME lambda121/250. Report source/query/whole NLL and exact interval, paired sign counts, extra paid initialization/full incremental state costs separately. No model selection or retuning on this set. Fresh generator seeds distinct from TRAIN, no dedup against unavailable older embargoed sets; report empirical finite-set evidence only.",
+  "generator_commit": "066f73fc70bfaa92ed2476fd3c41b4951ad6e63a",
+  "seed_tag": "NEW_RCR1_RAW_INPUT_VALIDATION_20270101",
+  "seeds": {
+    "1": 1315708515,
+    "2": 1879775696
+  },
+  "argv": [
+    "--model-name",
+    "json",
+    "--model-size",
+    "dummy",
+    "--few-shot-examples",
+    "0",
+    "--ordering",
+    "random",
+    "--ontology",
+    "fictional",
+    "--num-trials",
+    "500",
+    "--repetitions-per-test",
+    "1"
+  ],
+  "hop_cli": [
+    1,
+    2
+  ],
+  "frozen_rcp_sha256": "b677fcf88c552073e466b7f359e5f72ba2e370fd9c5f1da37de1b1f5b29ba527",
+  "frozen_direct_state_sha256": "ae18b07e74f860fa4538a09ee36413f8b808ca1e774f7be40fecd5b076d95fda",
+  "old_cp_sha256": "4931c4f91a7c0d37186c9fbb81ed0cdbab9fc2abee0e6b3d1e7ed78372099b69",
+  "direct_cp_sha256": "729daff20b5a7df829692f12b23869b0d1987656b65e6151ae208c807bd23f44",
+  "context_cp_sha256": "cd04cce2a2c3227ac5d89964570c4618a504e9a627775a6dd80f76a4dd92658c",
+  "frozen_train_sha256": "95ec8ddb6400bdbb4bf16f2a6e4f788a724d7d1e5af29c15c84ab7e2a320d789",
+  "evaluator_sha256": "365b0697b8fbcbcab12f1764c9295e4a4199ede2684935f071783d44b5588a0d",
+  "fixed_outer_gate": [
+    121,
+    250
+  ],
+  "extra_initial_state_bits": {
+    "context_vs_old": 1624,
+    "direct_vs_old": 320,
+    "context_vs_direct": 1304
+  },
+  "publication_parent": "ceefc23f2fe366320646838371a7358406a816f1",
+  "test_generator_started": false,
+  "acquisition_sha256": "a86d9dc2109b35779321560b1ac0c963bb9d83c1d54cee1486bb892dc7be8e56",
+  "seed_derivation": "first 32 bits SHA256(generator_commit:seed_tag:hop:N), tag fixed before any fresh acquisition, independent of checkpoint bytes",
+  "dependencies_sha256": {
+    "recovered_causal_role_grammar.py": "4198f3c9531b2c490934159737e0e0d0faf793ec9928010d32cd5794565cbe6c",
+    "recovered_portable_role_checkpoint.py": "2df27e4a733b7101993ce3884b2b4a2cfa865be410f3a7b991fc96913cd5ae03",
+    "recovered_ppm_reader.py": "2d5371ff8736665443226973fa28e86cdf7339bed9ac0109b5af553157464fe1",
+    "recovered_role_state_codec.py": "978d1026560f1020870bd5f7fad156c9c1df75fa0091cc27f3e0f3b06afdf453",
+    "recovered_source_base.py": "a1a32fe199c1f954f8f436f479309d9deb93e003497b2ac0fdf9101f451416bf",
+    "phase170_ppm_reserve_grammar.py": "b740dd6bcb847bc5861015a69145895a33244ac9bb06f8904042d4ef0db2f0dd",
+    "phase167_adaptive_raw_grammar.py": "08042e3a8984825e8a146a7f9111e2ed41b777262b89712298bd1ebb347a2dc7",
+    "phase165_joint_raw_grammar.py": "fc86545da9eaa8b38b863c1d5ce7147512350e299529c7d3cf2fd8d402669c01",
+    "raw_typed_grammar.py": "ebf8282faac1fb0e5257e7d23c67f63e4ab0118826c0f5631afaaf0de0e57c60",
+    "raw_lexical_odds.py": "5f47ba1762cf62e4b3e84e322b033b153a95923ff98723c4f2d444c189d64732",
+    "pretrain_architecture_raw_tok_20261231.py": "ebc901e432a47b2af46761fd238e42c98f8e9fb9ff48ea1d4a7a45aaf8ef4bec",
+    "raw_typed_core.py": "0d496b10732d5ee322dca5e28de9668eec189220a15cd6c11437e6c2bdb28238",
+    "causal_native_package.py": "3b327effa4cf9462bb236510956228e5cc30a5181b2811fd7245729b95f0c600",
+    "big_factor_log_intervals.py": "47920be1ba1d55d437128aa095c8cd8d8392e4c0603032863a3d76fb9e041032",
+    "certified_log_accumulation.py": "1823314e024dbdcde48f2baf395f68d68ab08b3549dd02c53947af5ad9d74c45"
+  },
+  "wall_limit_seconds": 360,
+  "resource_rule": "Previous complete-source 180 s wall offer, doubled to allow distinct full reset clone per independent pair. Deadline checked before each pair; only complete prefix and no retry to polish partial result. Existing cloud CPU, no paid resource.",
+  "implementation_correction": {
+    "prior_evaluator_sha256": "7b786b10c9d16f4700ee5d2890c02bbdfc192f2785fb5f872f025f34483d7977",
+    "new_evaluator_sha256": "365b0697b8fbcbcab12f1764c9295e4a4199ede2684935f071783d44b5588a0d",
+    "reason": "Python local high endpoint variable u shadowed imported wire uint encoder during model binding before ANY pair scored; rename imported alias only. New input corpus was generated and exact dedup done, no model score/output or candidate selection observed. Frozen model, seeds, input scope, code, protocol and comparisons unchanged.",
+    "input_already_generated_sha256": "ab5ff9cf62012cb0e147c887b8ec9e5982cba76368455f2372723c8aa3f4e65b"
+  }
+}
