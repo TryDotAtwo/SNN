@@ -136,10 +136,15 @@ def summary(tasks):
         out={}
         for policy in ("training","prior","single_both","single","batch_both","batch","any","joint"):
             sel=[u["selected"][policy] for u in rows]
-            out[policy]=dict(quality=counts([r["paired_reference_gain"] if policy=="training" else r["gain"] for r in sel]),
+            out[policy]=dict(quality=counts([r["gain"] for r in sel]),
                     one_median=median(r["one"] for r in sel),batch_median=median(r["batch"] for r in sel),
                     changed_path=sum(r["path"]!=u["selected"]["base"]["path"] for u,r in zip(rows,sel)),
                     served=sum(r["served"] for r in sel))
+            if all("confirmed" in r for r in sel):
+                out[policy].update(confirmed=sum(r["confirmed"] for r in sel),
+                   gains_confirmed=sum(r["confirmed"] and r["gain"]>0 for r in sel),
+                   gains_unconfirmed=sum(not r["confirmed"] and r["gain"]>0 for r in sel),
+                   unchanged=sum(r["name"]==BASE for r in sel))
         out["previous_peers"]=counts([u["peer_gain"] for u in rows])
         out["directions"]={}
         for key in rows[0]["effects"]:
@@ -165,6 +170,28 @@ def tables(d):
     print("SSC",d["tasks"]["ssc"]["peers"])
     print("Primary",d["summary"]["all_twelve"]["single_both"])
 
+def verify_service(task,report):
+    if report["parent"]!=task["revision"] or report["test_n"]!=task["test_n"]:
+        raise ValueError("wrong held-out population")
+    selected=task["selected"]
+    base=selected["base"]
+    t=task["task"]
+    for policy,name in report["picks"].items():
+        r=selected[policy]
+        if r["name"]!=name:raise ValueError("post-hoc selection")
+        which={"single_both":["one"],"batch_both":["batch"]}.get(policy,["one","batch"])
+        if name==BASE:
+            r.update(held={k:dict(identity=True,same_kernel=True,ratio=1.,observed_both=True)
+                 for k in which},confirmed=True)
+            continue
+        m=report["results"][name]
+        if r["served"] and r["loss"]!=m["served_loss"]:raise ValueError("deployed endpoint changed")
+        loss=m["served_loss"]
+        r.update(held={k:m["timing"][k] for k in which},confirmed=all(m["timing"][k]["observed_both"] for k in which),
+                 gain=(base["loss"]-loss)*scale(t),loss=loss,value=value(t,loss),served=True)
+        task["max_served_delta"]=max(task["max_served_delta"],abs(loss-m["test_loss"]))
+    task["held_s"]=report["elapsed_s"]
+
 def main(snapshot,revision,folder,overrides=None):
     changes={} if overrides is None else json.loads(overrides)
     older=src.read(PREVIOUS,"overview",PREVIOUS_CODE)
@@ -172,12 +199,15 @@ def main(snapshot,revision,folder,overrides=None):
     src.BASE="/research/gpu-snn/ensemble/generation5/"
     tasks=src.TASKS+["ssc"]
     codes={"cells_"+t:RUN for t in tasks}
-    codes.update({"cells_anomaly":POOL,"transfer_0":RUN,"transfer_1":RUN,"transfer_2":RUN})
+    held="a5ff8786f8e31e936beccabb5304df10732d14f4"
+    codes.update({"cells_anomaly":POOL,"cells_ssc":held,"transfer_0":held,"transfer_1":held,"transfer_2":held})
+    codes.update({"confirm_"+t:held for t in tasks})
     if set(changes)-set(codes):raise ValueError("unknown override")
     codes.update(changes)
     def one(key):return src.read(snapshot,key,codes[key])
     with ThreadPoolExecutor(len(codes)) as pool:raw=dict(zip(codes,pool.map(one,codes)))
     results={t:collect(raw["cells_"+t],old.get(t)) for t in tasks}
+    for t in tasks:verify_service(results[t],raw["confirm_"+t])
     folds=transfer([v for k,v in raw.items() if k.startswith("transfer_")])
     current=raw["cells_shd"]
     names={BASE,PRIOR,*current["selection"].values()}

@@ -4,7 +4,7 @@ import sys,tempfile,json
 from pathlib import Path
 from threadpoolctl import threadpool_limits
 import numpy as np
-from cells import fit,CellExpert
+from cells import fit,CellExpert,REFERENCE
 from contacts3 import Expert
 from run3 import save
 import tasks3
@@ -12,11 +12,12 @@ import tasks3
 def run(rev,root):
     seed=42
     d,cut=tasks3.load("image",seed)
-    # Only training and validation inputs. Use nontrivial mixing, alternate
-    # reset and gradient so a lost config or frozen tensor affects the service.
+    # Only training and validation inputs. The original mixed explicit-plan
+    # check is archived separately. Here exercise automatic fit and resume.
     n=d["ntrain"];x=d["x"][:n];y=d["y"][:n]
     cfg=dict(fit_count=cut,mask=d["mask"][:n],seed=seed,passes=1)
-    first=fit(x,y,family=d["family"],plans=["post-4-box-direct"],**cfg)
+    first=fit(x,y,family=d["family"],preserve_kernel=True,**cfg)
+    if first.plan!=REFERENCE or len(first.evidence)!=1:raise ValueError("automatic first action")
     probe=x[cut:]
     before=first.predict(probe)
     with tempfile.TemporaryDirectory(dir=root) as private:
@@ -25,7 +26,7 @@ def run(rev,root):
         if (not isinstance(saved,CellExpert) or saved.plan!=first.plan or
                 not np.array_equal(before,saved.predict(probe))):raise ValueError("restore")
         nbytes=path.stat().st_size
-    best=saved.finetune(x,y,**cfg)
+    best=saved.finetune(x,y,preserve_kernel=True,**cfg)
     strict=best.prepare(len(probe),strict=True)
     resident=best.prepare(len(probe))
     ref=best.predict(probe)
@@ -37,10 +38,11 @@ def run(rev,root):
     data=dict(task="cell_api",status="complete",revision=rev,gpu=first.p.gpu.profile["gpu"],
         fit=cut,validation_n=n-cut,first=first.plan.name,winner=best.plan.name,restored=True,
         strict=True,resident=True,checkpoint_bytes=nbytes,selection_s=best.selection_s,
+        initial_decision=first.decision,continuation_decision=best.decision,
         max_abs=float(np.max(np.abs(native-ref))),changed=int((native.argmax(-1)!=ref.argmax(-1)).sum()),
         decisions=int(np.prod(native.shape[:-1])),continuations=[{k:r[k] for k in
         ("method","status","val_loss","steps","best_step","train_s","changed") if k in r} for r in evidence])
-    if not all(r.get("steps",0)>0 for r in evidence[1:]) or len(evidence)!=5:raise ValueError("continuation")
+    if not all(r.get("steps",0)>0 for r in evidence[1:]) or len(evidence)!=2:raise ValueError("continuation")
     save(Path(root)/("cell_api-"+rev+".json"),data)
     print("api",data["winner"],data["changed"],data["max_abs"],nbytes)
 

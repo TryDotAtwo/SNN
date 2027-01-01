@@ -135,12 +135,17 @@ class CellExpert(Expert):
 
 def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
         start=None,metric=None,increment=False,engine=None,wall_s=None,
-        deadline_s=None,remaining=1,history=(),ctc_blank=None,anchored=False):
+        deadline_s=None,remaining=1,history=(),ctc_blank=None,anchored=False,
+        preserve_kernel=False,loss_price_s=None):
     """Fit a classifier or a teacher-forced sequence, validating only on its suffix.
 
     pass a constraint in seconds on serving one item to require a measured
     latency. Calibration uses real validation inputs. history contains costs
-    of equivalent implementations, never quality on test records.
+    of matched fits. Supply no test records. Set preserve_kernel=True
+    to keep the originating law's inference graph. loss_price_s converts
+    one validation-loss unit per remaining request to service seconds.
+    With no measurements start with one prior deployment. Use plans=PLANS
+    to request the entire experiment explicitly.
     """
     began=timed()
     x=np.asarray(x,np.float32);y=np.asarray(y,np.float32)
@@ -168,19 +173,23 @@ def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
         if metric is None:metric=lambda a,b,v:edit_loss(a,b,v,ctc_blank)
     elif anchored:raise ValueError("anchor requires CTC")
     automatic=plans is None
+    decision=None
+    if loss_price_s is not None and (not math.isfinite(loss_price_s) or loss_price_s<0):
+        raise ValueError("finite nonnegative seconds per loss unit")
     if plans is None:
-        if start is None:
-            from cell_policy import candidates
-            plans=candidates(q,deadline_s=deadline_s,remaining=remaining,history=history)
-        else:
-            s=start.plan
-            plans=[s]+[Plan(s.law,s.banks,k,m) for k,m in product(SLOPES,MATRICES)
-                       if (k,m)!=(s.slope,s.matrix)]
+        from cell_policy import recommend
+        plans,decision=recommend(q,deadline_s=deadline_s,remaining=remaining,history=history,
+                            start=start,preserve=preserve_kernel,price_s=loss_price_s,
+                            wall_s=None if wall_s is None else max(0.,wall_s-(timed()-began)))
     plans=tuple(dict.fromkeys(Plan.read(z) for z in plans))
+    origin=REFERENCE if start is None else start.plan
+    if preserve_kernel and any(z.path!=origin.path for z in plans):
+        raise ValueError("different deployed path requested")
     if not plans and start is None:raise ValueError("no training plans")
     free=cp.cuda.runtime.memGetInfo()[0]+cp.get_default_memory_pool().free_bytes()
     # Per expanded channel: input, adjoint, mixed adjoint and optimizer slack.
-    width=max((z.banks for z in plans),default=0)*32
+    active=plans[:len(decision["actions"])] if automatic else plans
+    width=max((z.banks for z in active),default=0)*32
     per=(q.t*(2*2*N+N//8+4*(q.d+32*3+2*width))+4*N*(q.segment+6)+4*P
          +4*q.h*(5*N+2*(N//32)*q.k+4*q.k))
     reserved=12*4*(P+q.encoder.size+q.head.size+3*N+32*width)
@@ -202,10 +211,11 @@ def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
     best=None;ledger=[];times={}
     def consider(expert,row):
         nonlocal best
-        if deadline_s is not None:
+        score=row["val_loss"]
+        if deadline_s is not None or loss_price_s is not None:
             key=expert.plan.path
             if key not in times:
-                stamp=timed();service=expert.prepare(1);a=held[:1]
+                stamp=timed();service=expert.prepare(1,remaining=remaining);a=held[:1]
                 service.predict(a)
                 calls=math.ceil(math.sqrt(len(held)));latencies=[]
                 for _ in range(calls):
@@ -213,10 +223,12 @@ def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
                 times[key]=dict(path=service.path,latency_s=float(np.median(latencies)),
                                 calibration_s=timed()-stamp,calls=calls)
             row["service"]=times[key]
-            if times[key]["latency_s"]>deadline_s:
+            if deadline_s is not None and times[key]["latency_s"]>deadline_s:
                 row["deferred"]="observed latency exceeded constraint"
                 return
-        if best is None or row["val_loss"]<best[0]:best=row["val_loss"],expert
+            if loss_price_s is not None:
+                score=remaining*(times[key]["latency_s"]+loss_price_s*score)
+        if best is None or score<best[0]:best=score,expert
     if start is not None:
         w=start.weights+(start.adapt,start.mix)
         keep=CellExpert(q,w,start.plan)
@@ -224,21 +236,34 @@ def fit(x,y,*,seed,family,fit_count=None,mask=None,passes=None,plans=None,
         ledger.append(dict(method="unchanged",val_loss=loss,best_step=0))
         consider(keep,ledger[-1])
     for i,spec in enumerate(plans):
+        if automatic and i>=len(decision["actions"]) and best is not None:break
+        if deadline_s is not None and spec.path in times and times[spec.path]["latency_s"]>deadline_s:
+            ledger.append(dict(method=spec.name,status="deferred",reason="measured service path"))
+            continue
+        if automatic and spec.banks*32>width:
+            required=reserved+12*4*32*(32*spec.banks-width)+q.batch*(per+8*q.t*(32*spec.banks-width))
+            if required>free:
+                ledger.append(dict(method=spec.name,status="deferred",reason="fallback batch capacity estimate"))
+                continue
         budget=None if wall_s is None else wall_s-(timed()-began)
         if budget is not None and budget<=0:
             ledger.extend(dict(method=z.name,status="deferred",reason="wall budget") for z in plans[i:])
             break
-        model=(CellModel(q,spec,start) if objective is None else SequenceCell(q,spec,objective,start))
+        model=None
         try:
+            model=(CellModel(q,spec,start) if objective is None else SequenceCell(q,spec,objective,start))
             rec,model,w,_=optimize(q,2,score,model=model,seconds=budget)
-        except ArithmeticError:
+        except (ArithmeticError,cp.cuda.memory.OutOfMemoryError) as exc:
             if not automatic:raise
-            ledger.append(dict(method=spec.name,status="nonfinite"))
+            ledger.append(dict(method=spec.name,status=type(exc).__name__))
+            del model
+            cp.get_default_memory_pool().free_all_blocks()
             continue
         rec.update(method=spec.name,**spec.parameters(q));ledger.append(rec)
         consider(CellExpert(q,w,spec),rec)
         del model,w
     if best is None:raise RuntimeError("no expert met the requested constraints")
     best[1].evidence=ledger
+    best[1].decision=decision
     best[1].selection_s=timed()-began
     return best[1]
