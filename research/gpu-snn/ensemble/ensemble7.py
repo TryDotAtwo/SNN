@@ -89,3 +89,50 @@ class Ensemble:
             raise ValueError("upper layout")
         upper.params=params;upper.centre=centre
         return cls(experts,upper,controller,meta["period"],meta["width"],meta["link"],meta["mode"])
+
+def save_checked(model,folder,task,revision,tag,examples,world=None):
+    """Materialize one trained candidate and compare identical service shapes.
+    Use validation records only. Never serialize these records or predictions.
+    """
+    if not re.fullmatch(r"[a-z0-9_]+",tag):raise ValueError("candidate tag")
+    if len(examples)==0:raise ValueError("empty validation packet")
+    path=Path(folder)/f"weights_ensemble_{task}_{tag}-{revision}.zip"
+    model.save(path,task,revision)
+    restored=Ensemble.load(path,model.p.gpu)
+    report=[]
+    for live in ([None] if world is None else [None,world]):
+        for b in dict.fromkeys((1,len(examples))):
+            x=examples[:b,:1] if live else examples[:b]
+            original=model.predict(x,world=live)
+            other=restored.predict(x,world=live)
+            if not np.isfinite(original).all() or not np.array_equal(original,other):
+                raise ArithmeticError(("reload changed served output",b,bool(live)))
+            report.append(dict(batch=b,closed=bool(live),exact=True))
+            restored.cache.clear()
+    return dict(file=path.name,bytes=path.stat().st_size,reload=report)
+
+def verify_public(folder,snapshot,names):
+    """Run on the originating GPU after HF publication, before host release."""
+    import hashlib,urllib.request
+    from engine3 import Engine
+    if not re.fullmatch("[a-f0-9]{40}",snapshot):raise ValueError("HF revision")
+    for name in names:
+        match=re.fullmatch(r"weights_ensemble_([a-z]+)_[a-z0-9_]+-([a-f0-9]{40})\.zip",name)
+        if not match or match[1] not in TASKS:raise ValueError("archive")
+        url=("https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/resolve/"+
+             snapshot+"/research/gpu-snn/ensemble/generation7/"+name)
+        with urllib.request.urlopen(url,timeout=60) as f:data=f.read()
+        path=Path(folder)/name
+        if hashlib.sha256(data).digest()!=hashlib.sha256(path.read_bytes()).digest():
+            raise ValueError("HF bytes differ")
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            meta=json.loads(z.read("manifest.json"))
+        if (meta["task"],meta["revision"])!=match.groups():raise ValueError("provenance")
+        engine=Engine(meta["seed"],"cell_build",study=True)
+        restored=Ensemble.load(io.BytesIO(data),engine)
+        print("RESTORED",name,len(data),len(restored.experts),restored.upper.h,flush=True)
+        del restored,engine
+
+if __name__=="__main__":
+    import sys
+    verify_public(sys.argv[1],sys.argv[2],sys.argv[3:])
