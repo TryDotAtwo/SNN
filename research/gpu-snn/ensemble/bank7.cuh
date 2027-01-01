@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 namespace resident {
 constexpr int bytes7=J*32*(sizeof(uint2)+ADAPTIVE_CURRENT*sizeof(uint4))+AMPLITUDE*A*32*sizeof(unsigned);
-template<bool Cached>
-__global__ void bank(const Job *jobs,const Packed *pool,int width,int link){
+template<bool Cached,bool Split>
+__global__ void bank(const Job *jobs,const Packed *pool,int width,int link,unsigned *saved,int begin,int end,const float *feedback){
     constexpr int Kind=SINGLE_JOB==4?COUNT:BITS;
     constexpr bool bare=false,literal=false,final_state=false,team=false;
     constexpr bool adaptive=ADAPTIVE_CURRENT,use_amplitude=AMPLITUDE;
@@ -40,7 +40,11 @@ __global__ void bank(const Job *jobs,const Packed *pool,int width,int link){
             count=port[link?(u?u-1:width-1):u];
             __syncthreads();
         }
-        return count*j.portal;
+        float current=count*j.portal;
+        if constexpr(Split){
+            if(begin && feedback)current+=feedback[size_t(r)*gridDim.x*width+e];
+        }
+        return current;
     };
 #define PORTAL_CURRENT(bits) inbound(bits)
 #define BANK_PASS 1
@@ -49,9 +53,9 @@ __global__ void bank(const Job *jobs,const Packed *pool,int width,int link){
 #undef PORTAL_CURRENT
 } // namespace resident
 
-extern "C" int plan7(int width,int cached,int *out){
+extern "C" int plan7(int width,int cached,int split,int *out){
     if(width<1 || width>32)return cudaErrorInvalidConfiguration;
-    auto fn=cached?(Entry)bank<true>:(Entry)bank<false>;
+    auto fn=split?(cached?(Entry)bank<true,true>:(Entry)bank<false,true>):(cached?(Entry)bank<true,false>:(Entry)bank<false,false>);
     int bytes=cached?width*bytes7:0,dev,limit,blocks;
     cudaFuncAttributes f{};
     CHECK(cudaGetDevice(&dev));
@@ -67,11 +71,16 @@ extern "C" int plan7(int width,int cached,int *out){
     std::copy_n(v,4,out);
     return 0;
 }
-extern "C" int fire7(Job *jobs,Packed *p,int n,int batch,int width,int link,int cached,cudaStream_t st){
+extern "C" int fire7(Job *jobs,Packed *p,int n,int batch,int width,int link,int cached,unsigned *saved,int begin,int end,const float *feedback,cudaStream_t st){
     if(width<1 || width>32 || n%width || batch<1 || batch>65535)return cudaErrorInvalidConfiguration;
     dim3 grid(n/width,batch);
-    if(cached)bank<true><<<grid,width*32,width*bytes7,st>>>(jobs,p,width,link);
-    else bank<false><<<grid,width*32,0,st>>>(jobs,p,width,link);
+#define CALL7(cache,split) bank<cache,split><<<grid,width*32,(cache?width*bytes7:0),st>>>(jobs,p,width,link,saved,begin,end,feedback)
+    if(saved){
+        if(cached)CALL7(true,true);else CALL7(false,true);
+    }else{
+        if(cached)CALL7(true,false);else CALL7(false,false);
+    }
+#undef CALL7
     return cudaGetLastError();
 }
 extern "C" int job_bytes7(){return sizeof(Job);}

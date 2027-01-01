@@ -16,7 +16,7 @@ class Bank:
     Output axes are warp, record, response time, output coordinate.
     Open input only. Never supply ground truth to simulate a closed roll-out.
     """
-    def __init__(self,experts,batch,width=1,link=False):
+    def __init__(self,experts,batch,width=1,link=False,*,split=False):
         self.experts=list(experts)
         e=self.experts[0];p=e.p
         n=self.n=len(self.experts)
@@ -32,11 +32,11 @@ class Bank:
         lib,self.profile=build(e.weights[3],e.weights[4],adaptive=slow,banks=banks,rule=rule,
                                only=self.kind,vector=slow,bank=True)
         self.lib=lib
-        lib.plan7.argtypes=[I,I,V]
-        lib.fire7.argtypes=[V,V,I,I,I,I,I,V]
+        lib.plan7.argtypes=[I,I,I,V]
+        lib.fire7.argtypes=[V,V,I,I,I,I,I,V,I,I,V,V]
         rec=(I*4)()
         for cached in (1,0):
-            rc=lib.plan7(width,cached,ct.byref(rec))
+            rc=lib.plan7(width,cached,int(split),ct.byref(rec))
             if not rc:break
             if rc!=9:check(rc)
         check(rc)
@@ -45,6 +45,7 @@ class Bank:
         self.profile.update(width=width,cached=cached,warps_per_sm=width*rec[0])
         if self.profile["local"]:self.profile["inspect_spills"]=True
         self.pool=cp.empty((n,lib.size_res()),cp.uint8)
+        self.saved=cp.empty((n,batch,2+int(slow)+int(p.end),N//2),cp.uint32) if split else None
         self.raw=cp.empty((batch,p.t,p.d),F)
         self.drive=cp.empty((n,batch*p.t,32),F)
         self.inputs=cp.empty((n,batch*p.t,32*banks),F) if banks else self.drive
@@ -83,9 +84,15 @@ class Bank:
         cp.tanh(self.drive,out=self.drive)
         if self.mix is not None:cp.matmul(self.drive,self.mix,out=self.inputs)
 
-    def run(self):
+    def run(self,begin=0,end=None,feedback=None):
+        if end is None:end=self.p.t
+        if not 0<=begin<end<=self.p.t:raise ValueError("invalid segment")
+        if self.saved is None and (begin or end!=self.p.t or feedback is not None):
+            raise ValueError("enable split")
+        if feedback is not None and (feedback.shape!=(self.batch,self.n) or feedback.dtype!=F):
+            raise ValueError("feedback buffer")
         check(self.lib.fire7(ptr(self.jobs),ptr(self.pool),self.n,self.batch,self.width,
-                             int(self.link),self.cached,cp.cuda.get_current_stream().ptr))
+                             int(self.link),self.cached,ptr(self.saved),begin,end,ptr(feedback),cp.cuda.get_current_stream().ptr))
 
     def __call__(self,x):
         if x.shape!=self.raw.shape:raise ValueError("input layout")

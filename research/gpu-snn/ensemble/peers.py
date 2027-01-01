@@ -35,7 +35,7 @@ def module():
                         options=("-std=c++17",),name_expressions=symbols)
 
 class Peer:
-    def __init__(self,p,kind):
+    def __init__(self,p,kind,*,hidden=None):
         if kind not in NAMES:raise ValueError(kind)
         self.rec=r=kind.startswith("R")
         self.adapt=a="ad" in kind
@@ -45,7 +45,9 @@ class Peer:
         device=cp.cuda.runtime.getDeviceProperties(cp.cuda.Device().id)
         self.lanes=device["warpSize"]
         self.maximum=min(f.attributes["max_threads_per_block"] for f in (self.fwd,self.rev,self.closed))
-        self.h=h=width(p,r,a,self.maximum)
+        if hidden is not None and (not r or not 1<=hidden<=self.maximum//self.lanes*self.lanes):
+            raise ValueError("recurrent CTA width")
+        self.h=h=width(p,r,a,self.maximum) if hidden is None else hidden
         if 4*(4*h+p.k)+16>device["sharedMemPerBlock"]:raise ValueError("closed-loop head exceeds shared memory")
         self.lo,self.hi=cp.asarray(BOUNDS[:,:,None])
         rng=np.random.default_rng(p.seed)

@@ -37,8 +37,30 @@
         initial=j.x[r*32+l];
 #endif
     }
+#if BANK_PASS
+    if constexpr(Split){
+        if(begin){
+            constexpr int planes=2+ADAPTIVE_CURRENT+(Kind==COUNT);
+            unsigned *base=saved+((size_t(e)*j.batch+r)*planes*J*32)+l;
+            #pragma unroll
+            for(int h=0;h<J;h++){
+                v[h]=unpack_half2(base[(0)*J*32+h*32]);
+                sp[h]=unpack_half2(base[(1)*J*32+h*32]);
+#if ADAPTIVE_CURRENT
+                slow[h]=unpack_half2(base[(2)*J*32+h*32]);
+#endif
+                if constexpr(Kind==COUNT)count[h]=base[(2+ADAPTIVE_CURRENT)*J*32+h*32];
+            }
+        }
+    }
+#endif
+#if BANK_PASS
+    int start_tick=Split?begin:0,stop_tick=Split?end:j.ticks;
+#else
+    int start_tick=0,stop_tick=j.ticks;
+#endif
     #pragma unroll 1
-    for(int t=0;t<j.ticks;++t){
+    for(int t=start_tick;t<stop_tick;++t){
         unsigned lo=0,hi=0;
         if(!team || threadIdx.x<32){
         P drive=__float2half2_rn(0.f);
@@ -166,6 +188,23 @@
         }
         if constexpr(team)initial=parallel_token(j,r,t,&votes,lo,hi);
     }
+#if BANK_PASS
+    if constexpr(Split){
+        if(end<j.ticks){
+            constexpr int planes=2+ADAPTIVE_CURRENT+(Kind==COUNT);
+            unsigned *base=saved+((size_t(e)*j.batch+r)*planes*J*32)+l;
+            #pragma unroll
+            for(int h=0;h<J;h++){
+                base[(0)*J*32+h*32]=pack_half2(v[h]);
+                base[(1)*J*32+h*32]=pack_half2(sp[h]);
+#if ADAPTIVE_CURRENT
+                base[(2)*J*32+h*32]=pack_half2(slow[h]);
+#endif
+                if constexpr(Kind==COUNT)base[(2+ADAPTIVE_CURRENT)*J*32+h*32]=count[h];
+            }
+        }
+    }
+#endif
     if constexpr(final_state || Kind==COUNT){
         #pragma unroll
         for(int h=0;h<J;++h){

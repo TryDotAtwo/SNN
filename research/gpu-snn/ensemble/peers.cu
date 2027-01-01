@@ -5,7 +5,11 @@
 // vector of binary presynaptic events inside a CTA for each record.
 template<bool Rec, bool Adapt>
 __global__ void unroll(const float* x,const float* par,const float* recurrent,
-                       float* us,float* ws,float* zs,int B,int T,int H,int record){
+                       float* us,float* ws,float* zs,int B,int T,int H,int record
+#ifdef CONTINUE_UPPER
+                       ,float *state,int resume
+#endif
+                       ){
     extern __shared__ float prev[];
     int i=blockIdx.x*blockDim.x+threadIdx.x;
     int b=Rec?blockIdx.x:i/H;
@@ -15,6 +19,12 @@ __global__ void unroll(const float* x,const float* par,const float* recurrent,
     float alpha=valid?par[h]:0.f, beta=(Adapt && valid)?par[H+h]:0.f;
     float a=(Adapt && valid)?par[2*H+h]:0.f, q=(Adapt && valid)?par[3*H+h]:0.f;
     float u=0.f,w=0.f,s=0.f,count=0.f;
+#ifdef CONTINUE_UPPER
+    long long base=(long long)b*4*H+h;
+    if(valid && resume){
+        u=state[base];w=state[base+H];s=state[base+2*H];count=state[base+3*H];
+    }
+#endif
     for(int t=0;t<T;++t){
         if(Rec){
             if(t)__syncthreads();
@@ -41,6 +51,11 @@ __global__ void unroll(const float* x,const float* par,const float* recurrent,
             else zs[idx]=s;
         }
     }
+#ifdef CONTINUE_UPPER
+    if(valid){
+        state[base]=u;state[base+H]=w;state[base+2*H]=s;state[base+3*H]=count;
+    }
+#endif
     if(valid && record<0)zs[b*H+h]=count*rsqrtf(float(T));
 }
 
