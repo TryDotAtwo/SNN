@@ -1,0 +1,36 @@
+{
+  "scope": "actual input-only lossless dictionary-selected raw delimiter, proper nonempty block-aligned donor and actual raw segment duration, complete source all-use mixture with actual strongest RNS3 raw pointer+STOP baseline; no answer offsets, no test/correctness",
+  "input_raw_bytes": 763763,
+  "admitted_delimiters": 184,
+  "chosen_delimiter_occurrences": 118539,
+  "selected_input_dictionary_code": 427761,
+  "input_blocks": 120539,
+  "dictionary_distinct": 25473,
+  "raw_input_byte_code": 763763,
+  "frames": 1000,
+  "total_nonempty_prior_starts": 120483,
+  "aligned_target_frames": 572,
+  "aligned_hit_positions": 713,
+  "source_fragment_count": 2984,
+  "fragment_stop": [
+    125,
+    373
+  ],
+  "rate": [
+    1,
+    2
+  ],
+  "raw_gain": [
+    1589.3117336034775,
+    1589.3141118884087
+  ],
+  "paid_gain": [
+    1501.3117336034775,
+    1501.3141118884087
+  ],
+  "cp_bytes": 10,
+  "all_rate_raw_upper": 1593.1315869092941,
+  "accepted": true,
+  "seconds": 20.765388352001537,
+  "RSS_KiB": 42840
+}

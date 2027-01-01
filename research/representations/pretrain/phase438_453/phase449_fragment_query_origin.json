@@ -1,0 +1,36 @@
+{
+  "scope": "actual natural TRAIN raw query fragment-origin proper copy, full exact JLG first delimiter/STOP law and same actual conditional terminator; no semantic labels, offsets, response input or test",
+  "frames": 1000,
+  "actual_fragment_events": 9221,
+  "matched_fragment_events": 4719,
+  "physical_prior_fragment_hits": 15657,
+  "old_query_NLL": [
+    101216.17911368608,
+    101216.28919821978
+  ],
+  "old_query_rate_max": [
+    19363,
+    52875
+  ],
+  "old_query_uniform_STOP_floor": [
+    268096,
+    23202819
+  ],
+  "rate": [
+    1966,
+    9221
+  ],
+  "raw_gain": [
+    5423.561159431934,
+    5423.577667832375
+  ],
+  "paid_gain": [
+    5351.561159431934,
+    5351.577667832375
+  ],
+  "cp_bytes": 8,
+  "all_rate_raw_upper": 5424.055765092373,
+  "accepted": true,
+  "seconds": 35.24410696599989,
+  "RSS_KiB": 416228
+}

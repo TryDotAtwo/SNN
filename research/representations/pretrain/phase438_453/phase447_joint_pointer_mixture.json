@@ -1,0 +1,91 @@
+{
+  "scope": "complete actual all witnessed linked+detached proper shift simplex, same frozen fragment STOP and strongest raw-pointer baseline, finite paid column exchange offers and all-rate continuous U; source only, no correctness or heldout",
+  "frames": 1000,
+  "columns": 913,
+  "linked": 404,
+  "detached": 508,
+  "matrix_bits": 44,
+  "source_packet_sha256": "401b9c53426283e6a1ad434650f38d100e5be6cf5b845d1e2a1acca8dff469dc",
+  "old_checkpoint_sha256": "a84876e422bc9f40539bd54b2b2dc9e2a6bb3060f88a260e206ba8a843c1b770",
+  "detached_control": {
+    "rows": [
+      {
+        "kind": 2,
+        "offset": -64,
+        "ticket": 1
+      }
+    ],
+    "cp_bytes": 14,
+    "fee_bits": 120,
+    "raw_gain": [
+      206.31708186864853,
+      206.3181675672531
+    ],
+    "paid_gain": [
+      86.31708186864853,
+      86.31816756725311
+    ],
+    "all_rate_raw_upper": 245.6298130750656,
+    "active_paid_upper": 125.62981307506561,
+    "rounds": 2,
+    "structural_points": 5,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains"
+  },
+  "joint": {
+    "rows": [
+      {
+        "kind": 1,
+        "offset": -9,
+        "ticket": 15
+      },
+      {
+        "kind": 1,
+        "offset": -3,
+        "ticket": 16
+      },
+      {
+        "kind": 1,
+        "offset": -2,
+        "ticket": 17
+      },
+      {
+        "kind": 1,
+        "offset": -1,
+        "ticket": 12
+      },
+      {
+        "kind": 1,
+        "offset": 2,
+        "ticket": 22
+      },
+      {
+        "kind": 2,
+        "offset": -64,
+        "ticket": 48
+      }
+    ],
+    "cp_bytes": 33,
+    "fee_bits": 272,
+    "raw_gain": [
+      466.9148139357567,
+      466.9159573316574
+    ],
+    "paid_gain": [
+      194.91481393575668,
+      194.9159573316574
+    ],
+    "all_rate_raw_upper": 1331.76373565197,
+    "active_paid_upper": 1211.76373565197,
+    "rounds": 6,
+    "structural_points": 82,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains"
+  },
+  "strict_query_gain_certified": true,
+  "seconds": 3.833701296998697,
+  "RSS_KiB": 42504,
+  "receipt": {
+    "work": 13579842,
+    "peak_named_cells": 1870048,
+    "live": 1827000
+  }
+}

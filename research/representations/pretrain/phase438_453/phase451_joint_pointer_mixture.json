@@ -1,0 +1,86 @@
+{
+  "scope": "complete actual all witnessed linked+detached proper shift simplex, same frozen fragment STOP and strongest raw-pointer baseline, finite paid column exchange offers and all-rate continuous U; source only, no correctness or heldout",
+  "frames": 1000,
+  "columns": 891,
+  "linked": 382,
+  "detached": 508,
+  "matrix_bits": 44,
+  "source_packet_sha256": "b0f525b35fe4e62cb7fde7abe1c88054566b5807b54b5e9d670785e3f1bdeb80",
+  "old_checkpoint_sha256": "0c7956957c9663f8f291cd2768a3a82617af499203bc78ff7d101531a7e07f98",
+  "detached_control": {
+    "rows": [
+      {
+        "kind": 2,
+        "offset": -64,
+        "ticket": 1
+      }
+    ],
+    "cp_bytes": 14,
+    "fee_bits": 120,
+    "raw_gain": [
+      206.31708186864853,
+      206.3181675672531
+    ],
+    "paid_gain": [
+      86.31708186864853,
+      86.31816756725311
+    ],
+    "all_rate_raw_upper": 245.6298130750656,
+    "active_paid_upper": 125.62981307506561,
+    "rounds": 2,
+    "structural_points": 5,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains"
+  },
+  "joint": {
+    "rows": [
+      {
+        "kind": 1,
+        "offset": -5,
+        "ticket": 11
+      },
+      {
+        "kind": 1,
+        "offset": -2,
+        "ticket": 14
+      },
+      {
+        "kind": 1,
+        "offset": -1,
+        "ticket": 13
+      },
+      {
+        "kind": 1,
+        "offset": 2,
+        "ticket": 9
+      },
+      {
+        "kind": 2,
+        "offset": -64,
+        "ticket": 82
+      }
+    ],
+    "cp_bytes": 30,
+    "fee_bits": 248,
+    "raw_gain": [
+      374.6573666334152,
+      374.6584250330925
+    ],
+    "paid_gain": [
+      126.65736663341522,
+      126.6584250330925
+    ],
+    "all_rate_raw_upper": 1647.9943625330925,
+    "active_paid_upper": 1527.9943625330925,
+    "rounds": 5,
+    "structural_points": 60,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains"
+  },
+  "strict_query_gain_certified": true,
+  "seconds": 4.737223849999282,
+  "RSS_KiB": 41464,
+  "receipt": {
+    "work": 11278311,
+    "peak_named_cells": 1821666,
+    "live": 1783000
+  }
+}

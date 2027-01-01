@@ -1,0 +1,17 @@
+{
+  "scope": "actual natural source data-derived nonempty fragment index, monotone raw-origin projection; complete aligned raw target hit list only source score, strongest actual raw pointer+learned STOP+segment branch fixed, no test",
+  "frames": 1000,
+  "active_anchor_frames": 999,
+  "anchor_positions": 21654,
+  "aligned_hit_positions": 713,
+  "aligned_target_frames": 572,
+  "max_fragment_index": 357,
+  "copy_posterior_sum": [
+    531.7176398091547,
+    531.7176398098981
+  ],
+  "packet_sha256": "401b9c53426283e6a1ad434650f38d100e5be6cf5b845d1e2a1acca8dff469dc",
+  "prior_packet_sha256": "13b82bcebd1286b33fdc6488d504bb042ed78433116c08c6424247a1b7864381",
+  "seconds": 13.65037930499966,
+  "RSS_KiB": 49036
+}

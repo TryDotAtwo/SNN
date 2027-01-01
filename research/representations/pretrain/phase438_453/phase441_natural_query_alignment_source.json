@@ -1,0 +1,31 @@
+{
+  "scope": "actual natural TRAIN query-only HQT1, exact existing learned JLG inverse target interval; coherent alignment source, independent uniform byte-copy direct control and maximal actual matched-run proposal, no response/heldout",
+  "frames": 1000,
+  "query_events": 54853,
+  "total_prior_positions": 710910,
+  "max_prior_positions": 2118,
+  "matched_run_bytes": 52139,
+  "matched_runs": 11567,
+  "within_run_transitions": 40572,
+  "greedy_lambda": [
+    52139,
+    54854
+  ],
+  "greedy_eta": [
+    40572,
+    53854
+  ],
+  "independent_best_rate": [
+    8,
+    5115
+  ],
+  "independent_raw_gain": [
+    46.69574272632599,
+    46.76530879735947
+  ],
+  "independent_all_rate_upper": 46.77936267852783,
+  "tape_bytes": 3302834,
+  "tape_sha256": "4508b27cac8fda70ad8b4af1535500aa38ef0e02b96c23b52bae067b95e8ec83",
+  "seconds": 17.347820068000146,
+  "RSS_KiB": 115520
+}

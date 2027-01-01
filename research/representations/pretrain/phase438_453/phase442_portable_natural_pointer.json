@@ -1,0 +1,39 @@
+{
+  "scope": "actual natural RNS3 joint pointer plus detached control, canonical full frame-reset checkpoint and first actual TRAIN causal origin/target ratio parity against independent frozen source packet; no independent or generated answer quality",
+  "models": [
+    {
+      "mode": "joint",
+      "portable_bytes": 13824806,
+      "incremental_bytes": 44,
+      "pointer_cp_bytes": 43,
+      "learned_rows": 9,
+      "exact_restore": true,
+      "exact_next_law": true,
+      "first_frame_events": 795,
+      "first_frame_ratio_enclosed": true,
+      "first_frame_anchor_parity": true,
+      "portable_sha256": "6134369634dfc3e117d4bd0308d2216c9c9c19328a84086885efc936f2be5109"
+    },
+    {
+      "mode": "detached",
+      "portable_bytes": 13824778,
+      "incremental_bytes": 16,
+      "pointer_cp_bytes": 15,
+      "learned_rows": 1,
+      "exact_restore": true,
+      "exact_next_law": true,
+      "first_frame_events": 795,
+      "first_frame_ratio_enclosed": true,
+      "first_frame_anchor_parity": false,
+      "portable_sha256": "5a3ed48bb0ea8477a41fc209cce06db849acb78fd137a6ae979978aaad082345"
+    }
+  ],
+  "source_packet_sha256": "13b82bcebd1286b33fdc6488d504bb042ed78433116c08c6424247a1b7864381",
+  "named": {
+    "named_work": 7220,
+    "peak_vector_cells": 28087,
+    "live_vector_cells": 0
+  },
+  "seconds": 60.15794817200003,
+  "RSS_KiB": 1411636
+}

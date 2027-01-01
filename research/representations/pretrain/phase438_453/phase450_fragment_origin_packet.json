@@ -1,0 +1,11 @@
+{
+  "scope": "actual TRAIN query fragment copy posterior projected directly to matched prior physical fragment indices, same raw answer source scoring only, same Phase446 baseline/no test",
+  "frames": 1000,
+  "active_anchor_frames": 977,
+  "anchor_positions": 13573,
+  "expected_fragment_copy_parent_count": 1965.5399043826787,
+  "packet_sha256": "b0f525b35fe4e62cb7fde7abe1c88054566b5807b54b5e9d670785e3f1bdeb80",
+  "baseline_packet_sha256": "401b9c53426283e6a1ad434650f38d100e5be6cf5b845d1e2a1acca8dff469dc",
+  "seconds": 3.6960316310014605,
+  "RSS_KiB": 28108
+}

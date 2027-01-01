@@ -1,0 +1,67 @@
+{
+  "scope": "actual complete two query-origin proper fragment-index transport banks and shared detached support, same target/old geometry, full code existing single provider unchanged; exact all-column U and finite paid structural proposals, source only",
+  "frames": 1000,
+  "columns": 1295,
+  "byte_origin": 404,
+  "fragment_origin": 382,
+  "detached": 508,
+  "source_sha": [
+    "401b9c53426283e6a1ad434650f38d100e5be6cf5b845d1e2a1acca8dff469dc",
+    "b0f525b35fe4e62cb7fde7abe1c88054566b5807b54b5e9d670785e3f1bdeb80"
+  ],
+  "best": {
+    "rows": [
+      {
+        "kind": 1,
+        "offset": -9,
+        "ticket": 15
+      },
+      {
+        "kind": 1,
+        "offset": -3,
+        "ticket": 16
+      },
+      {
+        "kind": 1,
+        "offset": -2,
+        "ticket": 17
+      },
+      {
+        "kind": 1,
+        "offset": -1,
+        "ticket": 12
+      },
+      {
+        "kind": 1,
+        "offset": 2,
+        "ticket": 22
+      },
+      {
+        "kind": 2,
+        "offset": -64,
+        "ticket": 48
+      }
+    ],
+    "cp_bytes": 33,
+    "fee_bits": 272,
+    "raw_gain": [
+      466.9148139357567,
+      466.9159573316574
+    ],
+    "paid_gain": [
+      194.91481393575668,
+      194.9159573316574
+    ],
+    "all_rate_raw_upper": 1738.9100979566574,
+    "rounds": 1,
+    "points": 24,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains"
+  },
+  "seconds": 4.3012838550002925,
+  "RSS_KiB": 81976,
+  "receipt": {
+    "work": 8320453,
+    "peak_named_cells": 6201000,
+    "live": 2591000
+  }
+}

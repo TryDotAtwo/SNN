@@ -1,0 +1,37 @@
+{
+  "scope": "actual TRAIN free donor prefix search (no target to generate), certified full model MAP via complete old-reserve bound where margin separates. Unresolved not treated as decoded answer. Exact projected target upper compared after candidate selection. No independent quality",
+  "models": [
+    {
+      "model": "joint",
+      "counts": {
+        "complete_frames": 1000,
+        "unique_full_MAP_certified": 777,
+        "certified_correct": 0,
+        "certified_wrong": 777,
+        "target_not_MAP_any_competitor": 1000,
+        "raw_pred_equal_reference": 0,
+        "donor_proposal_empty": 3
+      },
+      "prefix_nodes": 120809,
+      "physical_position_visits": 1923824,
+      "complete": true
+    },
+    {
+      "model": "detached",
+      "counts": {
+        "complete_frames": 1000,
+        "unique_full_MAP_certified": 740,
+        "certified_correct": 0,
+        "certified_wrong": 740,
+        "target_not_MAP_any_competitor": 1000,
+        "raw_pred_equal_reference": 0,
+        "donor_proposal_empty": 6
+      },
+      "prefix_nodes": 62974,
+      "physical_position_visits": 1857971,
+      "complete": true
+    }
+  ],
+  "seconds": 36.04202473700025,
+  "RSS_KiB": 42028
+}

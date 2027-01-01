@@ -1,0 +1,39 @@
+{
+  "scope": "actual TRAIN free mixed raw/segment finite donor prefix search, exact full MAP certificates via actual constant old phase STOP envelope, selected raw reference only after generation, no official EM/F1 or independent quality",
+  "models": [
+    {
+      "model": "joint",
+      "counts": {
+        "complete_frames": 1000,
+        "unique_full_MAP_certified": 992,
+        "certified_reference_exact": 8,
+        "certified_reference_different": 984,
+        "reference_not_MAP_any_competitor": 992,
+        "raw_candidate_equal_reference": 8,
+        "generated_candidate_empty": 0,
+        "generated_candidate_bytes": 3518
+      },
+      "prefix_nodes": 96012,
+      "physical_position_visits": 2044435,
+      "complete": true
+    },
+    {
+      "model": "detached",
+      "counts": {
+        "complete_frames": 1000,
+        "unique_full_MAP_certified": 975,
+        "certified_reference_exact": 0,
+        "certified_reference_different": 975,
+        "reference_not_MAP_any_competitor": 1000,
+        "raw_candidate_equal_reference": 0,
+        "generated_candidate_empty": 0,
+        "generated_candidate_bytes": 2972
+      },
+      "prefix_nodes": 82033,
+      "physical_position_visits": 2110984,
+      "complete": true
+    }
+  ],
+  "seconds": 93.24468960400009,
+  "RSS_KiB": 49848
+}

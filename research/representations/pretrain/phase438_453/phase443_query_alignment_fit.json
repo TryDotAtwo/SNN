@@ -1,0 +1,84 @@
+{
+  "scope": "actual natural TRAIN coherent latent query pointer only, exact native directed all-use discrete finite rate offers, numerical scalar proposal, independent reset matched control, no response/DEV or global optimum",
+  "source_events": 54853,
+  "frames": 1000,
+  "source_sha256": "4508b27cac8fda70ad8b4af1535500aa38ef0e02b96c23b52bae067b95e8ec83",
+  "offers": 40,
+  "rounds": 1,
+  "best": {
+    "lam": [
+      0,
+      1
+    ],
+    "eta": [
+      0,
+      1
+    ],
+    "raw": [
+      0.0,
+      0.0
+    ],
+    "paid": [
+      0.0,
+      0.0
+    ],
+    "code_bytes": 0,
+    "fee_bits": 0,
+    "native_seconds": 0.0431236,
+    "native_work": 766763,
+    "sparse_fields": 0,
+    "dense_fields": 0
+  },
+  "independent": {
+    "lam": [
+      8,
+      5115
+    ],
+    "eta": [
+      0,
+      1
+    ],
+    "raw": [
+      46.7545907497406,
+      46.75459325313568
+    ],
+    "paid": [
+      -33.2454092502594,
+      -33.24540674686432
+    ],
+    "code_bytes": 9,
+    "fee_bits": 80,
+    "native_seconds": 0.0592585,
+    "native_work": 1042028,
+    "sparse_fields": 0,
+    "dense_fields": 0
+  },
+  "best_raw": {
+    "lam": [
+      7,
+      4425
+    ],
+    "eta": [
+      37016,
+      46225
+    ],
+    "raw": [
+      46.928754568099976,
+      46.928757190704346
+    ],
+    "paid": [
+      -65.07124543190002,
+      -65.07124280929565
+    ],
+    "code_bytes": 13,
+    "fee_bits": 112,
+    "native_seconds": 0.241433,
+    "native_work": 13853404,
+    "sparse_fields": 1000,
+    "dense_fields": 0
+  },
+  "accepted": false,
+  "reason": "actual maximum offered raw gain changes by at most one physical code byte",
+  "seconds": 9.757907645998785,
+  "RSS_KiB": 64448
+}

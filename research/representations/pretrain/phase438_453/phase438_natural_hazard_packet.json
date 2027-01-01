@@ -1,0 +1,17 @@
+{
+  "scope": "same complete actual natural TRAIN RPT1 query anchor provider, actual learned common-prefix STOP held fixed for all pointer controls; updated exact raw teacher-forced final hazard and copy branch posterior, no raw target metadata or test",
+  "frames": 1000,
+  "source_packet_sha256": "c8c1e3cddfeca0a13f1d63d16a77e91fdfdc6133979feb0cb0da6954f80d9605",
+  "packet_sha256": "13b82bcebd1286b33fdc6488d504bb042ed78433116c08c6424247a1b7864381",
+  "anchor_positions": 62885,
+  "changed_donor_mass_frames": 1000,
+  "zero_donor_mass_frames": 0,
+  "copy_posterior_sum": [
+    999.9026497482628,
+    999.9026497483196
+  ],
+  "hazard_code_bytes": 14,
+  "fixed_point_bits": 44,
+  "seconds": 0.5073342399991816,
+  "RSS_KiB": 46932
+}

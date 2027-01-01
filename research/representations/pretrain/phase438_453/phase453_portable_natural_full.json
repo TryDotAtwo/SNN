@@ -1,0 +1,21 @@
+{
+  "scope": "actual full RNS5 natural learned query fragment, raw+fragment response and linked position, exact canonical reset restore/full next law and first TRAIN independent source ratio parity; response same observed shadow and previous source MAP certificates, no independent quality",
+  "portable_bytes": 13824860,
+  "previous_RNS3_bytes": 13824806,
+  "incremental_bytes": 54,
+  "segment_cp_bytes": 10,
+  "segment_pointer_bytes": 33,
+  "query_fragment_cp_bytes": 8,
+  "exact_restore": true,
+  "exact_next_law": true,
+  "first_frame_events": 795,
+  "first_frame_exact_source_ratio": true,
+  "portable_sha256": "a189044c79a4d627fb1f2fcc590eb3b00589be14a350433460f0c265273dcfb8",
+  "named": {
+    "named_work": 9006,
+    "peak_vector_cells": 50992,
+    "live_vector_cells": 3
+  },
+  "seconds": 36.0022325910013,
+  "RSS_KiB": 1033008
+}

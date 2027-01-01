@@ -1,0 +1,19 @@
+{
+  "scope": "actual complete RNS2 natural model, learned raw common-prefix STOP, exact canonical restore and first actual TRAIN frame interval parity against independent full donor target formula; no independent quality",
+  "portable_bytes": 13824762,
+  "old_portable_bytes": 13824747,
+  "incremental_bytes": 15,
+  "hazard_cp_bytes": 14,
+  "exact_restore": true,
+  "exact_next_law": true,
+  "first_frame_events": 795,
+  "first_frame_exact_ratio_enclosed": true,
+  "portable_sha256": "18572ac1e42da14fdc993ee2c163d9cb42f7ef2c73de7ac7de8a1f45a4b21a6a",
+  "named": {
+    "named_work": 2138,
+    "peak_vector_cells": 89,
+    "live_vector_cells": 0
+  },
+  "seconds": 37.28547956799957,
+  "RSS_KiB": 1023460
+}

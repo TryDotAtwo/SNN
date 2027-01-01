@@ -1,0 +1,106 @@
+{
+  "scope": "complete actual all witnessed linked+detached proper shift simplex, same learned common-prefix STOP, finite paid column exchange offers and all-rate continuous U; source only, no correctness or heldout",
+  "frames": 1000,
+  "columns": 5970,
+  "linked": 2536,
+  "detached": 3433,
+  "matrix_bits": 44,
+  "source_packet_sha256": "13b82bcebd1286b33fdc6488d504bb042ed78433116c08c6424247a1b7864381",
+  "old_checkpoint_sha256": "18572ac1e42da14fdc993ee2c163d9cb42f7ef2c73de7ac7de8a1f45a4b21a6a",
+  "detached_control": {
+    "rows": [
+      {
+        "kind": 2,
+        "offset": -419,
+        "ticket": 1
+      }
+    ],
+    "cp_bytes": 15,
+    "fee_bits": 128,
+    "raw_gain": [
+      389.94326478242874,
+      389.94522470235825
+    ],
+    "paid_gain": [
+      261.94326478242874,
+      261.94522470235825
+    ],
+    "all_rate_raw_upper": 437.57205575704575,
+    "active_paid_upper": 317.57205575704575,
+    "rounds": 2,
+    "structural_points": 5,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains"
+  },
+  "joint": {
+    "rows": [
+      {
+        "kind": 1,
+        "offset": -42,
+        "ticket": 11
+      },
+      {
+        "kind": 1,
+        "offset": -22,
+        "ticket": 10
+      },
+      {
+        "kind": 1,
+        "offset": -16,
+        "ticket": 9
+      },
+      {
+        "kind": 1,
+        "offset": 6,
+        "ticket": 11
+      },
+      {
+        "kind": 1,
+        "offset": 8,
+        "ticket": 12
+      },
+      {
+        "kind": 1,
+        "offset": 12,
+        "ticket": 14
+      },
+      {
+        "kind": 1,
+        "offset": 21,
+        "ticket": 11
+      },
+      {
+        "kind": 1,
+        "offset": 30,
+        "ticket": 11
+      },
+      {
+        "kind": 2,
+        "offset": -419,
+        "ticket": 42
+      }
+    ],
+    "cp_bytes": 43,
+    "fee_bits": 352,
+    "raw_gain": [
+      1057.6321684122086,
+      1057.6342093348503
+    ],
+    "paid_gain": [
+      705.6321684122086,
+      705.6342093348503
+    ],
+    "all_rate_raw_upper": 2921.1959769129753,
+    "active_paid_upper": 2801.1959769129753,
+    "rounds": 9,
+    "structural_points": 166,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains"
+  },
+  "strict_query_gain_certified": true,
+  "seconds": 24.083510506001403,
+  "RSS_KiB": 129864,
+  "receipt": {
+    "work": 87440534,
+    "peak_named_cells": 11997953,
+    "live": 11941000
+  }
+}
