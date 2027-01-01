@@ -1,0 +1,60 @@
+{
+  "scope": "actual same structured raw TRAIN positive soft code-parse atom composition reweights prior accepted JQG2 recipe donor assignments; detached EXACT same raw candidate marginals per complete Cartesian domain; complete directed source only, no independent quality or new runtime",
+  "frames": 1000,
+  "expected": 1000,
+  "complete": true,
+  "reason": null,
+  "geometry": {
+    "recipe_tables_active": 1948,
+    "positive_assignments": 16153,
+    "joint_hit_tables": 877,
+    "detached_hit_tables": 877
+  },
+  "scores": [
+    {
+      "detached": false,
+      "free_event_raw_upper_bits": 664.6598758101463,
+      "min_fee_bits": 72,
+      "all_rate_paid_upper_bits": -18.66500675678253,
+      "point_paid_bits": [
+        -18.70512330532074,
+        -18.703409254550934
+      ],
+      "point_raw_bits": [
+        53.29487669467926,
+        53.296590745449066
+      ],
+      "point_cp_bytes": 338,
+      "point_rate": [
+        3,
+        20
+      ]
+    },
+    {
+      "detached": true,
+      "free_event_raw_upper_bits": 667.6752885580063,
+      "min_fee_bits": 72,
+      "all_rate_paid_upper_bits": -17.1500461101532,
+      "point_paid_bits": [
+        -25.2777761220932,
+        -25.276038765907288
+      ],
+      "point_raw_bits": [
+        54.7222238779068,
+        54.72396123409271
+      ],
+      "point_cp_bytes": 339,
+      "point_rate": [
+        116,
+        759
+      ]
+    }
+  ],
+  "limits": {
+    "named_work": 19209030,
+    "peak_vector_cells": 1592,
+    "live_vector_cells": 0
+  },
+  "seconds": 28.755296033996274,
+  "peak_RSS_KiB": 55776
+}

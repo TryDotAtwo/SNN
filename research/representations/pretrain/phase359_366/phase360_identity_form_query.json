@@ -1,0 +1,69 @@
+{
+  "scope": "actual complete structured TRAIN raw query identity/form recombination, newly reachable raw outputs beyond original complete donor tuples, coupled prior identity factor and exact detached same identity marginals, same prior renderer/old reserve; source only",
+  "frames": 1000,
+  "expected": 1000,
+  "complete": true,
+  "reason": null,
+  "geometry": {
+    "active_recipe_tables": 1948,
+    "joint_hit_tables": 946,
+    "detached_hit_tables": 946,
+    "joint_new_hit_tables": 69,
+    "detached_new_hit_tables": 69,
+    "prior_old_recipe_hit_frames": 877,
+    "joint_new_raw_support_frames": 9,
+    "detached_new_raw_support_frames": 9
+  },
+  "peak": {
+    "forms": 228,
+    "identities": 44,
+    "nonzero_joint": 945
+  },
+  "scores": [
+    {
+      "detached": false,
+      "free_event_raw_upper_bits": 18.071767807006836,
+      "min_fee_bits": 72,
+      "all_rate_paid_upper_bits": -71.53307175636292,
+      "point_paid_bits": [
+        -81.20669972896576,
+        -81.20543998479843
+      ],
+      "point_raw_bits": [
+        -1.2066997289657593,
+        -1.2054399847984314
+      ],
+      "point_cp_bytes": 339,
+      "point_rate": [
+        1,
+        1000
+      ]
+    },
+    {
+      "detached": true,
+      "free_event_raw_upper_bits": 18.06623351573944,
+      "min_fee_bits": 72,
+      "all_rate_paid_upper_bits": -71.53318446874619,
+      "point_paid_bits": [
+        -81.20641040802002,
+        -81.20515084266663
+      ],
+      "point_raw_bits": [
+        -1.2064104080200195,
+        -1.205150842666626
+      ],
+      "point_cp_bytes": 339,
+      "point_rate": [
+        1,
+        1000
+      ]
+    }
+  ],
+  "limits": {
+    "named_work": 48656857,
+    "peak_vector_cells": 1592,
+    "live_vector_cells": 0
+  },
+  "seconds": 72.36783994699363,
+  "peak_RSS_KiB": 54936
+}

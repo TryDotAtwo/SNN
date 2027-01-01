@@ -1,0 +1,17 @@
+{
+  "scope": "actual complete authorized structured TRAIN source-only first-delimiter/STOP JML target mass, existing owner positive byte ledger reused; query/answer old unchanged, no new raw replay",
+  "source_token": "95ec8ddb6400bdbb4bf16f2a6e4f788a724d7d1e5af29c15c84ab7e2a320d789",
+  "old_jqg_sha256": "039c342b3aaf00448aa804952251c7c2b5b95f4941afb9b978ddd0d1e72f4906",
+  "pbi_sha256": "23f98beed10384313d7c39d3497823231bfa17df41248d2aa0fa8fded663ad50",
+  "rli_sha256": "1162d508258c7c62ef343294f9e77eadd8082816008ad3932b4284f9113cd1d5",
+  "mass_sha256": "d3b5aa9b03f7cfb45f3bbf3a5b669a5546adda92e6f2a9ca2fab4a2172bad054",
+  "frames": 1000,
+  "events": 289576,
+  "spans": 13438,
+  "old_source_nll_bits": [
+    157227.0733999014,
+    157227.10104572773
+  ],
+  "seconds": 7.296464154991554,
+  "peak_RSS_KiB": 66368
+}

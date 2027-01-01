@@ -1,0 +1,147 @@
+{
+  "scope": "actual shared structural atom-role proposal from raw JQG2 likelihood derivative at neutral independent prior donor weights; no full fit or semantic claim",
+  "frames": 1000,
+  "expected": 1000,
+  "complete": true,
+  "reason": null,
+  "raw_hits": 877,
+  "occurrence_terms": 81017,
+  "offers": 156,
+  "positive_lower": 103,
+  "best": {
+    "test": [
+      6,
+      0,
+      1
+    ],
+    "derivative_ticks": [
+      1321005033351,
+      1321005103169
+    ],
+    "occurrence_terms": 69818,
+    "program_bytes": 23,
+    "program_sha256": "5dd28b814644b0198b9f1c04593dc830acf05440fa4075d18858401a31a679c4"
+  },
+  "top": [
+    {
+      "test": [
+        6,
+        0,
+        1
+      ],
+      "derivative_ticks": [
+        1321005033351,
+        1321005103169
+      ],
+      "occurrence_terms": 69818,
+      "program_bytes": 23,
+      "program_sha256": "5dd28b814644b0198b9f1c04593dc830acf05440fa4075d18858401a31a679c4"
+    },
+    {
+      "test": [
+        6,
+        2,
+        1
+      ],
+      "derivative_ticks": [
+        1321005033351,
+        1321005103169
+      ],
+      "occurrence_terms": 69818,
+      "program_bytes": 23,
+      "program_sha256": "64734548e2b381676c9b79747777b6833d13f3ff0dd4c5cc61dbc704297d7b4f"
+    },
+    {
+      "test": [
+        2,
+        1,
+        5
+      ],
+      "derivative_ticks": [
+        858657451130,
+        858657503288
+      ],
+      "occurrence_terms": 52158,
+      "program_bytes": 23,
+      "program_sha256": "352aefc68b583af81dd5af2d0f808e05d144e4934de0cc6591664be5f9f6eeab"
+    },
+    {
+      "test": [
+        2,
+        0,
+        4
+      ],
+      "derivative_ticks": [
+        821875393586,
+        821875402124
+      ],
+      "occurrence_terms": 8538,
+      "program_bytes": 23,
+      "program_sha256": "067c8df5eb02401f07f393d128ea1cac4eb666450e42f6951eabfe1b84d76add"
+    },
+    {
+      "test": [
+        3,
+        0,
+        1
+      ],
+      "derivative_ticks": [
+        800190195157,
+        800190209016
+      ],
+      "occurrence_terms": 13859,
+      "program_bytes": 23,
+      "program_sha256": "7b0b09af591e27a8d39c1c1b1e97a275064c70949f478309b81838b46bdc9bb5"
+    },
+    {
+      "test": [
+        1,
+        2,
+        4
+      ],
+      "derivative_ticks": [
+        773401896378,
+        773401905835
+      ],
+      "occurrence_terms": 9457,
+      "program_bytes": 23,
+      "program_sha256": "9eb9ab7081deff078cdf1c9636ad86dfb6ffd6e1a40c5bcbaea7778e37c96a4a"
+    },
+    {
+      "test": [
+        2,
+        1,
+        6
+      ],
+      "derivative_ticks": [
+        744322325936,
+        744322384064
+      ],
+      "occurrence_terms": 58128,
+      "program_bytes": 23,
+      "program_sha256": "2b70dd1ebc8a61f69e5d54ca162689ffefe68de918b1ef9faab7857d55680940"
+    },
+    {
+      "test": [
+        2,
+        2,
+        4
+      ],
+      "derivative_ticks": [
+        696157534495,
+        696157579958
+      ],
+      "occurrence_terms": 45463,
+      "program_bytes": 23,
+      "program_sha256": "c8d96f86cba4d502bc298d4c813779a19d07a82dba7d0b48e55f1175e8439daf"
+    }
+  ],
+  "scale_bits": 32,
+  "limits": {
+    "named_work": 2348606,
+    "peak_vector_cells": 1458,
+    "live_vector_cells": 0
+  },
+  "seconds": 6.676880892991903,
+  "peak_RSS_KiB": 50260
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "actual same fixed decoded SRP1 role and JQG2 source chart, all positive rational rates, exact Farey-cell actual CP fee; not other roles or architecture",
+  "geometry": {
+    "events": 1000,
+    "joint": 1000,
+    "independent_fallback": 0,
+    "merge_refusals": 0,
+    "max_joint_degree": 2
+  },
+  "receipt": {
+    "active_paid_upper": -190478973,
+    "whole_family_paid_upper": 0,
+    "decision_complete": true,
+    "point_count": 1,
+    "box_count": 3,
+    "excluded_boxes": 2,
+    "unresolved_cells": 0,
+    "uncertain_points": 0,
+    "reason": null,
+    "scope": "fixed complete accepted recipe support/weights, shared nonnegative feature weighting, strict baseline reserve rational rate"
+  },
+  "best": {
+    "rate": [
+      1,
+      2
+    ],
+    "cp_bytes": 361,
+    "raw_bits": [
+      127.28462594747543,
+      127.28467625379562
+    ],
+    "paid_bits": [
+      -128.71537405252457,
+      -128.71532374620438
+    ]
+  },
+  "active_paid_upper_bits": -11.353431522846222,
+  "limits": {
+    "named_work": 70156,
+    "peak_vector_cells": 23944,
+    "live_vector_cells": 23916
+  },
+  "named_work": 154511,
+  "seconds": 8.125545340997633,
+  "peak_RSS_KiB": 43796
+}

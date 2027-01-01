@@ -1,0 +1,86 @@
+{
+  "scope": "actual source-born shared SRP1 role output changes all prior independent JQG2 donor weights, exact positive Bernstein ratios and full physical finite point; no global optimum/heldout",
+  "frames": 1000,
+  "expected": 1000,
+  "complete": true,
+  "reason": null,
+  "active_degrees": {
+    "1": 1794,
+    "0": 154
+  },
+  "role_bytes": 23,
+  "min_fee_bits": 256,
+  "offers": [
+    {
+      "rate": [
+        1,
+        1000
+      ],
+      "raw_bits": [
+        0.4427197575569153,
+        0.4437865614891052
+      ],
+      "paid_bits": [
+        -263.5572802424431,
+        -263.5562134385109
+      ],
+      "cp_bytes": 362
+    },
+    {
+      "rate": [
+        1,
+        2
+      ],
+      "raw_bits": [
+        127.28396737575531,
+        127.28547847270966
+      ],
+      "paid_bits": [
+        -128.7160326242447,
+        -128.71452152729034
+      ],
+      "cp_bytes": 361
+    },
+    {
+      "rate": [
+        477,
+        578
+      ],
+      "raw_bits": [
+        151.79813641309738,
+        151.79972118139267
+      ],
+      "paid_bits": [
+        -120.20186358690262,
+        -120.20027881860733
+      ],
+      "cp_bytes": 363
+    },
+    {
+      "rate": [
+        999,
+        1000
+      ],
+      "raw_bits": [
+        116.28210407495499,
+        116.283731341362
+      ],
+      "paid_bits": [
+        -155.717895925045,
+        -155.716268658638
+      ],
+      "cp_bytes": 363
+    }
+  ],
+  "best_paid_bits": [
+    -120.20186358690262,
+    -120.20027881860733
+  ],
+  "limits": {
+    "named_work": 26126618,
+    "peak_vector_cells": 1577,
+    "live_vector_cells": 0
+  },
+  "seconds": 36.68671849799284,
+  "peak_RSS_KiB": 87996
+}
