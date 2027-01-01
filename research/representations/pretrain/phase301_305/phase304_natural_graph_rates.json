@@ -1,0 +1,706 @@
+{
+  "scope": "actual complete aligned source rate panel, concavity/curvature all-rate U, finite priced points only; state lower ONLY actual RGI1 edge codec, no final trained state score",
+  "binding": {
+    "source_jsonl_sha256": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "raw_sha256": "2d3a9a4306763e8a11b83df271777e68c3a00f6168326b2479df6cc719fdf1cb",
+    "pbi_sha256": "38234d67e8bb9e8c493c1a5282366882f788ef02c5357feb4f963e4ba1e85b89",
+    "rli_sha256": "00589b6a4c1fe603ab21eb743907203f5856a3519b9fedfffa2b1b1bbc565363",
+    "bytes": 319600,
+    "fields": 1122,
+    "events": 320722,
+    "old_sha256": "11ac35966756b349d341067739e9786301018af0188158b96e8a5d08ae0b4407",
+    "old_bytes": 228
+  },
+  "columns_manifest": "phase304_natural_graph_rates.columns.private.json",
+  "complete_source": true,
+  "complete_all_rate_bounds": true,
+  "bits": 24,
+  "point_cap": 1,
+  "groups": [
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "12707/2097152",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "12707/2097152",
+          "raw_ticks": [
+            11347011087,
+            11347331808
+          ],
+          "upper_ticks": 11347331835,
+          "paid_ticks": [
+            3159729679,
+            3160050400
+          ],
+          "fee_ticks": 8187281408,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 151,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 641141,
+            "named_work_upper": 35279522,
+            "seconds": 0.285986007
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 11347331835,
+      "minimum_fee_ticks": 7650410496,
+      "paid_upper_ticks": 3696921339,
+      "paid_lower_ticks": 3159729679,
+      "scale": 16777216,
+      "proposal_bytes": 289,
+      "proposal_sha256": "1c246037bb0f30789cb8c637f32676c60c73b7db2e8c0e2e0b858363b3676778",
+      "proposal_rate": "12707/2097152",
+      "proposal_paid_ticks": [
+        3159729679,
+        3160050400
+      ],
+      "group": [],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 537,
+      "paid_initial_upper_bits": 220.35368317365646,
+      "paid_with_RGI1_edge_payload_upper_bits": -4075.6463168263435,
+      "paid_lower_bits": 188.33456510305405
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "241403/8388608",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "241403/8388608",
+          "raw_ticks": [
+            48065464987,
+            48065784436
+          ],
+          "upper_ticks": 48065784437,
+          "paid_ticks": [
+            38133353115,
+            38133672564
+          ],
+          "fee_ticks": 9932111872,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 1289,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 636321,
+            "named_work_upper": 35279522,
+            "seconds": 0.267025279
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 48065784437,
+      "minimum_fee_ticks": 9261023232,
+      "paid_upper_ticks": 38804761205,
+      "paid_lower_ticks": 38133353115,
+      "scale": 16777216,
+      "proposal_bytes": 302,
+      "proposal_sha256": "2e01b284f5bf458fae551d8cbc079771f2e96b0f3d48274800915497b6db2ebe",
+      "proposal_rate": "241403/8388608",
+      "proposal_paid_ticks": [
+        38133353115,
+        38133672564
+      ],
+      "group": [
+        1
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 6099,
+      "paid_initial_upper_bits": 2312.944007217884,
+      "paid_with_RGI1_edge_payload_upper_bits": -46479.055992782116,
+      "paid_lower_bits": 2272.9249665141106
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "871839/16777216",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "871839/16777216",
+          "raw_ticks": [
+            52686726358,
+            52687043794
+          ],
+          "upper_ticks": 52687043795,
+          "paid_ticks": [
+            42754614486,
+            42754931922
+          ],
+          "fee_ticks": 9932111872,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 7760,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 619353,
+            "named_work_upper": 35279522,
+            "seconds": 0.266129063
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 52687043795,
+      "minimum_fee_ticks": 9261023232,
+      "paid_upper_ticks": 43426020563,
+      "paid_lower_ticks": 42754614486,
+      "scale": 16777216,
+      "proposal_bytes": 302,
+      "proposal_sha256": "c38c7f579cfd68ff72f13717359b74c4c16f99bf64c84491accf7f584667de86",
+      "proposal_rate": "871839/16777216",
+      "proposal_paid_ticks": [
+        42754614486,
+        42754931922
+      ],
+      "group": [
+        2
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 37334,
+      "paid_initial_upper_bits": 2588.392529666424,
+      "paid_with_RGI1_edge_payload_upper_bits": -296083.6074703336,
+      "paid_lower_bits": 2548.3736089468002
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "2442151/16777216",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "2442151/16777216",
+          "raw_ticks": [
+            90139612976,
+            90139921928
+          ],
+          "upper_ticks": 90139921929,
+          "paid_ticks": [
+            80073283376,
+            80073592328
+          ],
+          "fee_ticks": 10066329600,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 22028,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 573849,
+            "named_work_upper": 35279522,
+            "seconds": 0.248550995
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 90139921929,
+      "minimum_fee_ticks": 9261023232,
+      "paid_upper_ticks": 80878898697,
+      "paid_lower_ticks": 80073283376,
+      "scale": 16777216,
+      "proposal_bytes": 303,
+      "proposal_sha256": "fa35e725a2d9748d3e7e925b119401ee7d36638b14fc738a5af622ebac625d2f",
+      "proposal_rate": "2442151/16777216",
+      "proposal_paid_ticks": [
+        80073283376,
+        80073592328
+      ],
+      "group": [
+        3
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 125176,
+      "paid_initial_upper_bits": 4820.758026659489,
+      "paid_with_RGI1_edge_payload_upper_bits": -996587.2419733405,
+      "paid_lower_bits": 4772.739611625671
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "2387011/8388608",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "2387011/8388608",
+          "raw_ticks": [
+            169251239743,
+            169251525970
+          ],
+          "upper_ticks": 169251525971,
+          "paid_ticks": [
+            159184910143,
+            159185196370
+          ],
+          "fee_ticks": 10066329600,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 35923,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 500609,
+            "named_work_upper": 35279522,
+            "seconds": 0.219871613
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 169251525971,
+      "minimum_fee_ticks": 9261023232,
+      "paid_upper_ticks": 159990502739,
+      "paid_lower_ticks": 159184910143,
+      "scale": 16777216,
+      "proposal_bytes": 303,
+      "proposal_sha256": "94cfe312bdfefba024277e685d8180bf4074f85b7e755aa9e63af39d97ffb65f",
+      "proposal_rate": "2387011/8388608",
+      "proposal_paid_ticks": [
+        159184910143,
+        159185196370
+      ],
+      "group": [
+        4
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 268611,
+      "paid_initial_upper_bits": 9536.177083194256,
+      "paid_with_RGI1_edge_payload_upper_bits": -2139351.8229168057,
+      "paid_lower_bits": 9488.160022675991
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "5489755/16777216",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "5489755/16777216",
+          "raw_ticks": [
+            197065432936,
+            197065682590
+          ],
+          "upper_ticks": 197065682591,
+          "paid_ticks": [
+            186999103336,
+            186999352990
+          ],
+          "fee_ticks": 10066329600,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 41973,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 415363,
+            "named_work_upper": 35279522,
+            "seconds": 0.193075889
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 197065682591,
+      "minimum_fee_ticks": 9261023232,
+      "paid_upper_ticks": 187804659359,
+      "paid_lower_ticks": 186999103336,
+      "scale": 16777216,
+      "proposal_bytes": 303,
+      "proposal_sha256": "b27d790863b71c6473c524ab4e0ac6c96e122370cb1bb980a52b3a7446b6a17d",
+      "proposal_rate": "5489755/16777216",
+      "proposal_paid_ticks": [
+        186999103336,
+        186999352990
+      ],
+      "group": [
+        5
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 436146,
+      "paid_initial_upper_bits": 11194.030008256435,
+      "paid_with_RGI1_edge_payload_upper_bits": -3477973.9699917436,
+      "paid_lower_bits": 11146.015127658844
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "101603/16777216",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "101603/16777216",
+          "raw_ticks": [
+            11326161404,
+            11326482124
+          ],
+          "upper_ticks": 11326482127,
+          "paid_ticks": [
+            1528267260,
+            1528587980
+          ],
+          "fee_ticks": 9797894144,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 278,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 640885,
+            "named_work_upper": 35279522,
+            "seconds": 0.282113033
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 11326482127,
+      "minimum_fee_ticks": 9126805504,
+      "paid_upper_ticks": 2199676623,
+      "paid_lower_ticks": 1528267260,
+      "scale": 16777216,
+      "proposal_bytes": 301,
+      "proposal_sha256": "b3f63f19a4405d1af7c3872143022f82bec2206df4a88245d0accbe72e58ac35",
+      "proposal_rate": "101603/16777216",
+      "proposal_paid_ticks": [
+        1528267260,
+        1528587980
+      ],
+      "group": [
+        6
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 1243,
+      "paid_initial_upper_bits": 131.11094373464584,
+      "paid_with_RGI1_edge_payload_upper_bits": -9812.889056265354,
+      "paid_lower_bits": 91.09182715415955
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "45123/8388608",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "45123/8388608",
+          "raw_ticks": [
+            9834228153,
+            9834546754
+          ],
+          "upper_ticks": 9834546756,
+          "paid_ticks": [
+            36334009,
+            36652610
+          ],
+          "fee_ticks": 9797894144,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 48658,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 539887,
+            "named_work_upper": 35279522,
+            "seconds": 0.238108329
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 9834546756,
+      "minimum_fee_ticks": 9126805504,
+      "paid_upper_ticks": 707741252,
+      "paid_lower_ticks": 36334009,
+      "scale": 16777216,
+      "proposal_bytes": 301,
+      "proposal_sha256": "d263c93df19c302774bb7eaf21dff43dd9ada242118a8ea076b3127f3313d8b9",
+      "proposal_rate": "45123/8388608",
+      "proposal_paid_ticks": [
+        36334009,
+        36652610
+      ],
+      "group": [
+        7
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 203140,
+      "paid_initial_upper_bits": 42.18466591835022,
+      "paid_with_RGI1_edge_payload_upper_bits": -1625077.8153340816,
+      "paid_lower_bits": 2.165675699710846
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "74101/8388608",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "74101/8388608",
+          "raw_ticks": [
+            14734121565,
+            14734442253
+          ],
+          "upper_ticks": 14734442264,
+          "paid_ticks": [
+            4936227421,
+            4936548109
+          ],
+          "fee_ticks": 9797894144,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 736,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 639905,
+            "named_work_upper": 35279522,
+            "seconds": 0.299683932
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 14734442264,
+      "minimum_fee_ticks": 9126805504,
+      "paid_upper_ticks": 5607636760,
+      "paid_lower_ticks": 4936227421,
+      "scale": 16777216,
+      "proposal_bytes": 301,
+      "proposal_sha256": "df255c0b2c7936580ac884f2d7e7a49c480e73163d420d12ba82306205eb44ed",
+      "proposal_rate": "74101/8388608",
+      "proposal_paid_ticks": [
+        4936227421,
+        4936548109
+      ],
+      "group": [
+        8
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 3334,
+      "paid_initial_upper_bits": 334.2411971092224,
+      "paid_with_RGI1_edge_payload_upper_bits": -26337.758802890778,
+      "paid_lower_bits": 294.2220819592476
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "26777/4194304",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "26777/4194304",
+          "raw_ticks": [
+            14099397006,
+            14099708568
+          ],
+          "upper_ticks": 14099708569,
+          "paid_ticks": [
+            4033067406,
+            4033378968
+          ],
+          "fee_ticks": 10066329600,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 60481,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 502163,
+            "named_work_upper": 35279522,
+            "seconds": 0.21427932
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 14099708569,
+      "minimum_fee_ticks": 9395240960,
+      "paid_upper_ticks": 4704467609,
+      "paid_lower_ticks": 4033067406,
+      "scale": 16777216,
+      "proposal_bytes": 303,
+      "proposal_sha256": "502d28121daa0f20c81d6d187e599eadf30035a06153a73e50589cbdb6089d2d",
+      "proposal_rate": "26777/4194304",
+      "proposal_paid_ticks": [
+        4033067406,
+        4033378968
+      ],
+      "group": [
+        9
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 278834,
+      "paid_initial_upper_bits": 280.4081206917763,
+      "paid_with_RGI1_edge_payload_upper_bits": -2230391.591879308,
+      "paid_lower_bits": 240.38955008983612
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "55725/8388608",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "55725/8388608",
+          "raw_ticks": [
+            12459725917,
+            12460046618
+          ],
+          "upper_ticks": 12460046630,
+          "paid_ticks": [
+            2393396317,
+            2393717018
+          ],
+          "fee_ticks": 10066329600,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 1529,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 638345,
+            "named_work_upper": 35279522,
+            "seconds": 0.266062504
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 12460046630,
+      "minimum_fee_ticks": 9395240960,
+      "paid_upper_ticks": 3064805670,
+      "paid_lower_ticks": 2393396317,
+      "scale": 16777216,
+      "proposal_bytes": 303,
+      "proposal_sha256": "82608407297cbb8b790b8b82b60e544e45d9c644c4dc3f7d4f324b2fda183706",
+      "proposal_rate": "55725/8388608",
+      "proposal_paid_ticks": [
+        2393396317,
+        2393717018
+      ],
+      "group": [
+        10
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 6579,
+      "paid_initial_upper_bits": 182.67665326595306,
+      "paid_with_RGI1_edge_payload_upper_bits": -52449.32334673405,
+      "paid_lower_bits": 142.6575372815132
+    },
+    {
+      "complete_source": true,
+      "decision_status": "strict source witness pending decoded replay",
+      "reason": "actual rate point budget",
+      "numeric_rate": "69853/8388608",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "69853/8388608",
+          "raw_ticks": [
+            16229720806,
+            16230041525
+          ],
+          "upper_ticks": 16230041530,
+          "paid_ticks": [
+            6297608934,
+            6297929653
+          ],
+          "fee_ticks": 9932111872,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 152,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 641135,
+            "named_work_upper": 35279522,
+            "seconds": 0.269159064
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 16230041530,
+      "minimum_fee_ticks": 9261023232,
+      "paid_upper_ticks": 6969018298,
+      "paid_lower_ticks": 6297608934,
+      "scale": 16777216,
+      "proposal_bytes": 302,
+      "proposal_sha256": "aa7b66e550a70140d76ed0e47ae797b3394da89984b35ae9e57934dcc5cb46cf",
+      "proposal_rate": "69853/8388608",
+      "proposal_paid_ticks": [
+        6297608934,
+        6297929653
+      ],
+      "group": [
+        11
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 699,
+      "paid_initial_upper_bits": 415.38586008548737,
+      "paid_with_RGI1_edge_payload_upper_bits": -5176.614139914513,
+      "paid_lower_bits": 375.3667434453964
+    },
+    {
+      "complete_source": true,
+      "decision_status": "all positive rates paid excluded",
+      "reason": null,
+      "numeric_rate": "48011/8388608",
+      "numeric_scans": 26,
+      "points": [
+        {
+          "rate": "48011/8388608",
+          "raw_ticks": [
+            8753261015,
+            8753478538
+          ],
+          "upper_ticks": 8753478539,
+          "paid_ticks": [
+            -1447286313,
+            -1447068790
+          ],
+          "fee_ticks": 10200547328,
+          "stats": {
+            "requested": 320722,
+            "records": 320722,
+            "misses": 55968,
+            "events": 320722,
+            "complete": 1,
+            "reason": 0,
+            "log_calls": 323111,
+            "named_work_upper": 35279522,
+            "seconds": 0.147625863
+          }
+        }
+      ],
+      "raw_all_rate_upper_ticks": 8753478539,
+      "minimum_fee_ticks": 9529458688,
+      "paid_upper_ticks": -775980149,
+      "paid_lower_ticks": 0,
+      "scale": 16777216,
+      "group": [
+        12
+      ],
+      "phases": 3,
+      "RGI1_edge_payload_lower_bytes": 256246,
+      "paid_initial_upper_bits": -46.25202113389969,
+      "paid_with_RGI1_edge_payload_upper_bits": -2050014.252021134,
+      "paid_lower_bits": 0.0
+    }
+  ],
+  "source_seconds": 75.44681168299576,
+  "prep_and_columns_seconds": 75.62368321399845,
+  "score_seconds": 4.649049204002949,
+  "seconds": 80.2727329180052,
+  "peak_RSS_KiB": 115776
+}

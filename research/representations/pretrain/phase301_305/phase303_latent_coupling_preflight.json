@@ -1,0 +1,73 @@
+{
+  "scope": "actual natural TRAIN centered hidden sign relative to strongest ECF1, same old detached redraw exactly neutral, source coefficient and proper exact directed filter point only; no actual portable physical CP yet",
+  "events": 320722,
+  "old_bytes": 228,
+  "report": {
+    "events": 320722,
+    "active": 319600,
+    "resets": 1122,
+    "operations": 3,
+    "adjacent": [
+      [
+        -52698878067493273,
+        -52698302293624676
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        25700522476926688,
+        25701479173822063
+      ]
+    ],
+    "scale": 281474976710656,
+    "abs_sum": [
+      769083716288,
+      16777216
+    ],
+    "square_sum": [
+      5342624045516048486,
+      281474976710656
+    ],
+    "direction": {
+      "beta": [
+        "-1/2304",
+        "0",
+        "1/2304"
+      ],
+      "adjacent_lower": "19599706192637841/70368744177664",
+      "amplitude_upper": "19599706192637841/45157208446490144657",
+      "coefficient": [
+        33640869272761,
+        34408190919205
+      ],
+      "analytic_lower": "22569318991496194415/373384437906033082368"
+    },
+    "amplitude": {
+      "epsilon": "1/2",
+      "raw": [
+        700944,
+        761963
+      ],
+      "coefficient": [
+        33640869272761,
+        34408190919205
+      ],
+      "remainder": "28451785872385233446605/1933525367829003870666752",
+      "scope": "finite centered uniform mixing certificate, no full code"
+    }
+  },
+  "seconds": 45.45706845499808,
+  "actual_raw_point_bits": [
+    -0.18188899755477905,
+    0.2225322127342224
+  ],
+  "analytic_raw_certificate_bits": [
+    0.041779518127441406,
+    0.04541653394699097
+  ],
+  "max_mean_width": 2,
+  "complete": true,
+  "peak_RSS_KiB": 60516
+}

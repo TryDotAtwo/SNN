@@ -1,0 +1,42 @@
+{
+  "scope": "complete common global simplex over actual selected fixed source graph ticket laws plus strongest ECF1; actual directed high endpoint tangent, not arbitrary dynamic route or independent quality; code/state fee not included",
+  "events": 320722,
+  "columns": 6,
+  "selected_group_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "control": "suffix",
+  "weights": [
+    121408,
+    1332,
+    8400,
+    9884,
+    30384,
+    47382,
+    101937
+  ],
+  "proposal_support": 7,
+  "numeric_steps": 255,
+  "raw_point_bits": [
+    19757.51435124874,
+    19757.533467829227
+  ],
+  "all_rate_raw_upper_bits": 19766.337527275085,
+  "tangent_gap_bits": 8.804059445858002,
+  "native": {
+    "records": 320722,
+    "columns": 6,
+    "complete": 1,
+    "reason": 0,
+    "log_calls": 641444,
+    "named_work_upper": 60295736,
+    "seconds": 1.044239223
+  },
+  "seconds": 10.866587283991976,
+  "peak_RSS_KiB": 143848
+}

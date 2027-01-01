@@ -1,0 +1,432 @@
+{
+  "scope": "same complete natural TRAIN strongest stopped old law, direct append typed context offers; no heldout or final trained graph score",
+  "binding": {
+    "source_jsonl_sha256": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "raw_sha256": "2d3a9a4306763e8a11b83df271777e68c3a00f6168326b2479df6cc719fdf1cb",
+    "pbi_sha256": "38234d67e8bb9e8c493c1a5282366882f788ef02c5357feb4f963e4ba1e85b89",
+    "rli_sha256": "00589b6a4c1fe603ab21eb743907203f5856a3519b9fedfffa2b1b1bbc565363",
+    "bytes": 319600,
+    "fields": 1122,
+    "events": 320722,
+    "old_sha256": "11ac35966756b349d341067739e9786301018af0188158b96e8a5d08ae0b4407",
+    "old_bytes": 228
+  },
+  "complete": true,
+  "source_complete": true,
+  "events": 320722,
+  "fields": 1122,
+  "reason": null,
+  "reset": 0,
+  "segment_limit": 2120,
+  "clock_only_named_upper": 10620,
+  "observed_field_upper": 2120,
+  "source_union_features": 12,
+  "named_work_upper": 37176837,
+  "named_work_cap": 37176837,
+  "features": [
+    {
+      "namespace": 0,
+      "tag": 0,
+      "args": [
+        0
+      ]
+    },
+    {
+      "namespace": 1,
+      "tag": 0,
+      "args": [
+        1
+      ]
+    },
+    {
+      "namespace": 2,
+      "tag": 0,
+      "args": [
+        2
+      ]
+    },
+    {
+      "namespace": 3,
+      "tag": 0,
+      "args": [
+        3
+      ]
+    },
+    {
+      "namespace": 4,
+      "tag": 0,
+      "args": [
+        4
+      ]
+    },
+    {
+      "namespace": 5,
+      "tag": 0,
+      "args": [
+        5
+      ]
+    },
+    {
+      "namespace": 6,
+      "tag": 5,
+      "args": []
+    },
+    {
+      "namespace": 7,
+      "tag": 8,
+      "args": []
+    },
+    {
+      "namespace": 8,
+      "tag": 6,
+      "args": []
+    },
+    {
+      "namespace": 9,
+      "tag": 1,
+      "args": [
+        0
+      ]
+    },
+    {
+      "namespace": 10,
+      "tag": 3,
+      "args": [
+        0
+      ]
+    },
+    {
+      "namespace": 11,
+      "tag": 4,
+      "args": [
+        0
+      ]
+    },
+    {
+      "namespace": 12,
+      "tag": 2,
+      "args": [
+        0,
+        0
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 285,
+      "minimum_fee_bits": 456,
+      "hit_support": 320570,
+      "retained_contexts": 1,
+      "retained_table_cells": 523,
+      "distinct_final_edges": 152,
+      "RGI1_edge_payload_lower_bytes": 537,
+      "refinement_raw_upper_ticks": null,
+      "group": [],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 179735.7573299408,
+      "physical_paid_upper_bits": 179279.7573299408,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 179279.7573299408,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 297,
+      "minimum_fee_bits": 552,
+      "hit_support": 318160,
+      "retained_contexts": 151,
+      "retained_table_cells": 5536,
+      "distinct_final_edges": 1440,
+      "RGI1_edge_payload_lower_bytes": 6099,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        1
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 223103.5039500594,
+      "physical_paid_upper_bits": 222551.5039500594,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 222551.5039500594,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 297,
+      "minimum_fee_bits": 552,
+      "hit_support": 309676,
+      "retained_contexts": 1439,
+      "retained_table_cells": 38142,
+      "distinct_final_edges": 9199,
+      "RGI1_edge_payload_lower_bytes": 37334,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        2
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 191952.93128585815,
+      "physical_paid_upper_bits": 191400.93128585815,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 191400.93128585815,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 297,
+      "minimum_fee_bits": 552,
+      "hit_support": 286924,
+      "retained_contexts": 9198,
+      "retained_table_cells": 167569,
+      "distinct_final_edges": 31226,
+      "RGI1_edge_payload_lower_bytes": 125176,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        3
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 151747.34424960613,
+      "physical_paid_upper_bits": 151195.34424960613,
+      "paid_lower_bits": 19.08652764558792,
+      "paid_upper_bits": 151195.34424960613,
+      "status": "strict witness pending independent decoded replay",
+      "proposals": 3,
+      "proposal_bytes": 298,
+      "proposal_sha256": "5bae6ed11540039ab80322739a9c261de9f69aaf1b116ad9be2a75dca9bfae3e"
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 297,
+      "minimum_fee_bits": 552,
+      "hit_support": 250304,
+      "retained_contexts": 31198,
+      "retained_table_cells": 482269,
+      "distinct_final_edges": 67121,
+      "RGI1_edge_payload_lower_bytes": 268611,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        4
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 123265.79131108522,
+      "physical_paid_upper_bits": 122713.79131108522,
+      "paid_lower_bits": 34.68881148099899,
+      "paid_upper_bits": 122713.79131108522,
+      "status": "strict witness pending independent decoded replay",
+      "proposals": 3,
+      "proposal_bytes": 298,
+      "proposal_sha256": "d1fb1e6da5154a0d0ba46e527bf34286686cfd1e04f4b564f440a101639ebf10"
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 297,
+      "minimum_fee_bits": 552,
+      "hit_support": 207681,
+      "retained_contexts": 67046,
+      "retained_table_cells": 997575,
+      "distinct_final_edges": 109019,
+      "RGI1_edge_payload_lower_bytes": 436146,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        5
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 100683.1558701396,
+      "physical_paid_upper_bits": 100131.1558701396,
+      "paid_lower_bits": 5.592645227909088,
+      "paid_upper_bits": 100131.1558701396,
+      "status": "strict witness pending independent decoded replay",
+      "proposals": 3,
+      "proposal_bytes": 298,
+      "proposal_sha256": "aa2e0ea22e435d43651d110d1f98fb4b2867332861235ffe0dcda55ed6918946"
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 296,
+      "minimum_fee_bits": 544,
+      "hit_support": 320442,
+      "retained_contexts": 2,
+      "retained_table_cells": 932,
+      "distinct_final_edges": 280,
+      "RGI1_edge_payload_lower_bytes": 1243,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        6
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 178419.2488744855,
+      "physical_paid_upper_bits": 177875.2488744855,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 177875.2488744855,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 296,
+      "minimum_fee_bits": 544,
+      "hit_support": 269943,
+      "retained_contexts": 2121,
+      "retained_table_cells": 167625,
+      "distinct_final_edges": 50779,
+      "RGI1_edge_payload_lower_bytes": 203140,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        7
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 84114.96095097065,
+      "physical_paid_upper_bits": 83570.96095097065,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 83570.96095097065,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 296,
+      "minimum_fee_bits": 544,
+      "hit_support": 319952,
+      "retained_contexts": 34,
+      "retained_table_cells": 2726,
+      "distinct_final_edges": 770,
+      "RGI1_edge_payload_lower_bytes": 3334,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        8
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 210177.4574828148,
+      "physical_paid_upper_bits": 209633.4574828148,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 209633.4574828148,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 298,
+      "minimum_fee_bits": 560,
+      "hit_support": 251081,
+      "retained_contexts": 9159,
+      "retained_table_cells": 318418,
+      "distinct_final_edges": 69640,
+      "RGI1_edge_payload_lower_bytes": 278834,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        9
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 93695.38296717405,
+      "physical_paid_upper_bits": 93135.38296717405,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 93135.38296717405,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 298,
+      "minimum_fee_bits": 560,
+      "hit_support": 319172,
+      "retained_contexts": 20,
+      "retained_table_cells": 5060,
+      "distinct_final_edges": 1549,
+      "RGI1_edge_payload_lower_bytes": 6579,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        10
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 174330.17819142342,
+      "physical_paid_upper_bits": 173770.17819142342,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 173770.17819142342,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 297,
+      "minimum_fee_bits": 552,
+      "hit_support": 320567,
+      "retained_contexts": 2,
+      "retained_table_cells": 540,
+      "distinct_final_edges": 154,
+      "RGI1_edge_payload_lower_bytes": 699,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        11
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 182600.2214921713,
+      "physical_paid_upper_bits": 182048.2214921713,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 182048.2214921713,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    },
+    {
+      "complete": true,
+      "processed_events": 320722,
+      "minimum_cp_bytes": 299,
+      "minimum_fee_bits": 568,
+      "hit_support": 161555,
+      "retained_contexts": 8060,
+      "retained_table_cells": 281305,
+      "distinct_final_edges": 64028,
+      "RGI1_edge_payload_lower_bytes": 256246,
+      "refinement_raw_upper_ticks": null,
+      "group": [
+        12
+      ],
+      "phases": 3,
+      "decision_complete": true,
+      "raw_all_gate_upper_bits": 57047.17686021328,
+      "physical_paid_upper_bits": 56479.17686021328,
+      "paid_lower_bits": 0.0,
+      "paid_upper_bits": 56479.17686021328,
+      "status": "unresolved: directed summary cannot prove paid birth",
+      "proposals": 3
+    }
+  ],
+  "old_state_enclosure": {
+    "ambiguous_old_states": 0,
+    "peak_old_states": 1
+  },
+  "limits": {
+    "named_work": 31972094,
+    "peak_vector_cells": 2468254,
+    "live_vector_cells": 2468227
+  },
+  "prep_seconds": 0.15627925599983428,
+  "scan_seconds": 55.179731370997615,
+  "seconds": 55.45704400699469,
+  "peak_RSS_KiB": 117684
+}
