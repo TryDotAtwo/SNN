@@ -1,0 +1,653 @@
+{
+  "phase152_interaction_panel": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "rop_sha256": "cad7a20117d8e792d6acc63fb253d2ce2fc8a852a19272c4b9091d78de183c0a",
+    "bits": 35,
+    "complete": true,
+    "native": {
+      "requested": 10914845,
+      "visited": 10914845,
+      "docs": 629,
+      "active": 3880560,
+      "present": 3880560,
+      "missing": 733899,
+      "inactive": 6300386,
+      "parents": 3654814,
+      "groups": 357,
+      "sibling_groups": 194011,
+      "chain_groups": 2486807,
+      "max_parent_groups": 4,
+      "sparse_k": 10571,
+      "emitted": 13070,
+      "edge_bytes": 46566720,
+      "named_peak": 48414368,
+      "complete": 1,
+      "seconds": 5.615834602
+    },
+    "global_shared_parameters": 2,
+    "global_pair_terms": 2,
+    "full_seconds": 8.222447370993905,
+    "peak_rss_kib": 428880,
+    "native_seconds": 5.628062458999921,
+    "scope": "actual source exact centered interaction/cold/curvature over one-parent ROP graph; semantic recipe ties and global collapse; not full likelihood or latent advantage"
+  },
+  "phase153_bpx_global_cached": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_rop_sha256": "cad7a20117d8e792d6acc63fb253d2ce2fc8a852a19272c4b9091d78de183c0a",
+    "bits": 35,
+    "scope": "global",
+    "candidates": [
+      {
+        "index": 0,
+        "cp": {
+          "bytes": 245413,
+          "sha256": "5bc6a3adc2bdece9405499862e0d69ad373ee0da3827881128bf774110b8a0e0"
+        },
+        "origin": "source row table",
+        "shared": true,
+        "operator_count": 1,
+        "jensen": [
+          61916866583479,
+          61916981392961
+        ],
+        "paid_jensen_lower": 50097116584887,
+        "detached_moment_bounds": [
+          109124171034140,
+          109422106449958
+        ],
+        "detached_paid_lower": 97304421035548,
+        "fee": 11819749998592
+      },
+      {
+        "index": 1,
+        "cp": {
+          "bytes": 245413,
+          "sha256": "6b0220570216811bb3b6801625a2f94c5929a7edd34a7bbe0b04f0d66343f1bc"
+        },
+        "origin": "pair direction",
+        "shared": true,
+        "operator_count": 1,
+        "jensen": [
+          -1849850951792567,
+          -1849850817948952
+        ],
+        "paid_jensen_lower": -1861670701791159,
+        "detached_moment_bounds": [
+          439035335590406,
+          544041217241036
+        ],
+        "detached_paid_lower": 427215585591814,
+        "fee": 11819749998592
+      },
+      {
+        "index": 2,
+        "cp": {
+          "bytes": 245413,
+          "sha256": "c55c0e204586ba5260dff4f801221c16aad58486390947a6e60d7020a0989354"
+        },
+        "origin": "joint quadratic",
+        "shared": true,
+        "operator_count": 1,
+        "jensen": [
+          -5817251898579812,
+          -5817251745036822
+        ],
+        "paid_jensen_lower": -5829071648578404,
+        "detached_moment_bounds": [
+          194864935001028,
+          676895289937766
+        ],
+        "detached_paid_lower": 183045185002436,
+        "fee": 11819749998592
+      },
+      {
+        "index": 3,
+        "cp": {
+          "bytes": 245413,
+          "sha256": "8b336bcf9c3e92b1dac8512b02efe3e75597f97c4c5cf2fa281ec6edd2a36dc8"
+        },
+        "origin": "pair direction",
+        "shared": true,
+        "operator_count": 1,
+        "jensen": [
+          -6213047631818069,
+          -6213047477179003
+        ],
+        "paid_jensen_lower": -6224867381816661,
+        "detached_moment_bounds": [
+          164181694762266,
+          675892528967244
+        ],
+        "detached_paid_lower": 152361944763674,
+        "fee": 11819749998592
+      }
+    ],
+    "actual_priced": 102,
+    "partial_reason": null,
+    "full_seconds": 12.414175388010335,
+    "peak_rss_kib": 127044,
+    "claim": "actual finite source operator CP offers; pair/curvature not full likelihood or latent advantage, TRAIN only"
+  },
+  "phase153_bpx_recipe": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_rop_sha256": "cad7a20117d8e792d6acc63fb253d2ce2fc8a852a19272c4b9091d78de183c0a",
+    "bits": 35,
+    "scope": "semantic_recipe",
+    "candidates": [
+      {
+        "index": 0,
+        "cp": {
+          "bytes": 246237,
+          "sha256": "7a0ad283170def49be83a5d63c0e1e0e26a2937c588ca0b35992deec7845ada6"
+        },
+        "origin": "shared covariance eigendirection",
+        "shared": false,
+        "operator_count": 357,
+        "jensen": [
+          -6015291394321,
+          -6015186523979
+        ],
+        "paid_jensen_lower": -244334436714769,
+        "detached_moment_bounds": [
+          -975232469264,
+          -960804276142
+        ],
+        "detached_paid_lower": -239294377789712,
+        "fee": 238319145320448
+      }
+    ],
+    "actual_priced": 36,
+    "partial_reason": null,
+    "full_seconds": 266.402559707989,
+    "peak_rss_kib": 106636,
+    "claim": "actual finite source operator CP offers; pair/curvature not full likelihood or latent advantage, TRAIN only"
+  },
+  "phase156_bpx_global_score": {
+    "source": {
+      "sha256": "fc1dd2874bf42e945db9bd38e856ae18010f5c088e7446c706c5ba2f39310ee3",
+      "bytes": 10914845,
+      "docs": 629,
+      "offsets_sha256": "aeb8501a672e4e7b30387fb2430a71aa8438716c9e2cd53589c28c5570d22642"
+    },
+    "old_rop_sha256": "cad7a20117d8e792d6acc63fb253d2ce2fc8a852a19272c4b9091d78de183c0a",
+    "bits": 35,
+    "complete": true,
+    "scope": "global",
+    "results": [
+      {
+        "complete": true,
+        "results": [
+          {
+            "mode": 0,
+            "complete": true,
+            "raw_lo": 110525534416368,
+            "raw_hi": 110525535883537,
+            "fee": 11819749998592,
+            "paid_lo": 98705784417776,
+            "paid_hi": 98705785884945,
+            "cp_bytes": 245413,
+            "cp_sha256": "5bc6a3adc2bdece9405499862e0d69ad373ee0da3827881128bf774110b8a0e0"
+          },
+          {
+            "mode": 1,
+            "complete": true,
+            "raw_lo": 109289488058748,
+            "raw_hi": 109289491995986,
+            "fee": 11819749998592,
+            "paid_lo": 97469738060156,
+            "paid_hi": 97469741997394,
+            "cp_bytes": 245413,
+            "cp_sha256": "8b4adb9e919e0e8b83d88818c593188c7a68d7471d0e190d8ad6279add8ddee4"
+          },
+          {
+            "mode": 2,
+            "complete": true,
+            "raw_lo": 204191988922150,
+            "raw_hi": 204191992910435,
+            "fee": 11819749998592,
+            "paid_lo": 192372238923558,
+            "paid_hi": 192372242911843,
+            "cp_bytes": 245413,
+            "cp_sha256": "f4a335fb377b89cf15ac31fd063883fd20633e5ac811dafcef2ccc2920695376"
+          }
+        ],
+        "failure": null,
+        "native": {
+          "requested": 10914845,
+          "visited": 10914845,
+          "docs": 629,
+          "born": 10914216,
+          "recipe_calls": 4614459,
+          "selected_calls": 10914216,
+          "nonneutral": 3880560,
+          "edges": 3335449,
+          "roots": 7578767,
+          "parent_support": 3144545,
+          "neutral_skips": 6234064,
+          "mean_reads": 8015601,
+          "full_messages": 3335449,
+          "full_root_factors": 1344703,
+          "det_factors": 3880560,
+          "hard_factors": 3880560,
+          "gauge_shifts": 250764,
+          "dense_docs": 0,
+          "sparse_docs": 629,
+          "message_peak": 29499,
+          "mark_peak": 1428,
+          "rank_peak": 1429,
+          "named": 480,
+          "named_peak": 1911272,
+          "log_calls": 18211646,
+          "log_hits": 0,
+          "forced_cuts": 545111,
+          "support_mean_reads": 7761120,
+          "complete": 1,
+          "reason": 0,
+          "validate_seconds": 0.000914864,
+          "prepare_seconds": 0.89059316,
+          "score_seconds": 22.960323503999984,
+          "seconds": 23.855022852
+        },
+        "layout": {
+          "decoded_calls": 1,
+          "reachable_calls": 1,
+          "effective_rows": 2,
+          "unsupported_patterns": 0,
+          "local_refused_patterns": 0,
+          "port_counts": {
+            "0": 2,
+            "1": 3
+          },
+          "layout_bytes": 101772
+        },
+        "route": {
+          "route": "actual effective one-parent forest",
+          "caller_named_bytes": 274103803,
+          "layout_bytes": 101772,
+          "native_cap": 3574947840
+        },
+        "generic_fallback": null,
+        "old_cp_sha256": "cad7a20117d8e792d6acc63fb253d2ce2fc8a852a19272c4b9091d78de183c0a",
+        "old_cp_bytes": 245370,
+        "bits": 35,
+        "seconds": 40.83454780100146,
+        "old_observer_replays": 0,
+        "provider_replays": 0,
+        "physical_as_limit": 4175609856,
+        "actual_as_start": 481542144,
+        "actual_as_end": 601583616,
+        "peak_rss_kib": 496248,
+        "full_minus_detached_ticks": [
+          1236042420382,
+          1236047824789
+        ],
+        "full_minus_hard_ticks": [
+          -93666458494067,
+          -93666453038613
+        ],
+        "index": 0,
+        "origin": "source row table"
+      },
+      {
+        "complete": true,
+        "results": [
+          {
+            "mode": 0,
+            "complete": true,
+            "raw_lo": 561574825235390,
+            "raw_hi": 561574827442888,
+            "fee": 11819749998592,
+            "paid_lo": 549755075236798,
+            "paid_hi": 549755077444296,
+            "cp_bytes": 245413,
+            "cp_sha256": "6b0220570216811bb3b6801625a2f94c5929a7edd34a7bbe0b04f0d66343f1bc"
+          },
+          {
+            "mode": 1,
+            "complete": true,
+            "raw_lo": 501945854997672,
+            "raw_hi": 501945859282049,
+            "fee": 11819749998592,
+            "paid_lo": 490126104999080,
+            "paid_hi": 490126109283457,
+            "cp_bytes": 245413,
+            "cp_sha256": "876e46444a1c54e211c4fd44c77769b396b2098c82178889d617ed7eec1cb1d9"
+          },
+          {
+            "mode": 2,
+            "complete": true,
+            "raw_lo": 915316868591013,
+            "raw_hi": 915316873248721,
+            "fee": 11819749998592,
+            "paid_lo": 903497118592421,
+            "paid_hi": 903497123250129,
+            "cp_bytes": 245413,
+            "cp_sha256": "55a332ac60e777650ec4e10188c069a2b49dac68f29187f13abc0becc5015dea"
+          }
+        ],
+        "failure": null,
+        "native": {
+          "requested": 10914845,
+          "visited": 10914845,
+          "docs": 629,
+          "born": 10914216,
+          "recipe_calls": 4614459,
+          "selected_calls": 10914216,
+          "nonneutral": 3880560,
+          "edges": 3335449,
+          "roots": 7578767,
+          "parent_support": 3144545,
+          "neutral_skips": 6234064,
+          "mean_reads": 8015601,
+          "full_messages": 3335449,
+          "full_root_factors": 1344703,
+          "det_factors": 3880560,
+          "hard_factors": 3880560,
+          "gauge_shifts": 243862,
+          "dense_docs": 0,
+          "sparse_docs": 629,
+          "message_peak": 29499,
+          "mark_peak": 1428,
+          "rank_peak": 1429,
+          "named": 480,
+          "named_peak": 1911272,
+          "log_calls": 18211646,
+          "log_hits": 0,
+          "forced_cuts": 545111,
+          "support_mean_reads": 7761120,
+          "complete": 1,
+          "reason": 0,
+          "validate_seconds": 0.001602404,
+          "prepare_seconds": 0.8584582199999995,
+          "score_seconds": 22.575880071999997,
+          "seconds": 23.439280386
+        },
+        "layout": {
+          "decoded_calls": 1,
+          "reachable_calls": 1,
+          "effective_rows": 2,
+          "unsupported_patterns": 0,
+          "local_refused_patterns": 0,
+          "port_counts": {
+            "0": 2,
+            "1": 3
+          },
+          "layout_bytes": 101772
+        },
+        "route": {
+          "route": "actual effective one-parent forest",
+          "caller_named_bytes": 274103803,
+          "layout_bytes": 101772,
+          "native_cap": 3579424768
+        },
+        "generic_fallback": null,
+        "old_cp_sha256": "cad7a20117d8e792d6acc63fb253d2ce2fc8a852a19272c4b9091d78de183c0a",
+        "old_cp_bytes": 245370,
+        "bits": 35,
+        "seconds": 40.05179420200875,
+        "old_observer_replays": 0,
+        "provider_replays": 0,
+        "physical_as_limit": 4175609856,
+        "actual_as_start": 544960512,
+        "actual_as_end": 598073344,
+        "peak_rss_kib": 518760,
+        "full_minus_detached_ticks": [
+          59628965953341,
+          59628972445216
+        ],
+        "full_minus_hard_ticks": [
+          -353742048013331,
+          -353742041148125
+        ],
+        "index": 1,
+        "origin": "pair direction"
+      },
+      {
+        "complete": true,
+        "results": [
+          {
+            "mode": 0,
+            "complete": true,
+            "raw_lo": 654201129809923,
+            "raw_hi": 654201132550327,
+            "fee": 11819749998592,
+            "paid_lo": 642381379811331,
+            "paid_hi": 642381382551735,
+            "cp_bytes": 245413,
+            "cp_sha256": "c55c0e204586ba5260dff4f801221c16aad58486390947a6e60d7020a0989354"
+          },
+          {
+            "mode": 1,
+            "complete": true,
+            "raw_lo": 501005261787035,
+            "raw_hi": 501005266321571,
+            "fee": 11819749998592,
+            "paid_lo": 489185511788443,
+            "paid_hi": 489185516322979,
+            "cp_bytes": 245413,
+            "cp_sha256": "5e05c6af283c60b01c15f40cfb2a1d515667a8e3cd7606874eec5eade827bd7c"
+          },
+          {
+            "mode": 2,
+            "complete": true,
+            "raw_lo": 837806352641459,
+            "raw_hi": 837806357792910,
+            "fee": 11819749998592,
+            "paid_lo": 825986602642867,
+            "paid_hi": 825986607794318,
+            "cp_bytes": 245413,
+            "cp_sha256": "711769901c82fb1b9f2695bb4a91c262df0c816e2ea3c72242ccb0026e7636e8"
+          }
+        ],
+        "failure": null,
+        "native": {
+          "requested": 10914845,
+          "visited": 10914845,
+          "docs": 629,
+          "born": 10914216,
+          "recipe_calls": 4614459,
+          "selected_calls": 10914216,
+          "nonneutral": 3880560,
+          "edges": 3335449,
+          "roots": 7578767,
+          "parent_support": 3144545,
+          "neutral_skips": 6234064,
+          "mean_reads": 8015601,
+          "full_messages": 3335449,
+          "full_root_factors": 1344703,
+          "det_factors": 3880560,
+          "hard_factors": 3880560,
+          "gauge_shifts": 235968,
+          "dense_docs": 0,
+          "sparse_docs": 629,
+          "message_peak": 29499,
+          "mark_peak": 1428,
+          "rank_peak": 1429,
+          "named": 480,
+          "named_peak": 1911272,
+          "log_calls": 18211646,
+          "log_hits": 0,
+          "forced_cuts": 545111,
+          "support_mean_reads": 7761120,
+          "complete": 1,
+          "reason": 0,
+          "validate_seconds": 0.001174519,
+          "prepare_seconds": 1.252820584999999,
+          "score_seconds": 23.816682248999964,
+          "seconds": 25.073736877
+        },
+        "layout": {
+          "decoded_calls": 1,
+          "reachable_calls": 1,
+          "effective_rows": 2,
+          "unsupported_patterns": 0,
+          "local_refused_patterns": 0,
+          "port_counts": {
+            "0": 2,
+            "1": 3
+          },
+          "layout_bytes": 101772
+        },
+        "route": {
+          "route": "actual effective one-parent forest",
+          "caller_named_bytes": 274103803,
+          "layout_bytes": 101772,
+          "native_cap": 3573133312
+        },
+        "generic_fallback": null,
+        "old_cp_sha256": "cad7a20117d8e792d6acc63fb253d2ce2fc8a852a19272c4b9091d78de183c0a",
+        "old_cp_bytes": 245370,
+        "bits": 35,
+        "seconds": 43.54576925000583,
+        "old_observer_replays": 0,
+        "provider_replays": 0,
+        "physical_as_limit": 4175609856,
+        "actual_as_start": 561373184,
+        "actual_as_end": 602476544,
+        "peak_rss_kib": 520772,
+        "full_minus_detached_ticks": [
+          153195863488352,
+          153195870763292
+        ],
+        "full_minus_hard_ticks": [
+          -183605227982987,
+          -183605220091132
+        ],
+        "index": 2,
+        "origin": "joint quadratic"
+      },
+      {
+        "complete": true,
+        "results": [
+          {
+            "mode": 0,
+            "complete": true,
+            "raw_lo": 651480715083551,
+            "raw_hi": 651480717865291,
+            "fee": 11819749998592,
+            "paid_lo": 639660965084959,
+            "paid_hi": 639660967866699,
+            "cp_bytes": 245413,
+            "cp_sha256": "8b336bcf9c3e92b1dac8512b02efe3e75597f97c4c5cf2fa281ec6edd2a36dc8"
+          },
+          {
+            "mode": 1,
+            "complete": true,
+            "raw_lo": 488654708673810,
+            "raw_hi": 488654713229808,
+            "fee": 11819749998592,
+            "paid_lo": 476834958675218,
+            "paid_hi": 476834963231216,
+            "cp_bytes": 245413,
+            "cp_sha256": "c42dd6239f89eb014565dd9e8694aff889e6aaf51411e7d92fee07b50ed4e438"
+          },
+          {
+            "mode": 2,
+            "complete": true,
+            "raw_lo": 806438555601631,
+            "raw_hi": 806438560782852,
+            "fee": 11819749998592,
+            "paid_lo": 794618805603039,
+            "paid_hi": 794618810784260,
+            "cp_bytes": 245413,
+            "cp_sha256": "d4ebf6562dc4cd92f2821e8502fb9029d138890739bc030e3d20539bc228b6f6"
+          }
+        ],
+        "failure": null,
+        "native": {
+          "requested": 10914845,
+          "visited": 10914845,
+          "docs": 629,
+          "born": 10914216,
+          "recipe_calls": 4614459,
+          "selected_calls": 10914216,
+          "nonneutral": 3880560,
+          "edges": 3335449,
+          "roots": 7578767,
+          "parent_support": 3144545,
+          "neutral_skips": 6234064,
+          "mean_reads": 8015601,
+          "full_messages": 3335449,
+          "full_root_factors": 1344703,
+          "det_factors": 3880560,
+          "hard_factors": 3880560,
+          "gauge_shifts": 236862,
+          "dense_docs": 0,
+          "sparse_docs": 629,
+          "message_peak": 29499,
+          "mark_peak": 1428,
+          "rank_peak": 1429,
+          "named": 480,
+          "named_peak": 1911272,
+          "log_calls": 18211646,
+          "log_hits": 0,
+          "forced_cuts": 545111,
+          "support_mean_reads": 7761120,
+          "complete": 1,
+          "reason": 0,
+          "validate_seconds": 0.001014914,
+          "prepare_seconds": 1.5995504980000004,
+          "score_seconds": 36.00868098699997,
+          "seconds": 37.614441343
+        },
+        "layout": {
+          "decoded_calls": 1,
+          "reachable_calls": 1,
+          "effective_rows": 2,
+          "unsupported_patterns": 0,
+          "local_refused_patterns": 0,
+          "port_counts": {
+            "0": 2,
+            "1": 3
+          },
+          "layout_bytes": 101772
+        },
+        "route": {
+          "route": "actual effective one-parent forest",
+          "caller_named_bytes": 274103803,
+          "layout_bytes": 101772,
+          "native_cap": 3577331712
+        },
+        "generic_fallback": null,
+        "old_cp_sha256": "cad7a20117d8e792d6acc63fb253d2ce2fc8a852a19272c4b9091d78de183c0a",
+        "old_cp_bytes": 245370,
+        "bits": 35,
+        "seconds": 56.882719201996224,
+        "old_observer_replays": 0,
+        "provider_replays": 0,
+        "physical_as_limit": 4175609856,
+        "actual_as_start": 565776384,
+        "actual_as_end": 598278144,
+        "peak_rss_kib": 520772,
+        "full_minus_detached_ticks": [
+          162826001853743,
+          162826009191481
+        ],
+        "full_minus_hard_ticks": [
+          -154957845699301,
+          -154957837736340
+        ],
+        "index": 3,
+        "origin": "pair direction"
+      }
+    ],
+    "full_seconds": 220.58932816699962,
+    "peak_rss_kib": 520772,
+    "claim": "full decoded matched BPX source controls; no latent superiority beyond explicit comparators, no heldout"
+  }
+}
