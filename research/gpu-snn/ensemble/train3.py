@@ -254,6 +254,11 @@ class Model:
             current=(self.input_gradient(x,dx)*(1-x*x)).reshape(-1,32)
             da=cp.vstack([xb.reshape(-1,p.d).T@current,current.sum(0)])
             if self.mode==1:dg=None
+        self.finish_step(ctx,dg,da,dh,mass,update)
+        return value/mass
+
+    def finish_step(self,ctx,dg,da,dh,mass,update=True):
+        w=self.params[0]
         self.peak=max(self.peak,size_buffers(ctx))
         self.live=max(self.live,cp.get_default_memory_pool().used_bytes())
         if update:
@@ -269,7 +274,7 @@ class Model:
             if dg is not None:
                 cp.clip(w[NW:NW+N],0.,float(np.nextafter(np.float16(1),np.float16(0))),out=w[NW:NW+N])
                 cp.maximum(w[NW+N:],F(np.finfo(np.float16).eps),out=w[NW+N:])
-        return value/mass
+
 
 def state_changes(p,weights):
     w,e,h=weights[:3]

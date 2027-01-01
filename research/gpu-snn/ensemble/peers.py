@@ -120,9 +120,10 @@ class Peer:
         self.peak=max(self.peak,sum(v.nbytes for v in (us,ws,zs,signal,dx,aux,x)))
         self.live=max(self.live,cp.get_default_memory_pool().used_bytes())
         return di,dp,dr
-    def step(self,ix):
+    def step(self,ix,*,inputs=None):
         p=self.p;h=self.h
-        x=p.x[ix];m=p.mask[ix]
+        x=p.x[ix] if inputs is None else inputs
+        m=p.mask[ix]
         head=self.params[-1]
         ctx=self.forward(x,self.params,True)
         z=(self.features(ctx[2])-self.centre).reshape(-1,h)
