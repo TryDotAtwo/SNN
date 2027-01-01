@@ -1,0 +1,33 @@
+{
+  "scope": "lossless private portable storage of byte-identical trained JXQ1; no live state, quality or inference speed claim",
+  "snapshot_bytes": 733589,
+  "stored_bytes": 133076,
+  "layout": 3,
+  "layouts": [
+    {
+      "layout": 0,
+      "wire_bytes": 733597,
+      "decode_seconds": 0.0031910789984976873
+    },
+    {
+      "layout": 1,
+      "wire_bytes": 224952,
+      "decode_seconds": 0.006043743996997364
+    },
+    {
+      "layout": 2,
+      "wire_bytes": 203905,
+      "decode_seconds": 0.028414975997293368
+    },
+    {
+      "layout": 3,
+      "wire_bytes": 133076,
+      "decode_seconds": 0.01397901598829776
+    }
+  ],
+  "restored_frames": 1000,
+  "exact_old_snapshot": true,
+  "actual_decode_restore_seconds": 0.11919778099399991,
+  "seconds": 1.2077510559902294,
+  "peak_RSS_KiB": 66364
+}

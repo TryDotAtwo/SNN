@@ -1,0 +1,111 @@
+{
+  "scope": "actual TRAIN arbitrary typed compatibility, stable source oracle + one learned state selected by price/previous source geometry, full JCT1 physical pricing, not all-family claim",
+  "geometry": {
+    "contexts": 1000,
+    "nodes": 46397,
+    "edges": 13438,
+    "ports": 53752,
+    "edge_arities": [
+      [
+        4,
+        13438
+      ]
+    ],
+    "namespaces": 1,
+    "rounds": 6,
+    "stable": true,
+    "color_counts": [
+      1,
+      45,
+      290,
+      604,
+      667,
+      670,
+      670
+    ],
+    "largest_color": 3093,
+    "reason": null
+  },
+  "all_state_zero_fee_upper": 1297.2392025589943,
+  "desired_stats": [
+    {
+      "kind": "proper positive-answer mixed contrast",
+      "zero_fee_upper": 161.49366301298141
+    },
+    {
+      "kind": "proper negative-answer mixed contrast",
+      "zero_fee_upper": 498.9233582019806
+    },
+    {
+      "kind": "proper positive-answer mixed contrast",
+      "zero_fee_upper": 392.93629908561707
+    },
+    {
+      "kind": "proper negative-answer mixed contrast",
+      "zero_fee_upper": 172.68589174747467
+    },
+    {
+      "kind": "actual positive compatible contextual demand",
+      "zero_fee_upper": 297.2158102989197
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 350.3878290653229
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 534.0866146683693
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 533.8989627957344
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 539.4560281038284
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 539.4479557871819
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 540.053186416626
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 533.3010156750679
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 532.0782977938652
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 533.904412150383
+    }
+  ],
+  "chain": [
+    {
+      "depth": 2,
+      "state_classes": 3,
+      "program_bytes": 77,
+      "raw_all_tensor_upper": 945.0884612798691,
+      "stats": {
+        "exact_frames": 1000,
+        "resource_relaxed": 0
+      }
+    }
+  ],
+  "ctx_families": 1,
+  "proposed": 1,
+  "priced": 0,
+  "refused": 0,
+  "complete": false,
+  "reason": "source work/record/wall cap",
+  "winner": false,
+  "best_paid_bits": null,
+  "offers": [],
+  "seconds": 180.1810407890007,
+  "peak_RSS_KiB": 89980
+}

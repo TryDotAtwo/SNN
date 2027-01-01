@@ -1,0 +1,270 @@
+{
+  "scope": "actual TRAIN selected learned causal state, context-adaptive proper per-term gate JCT2 across full tuple chart, vectorized joint channels and exact code/replay, not global optimum",
+  "geometry": {
+    "contexts": 1000,
+    "nodes": 46397,
+    "edges": 13438,
+    "ports": 53752,
+    "edge_arities": [
+      [
+        4,
+        13438
+      ]
+    ],
+    "namespaces": 1,
+    "rounds": 6,
+    "stable": true,
+    "color_counts": [
+      1,
+      45,
+      290,
+      604,
+      667,
+      670,
+      670
+    ],
+    "largest_color": 3093,
+    "reason": null
+  },
+  "all_state_zero_fee_upper": 2143.6531471014023,
+  "desired_stats": [
+    {
+      "kind": "proper positive-answer mixed contrast",
+      "zero_fee_upper": 161.49366301298141
+    },
+    {
+      "kind": "proper negative-answer mixed contrast",
+      "zero_fee_upper": 498.9233582019806
+    },
+    {
+      "kind": "proper positive-answer mixed contrast",
+      "zero_fee_upper": 392.93629908561707
+    },
+    {
+      "kind": "proper negative-answer mixed contrast",
+      "zero_fee_upper": 172.68589174747467
+    },
+    {
+      "kind": "actual positive compatible contextual demand",
+      "zero_fee_upper": 297.2158102989197
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 350.3878290653229
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 534.0866146683693
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 533.8989627957344
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 539.4560281038284
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 539.4479557871819
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 540.053186416626
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 533.3010156750679
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 532.0782977938652
+    },
+    {
+      "kind": "actual all-use normalized query contrast",
+      "zero_fee_upper": 533.904412150383
+    }
+  ],
+  "chain": [
+    {
+      "depth": 2,
+      "state_classes": 3,
+      "program_bytes": 77,
+      "raw_all_adaptive_upper": 1773.0641453266144,
+      "exact_frames": 1000,
+      "resource_relaxed": 0
+    }
+  ],
+  "ctx_families": 1,
+  "proposed": 7,
+  "priced": 8,
+  "refused": 0,
+  "deferred_initial_code": 0,
+  "complete": true,
+  "reason": null,
+  "winner": false,
+  "best_paid_bits": null,
+  "offers": [
+    {
+      "cp_bytes": 427,
+      "terms": 2,
+      "paid_bits": [
+        -555.6552446484566,
+        -555.6533064246178
+      ],
+      "joint_raw_bits": [
+        228.34475535154343,
+        228.34669357538223
+      ],
+      "query_raw_bits": [
+        226.0790050625801,
+        226.08085304498672
+      ],
+      "answer_raw_bits": [
+        2.2655232548713684,
+        2.2661589980125427
+      ],
+      "reason": null
+    },
+    {
+      "cp_bytes": 429,
+      "terms": 2,
+      "paid_bits": [
+        -571.8488038778305,
+        -571.8468250632286
+      ],
+      "joint_raw_bits": [
+        228.1511961221695,
+        228.1531749367714
+      ],
+      "query_raw_bits": [
+        225.8661595582962,
+        225.86804562807083
+      ],
+      "answer_raw_bits": [
+        2.28480988740921,
+        2.285451352596283
+      ],
+      "reason": null
+    },
+    {
+      "cp_bytes": 429,
+      "terms": 2,
+      "paid_bits": [
+        -600.1490282416344,
+        -600.1470745801926
+      ],
+      "joint_raw_bits": [
+        199.85097175836563,
+        199.85292541980743
+      ],
+      "query_raw_bits": [
+        220.5150312781334,
+        220.51679265499115
+      ],
+      "answer_raw_bits": [
+        -20.66427582502365,
+        -20.663558185100555
+      ],
+      "reason": null
+    },
+    {
+      "cp_bytes": 432,
+      "terms": 2,
+      "paid_bits": [
+        -624.1348748207092,
+        -624.1328867077827
+      ],
+      "joint_raw_bits": [
+        199.86512517929077,
+        199.86711329221725
+      ],
+      "query_raw_bits": [
+        220.5382862687111,
+        220.54008036851883
+      ],
+      "answer_raw_bits": [
+        -20.673375487327576,
+        -20.672659158706665
+      ],
+      "reason": null
+    },
+    {
+      "cp_bytes": 427,
+      "terms": 2,
+      "paid_bits": [
+        -667.4394677877426,
+        -667.4378294348717
+      ],
+      "joint_raw_bits": [
+        116.56053221225739,
+        116.56217056512833
+      ],
+      "query_raw_bits": [
+        159.19658243656158,
+        159.19844311475754
+      ],
+      "answer_raw_bits": [
+        -42.636512100696564,
+        -42.635550916194916
+      ],
+      "reason": null
+    },
+    {
+      "cp_bytes": 429,
+      "terms": 2,
+      "paid_bits": [
+        -683.4210687279701,
+        -683.4194444417953
+      ],
+      "joint_raw_bits": [
+        116.57893127202988,
+        116.58055555820465
+      ],
+      "query_raw_bits": [
+        159.27524316310883,
+        159.2770920395851
+      ],
+      "answer_raw_bits": [
+        -42.696787655353546,
+        -42.69582515954971
+      ],
+      "reason": null
+    },
+    {
+      "cp_bytes": 415,
+      "terms": 1,
+      "paid_bits": [
+        -688.0,
+        -688.0
+      ],
+      "joint_raw_bits": [
+        0.0,
+        0.0
+      ],
+      "query_raw_bits": [
+        0.0,
+        0.0
+      ],
+      "answer_raw_bits": [
+        0.0,
+        0.0
+      ],
+      "reason": null
+    },
+    {
+      "route": "matched same-input and dynamic-conditional detached controls",
+      "same_input_paid": [
+        -541.9209949374199,
+        -541.9191469550133
+      ],
+      "detached_paid": [
+        -541.9209949374199,
+        -541.9191469550133
+      ],
+      "reason": null
+    }
+  ],
+  "seconds": 29.714466197998263,
+  "peak_RSS_KiB": 86500
+}
