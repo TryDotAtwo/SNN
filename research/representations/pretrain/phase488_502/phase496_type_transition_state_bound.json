@@ -1,0 +1,27 @@
+{
+  "scope": "actual lossless rowwise count code size upper (bits known), no decoder built; predecessor row totals exactly derived from actual literal joint dictionary, no state compression claim beyond code construction",
+  "models": [
+    {
+      "mode": "tree",
+      "rows": 176,
+      "nonzero_cells": 3172,
+      "derived_row_totals": true,
+      "encoded_k_bits": 1424,
+      "support_bits": 11829,
+      "composition_bits": 15821,
+      "enumerative_transition_bits": 29074,
+      "enumerative_transition_bytes": 3635
+    },
+    {
+      "mode": "distributional",
+      "rows": 159,
+      "nonzero_cells": 2659,
+      "derived_row_totals": true,
+      "encoded_k_bits": 1424,
+      "support_bits": 10210,
+      "composition_bits": 13740,
+      "enumerative_transition_bits": 25374,
+      "enumerative_transition_bytes": 3172
+    }
+  ]
+}

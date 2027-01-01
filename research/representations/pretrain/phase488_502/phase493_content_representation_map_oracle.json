@@ -1,0 +1,29 @@
+{
+  "scope": "necessary chosen first raw TRAIN MAP bound for arbitrary per-frame nonnegative reweighting of whole fine or coarsened endpoint class partition, unchanged old and segment branches, target-aware oracle, real free competitor from Phase456; no deployable or general model claim",
+  "frames": 1000,
+  "models": [
+    {
+      "mode": "identity",
+      "strict_excluded": 328,
+      "upper_possible": 672,
+      "existing_witness_same": 8,
+      "mean_raw_target_oracle_upper": 0.36431448986199894
+    },
+    {
+      "mode": "tree",
+      "strict_excluded": 579,
+      "upper_possible": 421,
+      "existing_witness_same": 8,
+      "mean_raw_target_oracle_upper": 0.16388084161409938
+    },
+    {
+      "mode": "distributional",
+      "strict_excluded": 579,
+      "upper_possible": 421,
+      "existing_witness_same": 8,
+      "mean_raw_target_oracle_upper": 0.16360285906249178
+    }
+  ],
+  "seconds": 6.645814427000005,
+  "RSS_KiB": 285372
+}

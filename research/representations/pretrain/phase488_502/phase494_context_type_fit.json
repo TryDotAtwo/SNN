@@ -1,0 +1,351 @@
+{
+  "scope": "actual proper causal context raw fragment+term sequence, exact finite physical rate scores and all shared rate source upper, full static type CP charged, final portable count state physical encoding priced separately, strict old query STOP reserve. No independent or answer quality.",
+  "models": [
+    {
+      "mode": "unigram",
+      "fragment_events": 111318,
+      "positive_ratio_events": 86509,
+      "static_code_bytes": 0,
+      "portable_count_state_bytes": 178818,
+      "best": {
+        "rate": [
+          18,
+          47
+        ],
+        "raw": [
+          75168.81375843287,
+          75169.0408089757
+        ],
+        "paid": [
+          75096.81375843287,
+          75097.0408089757
+        ],
+        "fee_bits": 72
+      },
+      "all_rate_raw_upper": 75169.303178702,
+      "all_rate_paid_upper": 75097.303178702,
+      "strict_full_code_plus_state_paid_lower": -1355447.1862415671,
+      "offers": [
+        {
+          "rate": [
+            18,
+            47
+          ],
+          "raw": [
+            75168.81375843287,
+            75169.0408089757
+          ],
+          "paid": [
+            75096.81375843287,
+            75097.0408089757
+          ],
+          "fee_bits": 72
+        },
+        {
+          "rate": [
+            36501,
+            95308
+          ],
+          "raw": [
+            75168.8171312809,
+            75169.0412222743
+          ],
+          "paid": [
+            75064.8171312809,
+            75065.0412222743
+          ],
+          "fee_bits": 104
+        }
+      ]
+    },
+    {
+      "mode": "raw_prev",
+      "fragment_events": 111318,
+      "positive_ratio_events": 51450,
+      "static_code_bytes": 0,
+      "portable_count_state_bytes": 474195,
+      "best": {
+        "rate": [
+          26,
+          109
+        ],
+        "raw": [
+          40745.81520426273,
+          40746.02571737766
+        ],
+        "paid": [
+          40673.81520426273,
+          40674.02571737766
+        ],
+        "fee_bits": 72
+      },
+      "all_rate_raw_upper": 40746.09323515288,
+      "all_rate_paid_upper": 40674.09323515288,
+      "strict_full_code_plus_state_paid_lower": -3752886.1847957373,
+      "offers": [
+        {
+          "rate": [
+            23499,
+            98545
+          ],
+          "raw": [
+            40745.81957882643,
+            40746.02652603388
+          ],
+          "paid": [
+            40641.81957882643,
+            40642.02652603388
+          ],
+          "fee_bits": 104
+        },
+        {
+          "rate": [
+            26,
+            109
+          ],
+          "raw": [
+            40745.81520426273,
+            40746.02571737766
+          ],
+          "paid": [
+            40673.81520426273,
+            40674.02571737766
+          ],
+          "fee_bits": 72
+        }
+      ]
+    },
+    {
+      "mode": "tree_factor",
+      "fragment_events": 111318,
+      "positive_ratio_events": 84331,
+      "static_code_bytes": 1258,
+      "portable_count_state_bytes": 185696,
+      "best": {
+        "rate": [
+          51,
+          104
+        ],
+        "raw": [
+          102889.20004701614,
+          102889.44629967213
+        ],
+        "paid": [
+          92737.20004701614,
+          92737.44629967213
+        ],
+        "fee_bits": 10152
+      },
+      "all_rate_raw_upper": 102889.68319124886,
+      "all_rate_paid_upper": 92737.68319124886,
+      "strict_full_code_plus_state_paid_lower": -1392830.7999529839,
+      "offers": [
+        {
+          "rate": [
+            51,
+            104
+          ],
+          "raw": [
+            102889.20004701614,
+            102889.44629967213
+          ],
+          "paid": [
+            92737.20004701614,
+            92737.44629967213
+          ],
+          "fee_bits": 10152
+        },
+        {
+          "rate": [
+            24941,
+            50854
+          ],
+          "raw": [
+            102889.20238935947,
+            102889.44546121359
+          ],
+          "paid": [
+            92705.20238935947,
+            92705.44546121359
+          ],
+          "fee_bits": 10184
+        }
+      ]
+    },
+    {
+      "mode": "distributional_factor",
+      "fragment_events": 111318,
+      "positive_ratio_events": 84752,
+      "static_code_bytes": 1407,
+      "portable_count_state_bytes": 184624,
+      "best": {
+        "rate": [
+          33,
+          67
+        ],
+        "raw": [
+          103457.63109409809,
+          103457.87380862236
+        ],
+        "paid": [
+          92113.63109409809,
+          92113.87380862236
+        ],
+        "fee_bits": 11344
+      },
+      "all_rate_raw_upper": 103458.02523524953,
+      "all_rate_paid_upper": 92114.02523524953,
+      "strict_full_code_plus_state_paid_lower": -1384878.368905902,
+      "offers": [
+        {
+          "rate": [
+            33,
+            67
+          ],
+          "raw": [
+            103457.63109409809,
+            103457.87380862236
+          ],
+          "paid": [
+            92113.63109409809,
+            92113.87380862236
+          ],
+          "fee_bits": 11344
+        },
+        {
+          "rate": [
+            16741,
+            33986
+          ],
+          "raw": [
+            103457.62730157375,
+            103457.87158632278
+          ],
+          "paid": [
+            92081.62730157375,
+            92081.87158632278
+          ],
+          "fee_bits": 11376
+        }
+      ]
+    },
+    {
+      "mode": "tree_prev",
+      "fragment_events": 111318,
+      "positive_ratio_events": 68531,
+      "static_code_bytes": 1258,
+      "portable_count_state_bytes": 269073,
+      "best": {
+        "rate": [
+          43,
+          118
+        ],
+        "raw": [
+          70126.05555742979,
+          70126.28245568275
+        ],
+        "paid": [
+          59974.05555742979,
+          59974.282455682755
+        ],
+        "fee_bits": 10152
+      },
+      "all_rate_raw_upper": 70126.3344679577,
+      "all_rate_paid_upper": 59974.3344679577,
+      "strict_full_code_plus_state_paid_lower": -2092609.9444425702,
+      "offers": [
+        {
+          "rate": [
+            39907,
+            109617
+          ],
+          "raw": [
+            70126.07114523649,
+            70126.30566775799
+          ],
+          "paid": [
+            59942.07114523649,
+            59942.30566775799
+          ],
+          "fee_bits": 10184
+        },
+        {
+          "rate": [
+            43,
+            118
+          ],
+          "raw": [
+            70126.05555742979,
+            70126.28245568275
+          ],
+          "paid": [
+            59974.05555742979,
+            59974.282455682755
+          ],
+          "fee_bits": 10152
+        }
+      ]
+    },
+    {
+      "mode": "distributional_prev",
+      "fragment_events": 111318,
+      "positive_ratio_events": 69282,
+      "static_code_bytes": 1407,
+      "portable_count_state_bytes": 266811,
+      "best": {
+        "rate": [
+          33,
+          89
+        ],
+        "raw": [
+          72389.32862341404,
+          72389.55798077583
+        ],
+        "paid": [
+          61045.32862341404,
+          61045.55798077583
+        ],
+        "fee_bits": 11344
+      },
+      "all_rate_raw_upper": 72389.70067411251,
+      "all_rate_paid_upper": 61045.70067411251,
+      "strict_full_code_plus_state_paid_lower": -2073442.671376586,
+      "offers": [
+        {
+          "rate": [
+            33,
+            89
+          ],
+          "raw": [
+            72389.32862341404,
+            72389.55798077583
+          ],
+          "paid": [
+            61045.32862341404,
+            61045.55798077583
+          ],
+          "fee_bits": 11344
+        },
+        {
+          "rate": [
+            20753,
+            55964
+          ],
+          "raw": [
+            72389.32722133398,
+            72389.55408424139
+          ],
+          "paid": [
+            61013.32722133398,
+            61013.55408424139
+          ],
+          "fee_bits": 11376
+        }
+      ]
+    }
+  ],
+  "fragment_events": 111318,
+  "complete": true,
+  "seconds": 68.64402639000036,
+  "RSS_KiB": 596112
+}

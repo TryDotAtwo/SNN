@@ -1,0 +1,57 @@
+{
+  "scope": "actual strongest RBC2 path content type pair mixture; complete positive-witnessed single direct/query-type selection, all active misses, exact physical projected type or identity code cost, source only.",
+  "mode": "identity",
+  "counts": {
+    "rows": 5284,
+    "direct_rows": 1103,
+    "relation_rows": 10040
+  },
+  "target_pair_roster": 1103,
+  "models": {
+    "direct": {
+      "rule": null,
+      "rate": [
+        0,
+        1
+      ],
+      "paid": [
+        0.0,
+        0.0
+      ],
+      "raw": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0
+    },
+    "relation": {
+      "rule": null,
+      "rate": [
+        0,
+        1
+      ],
+      "paid": [
+        0.0,
+        0.0
+      ],
+      "raw": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0
+    }
+  },
+  "all_single_paid_upper": {
+    "direct": 0.0,
+    "relation": 0.0
+  },
+  "free_representation_raw_upper": 4690.338611483574,
+  "strict_relation_over_direct": false,
+  "seconds": 2.395076844999494,
+  "RSS_KiB": 352020,
+  "budget": {
+    "work": 57473,
+    "peak_named_cells": 78416,
+    "live": 78416
+  }
+}

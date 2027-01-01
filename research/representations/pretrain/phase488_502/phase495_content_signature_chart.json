@@ -1,0 +1,21 @@
+{
+  "scope": "actual complete witnessed raw-content type-sequence prior classes via exact finite signature prefix pruning, every raw cut including partial/empty, strongest RBC2 prior component weights, all actual source answer aliases. No semantic labels, target offset or heldout.",
+  "counts": {
+    "actual_prefix_visits": 11778937,
+    "actual_signature_hits": 6536614,
+    "prefix_pruned": 688114,
+    "frames": 1000,
+    "active_signature_cells": 48134
+  },
+  "signatures": 319,
+  "trie_nodes": 1232,
+  "max_arity": 23,
+  "cache": {
+    "hits": 11519840,
+    "misses": 262081,
+    "maxsize": null,
+    "currsize": 262081
+  },
+  "seconds": 39.72818354899937,
+  "RSS_KiB": 279040
+}

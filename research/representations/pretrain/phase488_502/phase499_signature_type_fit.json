@@ -1,0 +1,49 @@
+{
+  "scope": "actual full variable-arity content signature conditional raw expert, shared query-type presence or direct wildcard, all active source misses, exact physical projected code and all shared rate upper; no multirow or heldout",
+  "counts": {
+    "active_class_cells": 48134,
+    "direct_rows": 319,
+    "relation_rows": 2614
+  },
+  "models": {
+    "direct": {
+      "rule": null,
+      "rate": [
+        0,
+        1
+      ],
+      "paid": [
+        0.0,
+        0.0
+      ],
+      "raw": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0
+    },
+    "relation": {
+      "rule": null,
+      "rate": [
+        0,
+        1
+      ],
+      "paid": [
+        0.0,
+        0.0
+      ],
+      "raw": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0
+    }
+  },
+  "all_single_paid_upper": {
+    "direct": 0.0,
+    "relation": 0.0
+  },
+  "strict_relation_over_direct": false,
+  "seconds": 8.430186457999298,
+  "RSS_KiB": 332076
+}

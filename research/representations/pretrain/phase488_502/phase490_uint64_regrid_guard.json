@@ -1,0 +1,6 @@
+{
+  "frames": 1000,
+  "max_prior_upper_total": 17586669536603,
+  "max_target_upper_total": 3426818846436,
+  "uint64_coarsening_safe": true
+}

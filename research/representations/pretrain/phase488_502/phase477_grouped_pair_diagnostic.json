@@ -1,0 +1,34 @@
+{
+  "scope": "frozen strongest NLL RNS6 trained snapshot, complete prospective same-context grouped official TRAIN roster, all distinct query-response likelihood pairs exact, separate original-associated and both-alternate contrasts; no fitting or independent DEV.",
+  "counts": {
+    "includes_original_pairs": 4421,
+    "includes_original_positive": 3757,
+    "includes_original_ties": 0,
+    "includes_original_negative": 664,
+    "includes_original_log_odds_lo": 199505150793,
+    "includes_original_log_odds_hi": 199505299649,
+    "both_alternate_pairs": 11078,
+    "both_alternate_positive": 9335,
+    "both_alternate_ties": 0,
+    "both_alternate_negative": 1743,
+    "both_alternate_log_odds_lo": 541705592740,
+    "both_alternate_log_odds_hi": 541705965718,
+    "old_trie_edges": 652680,
+    "old_forks": 35529,
+    "groups": 984,
+    "queries": 5489,
+    "answer_cells": 32518,
+    "context_symbols": 703686,
+    "naive_context_symbols": 24263472
+  },
+  "log_grid_bits": 24,
+  "complete": true,
+  "reason": null,
+  "seconds": 2104.624508658,
+  "named": {
+    "named_work": 330131077,
+    "peak_vector_cells": 3354176,
+    "live_vector_cells": 0
+  },
+  "RSS_KiB": 607600
+}

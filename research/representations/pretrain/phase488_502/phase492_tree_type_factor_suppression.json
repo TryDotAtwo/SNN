@@ -1,0 +1,48 @@
+{
+  "scope": "actual complete suppressive/boost single type-factor positive normalized raw law, old noncontext complement, actual all-rate monotone half-domain relaxed source oracle and finite physical proposals. Both endpoint roles, query membership vs wildcard. Not arbitrary multirow or global optimum.",
+  "mode": "tree",
+  "counts": {
+    "frames": 1000,
+    "menu": 23953
+  },
+  "models": {
+    "direct": {
+      "rule": null,
+      "weight": [
+        1,
+        2
+      ],
+      "raw": [
+        0.0,
+        0.0
+      ],
+      "paid": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0
+    },
+    "relation": {
+      "rule": null,
+      "weight": [
+        1,
+        2
+      ],
+      "raw": [
+        0.0,
+        0.0
+      ],
+      "paid": [
+        0.0,
+        0.0
+      ],
+      "fee_bits": 0
+    }
+  },
+  "all_single_paid_upper": {
+    "direct": 0.0,
+    "relation": 0.0
+  },
+  "seconds": 19.79615410200131,
+  "RSS_KiB": 399828
+}

@@ -1,0 +1,17 @@
+{
+  "scope": "actual complete all-span expected content fragment-type counts via positive chunk decomposition under strongest RBC2 normalized raw context prior, independent delimiter crossing total-moment parity every frame. No target-derived detector or heldout.",
+  "counts": {
+    "within_chunk_visits": 3624399,
+    "earlier_chunk_visits": 2129568,
+    "frames": 1000,
+    "active_content_types": 39298
+  },
+  "cache": {
+    "hits": 4167695,
+    "misses": 262081,
+    "maxsize": null,
+    "currsize": 262081
+  },
+  "seconds": 22.36439398499897,
+  "RSS_KiB": 346920
+}

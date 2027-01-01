@@ -1,0 +1,16 @@
+{
+  "scope": "actual input-only raw type reassignment under exact sparse contextual enumerative code, all destination classes incl disjoint support, disjoint class moves in one round, physical override code included; no claim semantic or answer quality",
+  "vocab": 25473,
+  "types": 176,
+  "checked_moves": 4457775,
+  "complete_menu": true,
+  "positive_tokens": 141,
+  "accepted_disjoint_moves": 28,
+  "override_cp_bytes": 147,
+  "paid_context_savings": [
+    2484,
+    2503
+  ],
+  "seconds": 24.13354605299901,
+  "RSS_KiB": 138904
+}

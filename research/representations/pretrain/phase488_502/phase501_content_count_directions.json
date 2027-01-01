@@ -1,0 +1,230 @@
+{
+  "scope": "All complete neutral signed derivative boxes, projected standalone code fee (physical candidate 2 or 1/2), rank for acquisition, no finite admission or exclusion",
+  "frames": 1000,
+  "rows": 10960,
+  "token_type_count": 176,
+  "positive_direction": 10960,
+  "top20_aggregate": [
+    {
+      "alpha": null,
+      "beta": 7,
+      "lo": -45.62488818385464,
+      "hi": -45.62488810917654,
+      "support": 1000,
+      "hit_frames": 0,
+      "fee_bits": 416,
+      "sign": -1,
+      "lower_abs_derivative": 45.62488810917654
+    },
+    {
+      "alpha": 7,
+      "beta": 7,
+      "lo": -44.29812000827644,
+      "hi": -44.29811993543609,
+      "support": 972,
+      "hit_frames": 0,
+      "fee_bits": 424,
+      "sign": -1,
+      "lower_abs_derivative": 44.29811993543609
+    },
+    {
+      "alpha": null,
+      "beta": 5,
+      "lo": -22.077533031108885,
+      "hi": -22.0775211412232,
+      "support": 992,
+      "hit_frames": 115,
+      "fee_bits": 328,
+      "sign": -1,
+      "lower_abs_derivative": 22.0775211412232
+    },
+    {
+      "alpha": 5,
+      "beta": 7,
+      "lo": -24.763960248621572,
+      "hi": -24.76396020881583,
+      "support": 536,
+      "hit_frames": 0,
+      "fee_bits": 464,
+      "sign": -1,
+      "lower_abs_derivative": 24.76396020881583
+    },
+    {
+      "alpha": 7,
+      "beta": 5,
+      "lo": -22.14466125246389,
+      "hi": -22.144649374439098,
+      "support": 964,
+      "hit_frames": 109,
+      "fee_bits": 464,
+      "sign": -1,
+      "lower_abs_derivative": 22.144649374439098
+    },
+    {
+      "alpha": null,
+      "beta": 4,
+      "lo": -26.68747066678094,
+      "hi": -26.687470585217056,
+      "support": 1000,
+      "hit_frames": 17,
+      "fee_bits": 560,
+      "sign": -1,
+      "lower_abs_derivative": 26.687470585217056
+    },
+    {
+      "alpha": 11,
+      "beta": 7,
+      "lo": -28.500574094147282,
+      "hi": -28.500574047720193,
+      "support": 652,
+      "hit_frames": 0,
+      "fee_bits": 656,
+      "sign": -1,
+      "lower_abs_derivative": 28.500574047720193
+    },
+    {
+      "alpha": null,
+      "beta": 24,
+      "lo": 36.197306825670466,
+      "hi": 36.19730707366017,
+      "support": 618,
+      "hit_frames": 117,
+      "fee_bits": 976,
+      "sign": 1,
+      "lower_abs_derivative": 36.197306825670466
+    },
+    {
+      "alpha": 7,
+      "beta": 24,
+      "lo": 36.54201737638192,
+      "hi": 36.54201762358849,
+      "support": 606,
+      "hit_frames": 117,
+      "fee_bits": 1064,
+      "sign": 1,
+      "lower_abs_derivative": 36.54201737638192
+    },
+    {
+      "alpha": 7,
+      "beta": 4,
+      "lo": -26.039601207823694,
+      "hi": -26.039601141697233,
+      "support": 972,
+      "hit_frames": 15,
+      "fee_bits": 760,
+      "sign": -1,
+      "lower_abs_derivative": 26.039601141697233
+    },
+    {
+      "alpha": null,
+      "beta": 16,
+      "lo": -24.27454235731892,
+      "hi": -24.27453695891819,
+      "support": 982,
+      "hit_frames": 40,
+      "fee_bits": 728,
+      "sign": -1,
+      "lower_abs_derivative": 24.27453695891819
+    },
+    {
+      "alpha": 7,
+      "beta": 16,
+      "lo": -23.01421820151029,
+      "hi": -23.014212818844214,
+      "support": 954,
+      "hit_frames": 39,
+      "fee_bits": 816,
+      "sign": -1,
+      "lower_abs_derivative": 23.014212818844214
+    },
+    {
+      "alpha": null,
+      "beta": 28,
+      "lo": 26.353844449942585,
+      "hi": 26.353849844626268,
+      "support": 1000,
+      "hit_frames": 113,
+      "fee_bits": 1176,
+      "sign": 1,
+      "lower_abs_derivative": 26.353844449942585
+    },
+    {
+      "alpha": 5,
+      "beta": 4,
+      "lo": -15.046873359698168,
+      "hi": -15.046873305380075,
+      "support": 536,
+      "hit_frames": 11,
+      "fee_bits": 672,
+      "sign": -1,
+      "lower_abs_derivative": 15.046873305380075
+    },
+    {
+      "alpha": 7,
+      "beta": 28,
+      "lo": 27.94767388227274,
+      "hi": 27.94767924799885,
+      "support": 972,
+      "hit_frames": 112,
+      "fee_bits": 1272,
+      "sign": 1,
+      "lower_abs_derivative": 27.94767388227274
+    },
+    {
+      "alpha": 5,
+      "beta": 24,
+      "lo": 22.054472634999286,
+      "hi": 22.05447277742195,
+      "support": 349,
+      "hit_frames": 71,
+      "fee_bits": 1024,
+      "sign": 1,
+      "lower_abs_derivative": 22.054472634999286
+    },
+    {
+      "alpha": 5,
+      "beta": 5,
+      "lo": -7.212976945171874,
+      "hi": -7.212968221627023,
+      "support": 533,
+      "hit_frames": 73,
+      "fee_bits": 336,
+      "sign": -1,
+      "lower_abs_derivative": 7.212968221627023
+    },
+    {
+      "alpha": 25,
+      "beta": 7,
+      "lo": -22.075446431096793,
+      "hi": -22.07544639603134,
+      "support": 459,
+      "hit_frames": 0,
+      "fee_bits": 1072,
+      "sign": -1,
+      "lower_abs_derivative": 22.07544639603134
+    },
+    {
+      "alpha": 9,
+      "beta": 24,
+      "lo": 22.142056106247594,
+      "hi": 22.14205620316011,
+      "support": 64,
+      "hit_frames": 48,
+      "fee_bits": 1088,
+      "sign": 1,
+      "lower_abs_derivative": 22.142056106247594
+    },
+    {
+      "alpha": 25,
+      "beta": 5,
+      "lo": -20.62714704803767,
+      "hi": -20.627140345258,
+      "support": 455,
+      "hit_frames": 45,
+      "fee_bits": 1032,
+      "sign": -1,
+      "lower_abs_derivative": 20.627140345258
+    }
+  ],
+  "seconds": 6.3045878969987825
+}

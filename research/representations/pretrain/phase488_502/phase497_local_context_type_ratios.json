@@ -1,0 +1,14 @@
+{
+  "scope": "complete actual source frame-local proper fragment predictor ratios derived from actual old global unigram source boxes, same full raw context law and old shadow. No persistent dictionary; local scratch state only.",
+  "fragment_events": 111318,
+  "counts": {
+    "unigram_positive": 33751,
+    "raw_prev_positive": 27970,
+    "tree_prev_positive": 23662,
+    "tree_factor_positive": 26267,
+    "distributional_prev_positive": 23386,
+    "distributional_factor_positive": 26365
+  },
+  "seconds": 32.20837827700052,
+  "RSS_KiB": 767364
+}
