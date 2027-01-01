@@ -1,0 +1,63 @@
+{
+  "scope": "input-only complete offered raw length/byte consensus templates (arbitrary resulting arity), prior historical source period cuts; general LCS pool deferred not ruled out. Descriptor gain proposal only, no semantic/likelihood quality",
+  "distinct_bodies": 2809,
+  "source_bodies": 12438,
+  "consensus_groups": 3012,
+  "templates": 635,
+  "positive_desc_proposals": 601,
+  "best": {
+    "desc_gain_bytes": 57271,
+    "arity": 2,
+    "template_bytes": 16,
+    "matched_occurrences": 5208,
+    "distinct_paying_bodies": 726,
+    "paid_occurrences": 5208,
+    "hole_lengths": {
+      "1": 525,
+      "2": 4683,
+      "3": 157,
+      "4": 291,
+      "5": 396,
+      "6": 527,
+      "7": 378,
+      "8": 2458,
+      "9": 294,
+      "10": 411,
+      "11": 111,
+      "12": 78,
+      "13": 36,
+      "14": 13,
+      "15": 58
+    },
+    "repeated_value_across_holes": 0
+  },
+  "best_multihole": {
+    "desc_gain_bytes": 57271,
+    "arity": 2,
+    "template_bytes": 16,
+    "matched_occurrences": 5208,
+    "distinct_paying_bodies": 726,
+    "paid_occurrences": 5208,
+    "hole_lengths": {
+      "1": 525,
+      "2": 4683,
+      "3": 157,
+      "4": 291,
+      "5": 396,
+      "6": 527,
+      "7": 378,
+      "8": 2458,
+      "9": 294,
+      "10": 411,
+      "11": 111,
+      "12": 78,
+      "13": 36,
+      "14": 13,
+      "15": 58
+    },
+    "repeated_value_across_holes": 0
+  },
+  "lcs_pair_forecast": 38639680,
+  "seconds": 1.1834101619999728,
+  "peak_RSS_KiB": 22928
+}

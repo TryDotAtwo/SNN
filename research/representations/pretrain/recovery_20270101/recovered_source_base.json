@@ -1,0 +1,39 @@
+{
+  "scope": "recovered exact TRAIN input source and historical Phase166/170 PPM-C raw ledger; proper geometric STOP baseline (not unavailable later JML/LDP); source-only actual byte delimiter ranked by raw dictionary code and structural work; no answer/test",
+  "source_sha256": "95ec8ddb6400bdbb4bf16f2a6e4f788a724d7d1e5af29c15c84ab7e2a320d789",
+  "ppm_ledger_sha256": "23f98beed10384313d7c39d3497823231bfa17df41248d2aa0fa8fded663ad50",
+  "base_wire_hex": "4a50503108fcece82d7de89902e807ebf701",
+  "base_bytes": 18,
+  "hazards": [
+    [
+      125,
+      36197
+    ],
+    [
+      1000,
+      32723
+    ]
+  ],
+  "profiles": 91,
+  "best_dictionary_profile": [
+    32,
+    true,
+    113793,
+    5398,
+    55556,
+    92
+  ],
+  "recovered_historical_source_delimiter": 46,
+  "actual_historical_profile": [
+    46,
+    false,
+    125033,
+    2095659,
+    14438,
+    3273
+  ],
+  "source_spans": 13438,
+  "source_events": 289576,
+  "frames": 1000,
+  "seconds": 4.45900903200004
+}

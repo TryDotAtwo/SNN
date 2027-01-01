@@ -1,0 +1,33 @@
+{
+  "scope": "actual raw source point-form prior opaque occurrence and ordered two-edge geometry, no semantic ontology or prediction/heldout",
+  "source_bodies": 12438,
+  "geometry": {
+    "selected": 5208,
+    "prior_nonempty": 4245,
+    "first_same_role_hit": 1099,
+    "second_same_role_hit": 0,
+    "both_same_role_hit": 0,
+    "both_union_hit": 0,
+    "direct_pair_hit": 0,
+    "two_edge_forward_hit": 0,
+    "two_edge_shared_source_hit": 0,
+    "two_edge_shared_target_hit": 0
+  },
+  "actual_role_lengths": [
+    9891,
+    39520
+  ],
+  "role_length_hazard_proposals": [
+    [
+      248,
+      471
+    ],
+    [
+      651,
+      4940
+    ]
+  ],
+  "template_sha256": "b9dfe23d8a2e08eaaf15c1ce223e14103bedf052a497283137a1bb044cf90849",
+  "seconds": 0.07927610499996263,
+  "peak_RSS_KiB": 14080
+}
