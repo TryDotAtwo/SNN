@@ -2,7 +2,7 @@
 
 [Протокол](neuron_protocol.md) · [Программный интерфейс](cell_usage.md) · [Архивы измерений](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/main/research/gpu-snn/ensemble/generation5)
 
-Выполнять на GPU с nvcc, cuobjdump, cuBLAS и Python с numpy 2, scipy, scikit-learn, h5py, threadpoolctl и cupy-cuda12x 13.6.0. Использовать один каталог на исполнителя. ROOT указывает на этот каталог, FINISH — абсолютный Unix-срок в секундах. Ограничить всё задание внешним timeout. Каталоги private-* с моделями нужны до конца всех связанных измерений. Публикуются только сводные JSON. Исходные записи, индивидуальные решения и модели не входят в архивы.
+Выполнять на GPU с nvcc, cuobjdump, cuBLAS и Python с numpy 2, scipy, scikit-learn, h5py, threadpoolctl и cupy-cuda12x 13.6.0. Использовать один каталог на исполнителя. ROOT указывает на этот каталог, FINISH — абсолютный Unix-срок в секундах. Ограничить всё задание внешним timeout. Каталоги private-* с моделями нужны до конца всех связанных измерений. Для пятой серии опубликованы только сводные JSON. Исходные записи, индивидуальные решения и модели не входят в архивы.
 
 ~~~bash
 export ROOT="$PWD" OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1

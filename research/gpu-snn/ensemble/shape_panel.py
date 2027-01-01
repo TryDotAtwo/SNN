@@ -115,7 +115,10 @@ def main(name,rev,folder,finish):
     folder.mkdir(mode=0o700,exist_ok=True)
     if dest.exists():
         d=json.loads(dest.read_text())
-        if d["status"]=="complete":return
+        if d["status"]=="complete":
+            from checkpoint_bundle import package
+            package(root,task,rev)
+            return
     else:
         d=dict(task=task,status="training",revision=rev,source=SOURCE,seed=42,
                choices=shortlist(name),fits={},elapsed_s=0.)

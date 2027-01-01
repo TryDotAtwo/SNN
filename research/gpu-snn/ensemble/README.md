@@ -2,6 +2,10 @@
 
 Research log, starting from [the original project](https://github.com/TryDotAtwo/SNN/tree/c70b43800d9e204d0620afd323213df773584d17). Code Apache-2.0. Original text and measurements CC BY 4.0.
 
+## Качество и время ответа при разных размерах запроса
+
+[Протокол выдачи](shape_protocol.md) · [Загрузка весов](checkpoints.md) · [Открытые результаты](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/main/research/gpu-snn/ensemble/generation6)
+
 ## Обучение одного варпа при ограничении скорости
 
 [Результаты 1344 обучений](neuron_results.md) · [Повторение](neuron_reproduction.md) · [Обучение и дообучение](cell_usage.md) · [Измерения](https://huggingface.co/datasets/TryDotAtwo/snn-gpu-results/tree/21502c401c1e3e2fb368a26a4c574d678e57b937/research/gpu-snn/ensemble/generation5)
