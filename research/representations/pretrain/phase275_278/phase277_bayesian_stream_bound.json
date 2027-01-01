@@ -1,0 +1,36 @@
+{
+  "scope": "actual complete same local JBM1 positive factor tape, streaming exact all-static Bernstein tangent, bounds ANY fixed positive prior marginal, no Bayes estimate",
+  "frames": 1000,
+  "terms": 16584,
+  "cp_bytes": 375,
+  "fee_bits": 368.0,
+  "result": {
+    "upper": -185.14743435382843,
+    "paid_upper": -553.1474343538284,
+    "point_lower": -225.2709299325943,
+    "point_paid_lower": -593.2709299325943,
+    "excluded": true,
+    "static_point_open": false,
+    "cuts": 1,
+    "degrees": [
+      1,
+      1,
+      17
+    ],
+    "nonlinear": [
+      2
+    ],
+    "affine": [
+      0,
+      1
+    ],
+    "refusal": null,
+    "named": {
+      "named_work": 236778,
+      "peak_vector_cells": 23041288,
+      "live_vector_cells": 23041162
+    }
+  },
+  "seconds": 6.808940029994119,
+  "peak_RSS_KiB": 123356
+}

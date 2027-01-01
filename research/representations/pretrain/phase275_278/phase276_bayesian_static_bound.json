@@ -1,0 +1,64 @@
+{
+  "scope": "actual TRAIN complete positive local JBM1 frame factor tape and certified all-static upper, fixed actual gate1/2, prior marginal bounded; not a Bayes point estimate",
+  "recipe": 1,
+  "features": [
+    1,
+    2
+  ],
+  "result": {
+    "tape": {
+      "complete": true,
+      "frames": 1000,
+      "expected": 1000,
+      "terms": 16584,
+      "global_rows": 3,
+      "actual_prior_arities": [
+        3,
+        3,
+        2
+      ],
+      "factor_named": 23041162,
+      "prepare_seconds": 10.122855918991263,
+      "limits": {
+        "named_work": 18452880,
+        "peak_vector_cells": 23394830,
+        "live_vector_cells": 23339746
+      },
+      "refusal": null,
+      "scope": "complete local frame factors only; no posterior integration"
+    },
+    "static": {
+      "excluded": false,
+      "point_open": false,
+      "complete": false,
+      "upper": 1990.8570439219475,
+      "paid_upper": 1622.8570439219475,
+      "fee": 368.0,
+      "point_lower": null,
+      "point_paid_lower": null,
+      "regions": 0,
+      "open_regions": 0,
+      "cover_rollback": false,
+      "tangent_steps": 0,
+      "global_aggregate_cuts": 0,
+      "geometry": null,
+      "refusal": "retained vector cells",
+      "named": {
+        "named_work": 18504245,
+        "peak_vector_cells": 28221220,
+        "live_vector_cells": 23339746
+      }
+    },
+    "universal_bound": 1990.8570439219475,
+    "cp_bytes": 375
+  },
+  "seconds": 17.677704443005496,
+  "peak_RSS_KiB": 134572,
+  "resource_offer": {
+    "available_bytes": 5863153664,
+    "additional_virtual_cap": 536870912,
+    "actual_AS_cap": 1001533440,
+    "named_cells": 28256363,
+    "observed_RSS_per_named_ceiling": 19
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "scope": "actual TRAIN complete positive local JBM1 frame factor tape and certified all-static upper, fixed actual gate1/2, prior marginal bounded; not a Bayes point estimate",
+  "recipe": 1,
+  "features": [
+    1,
+    2
+  ],
+  "result": {
+    "tape": {
+      "complete": false,
+      "frames": 188,
+      "expected": 1000,
+      "terms": 2646,
+      "global_rows": 0,
+      "actual_prior_arities": [],
+      "factor_named": 3647845,
+      "prepare_seconds": 1.2158223820006242,
+      "limits": {
+        "named_work": 7095861,
+        "peak_vector_cells": 3999902,
+        "live_vector_cells": 3946429
+      },
+      "refusal": "retained vector cells",
+      "scope": "complete local frame factors only; no posterior integration"
+    },
+    "static": null,
+    "universal_bound": 1990.8570439219475,
+    "cp_bytes": 375
+  },
+  "seconds": 6.469981522008311,
+  "peak_RSS_KiB": 73116
+}

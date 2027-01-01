@@ -1,0 +1,37 @@
+{
+  "scope": "actual complete same local JBM1 positive factor tape, streaming exact all-static and ALL outer gates, bounds ANY fixed positive prior marginal, no Bayes estimate",
+  "frames": 1000,
+  "terms": 16584,
+  "cp_bytes": 375,
+  "fee_bits": 368.0,
+  "result": {
+    "upper": 167.7501956820488,
+    "paid_upper": -200.2498043179512,
+    "point_lower": 0.0,
+    "point_paid_lower": -368.0,
+    "excluded_active": true,
+    "static_active_point_open": false,
+    "cuts": 1,
+    "derivative_at_zero_upper_ticks": 1876254178,
+    "degrees": [
+      1,
+      1,
+      17
+    ],
+    "nonlinear": [
+      2
+    ],
+    "affine": [
+      0,
+      1
+    ],
+    "refusal": null,
+    "named": {
+      "named_work": 173168,
+      "peak_vector_cells": 23041288,
+      "live_vector_cells": 23041162
+    }
+  },
+  "seconds": 2.1572616229968844,
+  "peak_RSS_KiB": 123360
+}
