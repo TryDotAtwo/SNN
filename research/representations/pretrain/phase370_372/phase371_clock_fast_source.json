@@ -1,0 +1,186 @@
+{
+  "scope": "same actual whole natural TRAIN additive position clock proposal, exact combined integer residuals from actual intervals and membership masks, no all-clock bound or finite point",
+  "complete": true,
+  "events": 61185,
+  "expected": 61185,
+  "reason": null,
+  "types": [
+    {
+      "id": 2,
+      "events": 374,
+      "phase": 0,
+      "pre": [],
+      "post": [
+        [],
+        [
+          0
+        ]
+      ],
+      "final": false
+    },
+    {
+      "id": 3,
+      "events": 187,
+      "phase": 0,
+      "pre": [],
+      "post": [
+        [],
+        [
+          0
+        ]
+      ],
+      "final": true
+    },
+    {
+      "id": 6,
+      "events": 8687,
+      "phase": 0,
+      "pre": [
+        0
+      ],
+      "post": [
+        [],
+        []
+      ],
+      "final": false
+    },
+    {
+      "id": 10,
+      "events": 23600,
+      "phase": 0,
+      "pre": [
+        0
+      ],
+      "post": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "final": false
+    },
+    {
+      "id": 11,
+      "events": 374,
+      "phase": 0,
+      "pre": [
+        0
+      ],
+      "post": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "final": true
+    },
+    {
+      "id": 18,
+      "events": 7136,
+      "phase": 1,
+      "pre": [
+        0
+      ],
+      "post": [
+        [],
+        []
+      ],
+      "final": false
+    },
+    {
+      "id": 22,
+      "events": 20266,
+      "phase": 1,
+      "pre": [
+        0
+      ],
+      "post": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "final": false
+    },
+    {
+      "id": 23,
+      "events": 561,
+      "phase": 1,
+      "pre": [
+        0
+      ],
+      "post": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "final": true
+    }
+  ],
+  "geometry": {
+    "events": 61185,
+    "occurrences": 5679550,
+    "active": 76962,
+    "hit": 17324,
+    "interval_terms": 2116424,
+    "physical_types": 5,
+    "breakpoints": 283,
+    "all_additive_clock_raw_upper": null,
+    "source_token": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "old_token": "f106d66d49abc048572ee5bef8fb3a6be6919549d415997111f5958a34737ec1",
+    "fast_events": 61185,
+    "fallback_events": 0,
+    "physical_occurrences": 5642975,
+    "actual_membership_masks": 17324,
+    "fast_operand_bit_upper": 168,
+    "all_clock_bound_scope": "not computed"
+  },
+  "offers": 278,
+  "best": {
+    "event_type": 10,
+    "type": {
+      "phase": 0,
+      "pre": [
+        0
+      ],
+      "post": [
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "final": false
+    },
+    "increment": 0,
+    "plateau": [
+      0,
+      0
+    ],
+    "derivative_ticks": [
+      380084547,
+      380481482
+    ],
+    "terms": 396935,
+    "cp_bytes": 304,
+    "cp_sha256": "9376cd73d0e5eca70ae3d6ceca5a2a3bb3cb5ab3563169e00029627a6862ab7c"
+  },
+  "limits": {
+    "named_work": 14570940,
+    "peak_vector_cells": 5022,
+    "live_vector_cells": 0
+  },
+  "named_work": 20336700,
+  "seconds": 45.5261649400054,
+  "peak_RSS_KiB": 81940
+}

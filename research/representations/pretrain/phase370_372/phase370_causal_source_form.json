@@ -1,0 +1,41 @@
+{
+  "scope": "actual same authorized structured raw TRAIN SOURCE all complete spans only; proper causal prior role-form compatible pair paths, original form matched and ordinary lexical controls; initial neutral role; no query/answer/test nor portable whole-reader claim",
+  "complete": false,
+  "events": 201,
+  "expected": 13438,
+  "reason": "Refused: work/deadline",
+  "observations": {
+    "active": 186,
+    "recombined_hits": 0,
+    "direct_hits": 0,
+    "lexical_hits": 0,
+    "new_support": 0,
+    "frames": 14
+  },
+  "geometry": {
+    "events": 202,
+    "donors": 188,
+    "arcs": 53074,
+    "projected": 23,
+    "pair_tables": 0,
+    "pair_products": 2371,
+    "pair_disjoint": 361,
+    "atoms_born": 722,
+    "table_words_peak": 18,
+    "donor_peak": 18,
+    "named": {
+      "named_work": 155910911,
+      "peak_vector_cells": 121804,
+      "live_vector_cells": 66137
+    },
+    "scope": "actual complete causal source role/form compatible pair law and matched original-form control"
+  },
+  "scores": [],
+  "limits": {
+    "named_work": 155910911,
+    "peak_vector_cells": 121804,
+    "live_vector_cells": 0
+  },
+  "seconds": 180.03563038099674,
+  "peak_RSS_KiB": 49016
+}

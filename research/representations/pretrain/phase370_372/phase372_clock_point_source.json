@@ -1,0 +1,24 @@
+{
+  "scope": "actual selected decoded whole source additive clock edit, no other finite points, held-in only",
+  "complete": true,
+  "events": 61185,
+  "expected": 61185,
+  "reason": null,
+  "cp_bytes": 304,
+  "old_bytes": 294,
+  "fee_bits": 80,
+  "old_active": 76962,
+  "old_hits": 17324,
+  "changed_target_ratios": 7282,
+  "raw_bits": [
+    -27.296633899211884,
+    -27.29619985818863
+  ],
+  "paid_bits": [
+    -107.29663389921188,
+    -107.29619985818863
+  ],
+  "named_work": 11701979,
+  "seconds": 96.43855416300357,
+  "peak_RSS_KiB": 79116
+}
