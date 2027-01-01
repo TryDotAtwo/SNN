@@ -1,0 +1,62 @@
+{
+  "scope": "actual source complete prequery joint proper latent span and matched independently redrawn prior span, same query marginal and renderer, fixed actual theta/causal route, exact all outer detached rate upper; neutral old RNS6 at outer gate0, no heldout/free MAP/generalization claim",
+  "counts": {
+    "frames": 1000,
+    "only_start": 1000,
+    "only_end": 0,
+    "both": 0
+  },
+  "candidate": "global_1",
+  "theta": [
+    1,
+    1
+  ],
+  "gamma": [
+    101,
+    500
+  ],
+  "joint_raw": [
+    288.63229727745056,
+    288.63410753011703
+  ],
+  "joint_paid": [
+    192.63229727745056,
+    192.63410753011703
+  ],
+  "query_raw": [
+    645.9400295615196,
+    645.9417790174484
+  ],
+  "conditional_answer_gain": [
+    -357.30948173999786,
+    -357.3059220314026
+  ],
+  "detached_same_gate_raw": [
+    172.16114681959152,
+    172.16292929649353
+  ],
+  "detached_same_gate_conditional_answer_gain": [
+    -473.7806321978569,
+    -473.7771002650261
+  ],
+  "detached_best": {
+    "paid": [
+      68.16715306043625,
+      68.16892975568771
+    ],
+    "raw": [
+      172.16715306043625,
+      172.1689297556877
+    ],
+    "rate": [
+      176,
+      877
+    ],
+    "fee_bits": 104
+  },
+  "all_detached_outer_raw_upper": 172.70487093925476,
+  "all_detached_outer_paid_upper": 84.70487093925476,
+  "strict_linked_over_detached": true,
+  "seconds": 13.840063891000682,
+  "RSS_KiB": 349196
+}

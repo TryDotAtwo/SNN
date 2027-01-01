@@ -1,0 +1,8 @@
+{
+  "scope": "actual all1000 normalized prequery raw prior start/end boxes, input-only, positive direct forward/backward flow; no target metadata or heldout",
+  "frames": 1000,
+  "grid_bits": 44,
+  "max_total_interval_grid_ticks": 38576,
+  "seconds": 39.61753785200017,
+  "RSS_KiB": 482120
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "actual first deterministic eligible context, exact same trained RNS6 state for all four within-context response scores; COW context sharing and batched pure target parity vs four independent full replay. No broader quality assertion.",
+  "group_index": 0,
+  "context_bytes": 695,
+  "queries": 2,
+  "answers": 2,
+  "exact_four_pair_scores": true,
+  "pairing_sign": 1,
+  "pairing_log2_odds": 1.135538628376938,
+  "cow_seconds": 14.309035356000095,
+  "whole_seconds": 77.49655549499948,
+  "context_symbols_saved_full_roster": 3322238,
+  "stats": [
+    {
+      "edges": 51,
+      "forks": 2,
+      "answer_trie_nodes": 52,
+      "distinct_words": 2,
+      "donor_route": "direct"
+    },
+    {
+      "edges": 51,
+      "forks": 2,
+      "answer_trie_nodes": 52,
+      "distinct_words": 2,
+      "donor_route": "direct"
+    }
+  ],
+  "named": {
+    "named_work": 203966,
+    "peak_vector_cells": 484601,
+    "live_vector_cells": 0
+  },
+  "RSS_KiB": 1019728
+}

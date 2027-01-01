@@ -1,0 +1,107 @@
+{
+  "scope": "fixed actual causal prequery role and theta, exact all outer query-only rates, separate fixed-query-marginal conditional answer all-response-rate controls, complete 4 component positive joint simplex, current RNS6 baseline. No independent or free quality.",
+  "query_only": {
+    "rate": [
+      1,
+      1
+    ],
+    "raw": [
+      1233.9321016073227,
+      1233.9340708255768
+    ],
+    "paid": [
+      1137.9321016073227,
+      1137.9340708255768
+    ],
+    "fee_bits": 96
+  },
+  "all_query_only_raw_upper": 1233.9466943740845,
+  "conditional_answer": [
+    {
+      "mode": "linked",
+      "fixed_query_gate": [
+        101,
+        500
+      ],
+      "best_conditional_answer_raw": [
+        9.606779277324677,
+        9.608205735683441
+      ],
+      "response_gate": [
+        58,
+        497
+      ],
+      "all_response_rate_raw_upper": 9.654662430286407
+    },
+    {
+      "mode": "detached",
+      "fixed_query_gate": [
+        101,
+        500
+      ],
+      "best_conditional_answer_raw": [
+        0.0,
+        0.0
+      ],
+      "response_gate": [
+        0,
+        1
+      ],
+      "all_response_rate_raw_upper": 0.07727140188217163
+    },
+    {
+      "mode": "linked",
+      "fixed_query_gate": [
+        1,
+        1
+      ],
+      "best_conditional_answer_raw": [
+        5.616995334625244,
+        5.618396580219269
+      ],
+      "response_gate": [
+        9,
+        250
+      ],
+      "all_response_rate_raw_upper": 5.667983412742615
+    },
+    {
+      "mode": "detached",
+      "fixed_query_gate": [
+        1,
+        1
+      ],
+      "best_conditional_answer_raw": [
+        0.0,
+        0.0
+      ],
+      "response_gate": [
+        0,
+        1
+      ],
+      "all_response_rate_raw_upper": 0.14652514457702637
+    }
+  ],
+  "joint_simplex": {
+    "tickets": [
+      [
+        1,
+        1
+      ]
+    ],
+    "raw": [
+      1233.9321016073227,
+      1233.9340708255768
+    ],
+    "paid": [
+      1137.9321016073227,
+      1137.9340708255768
+    ],
+    "fee_bits": 96,
+    "all_rate_raw_upper": 1239.7490601539612,
+    "reason": "finite structural proposal not robustly better; all-rate gap remains",
+    "points": 7
+  },
+  "seconds": 1.2939125590000913,
+  "RSS_KiB": 65556
+}

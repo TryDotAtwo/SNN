@@ -1,0 +1,52 @@
+{
+  "scope": "actual complete all-use neutral causal preceding-fragment role atlas for four endpoint regions, safe single-row all-rate upper, source derivative proposes priced multi-row maps only; no heldout or multirow optimum",
+  "counts": {
+    "rows": 10048,
+    "positive_joint_paid_upper": 2,
+    "positive_conditional_derivative": 3578,
+    "positive_paired_derivative": 3334,
+    "keys": 2512
+  },
+  "baseline": {
+    "outer_derivative": [
+      -4303649406,
+      -4303648389
+    ],
+    "all_outer_raw_upper": 0,
+    "actual_gamma": null,
+    "no_read_raw": null,
+    "grid": 16777216,
+    "frames": 1000,
+    "derivative_scope": "mixed at gamma0"
+  },
+  "top_single_paid_upper": 213.33312022686005,
+  "proposals": [
+    {
+      "name": "joint_route_d0",
+      "default": 0,
+      "rows": 8
+    },
+    {
+      "name": "conditional_route_d0",
+      "default": 0,
+      "rows": 3
+    },
+    {
+      "name": "conditional_route_d1",
+      "default": 1,
+      "rows": 2
+    },
+    {
+      "name": "paired_route_d0",
+      "default": 0,
+      "rows": 6
+    }
+  ],
+  "seconds": 33.83701011000085,
+  "budget": {
+    "work": 5303791,
+    "peak_named_cells": 244336,
+    "live": 239348
+  },
+  "RSS_KiB": 348456
+}

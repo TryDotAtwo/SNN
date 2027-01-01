@@ -1,0 +1,15 @@
+{
+  "scope": "actual input-only raw content vocabulary and typed directional context incidence, original 1000 TRAIN contexts/queries, no answer/offset/semantic labels; prospective grouped alternates not used",
+  "frames": 1000,
+  "context_fragment_events": 111297,
+  "query_fragment_events": 9221,
+  "vocabulary": 25473,
+  "context_vocab": 24514,
+  "query_vocab": 3159,
+  "overlap_vocab": 2200,
+  "singleton_types": 16449,
+  "context_incidence_cells": 167892,
+  "unique_transition_cells": 84932,
+  "seconds": 1.067495217999749,
+  "RSS_KiB": 118368
+}

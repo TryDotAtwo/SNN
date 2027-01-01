@@ -1,0 +1,11 @@
+{
+  "scope": "complete actual RBC2 raw path measure, all-field per-conditional-row original normalizers and exact independent fallback; context projection only for ordered relation weights, target raw hits actual, no heldout",
+  "counts": {
+    "frames": 1000,
+    "components": 2991,
+    "context_positions": 710910,
+    "fallback_rows": 9
+  },
+  "seconds": 21.557275594999737,
+  "RSS_KiB": 295324
+}

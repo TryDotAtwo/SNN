@@ -1,0 +1,13 @@
+{
+  "scope": "actual complete contextual fine raw identity endpoint labels, candidate spans any raw cuts, observed input-only fragment code; all target raw inverse, strongest RBC2 path component prior. No independent evidence or learned semantic claim.",
+  "counts": {
+    "frames": 1000,
+    "boundaries": 710910,
+    "local_fine_start_classes": 79503,
+    "local_fine_end_classes": 79503,
+    "potential_fine_class_cells": 7076287,
+    "query_events": 9221
+  },
+  "seconds": 2.9489742660007323,
+  "RSS_KiB": 358372
+}

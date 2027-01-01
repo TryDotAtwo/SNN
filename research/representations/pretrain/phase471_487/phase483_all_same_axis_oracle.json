@@ -1,0 +1,20 @@
+{
+  "scope": "true query-neutral fixed same-axis within-cut prior conditional; arbitrary target-aware adaptive couplings and coupling rates per observed event relaxed. Complete source proper old outer mixture all shared gamma upper, no new coupling implementation; no switching-axis or arbitrary model impossibility.",
+  "frames": 1000,
+  "models": [
+    {
+      "side": "start",
+      "all_outer_rate_source_raw_upper": 2976.859411418438,
+      "mean_relative_oracle_upper": 118.16642568525212,
+      "frames_oracle_can_increase_target": 772
+    },
+    {
+      "side": "end",
+      "all_outer_rate_source_raw_upper": 2206.30766248703,
+      "mean_relative_oracle_upper": 28.17249106234534,
+      "frames_oracle_can_increase_target": 779
+    }
+  ],
+  "seconds": 3.113370054999905,
+  "RSS_KiB": 299008
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "actual input-only contextual raw type code, exact sparse enumerative conditional neighbor code and physical portable prefix/suffix/equality tree cost; greedy positive structural splits, no semantic/answer quality or global optimal claim",
+  "vocab": 25473,
+  "neighbor_alphabet": 54011,
+  "neighbor_events": 241036,
+  "types": 176,
+  "accepted_splits": 175,
+  "checks": 8586776,
+  "base_context_bits": [
+    3035290,
+    3035291
+  ],
+  "paid_context_savings": [
+    98325,
+    98755
+  ],
+  "physical_type_cp_bytes": 1258,
+  "root_tag_fee_bits": 40,
+  "complete_declared_greedy": true,
+  "max_type_token_count": 97900,
+  "min_type_token_count": 10,
+  "seconds": 190.1385393540004,
+  "RSS_KiB": 199740
+}

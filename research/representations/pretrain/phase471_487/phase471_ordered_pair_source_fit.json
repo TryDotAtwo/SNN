@@ -1,0 +1,620 @@
+{
+  "scope": "actual TRAIN raw positive ordered pair joint span law over all valid physical context intervals, complete six zone pairs, matched symmetric no-order distinct and context-only baseline, proper explicit fallback, exact directed all source gate source objective against strongest direct RBC2. Not heldout/free MAP/general relation exclusion.",
+  "counts": {
+    "frames": 1000,
+    "pair_link_active": 878,
+    "pair_reverse_active": 867,
+    "linked_fallback": 741,
+    "reverse_fallback": 808,
+    "symmetric_fallback": 566,
+    "symmetric_matched_fallback": 741,
+    "unresolved_positive": 12
+  },
+  "grid_bits": 51,
+  "models": [
+    {
+      "mode": "context",
+      "zone": null,
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.11131805181503296,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "linked",
+      "zone": [
+        0,
+        0
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.17848777770996094,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "linked",
+      "zone": [
+        0,
+        1
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.223422110080719,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "linked",
+      "zone": [
+        0,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.13053393363952637,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "linked",
+      "zone": [
+        1,
+        1
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 33.66997283697128,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "linked",
+      "zone": [
+        1,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.07528650760650635,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "linked",
+      "zone": [
+        2,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.20579683780670166,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "reverse",
+      "zone": [
+        0,
+        0
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.19365882873535156,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "reverse",
+      "zone": [
+        0,
+        1
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.21189534664154053,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "reverse",
+      "zone": [
+        0,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.09767431020736694,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "reverse",
+      "zone": [
+        1,
+        1
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 43.49702936410904,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "reverse",
+      "zone": [
+        1,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.15871083736419678,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "reverse",
+      "zone": [
+        2,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.055698275566101074,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric",
+      "zone": [
+        0,
+        0
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.18260109424591064,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric",
+      "zone": [
+        0,
+        1
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.22077292203903198,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric",
+      "zone": [
+        0,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.12057274580001831,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric",
+      "zone": [
+        1,
+        1
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 10.228983044624329,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric",
+      "zone": [
+        1,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.10281723737716675,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric",
+      "zone": [
+        2,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.00743556022644043,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric_matched",
+      "zone": [
+        0,
+        0
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.18022310733795166,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric_matched",
+      "zone": [
+        0,
+        1
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.2171773910522461,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric_matched",
+      "zone": [
+        0,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.12149405479431152,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric_matched",
+      "zone": [
+        1,
+        1
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 2.9992789030075073,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric_matched",
+      "zone": [
+        1,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.09760898351669312,
+      "all_rate_paid_upper": 0.0
+    },
+    {
+      "mode": "symmetric_matched",
+      "zone": [
+        2,
+        2
+      ],
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "paid": [
+          0.0,
+          0.0
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0
+      },
+      "all_rate_raw_upper": 0.007417857646942139,
+      "all_rate_paid_upper": 0.0
+    }
+  ],
+  "budget": {
+    "work": 84921353,
+    "peak_named_cells": 17356,
+    "live": 0
+  },
+  "seconds": 38.33144760600044,
+  "RSS_KiB": 169688
+}

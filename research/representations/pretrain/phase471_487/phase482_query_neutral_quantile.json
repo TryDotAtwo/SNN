@@ -1,0 +1,263 @@
+{
+  "scope": "actual query-marginal exactly neutral latent posterior via current endpoint rank quantile coupling with same old uniform copy donor. Four native axis/orientation modes, finite theta proposals and exact all outer rates, no heldout/no MAP. Joint gain equals conditional answer gain.",
+  "frames": 1000,
+  "models": [
+    {
+      "side": "start",
+      "reverse": false,
+      "offers": [
+        {
+          "best": {
+            "theta": [
+              0,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 0.14652520418167114,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              154,
+              499
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 1.3656746745109558,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              1,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 2.3143898844718933,
+          "all_outer_paid_upper": 0.0
+        }
+      ]
+    },
+    {
+      "side": "start",
+      "reverse": true,
+      "offers": [
+        {
+          "best": {
+            "theta": [
+              0,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 0.14652520418167114,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              1,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 0.3775736689567566,
+          "all_outer_paid_upper": 0.0
+        }
+      ]
+    },
+    {
+      "side": "end",
+      "reverse": false,
+      "offers": [
+        {
+          "best": {
+            "theta": [
+              0,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 0.14652526378631592,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              206,
+              267
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 4.659373581409454,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              1,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 1.5004183053970337,
+          "all_outer_paid_upper": 0.0
+        }
+      ]
+    },
+    {
+      "side": "end",
+      "reverse": true,
+      "offers": [
+        {
+          "best": {
+            "theta": [
+              0,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 0.14652526378631592,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              1,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_raw_upper": 0.3800620436668396,
+          "all_outer_paid_upper": 0.0
+        }
+      ]
+    }
+  ],
+  "best_paid": 0.0,
+  "seconds": 25.23863641599928,
+  "RSS_KiB": 383700
+}

@@ -1,0 +1,276 @@
+{
+  "scope": "actual complete TRAIN target-projection joint query+answer likelihood under proper prequery interval prior, finite adaptive theta points and exact all outer rates at each, actual physical route+gates code; not full query-marginal or detached control yet, no heldout",
+  "frames": 1000,
+  "context_hits": 1290,
+  "candidates": [
+    {
+      "name": "global_0",
+      "default": 0,
+      "private_route_rows": 0,
+      "offers": [
+        {
+          "best": {
+            "theta": [
+              0,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_rate_raw_upper": 0.14652514457702637,
+          "all_outer_paid_upper": 0.0
+        }
+      ]
+    },
+    {
+      "name": "global_1",
+      "default": 1,
+      "private_route_rows": 0,
+      "offers": [
+        {
+          "best": {
+            "theta": [
+              0,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_rate_raw_upper": 0.14652514457702637,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              854,
+              859
+            ],
+            "gamma": [
+              123,
+              607
+            ],
+            "raw": [
+              288.73794585466385,
+              288.7397584915161
+            ],
+            "paid": [
+              176.73794585466385,
+              176.7397584915161
+            ],
+            "fee_bits": 112
+          },
+          "all_outer_rate_raw_upper": 289.3334757089615,
+          "all_outer_paid_upper": 185.3334757089615
+        },
+        {
+          "best": {
+            "theta": [
+              1,
+              1
+            ],
+            "gamma": [
+              101,
+              500
+            ],
+            "raw": [
+              288.63229727745056,
+              288.63410753011703
+            ],
+            "paid": [
+              192.63229727745056,
+              192.63410753011703
+            ],
+            "fee_bits": 96
+          },
+          "all_outer_rate_raw_upper": 288.9974873661995,
+          "all_outer_paid_upper": 200.9974873661995
+        }
+      ]
+    },
+    {
+      "name": "global_2",
+      "default": 2,
+      "private_route_rows": 0,
+      "offers": [
+        {
+          "best": {
+            "theta": [
+              0,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_rate_raw_upper": 0.14652514457702637,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              1,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_rate_raw_upper": 0.22670358419418335,
+          "all_outer_paid_upper": 0.0
+        }
+      ]
+    },
+    {
+      "name": "global_3",
+      "default": 3,
+      "private_route_rows": 0,
+      "offers": [
+        {
+          "best": {
+            "theta": [
+              0,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_rate_raw_upper": 0.14652514457702637,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              1,
+              1
+            ],
+            "gamma": [
+              22,
+              125
+            ],
+            "raw": [
+              206.63365596532822,
+              206.63537883758545
+            ],
+            "paid": [
+              118.63365596532822,
+              118.63537883758545
+            ],
+            "fee_bits": 88
+          },
+          "all_outer_rate_raw_upper": 206.71456879377365,
+          "all_outer_paid_upper": 118.71456879377365
+        }
+      ]
+    },
+    {
+      "name": "global_4",
+      "default": 4,
+      "private_route_rows": 0,
+      "offers": [
+        {
+          "best": {
+            "theta": [
+              0,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_rate_raw_upper": 0.14652514457702637,
+          "all_outer_paid_upper": 0.0
+        },
+        {
+          "best": {
+            "theta": [
+              1,
+              1
+            ],
+            "gamma": [
+              0,
+              1
+            ],
+            "raw": [
+              0.0,
+              0.0
+            ],
+            "paid": [
+              0.0,
+              0.0
+            ],
+            "fee_bits": 0
+          },
+          "all_outer_rate_raw_upper": 0.21709907054901123,
+          "all_outer_paid_upper": 0.0
+        }
+      ]
+    }
+  ],
+  "best_candidate": "global_1",
+  "best_paid": 192.63229727745056,
+  "seconds": 3.4010518269988097,
+  "RSS_KiB": 120968
+}

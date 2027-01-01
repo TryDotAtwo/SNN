@@ -1,0 +1,10 @@
+{
+  "scope": "actual RCT1 portable deterministic type tree and canonical RCT2 explicit all-string projection; exact all observed vocab parity, projection identity structural proof; no semantics/quality",
+  "vocab": 25473,
+  "types": 176,
+  "physical_cp_bytes": 1258,
+  "explicit_cp_bytes": 1482,
+  "canonical_restore": true,
+  "observed_full_type_parity": true,
+  "sha256": "e16cf5d24351b57a23cd4c80cf5d3f9d94020570433e3bead4a0cf27798d73dc"
+}
