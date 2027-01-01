@@ -37,7 +37,7 @@ def package(root,task,rev):
     if not re.fullmatch("shape_[a-z]+|cell_api",task):raise ValueError("task")
     key=task+"-"+rev
     d=json.loads((root/(key+".json")).read_text())
-    if d["task"]!=task or d["status"]!="complete" or d["revision"]!=rev:raise ValueError("incomplete")
+    if d["task"]!=task or (not initial and d["status"]!="complete") or d["revision"]!=rev:raise ValueError("incomplete")
     folder=root/("private-"+key)
     if initial:
         if BASE not in d["fits"]:raise ValueError("base fit unavailable")
