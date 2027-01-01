@@ -1,0 +1,72 @@
+{
+  "scope": "actual matched distinct query event pair and proper learned start prior conditioned on physical hull; same-event physical marginals, same renderer, source likelihood only; exact directions and all-rate upper by concavity, no heldout",
+  "counts": {
+    "frames": 1000,
+    "active_events": 4719,
+    "independent_pairs": 97753,
+    "quantile_cells": 86442,
+    "actual_hulls": 63839,
+    "fallback": 93
+  },
+  "models": [
+    {
+      "mode": "independent",
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0,
+        "paid": [
+          0.0,
+          0.0
+        ]
+      },
+      "all_rate_raw_upper": 0.0
+    },
+    {
+      "mode": "monotone",
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0,
+        "paid": [
+          0.0,
+          0.0
+        ]
+      },
+      "all_rate_raw_upper": 0.0
+    },
+    {
+      "mode": "antitone",
+      "best": {
+        "rate": [
+          0,
+          1
+        ],
+        "raw": [
+          0.0,
+          0.0
+        ],
+        "fee_bits": 0,
+        "paid": [
+          0.0,
+          0.0
+        ]
+      },
+      "all_rate_raw_upper": 0.0
+    }
+  ],
+  "seconds": 21.4600338679993,
+  "RSS_KiB": 99072
+}

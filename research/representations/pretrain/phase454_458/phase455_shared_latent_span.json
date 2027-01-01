@@ -1,0 +1,150 @@
+{
+  "scope": "actual retained shared latent answer start, inverse existing learned fragment shift kernel, exact source joint query/response directed offered rates; old query and response reserve proper, no source answer offsets, no independent/MAP claim, numerical proposals not global optimum",
+  "frames": 1000,
+  "prior_positions": 111297,
+  "query_fragments": 9221,
+  "actual_aligned_context_hit_positions": 710,
+  "transport_rows": 5,
+  "offers": 4,
+  "all_points": [
+    {
+      "mu": [
+        0,
+        1
+      ],
+      "gamma": [
+        0,
+        1
+      ],
+      "joint_raw": [
+        -0.0012516975402832031,
+        0.0012516975402832031
+      ],
+      "query_raw": [
+        -0.0012516975402832031,
+        0.0012516975402832031
+      ],
+      "response_conditional_gain": [
+        -0.0025033950805664062,
+        0.0025033950805664062
+      ],
+      "paid_joint": [
+        -0.0012516975402832031,
+        0.0012516975402832031
+      ],
+      "fee_bits": 0
+    },
+    {
+      "mu": [
+        17,
+        346
+      ],
+      "gamma": [
+        0,
+        1
+      ],
+      "joint_raw": [
+        -7.125500440597534,
+        -7.123830676078796
+      ],
+      "query_raw": [
+        -7.125500440597534,
+        -7.123830676078796
+      ],
+      "response_conditional_gain": [
+        -0.001669764518737793,
+        0.001669764518737793
+      ],
+      "paid_joint": [
+        -87.12550044059753,
+        -87.1238306760788
+      ],
+      "fee_bits": 80
+    },
+    {
+      "mu": [
+        306,
+        6023
+      ],
+      "gamma": [
+        308,
+        7751
+      ],
+      "joint_raw": [
+        -5.282863199710846,
+        -5.281177639961243
+      ],
+      "query_raw": [
+        -7.1454556584358215,
+        -7.143767595291138
+      ],
+      "response_conditional_gain": [
+        1.8609043955802917,
+        1.8642780184745789
+      ],
+      "paid_joint": [
+        -109.28286319971085,
+        -109.28117763996124
+      ],
+      "fee_bits": 104
+    },
+    {
+      "mu": [
+        28,
+        527
+      ],
+      "gamma": [
+        178,
+        4343
+      ],
+      "joint_raw": [
+        -5.232920706272125,
+        -5.231215476989746
+      ],
+      "query_raw": [
+        -7.243230223655701,
+        -7.241531789302826
+      ],
+      "response_conditional_gain": [
+        2.0086110830307007,
+        2.0120147466659546
+      ],
+      "paid_joint": [
+        -101.23292070627213,
+        -101.23121547698975
+      ],
+      "fee_bits": 96
+    }
+  ],
+  "best": {
+    "mu": [
+      0,
+      1
+    ],
+    "gamma": [
+      0,
+      1
+    ],
+    "joint_raw": [
+      -0.0012516975402832031,
+      0.0012516975402832031
+    ],
+    "query_raw": [
+      -0.0012516975402832031,
+      0.0012516975402832031
+    ],
+    "response_conditional_gain": [
+      -0.0025033950805664062,
+      0.0025033950805664062
+    ],
+    "paid_joint": [
+      -0.0012516975402832031,
+      0.0012516975402832031
+    ],
+    "fee_bits": 0
+  },
+  "accepted": false,
+  "reason": "one physical code byte raw proposal gap",
+  "seconds": 37.30176582599961,
+  "RSS_KiB": 120264
+}

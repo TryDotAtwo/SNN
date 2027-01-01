@@ -1,0 +1,26 @@
+{
+  "scope": "source first raw reference, same freely generated competitor; exact per-frame directed upper over all integer linked shifts of both actual origin providers, detached context shifts, uniform fallback, and arbitrary convex mixtures EVEN per frame. Fixed old and raw donor. Negative excludes reference MAP, nonnegative does not certify MAP or indicate a shared solution. No claim for arbitrary architecture.",
+  "counts": {
+    "frames": 1000,
+    "excluded": 431,
+    "nonnegative_upper": 561,
+    "witness_same": 8
+  },
+  "upper_possible": 569,
+  "argmax_provider": {
+    "('linked', 'lex')": 550,
+    "('linked', 'byte')": 441,
+    "('detached', None)": 1
+  },
+  "controls": {
+    "cases": 452,
+    "calls": 905,
+    "scope": "tiny exact mathematical signed geometry controls, no data"
+  },
+  "budget": {
+    "work": 1456649,
+    "peak_named_cells": 2006,
+    "live": 0
+  },
+  "seconds": 2.9662348380006733
+}

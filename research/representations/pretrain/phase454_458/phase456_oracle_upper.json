@@ -1,0 +1,13 @@
+{
+  "scope": "Exact per-frame relaxation on fixed RNS5 raw donor and old-model upper / competitor lower; arbitrary segment start distributions with fixed learned STOP or arbitrary aligned span probabilities. One witnessed competitor per frame, source only. No model/family global impossibility.",
+  "counts": {
+    "frames": 1000,
+    "witness_same": 8,
+    "source_aligned_reference": 572,
+    "excluded_arbitrary_start_fixed_STOP": 421,
+    "excluded_arbitrary_aligned_span": 387,
+    "nonaligned_fixed_negative": 387
+  },
+  "upper_fixed_STOP": 579,
+  "upper_arbitrary_aligned_span": 613
+}

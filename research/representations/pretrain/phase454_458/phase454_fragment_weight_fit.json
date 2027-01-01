@@ -1,0 +1,34 @@
+{
+  "scope": "actual shared raw query fragment injection identity row reweighting, full source conditional response after same QFC and segment/raw baseline, candidate Phase451 vs strongest measured Phase447; only single physical row at a time; no heldout",
+  "frames": 1000,
+  "events": 9221,
+  "hits": 15657,
+  "rows": 1604,
+  "actual_positive_paid_upper": 0,
+  "above_competitor_gap": 0,
+  "required_strongest_gap": 68.25859069824219,
+  "best": {
+    "key_bytes": null,
+    "rate": [
+      1,
+      1
+    ],
+    "paid_gain": [
+      0.0,
+      0.0
+    ],
+    "fee_bits": 0,
+    "raw_gain": [
+      0.0,
+      0.0
+    ]
+  },
+  "all_single_row_paid_upper": 0.0,
+  "tested": 0,
+  "complete": true,
+  "goal_closed": true,
+  "refused": null,
+  "strictly_beats_previous_measured": false,
+  "seconds": 1.684331413000109,
+  "RSS_KiB": 25964
+}
