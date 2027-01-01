@@ -1,0 +1,16 @@
+{
+  "scope": "actual TRAIN affine GF(2) bounded raw-byte feature map synthesis for same raw-answer contrast/demand binary partitions; exact source feasibility, standalone physical LinearKey component only, no deployed model/TEST",
+  "frames": 1000,
+  "raw_key_cells": 369,
+  "max_observed_raw_feature_bytes": 25,
+  "feature_dimension": 206,
+  "feature_row_rank": 131,
+  "proposed": 314,
+  "feasible": 0,
+  "complete": true,
+  "reason": null,
+  "results": [],
+  "max_optimistic_joint_paid_upper_bits": null,
+  "seconds": 12.363270151996403,
+  "peak_RSS_KiB": 58868
+}

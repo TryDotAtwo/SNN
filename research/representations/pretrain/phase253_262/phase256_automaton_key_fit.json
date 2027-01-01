@@ -1,0 +1,25 @@
+{
+  "scope": "actual TRAIN learned finite automaton operation births from raw answer contrast and exact all-use source transitions, merged JQH1 joint proper source law; finite initial proposals only, no TEST",
+  "recipe": 1,
+  "features": [
+    2,
+    2
+  ],
+  "frames": 1000,
+  "raw_key_cells": 369,
+  "desired_maps": 2,
+  "automaton_proposals": 2,
+  "source_partitions": 2,
+  "acquisition_complete": true,
+  "acquisition_reason": null,
+  "fitted_partitions": 2,
+  "em_all_rate_excluded": 2,
+  "unresolved_or_open": 0,
+  "fit_complete": true,
+  "fit_reason": null,
+  "max_joint_paid_upper_bits": -318.71768325567245,
+  "verified_replays": 0,
+  "winner": false,
+  "seconds": 12.972696961995098,
+  "peak_RSS_KiB": 61604
+}

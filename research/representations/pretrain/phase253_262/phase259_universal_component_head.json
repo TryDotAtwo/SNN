@@ -1,0 +1,128 @@
+{
+  "scope": "actual same-input universal direct value class head; exact independent class component whole evidence, optional global neutral/adaptive one-bit bound, state component bytes diagnostic, no TEST",
+  "frames": 1000,
+  "candidates": [
+    {
+      "recipe": 0,
+      "variable": 0,
+      "mode": "CLASS",
+      "initial_bytes": 334,
+      "frames": 563,
+      "complete": false,
+      "reason": "retained vector cells",
+      "components": 9,
+      "largest_component": 65,
+      "components_done": 0,
+      "adaptive_raw_answer_gain_bits": [
+        -0.9838773608207703,
+        -0.98386150598526
+      ],
+      "optional_raw_answer_gain_bits": [
+        -1.0,
+        0.0
+      ],
+      "paid_initial_bits": [
+        -41.0,
+        -40.0
+      ],
+      "sum_component_state_bytes": 0
+    },
+    {
+      "recipe": 0,
+      "variable": 1,
+      "mode": "CLASS",
+      "initial_bytes": 334,
+      "frames": 563,
+      "complete": false,
+      "reason": "retained vector cells",
+      "components": 66,
+      "largest_component": 17,
+      "components_done": 0,
+      "adaptive_raw_answer_gain_bits": [
+        -2.124817430973053,
+        -2.1248027682304382
+      ],
+      "optional_raw_answer_gain_bits": [
+        -1.0,
+        0.0
+      ],
+      "paid_initial_bits": [
+        -41.0,
+        -40.0
+      ],
+      "sum_component_state_bytes": 0
+    },
+    {
+      "recipe": 1,
+      "variable": 0,
+      "mode": "CLASS",
+      "initial_bytes": 334,
+      "frames": 578,
+      "complete": false,
+      "reason": "retained vector cells",
+      "components": 9,
+      "largest_component": 70,
+      "components_done": 0,
+      "adaptive_raw_answer_gain_bits": [
+        -0.06752663850784302,
+        -0.06751006841659546
+      ],
+      "optional_raw_answer_gain_bits": [
+        -1.0,
+        0.0
+      ],
+      "paid_initial_bits": [
+        -41.0,
+        -40.0
+      ],
+      "sum_component_state_bytes": 0
+    },
+    {
+      "recipe": 1,
+      "variable": 1,
+      "mode": "CLASS",
+      "initial_bytes": 334,
+      "frames": 592,
+      "complete": false,
+      "reason": "retained vector cells",
+      "components": 66,
+      "largest_component": 15,
+      "components_done": 2,
+      "adaptive_raw_answer_gain_bits": [
+        1.0566572546958923,
+        1.0567022562026978
+      ],
+      "optional_raw_answer_gain_bits": [
+        0.056657254695892334,
+        1.0567022562026978
+      ],
+      "paid_initial_bits": [
+        -39.94334274530411,
+        -38.9432977437973
+      ],
+      "sum_component_state_bytes": null
+    },
+    {
+      "recipe": 0,
+      "variable": 0,
+      "mode": "GLOBAL",
+      "initial_bytes": 334,
+      "complete": true,
+      "certified_static_global_upper_bits": -18.39923322200775,
+      "reason": "fixed-parameter free upper also bounds proper Bayesian mixture"
+    },
+    {
+      "recipe": 1,
+      "variable": 0,
+      "mode": "GLOBAL",
+      "initial_bytes": 334,
+      "complete": true,
+      "certified_static_global_upper_bits": -18.39923322200775,
+      "reason": "fixed-parameter free upper also bounds proper Bayesian mixture"
+    }
+  ],
+  "complete": false,
+  "winner": false,
+  "seconds": 89.9418745879957,
+  "peak_RSS_KiB": 60772
+}
