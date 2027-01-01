@@ -1,0 +1,10 @@
+{
+  "scope": "model-selected byte then explicit STOP continuation, no new data; exact old state and restored proper row",
+  "events": 2,
+  "complete": true,
+  "old_state_parity": true,
+  "restored_row_parity": true,
+  "extra_mutable_state": 0,
+  "seconds": 3.3092948679986876,
+  "peak_RSS_KiB": 144960
+}

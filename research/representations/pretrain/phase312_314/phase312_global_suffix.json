@@ -1,0 +1,172 @@
+{
+  "scope": "actual decoded fixed global empirical byte-depth mixture, exact same TRAIN target score; zero extra mutable state; heldout not evaluated",
+  "complete": true,
+  "binding": {
+    "source_jsonl_sha256": "7ad33808ff893031c6df8c6a202aec68396cdf1908c0385577a051ea945bae72",
+    "raw_sha256": "2d3a9a4306763e8a11b83df271777e68c3a00f6168326b2479df6cc719fdf1cb",
+    "pbi_sha256": "38234d67e8bb9e8c493c1a5282366882f788ef02c5357feb4f963e4ba1e85b89",
+    "rli_sha256": "00589b6a4c1fe603ab21eb743907203f5856a3519b9fedfffa2b1b1bbc565363",
+    "bytes": 319600,
+    "fields": 1122,
+    "events": 320722,
+    "old_sha256": "11ac35966756b349d341067739e9786301018af0188158b96e8a5d08ae0b4407"
+  },
+  "weights": [
+    139778,
+    1329,
+    7411,
+    7879,
+    26292,
+    42895,
+    95143
+  ],
+  "depths": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "events": 320722,
+  "raw_bits": [
+    13806.336331009865,
+    13806.355447649956
+  ],
+  "initial_bytes": 259,
+  "old_initial_bytes": 228,
+  "initial_extra_bits": 248,
+  "paid_initial_bits": [
+    13558.336331009865,
+    13558.355447649956
+  ],
+  "trained_bytes": 5337548,
+  "old_trained_bytes": 5337519,
+  "trained_extra_bits": 232,
+  "paid_trained_bits": [
+    13574.336331009865,
+    13574.355447649956
+  ],
+  "initial_sha256": "fd06a6178402275ddc269931e1c700a0c43b243d63bc3bd843d79b1a67b2eebc",
+  "trained_sha256": "31aeb6de0c691048360beb7ef9992e631895997f62aa0cb669eab5722daaf4f4",
+  "full_restored_row_parity": true,
+  "restore": {
+    "initial_bytes": 259,
+    "corrections": {
+      "extra_state_bytes": 0,
+      "scope": "actual stored global PPM rows shared, no new mutable state"
+    },
+    "old": {
+      "cp_bytes": 185,
+      "phase": 0,
+      "fields": 1122,
+      "old_bytes": 319600,
+      "old_used_bytes": 5273328,
+      "named_adaptive": 1427147,
+      "named_field": 939294,
+      "projection_routes": {
+        "sparse": 10
+      },
+      "ready_records": 41,
+      "current_named": 7649655,
+      "limits": {
+        "work": 434084,
+        "peak_named_bytes": 22979363,
+        "cap": 526195832,
+        "integer_bits": 4194304,
+        "stages": {
+          "actual field work": 0,
+          "actual PPM continuation copy and records": 0,
+          "actual PPM state validation": 109835,
+          "actual role state payload": 25092,
+          "actual role state raw reconstruction": 8060,
+          "actual dense role state count visits": 8060,
+          "actual role state shared raw count conversion": 16985,
+          "actual role state sparse IDs": 8925,
+          "actual role state atom trie restore": 48792,
+          "actual role continuation output preadmission": 67940,
+          "actual role continuation output bytes": 396,
+          "actual grammar closure program": 0,
+          "actual role field donor preadmission": 0,
+          "actual capture role normalization validation": 10,
+          "actual distinct positive capture ticket map validation": 17015,
+          "actual role field snapshot": 0,
+          "actual role atom subtree projection": 118722,
+          "actual frontier mass record": 134,
+          "actual role epsilon gate": 42,
+          "actual PPM suffix context": 15,
+          "actual PPM context arc": 546,
+          "actual PPM symbol record": 312,
+          "actual full PPM law": 256,
+          "actual role ready prefix query": 82,
+          "actual role sparse byte correction": 1940,
+          "actual normalized local role mixture row": 512,
+          "actual empirical global suffix raw count": 156,
+          "actual global suffix row packet": 0,
+          "actual shared suffix full law": 257
+        }
+      },
+      "poisoned": false,
+      "actual_cp_bytes": 185,
+      "local_rate": [
+        43,
+        123
+      ],
+      "scope": "fresh per-symbol mixture, one old PPM and actual grammar observer; both advance on every observation",
+      "actual_initial_bytes": 228,
+      "context_state": 1,
+      "posterior_law": "none; fixed paid group rate"
+    },
+    "limits": {
+      "work": 434084,
+      "peak_named_bytes": 22979363,
+      "cap": 526195832,
+      "integer_bits": 4194304,
+      "stages": {
+        "actual field work": 0,
+        "actual PPM continuation copy and records": 0,
+        "actual PPM state validation": 109835,
+        "actual role state payload": 25092,
+        "actual role state raw reconstruction": 8060,
+        "actual dense role state count visits": 8060,
+        "actual role state shared raw count conversion": 16985,
+        "actual role state sparse IDs": 8925,
+        "actual role state atom trie restore": 48792,
+        "actual role continuation output preadmission": 67940,
+        "actual role continuation output bytes": 396,
+        "actual grammar closure program": 0,
+        "actual role field donor preadmission": 0,
+        "actual capture role normalization validation": 10,
+        "actual distinct positive capture ticket map validation": 17015,
+        "actual role field snapshot": 0,
+        "actual role atom subtree projection": 118722,
+        "actual frontier mass record": 134,
+        "actual role epsilon gate": 42,
+        "actual PPM suffix context": 15,
+        "actual PPM context arc": 546,
+        "actual PPM symbol record": 312,
+        "actual full PPM law": 256,
+        "actual role ready prefix query": 82,
+        "actual role sparse byte correction": 1940,
+        "actual normalized local role mixture row": 512,
+        "actual empirical global suffix raw count": 156,
+        "actual global suffix row packet": 0,
+        "actual shared suffix full law": 257
+      }
+    },
+    "poisoned": false
+  },
+  "score": {
+    "records": 320722,
+    "columns": 6,
+    "complete": 1,
+    "reason": 0,
+    "log_calls": 641444,
+    "named_work_upper": 60295736,
+    "seconds": 0
+  },
+  "source_seconds": 2.83794739098812,
+  "fit_seconds": 1.9168662229931215,
+  "finalize_seconds": 2.358415030001197,
+  "peak_RSS_KiB": 120700
+}
