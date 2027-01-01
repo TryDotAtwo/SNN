@@ -1,0 +1,444 @@
+{
+  "phase171_joint_answer": {
+    "scope": "TRAIN exact shared-input paid answer extension; same fixed normalized input law, finite local offers, no heldout",
+    "mode": 3,
+    "trace": {
+      "frames": 1000,
+      "actual_effect_invocations": 2389,
+      "unique_deterministic_terms": 1911,
+      "public_atoms": 152,
+      "anonymous_atoms": 1911,
+      "structural_fallbacks": 0
+    },
+    "baseline_bytes": 109,
+    "baseline_NLL": [
+      998.7960052490234,
+      998.9107131958008
+    ],
+    "baseline_hits": 530,
+    "baseline_paid": [
+      -1870.9107131958008,
+      -1870.7960052490234
+    ],
+    "best_bytes": 109,
+    "best_hits": 530,
+    "best_NLL": [
+      998.7960052490234,
+      998.9107131958008
+    ],
+    "paid_gain_vs_same_input": [
+      -0.11470794677734375,
+      0.11470794677734375
+    ],
+    "strict_winner": false,
+    "last_active": {
+      "bytes": 134,
+      "hits": 620,
+      "paid": [
+        -1918.0601806640625,
+        -1917.9531021118164
+      ],
+      "NLL": [
+        845.9531021118164,
+        846.0601806640625
+      ]
+    },
+    "history": [
+      {
+        "bytes": 134,
+        "paid": [
+          -1918.0601806640625,
+          -1917.9531021118164
+        ],
+        "hits": 620,
+        "raw_NLL": [
+          845.9531021118164,
+          846.0601806640625
+        ],
+        "elapsed": 1.8915613379940623
+      }
+    ],
+    "stats": {
+      "epochs": 2,
+      "offered": 351,
+      "dirty_effects": 64110,
+      "changed_calls": 51936,
+      "priced": 348,
+      "verified_accepted": 1
+    },
+    "complete_local": false,
+    "reason": "source work/record/wall cap",
+    "seconds": 100.07248286399408,
+    "peak_RSS_KiB": 40444
+  },
+  "phase171_joint_answer_mode0": {
+    "scope": "TRAIN exact shared-input paid answer extension; same fixed normalized input law, finite local offers, no heldout",
+    "mode": 0,
+    "trace": {
+      "frames": 1000,
+      "actual_effect_invocations": 0,
+      "unique_deterministic_terms": 0,
+      "public_atoms": 76,
+      "anonymous_atoms": 0,
+      "structural_fallbacks": 0
+    },
+    "baseline_bytes": 109,
+    "baseline_NLL": [
+      998.7960052490234,
+      998.9107131958008
+    ],
+    "baseline_hits": 530,
+    "baseline_paid": [
+      -1870.9107131958008,
+      -1870.7960052490234
+    ],
+    "best_bytes": 109,
+    "best_hits": 530,
+    "best_NLL": [
+      998.7960052490234,
+      998.9107131958008
+    ],
+    "paid_gain_vs_same_input": [
+      -0.11470794677734375,
+      0.11470794677734375
+    ],
+    "strict_winner": false,
+    "last_active": {
+      "bytes": 109,
+      "hits": 530,
+      "paid": [
+        -1870.9107131958008,
+        -1870.7960052490234
+      ],
+      "NLL": [
+        998.7960052490234,
+        998.9107131958008
+      ]
+    },
+    "history": [],
+    "stats": {
+      "epochs": 1,
+      "offered": 151,
+      "dirty_effects": 0,
+      "changed_calls": 5000
+    },
+    "complete_local": true,
+    "reason": null,
+    "seconds": 4.1724138949939515,
+    "peak_RSS_KiB": 36512
+  },
+  "phase172_joint_structural_bound": {
+    "scope": "TRAIN same-input optimistic code structural bound fixed carrier; no heldout",
+    "trace": {
+      "frames": 1000,
+      "actual_effect_invocations": 2389,
+      "unique_deterministic_terms": 1911,
+      "public_atoms": 152,
+      "anonymous_atoms": 1911,
+      "structural_fallbacks": 0
+    },
+    "old_bytes_optimistic": 82,
+    "physical_cap": 206,
+    "baseline_raw": [
+      -998.9107131958008,
+      -998.7960052490234
+    ],
+    "bound": {
+      "free": -6815744,
+      "active": -92066965,
+      "bare": -127231652,
+      "upper": -92066965,
+      "paired_loss": 191384880,
+      "dual": 135493787,
+      "features": 152,
+      "pairs": 372,
+      "complete_pairs": true,
+      "dual_complete": true
+    },
+    "seconds": 0.7768566390004708,
+    "work": 766165,
+    "peak_RSS_KiB": 37152
+  },
+  "phase173_relational_0_0": {
+    "scope": "actual TRAIN proper native relation overlay fixed carrier, same-input joint physical fee; no heldout",
+    "semiring": 0,
+    "support_head": false,
+    "frames": 1000,
+    "graphs": 7,
+    "fact_cells": 8,
+    "head_cells": 4,
+    "raw_upper_bits": 163.99826049804688,
+    "standalone_nonold_fee_floor_bits": 616.0,
+    "required_relative_paid_bits": -480.0,
+    "cp_cap": 206,
+    "baseline_joint_bytes": 109,
+    "complete": true,
+    "stats": {
+      "base_frontiers": 7,
+      "numeric_fallback_graphs": 0,
+      "affected_fact_frontiers": 96,
+      "physical_offers": 561,
+      "neutral_control_not_candidate": 33,
+      "exact_scored": 528,
+      "fact_scenarios": 33
+    },
+    "reason": null,
+    "universal_mixture_upper_bits": 163.99826049804688,
+    "seconds": 0.8448552589979954,
+    "peak_RSS_KiB": 41736
+  },
+  "phase173_relational_1_1": {
+    "scope": "actual TRAIN proper native relation overlay fixed carrier, same-input joint physical fee; no heldout",
+    "semiring": 1,
+    "support_head": true,
+    "frames": 1000,
+    "graphs": 7,
+    "fact_cells": 8,
+    "head_cells": 4,
+    "raw_upper_bits": 163.99826049804688,
+    "standalone_nonold_fee_floor_bits": 616.0,
+    "required_relative_paid_bits": -480.0,
+    "cp_cap": 206,
+    "baseline_joint_bytes": 109,
+    "complete": true,
+    "stats": {
+      "base_frontiers": 7,
+      "numeric_fallback_graphs": 0,
+      "affected_fact_frontiers": 48,
+      "physical_offers": 1445,
+      "neutral_control_not_candidate": 289,
+      "exact_scored": 1156,
+      "fact_scenarios": 17
+    },
+    "reason": null,
+    "universal_mixture_upper_bits": 163.99826049804688,
+    "seconds": 1.1344278799952008,
+    "peak_RSS_KiB": 41664
+  },
+  "phase174_carrier_reduce": {
+    "old_types": [
+      2,
+      2,
+      2
+    ],
+    "new_types": [
+      1,
+      1,
+      2
+    ],
+    "closure_steps": 2,
+    "old_effect_rows": 2,
+    "new_effect_rows": 2,
+    "old_bytes": 107,
+    "new_bytes": 102,
+    "scope": "all possible raw inputs under same deterministic typed program; abstract reachable sorts and explicit default"
+  },
+  "phase175_row_reprice": {
+    "scope": "TRAIN actual shared input joint fixed operation row ticket finite menu; no heldout",
+    "baseline_bytes": 109,
+    "baseline_hits": 530,
+    "joint_bytes": 126,
+    "hits": 620,
+    "NLL": [
+      850.0857162475586,
+      850.202522277832
+    ],
+    "paid_gain_same_input": [
+      12.593482971191406,
+      12.824996948242188
+    ],
+    "strict_winner": true,
+    "complete_local": true,
+    "reason": null,
+    "stats": {
+      "offered": 2970,
+      "priced": 2970
+    },
+    "history": [
+      {
+        "bytes": 127,
+        "hits": 620,
+        "NLL": [
+          849.8247909545898,
+          849.9415969848633
+        ],
+        "paid_gain_vs_same_input": [
+          4.854408264160156,
+          5.0859222412109375
+        ],
+        "elapsed": 2.571539794007549
+      },
+      {
+        "bytes": 126,
+        "hits": 620,
+        "NLL": [
+          850.0857162475586,
+          850.202522277832
+        ],
+        "paid_gain_vs_same_input": [
+          12.593482971191406,
+          12.824996948242188
+        ],
+        "elapsed": 4.72113150000223
+      }
+    ],
+    "seconds": 6.222050690004835,
+    "peak_RSS_KiB": 34968
+  },
+  "phase176_source_dependence": {
+    "scope": "same learned fixed answer CP TRAIN source perturbations; no heldout or causal truth claim",
+    "types": [
+      1,
+      1,
+      2
+    ],
+    "values_overrides": 0,
+    "op_overrides": 0,
+    "results": {
+      "original": {
+        "hits": 620,
+        "NLL": [
+          850.0857162475586,
+          850.202522277832
+        ]
+      },
+      "empty_source": {
+        "hits": 470,
+        "NLL": [
+          1023.1718826293945,
+          1023.292121887207
+        ]
+      },
+      "cyclic_source_swap": {
+        "hits": 475,
+        "NLL": [
+          1884.1151237487793,
+          1884.232265472412
+        ]
+      },
+      "same_weight_query_only": {
+        "hits": 530,
+        "NLL": [
+          24915.996627807617,
+          24916.03302001953
+        ]
+      }
+    },
+    "seconds": 1.5936246780038346,
+    "peak_RSS_KiB": 33852
+  },
+  "phase176_core_streaming": {
+    "seed": {
+      "complete": true,
+      "reason": null,
+      "paired_occurrences": 46728,
+      "maximal_matches": 76284,
+      "unique_seeds": 29135,
+      "records": 969148,
+      "oversize_pair_occurrences": 0
+    },
+    "ranked": 4390,
+    "complete": false,
+    "reason": "source work/record/wall cap",
+    "deferred": 0,
+    "unretained": 0,
+    "unscored": 24745,
+    "full_roundtrip": false,
+    "footprint_route": "sorted-role-prefix",
+    "footprint_records": 25815,
+    "direct_bytes": 236861,
+    "identity_copy_bytes": 223146,
+    "legacy_identity_copy_bytes": 223146,
+    "stable_identity_copy_bytes": 223167,
+    "identity_links": 939,
+    "identity_copies": 2563,
+    "map_bytes": 10,
+    "paid_input_bytes": 222096,
+    "input_gain_bytes": 1050,
+    "links": 715,
+    "copies": 2801,
+    "scope": "input-only complete frame conditional reconstruction; stable exact rule-match affected replay; compact maximal-span offers; no answer/semantic exclusion",
+    "offers": 4390,
+    "path": 1,
+    "status": "prepared",
+    "seconds": 90.00455969299946,
+    "peak_RSS_KiB": 47364
+  },
+  "phase177_pattern_type": {
+    "scope": "TRAIN general public byte-pattern classifier, linked actual cell options, full joint code; no heldout",
+    "trace": {
+      "frames": 1000,
+      "actual_effect_invocations": 2389,
+      "unique_deterministic_terms": 1911,
+      "public_atoms": 152,
+      "anonymous_atoms": 1911,
+      "structural_fallbacks": 0
+    },
+    "baseline_joint_bytes": 109,
+    "old_joint_bytes": 126,
+    "old_hits": 620,
+    "inventory": [
+      {
+        "atoms": 144,
+        "actual_literals": 2961,
+        "support_aliases": 372,
+        "occurrence_offers": 6770
+      },
+      {
+        "atoms": 8,
+        "actual_literals": 202,
+        "support_aliases": 19,
+        "occurrence_offers": 281
+      }
+    ],
+    "stats": {
+      "offered": 391,
+      "dirty_effects": 60633,
+      "changed_calls": 33450,
+      "linked": 942,
+      "priced": 1326
+    },
+    "complete_offered": true,
+    "reason": null,
+    "seconds": 18.41512577100366,
+    "peak_RSS_KiB": 40596,
+    "winner": false
+  },
+  "phase178_core_verify": {
+    "scope": "actual TRAIN full reversible input map verification; source graph free bound separate",
+    "map_bytes": 10,
+    "verified": true,
+    "paid_input_bytes": 222096,
+    "identity_input_bytes": 223146,
+    "input_gain_bytes": 1050,
+    "links": 715,
+    "copies": 2801,
+    "new_connected_trace": {
+      "frames": 1000,
+      "actual_effect_invocations": 2870,
+      "unique_deterministic_terms": 2059,
+      "public_atoms": 153,
+      "anonymous_atoms": 2059,
+      "structural_fallbacks": 0
+    },
+    "new_terminal_groups": 893,
+    "new_raw_upper": -105.77218246459961,
+    "seconds": 1.0572192950057797,
+    "peak_RSS_KiB": 44104
+  },
+  "phase178_remap_answer": {
+    "scope": "same actual learned answer weights on input-only normalized core graph; no retraining/test",
+    "old_joint_bytes": 126,
+    "new_joint_bytes": 136,
+    "old_hits": 620,
+    "new_hits": 555,
+    "new_NLL": [
+      1129.0221405029297,
+      1129.1397323608398
+    ],
+    "paid_difference_vs_current": [
+      -359.05401611328125,
+      -358.81961822509766
+    ]
+  }
+}
