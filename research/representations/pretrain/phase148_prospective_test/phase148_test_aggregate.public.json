@@ -1,0 +1,285 @@
+{
+  "schema": "WT2T1",
+  "complete": true,
+  "freeze_sha256": "aa0d075aeda8504148d5cecc4e14052c6421fcc6fa242fc1f4b28215b416457f",
+  "source": {
+    "bytes": 1287656,
+    "docs": 62
+  },
+  "admission": {
+    "original_docs": 62,
+    "original_bytes": 1287656,
+    "train_duplicate_docs": 0,
+    "train_duplicate_bytes": 0,
+    "validation_duplicate_docs": 0,
+    "validation_duplicate_bytes": 0,
+    "test_repeat_docs": 0,
+    "test_repeat_bytes": 0
+  },
+  "bits": 35,
+  "geometry": "full-only",
+  "scores": {
+    "dgr": {
+      "cp_bytes": 231010,
+      "cp_sha256": "33f819a1ef5b1d01a349158b0c0d4b6277e8185867fd71aee856b9d76bd3513c",
+      "nll_ticks": [
+        92801232282675665,
+        92801232282675711
+      ],
+      "paid_nll_ticks": [
+        156300777565809105,
+        156300777565809151
+      ],
+      "bits_per_byte_interval": [
+        2.097509995317814,
+        2.097509995317815
+      ],
+      "paid_bits_per_byte_interval": [
+        3.5327380375899735,
+        3.5327380375899744
+      ]
+    },
+    "bop": {
+      "cp_bytes": 231338,
+      "cp_sha256": "11e2dd8c997f36f0e1192856faf737a188644d4f4db3fbdbb4bb24ee397d3cbf",
+      "nll_ticks": [
+        92761011311941162,
+        92761011311955580
+      ],
+      "paid_nll_ticks": [
+        156350716548552234,
+        156350716548566652
+      ],
+      "bits_per_byte_interval": [
+        2.0966009137672583,
+        2.0966009137675843
+      ],
+      "paid_bits_per_byte_interval": [
+        3.533866767380335,
+        3.533866767380661
+      ]
+    },
+    "fng": {
+      "cp_bytes": 230984,
+      "cp_sha256": "ed3544a04164b57ed78142364f1271e53e61a1b58ed54d65edc0bfe45cecff03",
+      "nll_ticks": [
+        92929929765758226,
+        92929929768333538
+      ],
+      "paid_nll_ticks": [
+        156422328223311122,
+        156422328225886434
+      ],
+      "bits_per_byte_interval": [
+        2.1004188387727765,
+        2.100418838830984
+      ],
+      "paid_bits_per_byte_interval": [
+        3.5354853472191317,
+        3.5354853472773393
+      ]
+    },
+    "rop": {
+      "cp_bytes": 245370,
+      "cp_sha256": "cad7a20117d8e792d6acc63fb253d2ce2fc8a852a19272c4b9091d78de183c0a",
+      "nll_ticks": [
+        91467483868672804,
+        91467483869480222
+      ],
+      "paid_nll_ticks": [
+        158914275895522084,
+        158914275896329502
+      ],
+      "bits_per_byte_interval": [
+        2.067364375903097,
+        2.0673643759213465
+      ],
+      "paid_bits_per_byte_interval": [
+        3.5918087927349216,
+        3.591808792753171
+      ]
+    },
+    "local_global": {
+      "cp_bytes": 237726,
+      "cp_sha256": "8dc60246ec819cf06d2cc67393807ceddb5f078f515fadc328a78169570e3d15",
+      "nll_ticks": [
+        92393772416720778,
+        92393772417355773
+      ],
+      "paid_nll_ticks": [
+        157739397722890122,
+        157739397723525117
+      ],
+      "bits_per_byte_interval": [
+        2.0883005147914355,
+        2.0883005148057876
+      ],
+      "paid_bits_per_byte_interval": [
+        3.565253986836764,
+        3.5652539868511166
+      ]
+    },
+    "local_matched": {
+      "cp_bytes": 235044,
+      "cp_sha256": "63447fef71c59dc19ec7fd37ddfba9179fd00196c2a67703bbb4753a1bcb401e",
+      "nll_ticks": [
+        92503437082637050,
+        92503437083035556
+      ],
+      "paid_nll_ticks": [
+        157111839842382586,
+        157111839842781092
+      ],
+      "bits_per_byte_interval": [
+        2.0907791751199096,
+        2.0907791751289166
+      ],
+      "paid_bits_per_byte_interval": [
+        3.5510698117495685,
+        3.5510698117585755
+      ]
+    }
+  },
+  "primary": {
+    "raw_gain_ticks": [
+      1293527442475358,
+      1293527443268358
+    ],
+    "paid_gain_ticks": [
+      -2563559347762850,
+      -2563559346969850
+    ],
+    "fee_ticks": 3857086790238208
+  },
+  "rop_comparisons": {
+    "bop": {
+      "raw_gain_ticks": [
+        1293527442475358,
+        1293527443268358
+      ],
+      "paid_gain_ticks": [
+        -2563559347762850,
+        -2563559346969850
+      ],
+      "fee_ticks": 3857086790238208
+    },
+    "local_global": {
+      "raw_gain_ticks": [
+        926288547254974,
+        926288548668551
+      ],
+      "paid_gain_ticks": [
+        -1174878173424962,
+        -1174878172011385
+      ],
+      "fee_ticks": 2101166720679936
+    },
+    "local_matched": {
+      "raw_gain_ticks": [
+        1035953213171246,
+        1035953214348334
+      ],
+      "paid_gain_ticks": [
+        -1802436053932498,
+        -1802436052755410
+      ],
+      "fee_ticks": 2838389267103744
+    },
+    "dgr": {
+      "raw_gain_ticks": [
+        1333748413195489,
+        1333748414002861
+      ],
+      "paid_gain_ticks": [
+        -2613498330520351,
+        -2613498329712979
+      ],
+      "fee_ticks": 3947246743715840
+    }
+  },
+  "relative_to_dgr": {
+    "dgr": {
+      "raw_gain_ticks": [
+        0,
+        0
+      ],
+      "paid_gain_ticks": [
+        0,
+        0
+      ],
+      "fee_ticks": 0
+    },
+    "bop": {
+      "raw_gain_ticks": [
+        40220970720131,
+        40220970734503
+      ],
+      "paid_gain_ticks": [
+        -49938982757501,
+        -49938982743129
+      ],
+      "fee_ticks": 90159953477632
+    },
+    "rop": {
+      "raw_gain_ticks": [
+        1333748413195489,
+        1333748414002861
+      ],
+      "paid_gain_ticks": [
+        -2613498330520351,
+        -2613498329712979
+      ],
+      "fee_ticks": 3947246743715840
+    },
+    "local_global": {
+      "raw_gain_ticks": [
+        407459865319938,
+        407459865954887
+      ],
+      "paid_gain_ticks": [
+        -1438620157715966,
+        -1438620157081017
+      ],
+      "fee_ticks": 1846080023035904
+    },
+    "local_matched": {
+      "raw_gain_ticks": [
+        297795199640155,
+        297795200038615
+      ],
+      "paid_gain_ticks": [
+        -811062276971941,
+        -811062276573481
+      ],
+      "fee_ticks": 1108857476612096
+    }
+  },
+  "full_seconds": 35.62360271700891,
+  "export_seconds": 6.6606779849971645,
+  "product_seconds": 3.6854096019960707,
+  "peak_rss_kib": 297612,
+  "scope": "one frozen prospective official TEST full document geometry; no fitting, code fee once, no reasoning/finite-suffix claim",
+  "native_aggregate": {
+    "dgr_complete": true,
+    "fng_events": 1287656,
+    "fng_docs": 62,
+    "odds": {
+      "bop": {
+        "seconds": 0.8459459890000289,
+        "active": 8082
+      },
+      "rop": {
+        "seconds": 3.0742714379885,
+        "active": 530304
+      },
+      "local_global": {
+        "seconds": 2.8731654989969684,
+        "active": 406300
+      },
+      "local_matched": {
+        "seconds": 2.5513215259998105,
+        "active": 258953
+      }
+    }
+  }
+}
