@@ -1,0 +1,491 @@
+{
+  "157": {
+    "scope": "TRAIN source-only raw graph split control; no heldout; one split only",
+    "frames": 1000,
+    "labels": 2,
+    "rounds": [
+      {
+        "literal": false,
+        "rounds": [
+          {
+            "roots": 3,
+            "unique_hist": 0,
+            "largest_free_split_numeric": 0,
+            "evaluated": 0,
+            "positive": 0
+          },
+          {
+            "roots": 38,
+            "unique_hist": 27,
+            "largest_free_split_numeric": 4.75487008402839,
+            "evaluated": 28,
+            "positive": 0
+          },
+          {
+            "roots": 147,
+            "unique_hist": 76,
+            "largest_free_split_numeric": 4.938473657819227,
+            "evaluated": 134,
+            "positive": 0
+          },
+          {
+            "roots": 3899,
+            "unique_hist": 522,
+            "largest_free_split_numeric": 10.208611180871497,
+            "evaluated": 3889,
+            "positive": 0
+          },
+          {
+            "roots": 32561,
+            "unique_hist": 321,
+            "largest_free_split_numeric": 9.737663612478311,
+            "evaluated": 32554,
+            "positive": 0
+          },
+          {
+            "roots": 70040,
+            "unique_hist": 192,
+            "largest_free_split_numeric": 9.737663612478311,
+            "evaluated": 70035,
+            "positive": 0
+          },
+          {
+            "roots": 85587,
+            "unique_hist": 133,
+            "largest_free_split_numeric": 8.007046376714165,
+            "evaluated": 85584,
+            "positive": 0
+          },
+          {
+            "roots": 92631,
+            "unique_hist": 96,
+            "largest_free_split_numeric": 8.007046376714165,
+            "evaluated": 92630,
+            "positive": 0
+          },
+          {
+            "roots": 95086,
+            "unique_hist": 96,
+            "largest_free_split_numeric": 8.007046376714165,
+            "evaluated": 95086,
+            "positive": 0
+          },
+          {
+            "roots": 97101,
+            "unique_hist": 83,
+            "largest_free_split_numeric": 8.007046376714165,
+            "evaluated": 97101,
+            "positive": 0
+          },
+          {
+            "roots": 98801,
+            "unique_hist": 54,
+            "largest_free_split_numeric": 6.908753384435098,
+            "evaluated": 98801,
+            "positive": 0
+          },
+          {
+            "roots": 99601,
+            "unique_hist": 9,
+            "largest_free_split_numeric": 4.717120079843848,
+            "evaluated": 99601,
+            "positive": 0
+          },
+          {
+            "roots": 99635,
+            "unique_hist": 6,
+            "largest_free_split_numeric": 3.623769388880427,
+            "evaluated": 99635,
+            "positive": 0
+          },
+          {
+            "roots": 99641,
+            "unique_hist": 5,
+            "largest_free_split_numeric": 3.623769388880427,
+            "evaluated": 99641,
+            "positive": 0
+          }
+        ],
+        "seconds": 65.6978088219912
+      },
+      {
+        "literal": true,
+        "rounds": [
+          {
+            "roots": 86,
+            "unique_hist": 77,
+            "largest_free_split_numeric": 11.590567787339019,
+            "evaluated": 77,
+            "positive": 0
+          },
+          {
+            "roots": 374,
+            "unique_hist": 283,
+            "largest_free_split_numeric": 11.590567787339019,
+            "evaluated": 360,
+            "positive": 0
+          },
+          {
+            "roots": 11478,
+            "unique_hist": 665,
+            "largest_free_split_numeric": 8.943866502138487,
+            "evaluated": 11471,
+            "positive": 0
+          },
+          {
+            "roots": 63412,
+            "unique_hist": 313,
+            "largest_free_split_numeric": 9.458292867587865,
+            "evaluated": 63407,
+            "positive": 0
+          },
+          {
+            "roots": 91333,
+            "unique_hist": 50,
+            "largest_free_split_numeric": 6.908753384435098,
+            "evaluated": 91330,
+            "positive": 0
+          },
+          {
+            "roots": 93996,
+            "unique_hist": 46,
+            "largest_free_split_numeric": 6.908753384435098,
+            "evaluated": 93995,
+            "positive": 0
+          },
+          {
+            "roots": 95982,
+            "unique_hist": 46,
+            "largest_free_split_numeric": 6.908753384435098,
+            "evaluated": 95982,
+            "positive": 0
+          },
+          {
+            "roots": 97964,
+            "unique_hist": 46,
+            "largest_free_split_numeric": 6.908753384435098,
+            "evaluated": 97964,
+            "positive": 0
+          },
+          {
+            "roots": 99394,
+            "unique_hist": 37,
+            "largest_free_split_numeric": 6.908753384435098,
+            "evaluated": 24495,
+            "positive": 0
+          }
+        ],
+        "seconds": 100.00007842099876
+      }
+    ],
+    "exact_paid_evaluated": 0,
+    "deferred": 74899,
+    "elapsed": 100.00008077800157,
+    "complete": false,
+    "paid": [
+      0,
+      0
+    ],
+    "baseline_correct": 530,
+    "split_correct": 530,
+    "bytes": 20,
+    "base_bytes": 20,
+    "peak_RSS_KiB": 629124
+  },
+  "160": {
+    "scope": "TRAIN inputs only, actual paid input grammar proposal not answer selection",
+    "profiles": 91,
+    "processed": 3,
+    "grammar_paths": 21,
+    "seconds": 10.261256027995842,
+    "peak_RSS_KiB": 45104
+  },
+  "161": {
+    "scope": "TRAIN opaque source conditional answer law, finite binary typed carrier proposals, no heldout",
+    "baseline_bytes": 25,
+    "baseline_hits": 530,
+    "baseline_NLL": [
+      998.7960052490234,
+      998.9107131958008
+    ],
+    "baseline_paid": [
+      -1198.9107131958008,
+      -1198.7960052490234
+    ],
+    "physical_cpmax": 149,
+    "final_bytes": 25,
+    "final_hits": 530,
+    "final_NLL": [
+      998.7960052490234,
+      998.9107131958008
+    ],
+    "final_paid": [
+      -1198.9107131958008,
+      -1198.7960052490234
+    ],
+    "gain_directed": [
+      -0.11470794677734375,
+      0.11470794677734375
+    ],
+    "seconds": 110.06236747300136,
+    "peak_RSS_KiB": 412940,
+    "epochs": 8,
+    "partial": 7
+  },
+  "162": {
+    "scope": "actual TRAIN fixed offered grammar/program structural upper, no heldout",
+    "baseline_paid": [
+      -1198.9107131958008,
+      -1198.7960052490234
+    ],
+    "seconds": 11.37051382799109,
+    "peak_RSS_KiB": 67796,
+    "complete": 12,
+    "excluded_RTA1": 5,
+    "connected_trace_75B": {
+      "frames": 1000,
+      "actual_effect_invocations": 2389,
+      "unique_deterministic_terms": 1911,
+      "public_atoms": 152,
+      "anonymous_atoms": 1911,
+      "structural_fallbacks": 0
+    },
+    "connected_free_upper_bits": -26.0
+  },
+  "163": {
+    "scope": "actual TRAIN connected anonymous typed binary program proposals; no heldout",
+    "trace": {
+      "frames": 1000,
+      "actual_effect_invocations": 2389,
+      "unique_deterministic_terms": 1911,
+      "public_atoms": 152,
+      "anonymous_atoms": 1911,
+      "structural_fallbacks": 0
+    },
+    "seed": {
+      "bytes": 25,
+      "hits": 530,
+      "raw_NLL": [
+        998.7960052490234,
+        998.9107131958008
+      ],
+      "paid_gain_vs_bare": [
+        -0.11470794677734375,
+        0.11470794677734375
+      ]
+    },
+    "best_paid": {
+      "bytes": 25,
+      "hits": 530,
+      "raw_NLL": [
+        998.7960052490234,
+        998.9107131958008
+      ],
+      "paid_gain_vs_bare": [
+        -0.11470794677734375,
+        0.11470794677734375
+      ]
+    },
+    "best_raw_diagnostic": {
+      "bytes": 238,
+      "hits": 626,
+      "raw_NLL": [
+        843.9264221191406,
+        844.0351715087891
+      ],
+      "paid_gain_vs_bare": [
+        -1549.2391662597656,
+        -1549.0157089233398
+      ]
+    },
+    "complete_offered": false,
+    "reason": "source work/record/wall cap",
+    "stats": {
+      "offered": 804,
+      "dirty_effects": 619213,
+      "changed_calls": 269598,
+      "priced": 419,
+      "raw_records": 12
+    },
+    "work": 81737149,
+    "seconds": 85.37637253499997,
+    "peak_RSS_KiB": 38424
+  },
+  "165": {
+    "frames": 1000,
+    "raw_NLL": [
+      213563.4100136757,
+      213563.4123659134
+    ],
+    "bytes": 10398,
+    "body_bytes": 10318,
+    "paid_NLL": [
+      296747.4100136757,
+      296747.4123659134
+    ],
+    "atoms": 555,
+    "complete": true,
+    "seconds": 7.3918916230031755,
+    "scope": "TRAIN source+query marginal proper raw grammar, no answer, actual all-path score",
+    "precision": 26,
+    "full_seconds": 7.578248802994494,
+    "peak_RSS_KiB": 30420
+  },
+  "166": {
+    "scope": "actual TRAIN input-only proper prequential byte law + geometric field lengths; no answer/test",
+    "frames": 1000,
+    "raw_bytes": 320299,
+    "length_NLL": [
+      16070.653772290796,
+      16070.656173605472
+    ],
+    "best": {
+      "depth": 8,
+      "raw_NLL": [
+        195431.26727228845,
+        195431.26967360335
+      ],
+      "paid_NLL": [
+        195575.26727228845,
+        195575.26967360335
+      ],
+      "bytes": 18,
+      "state": {
+        "kind": "ppm_state",
+        "depth": 8,
+        "capacity_bytes": 96089724,
+        "used_bytes": 727032,
+        "dropped": 0
+      },
+      "seconds": 0.33803420700132847
+    },
+    "seconds": 65.05556618700211,
+    "depth_offers": 58,
+    "parent_python_RSS_KiB": 24492
+  },
+  "167": {
+    "scope": "TRAIN input only, actual normalized marginal prequential grammar with deterministic after-field update; no answer/test",
+    "frames": 1000,
+    "raw_NLL": [
+      295979.2869172096,
+      295979.28924036026
+    ],
+    "paid_initial_NLL": [
+      296619.2869172096,
+      296619.28924036026
+    ],
+    "initial_bytes": 80,
+    "final_frozen_bytes": 10415,
+    "final_atoms": 556,
+    "complete": true,
+    "seconds": 12.409628399997018,
+    "peak_RSS_KiB": 32308
+  },
+  "168": {
+    "scope": "actual TRAIN all-field adaptive input mix; same proper PPM and grammar laws, no answer/test",
+    "fields": 2000,
+    "possible_grammar_better": 1000,
+    "raw_oracle_upper": 4671.636231422424,
+    "min_fee_bits": 704,
+    "complete": true,
+    "seconds": 18.39166501100408,
+    "paid_winner": true,
+    "all_rates_excluded": false,
+    "peak_RSS_KiB": 44512,
+    "best_bytes": 108,
+    "best_paid_bits": [
+      2067.1247324943542,
+      2067.127110004425
+    ],
+    "offers": 4
+  },
+  "169": {
+    "seed": {
+      "complete": false,
+      "reason": "actual raw core proposal records",
+      "paired_occurrences": 40817,
+      "maximal_matches": 66771,
+      "unique_seeds": 26763,
+      "records": 1609808,
+      "oversize_pair_occurrences": 0
+    },
+    "ranked": 0,
+    "complete": false,
+    "reason": "actual input-only affected map frame records",
+    "deferred": 0,
+    "full_roundtrip": false,
+    "direct_bytes": 236861,
+    "identity_copy_bytes": 223146,
+    "identity_links": 939,
+    "identity_copies": 2563,
+    "map_bytes": 0,
+    "paid_input_bytes": 223146,
+    "input_gain_bytes": 0,
+    "links": 939,
+    "copies": 2563,
+    "scope": "input-only complete frame conditional reconstruction; maximal-span seed plus one paid addition path; no answer/semantic exclusion",
+    "offers": 0,
+    "path": 0,
+    "status": "prepared",
+    "seconds": 3.1175944290007465,
+    "peak_RSS_KiB": 70716
+  },
+  "170": {
+    "fields": 2000,
+    "possible_better": 1011,
+    "oracle_upper": 4882.062405586243,
+    "paid_winner": true,
+    "scope": "TRAIN proper adaptive grammar with same PPM byte reserve and exact all-path ratio, no answer/test",
+    "seconds": 19.499525802995777,
+    "precision": 26,
+    "peak_RSS_KiB": 54180,
+    "best_bytes": 106,
+    "best_paid_bits": [
+      2293.529445171356,
+      2293.531864643097
+    ],
+    "offers": 5
+  },
+  "164": {
+    "same_law_repricing": {
+      "bestpaid": {
+        "legacy_bytes": 25,
+        "compact_bytes": 21,
+        "hits": 530,
+        "same_raw_NLL": [
+          998.7960052490234,
+          998.9107131958008
+        ],
+        "paid_gain_vs_compact_bare": [
+          -0.11470794677734375,
+          0.11470794677734375
+        ]
+      },
+      "bestraw": {
+        "legacy_bytes": 238,
+        "compact_bytes": 131,
+        "hits": 626,
+        "same_raw_NLL": [
+          843.9264221191406,
+          844.0351715087891
+        ],
+        "paid_gain_vs_compact_bare": [
+          -725.2391662597656,
+          -725.0157089233398
+        ]
+      }
+    },
+    "same_input_joint_control": {
+      "baseline_bytes": 109,
+      "candidate_bytes": 159,
+      "raw_gain_bits": [
+        154.76083374023438,
+        154.98429107666016
+      ],
+      "paid_answer_gain_bits": [
+        -245.23916625976562,
+        -245.01570892333984
+      ]
+    }
+  }
+}
